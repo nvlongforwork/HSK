@@ -1,5 +1,6 @@
 import { pinyin } from "pinyin-pro";
 import hsk1Pinyin from "../data/hsk1WorksheetPinyin.js";
+import { getAnalysisBlocks } from "./hanziAnalysis.js";
 
 export const PAGE_WIDTH_MM = 210;
 export const PAGE_HEIGHT_MM = 297;
@@ -15,23 +16,34 @@ export const WORKSHEET_ROW = Object.freeze({
   sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 16.5,
 });
 
+export function getWorksheetLayout({ showMeanings = false, notePlacement = "separate", hasNotes = false } = {}) {
+  return {
+    ...WORKSHEET_ROW,
+    pitch: showMeanings ? 44 : WORKSHEET_ROW.pitch,
+    strokesTop: showMeanings ? 17 : WORKSHEET_ROW.strokesTop,
+    gridTop: showMeanings ? 25.5 : WORKSHEET_ROW.gridTop,
+    maxCharactersPerPage: hasNotes && notePlacement === "inline" ? 2 : showMeanings ? 5 : MAX_CHARACTERS_PER_PAGE,
+  };
+}
+
 export function getWorksheetPinyin(word) {
   return hsk1Pinyin[word] || pinyin(word, { toneType: "symbol" });
 }
 
-export function paginateWritingWords(words) {
+export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
   const pages = [];
   let page = [];
   let usedHeight = 0;
-  const pageHeight = MAX_CHARACTERS_PER_PAGE * WORKSHEET_ROW.pitch;
+  const maxRows = layout.maxCharactersPerPage || MAX_CHARACTERS_PER_PAGE;
+  const pageHeight = maxRows * layout.pitch;
 
   words.forEach((entry, wordIndex) => {
     const word = typeof entry === "string" ? entry : entry.text;
     [...word].forEach((char, charIndex) => {
       const sentence = typeof entry !== "string" && entry.sentence;
       const header = sentence && charIndex === 0;
-      const required = WORKSHEET_ROW.pitch + (header ? WORKSHEET_ROW.sentenceHeaderHeight : 0);
-      if (page.length && (page.length >= MAX_CHARACTERS_PER_PAGE || usedHeight + required > pageHeight)) {
+      const required = layout.pitch + (header ? layout.sentenceHeaderHeight : 0);
+      if (page.length && (page.length >= maxRows || usedHeight + required > pageHeight)) {
         pages.push(page);
         page = [];
         usedHeight = 0;
@@ -50,14 +62,14 @@ export function paginateWritingWords(words) {
   return pages;
 }
 
-export function layoutWorksheetRows(rows) {
+export function layoutWorksheetRows(rows, { layout = WORKSHEET_ROW } = {}) {
   let offset = 0;
   return rows.map((row) => {
     const showSentence = Boolean(row.sentence && row.charIndex === 0);
-    const sentenceY = showSentence ? WORKSHEET_ROW.top + offset : null;
-    if (showSentence) offset += WORKSHEET_ROW.sentenceHeaderHeight;
-    const y = WORKSHEET_ROW.top + offset;
-    offset += WORKSHEET_ROW.pitch;
+    const sentenceY = showSentence ? layout.top + offset : null;
+    if (showSentence) offset += layout.sentenceHeaderHeight;
+    const y = layout.top + offset;
+    offset += layout.pitch;
     return { ...row, y, sentenceY };
   });
 }
@@ -157,23 +169,23 @@ function drawGridModel(ctx, strokes, x, y, size, fill) {
   ctx.restore();
 }
 
-function drawCharacterRow(ctx, char, y, strokes) {
+function drawCharacterRow(ctx, char, y, strokes, layout) {
   const startX = 14;
-  const size = WORKSHEET_ROW.gridSize;
+  const size = layout.gridSize;
 
   if (strokes?.length) {
-    const stepSize = Math.min(WORKSHEET_ROW.strokesMaxSize, 174 / strokes.length - 0.7);
+    const stepSize = Math.min(layout.strokesMaxSize, 174 / strokes.length - 0.7);
     for (let i = 0; i < strokes.length; i++) {
-      drawStrokeStep(ctx, strokes, i, startX + i * (stepSize + 0.7), y + WORKSHEET_ROW.strokesTop, stepSize);
+      drawStrokeStep(ctx, strokes, i, startX + i * (stepSize + 0.7), y + layout.strokesTop, stepSize);
     }
   } else {
     ctx.fillStyle = "#979797";
     ctx.font = '3.2px "Noto Serif SC", "SimSun", serif';
     ctx.textAlign = "left";
-    ctx.fillText("笔顺暂不可用 / Stroke guide unavailable", startX, y + 13);
+    ctx.fillText("笔顺暂不可用 / Stroke guide unavailable", startX, y + layout.strokesTop + 5);
   }
 
-  const gridY = y + WORKSHEET_ROW.gridTop;
+  const gridY = y + layout.gridTop;
   for (let i = 0; i < 11; i++) {
     const x = startX + i * size;
     drawGrid(ctx, x, gridY, size);
@@ -222,37 +234,88 @@ function makePage(dpi, pageNumber, title) {
   return { canvas, ctx };
 }
 
-export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "" } = {}) {
-  return paginateWritingWords(words).map((rows, pageIndex) => {
+function drawInlineNotes(ctx, rows, analysis, options, startY) {
+  const { language } = options;
+  const lookup = new Map(analysis.map((entry) => [entry.char, entry]));
+  let y = startY + 6;
+  ctx.fillStyle = "#252329";
+  ctx.font = "5px Arial, sans-serif";
+  ctx.fillText(language === "vi" ? "Ghi chú chữ Hán" : "Character notes", 14, y);
+  y += 4;
+  ctx.strokeStyle = "#dddddd";
+  line(ctx, 14, y, 196, y);
+  for (const char of [...new Set(rows.map((row) => row.char))]) {
+    const entry = lookup.get(char);
+    if (!entry) continue;
+    y += 7;
+    ctx.fillStyle = "#252329";
+    ctx.font = '5px "Worksheet Brush", serif';
+    ctx.fillText(char, 15, y);
+    ctx.font = '3.8px "Worksheet Pinyin", Arial, sans-serif';
+    ctx.fillText(entry.pinyin, 25, y);
+    y += 5;
+    ctx.font = "3.2px Arial, sans-serif";
+    for (const block of getAnalysisBlocks(entry, options)) {
+      let text = "";
+      for (const symbol of block) {
+        if (text && ctx.measureText(text + symbol).width > 176) {
+          ctx.fillText(text, 17, y);
+          y += 4.3;
+          text = "";
+        }
+        text += symbol;
+      }
+      if (text) { ctx.fillText(text, 17, y); y += 4.3; }
+    }
+    y += 2;
+  }
+  ctx.fillStyle = "#888";
+  ctx.font = "2.5px Arial, sans-serif";
+  ctx.fillText("Make Me a Hanzi · LGPL-3.0+", 14, 288);
+}
+
+export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en" } = {}) {
+  const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
+  const layout = getWorksheetLayout({ showMeanings, notePlacement, hasNotes: inlineNotes });
+  return paginateWritingWords(words, { layout }).map((rows, pageIndex) => {
     const { canvas, ctx } = makePage(dpi, pageIndex + 1, title);
-    layoutWorksheetRows(rows).forEach(({ word, wordIndex, char, charIndex, sentence, sentencePinyin, reading, y, sentenceY }, rowIndex) => {
+    const positioned = layoutWorksheetRows(rows, { layout });
+    positioned.forEach(({ word, wordIndex, char, charIndex, sentence, sentencePinyin, reading, y, sentenceY }, rowIndex) => {
       if (sentenceY !== null) {
         ctx.textAlign = "left";
         ctx.fillStyle = "#666";
         ctx.font = "4.2px Arial, sans-serif";
-        ctx.fillText(`${wordIndex + 1}.`, 14, sentenceY + WORKSHEET_ROW.headerBaseline);
+        ctx.fillText(`${wordIndex + 1}.`, 14, sentenceY + layout.headerBaseline);
         ctx.fillStyle = "#252329";
-        ctx.font = `${WORKSHEET_ROW.headerFont}px "Worksheet Brush", "KaiTi", serif`;
-        ctx.fillText(sentence, 23, sentenceY + WORKSHEET_ROW.headerBaseline, 90);
+        ctx.font = `${layout.headerFont}px "Worksheet Brush", "KaiTi", serif`;
+        ctx.fillText(sentence, 23, sentenceY + layout.headerBaseline, 90);
         ctx.fillStyle = "#74747c";
-        ctx.font = `${WORKSHEET_ROW.pinyinFont}px "Worksheet Pinyin", "Noto Sans", sans-serif`;
-        ctx.fillText(sentencePinyin, 117, sentenceY + WORKSHEET_ROW.headerBaseline, 78);
+        ctx.font = `${layout.pinyinFont}px "Worksheet Pinyin", "Noto Sans", sans-serif`;
+        ctx.fillText(sentencePinyin, 117, sentenceY + layout.headerBaseline, 78);
       }
       const firstOnPage = rowIndex === 0 || charIndex === 0;
       ctx.textAlign = "left";
       ctx.fillStyle = "#666";
       ctx.font = "4.2px Arial, sans-serif";
-      ctx.fillText(sentence ? "–" : firstOnPage ? `${wordIndex + 1}.` : "–", 14, y + WORKSHEET_ROW.headerBaseline);
+      ctx.fillText(sentence ? "–" : firstOnPage ? `${wordIndex + 1}.` : "–", 14, y + layout.headerBaseline);
       ctx.fillStyle = "#252329";
-      ctx.font = `${WORKSHEET_ROW.headerFont}px "Worksheet Brush", "KaiTi", serif`;
-      ctx.fillText(sentence ? char : firstOnPage ? word : char, 23, y + WORKSHEET_ROW.headerBaseline, 90);
+      ctx.font = `${layout.headerFont}px "Worksheet Brush", "KaiTi", serif`;
+      ctx.fillText(sentence ? char : firstOnPage ? word : char, 23, y + layout.headerBaseline, 90);
       if (sentence || firstOnPage) {
         ctx.fillStyle = "#74747c";
-        ctx.font = `${WORKSHEET_ROW.pinyinFont}px "Worksheet Pinyin", "Noto Sans", sans-serif`;
-        ctx.fillText(sentence ? reading : getWorksheetPinyin(word), 117, y + WORKSHEET_ROW.headerBaseline, 78);
+        ctx.font = `${layout.pinyinFont}px "Worksheet Pinyin", "Noto Sans", sans-serif`;
+        ctx.fillText(sentence ? reading : getWorksheetPinyin(word), 117, y + layout.headerBaseline, 78);
       }
-      drawCharacterRow(ctx, char, y, strokesByCharacter[char]);
+      if (showMeanings && (sentence ? charIndex === 0 || rowIndex === 0 : firstOnPage)) {
+        const meaning = meanings[word] || {};
+        ctx.fillStyle = "#35343a";
+        ctx.font = "3.1px Arial, sans-serif";
+        ctx.fillText(`EN: ${meaning.en || "________________"}`, 14, y + 10, 178);
+        ctx.fillText(`VI: ${meaning.vi || "________________"}`, 14, y + 14.3, 178);
+      }
+      drawCharacterRow(ctx, char, y, strokesByCharacter[char], layout);
     });
+    if (inlineNotes) drawInlineNotes(ctx, rows, analysis, { showRadical, showStory, language }, positioned.at(-1).y + layout.pitch - 2);
     return canvas;
   });
 }

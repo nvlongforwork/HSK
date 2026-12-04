@@ -16,6 +16,8 @@ test("analyzes distinct characters using sourced radicals and keeps incomplete o
   assert.match(notes[2].story, /Chưa có thông tin/);
   assert.match(notes[3].story, /gợi âm/);
   assert.equal(analyzeCharacters("想", data, "en")[0].story.includes("sound component"), true);
+  assert.equal(analyzeCharacters("想", data, "vi", { readings: { 想: "xiǎng" } })[0].pinyin, "xiǎng");
+  assert.doesNotMatch(analyzeCharacters("大", data, "vi")[0].story, /Ghi chú.*EN/);
 });
 
 test("parses nested IDS without inventing unknown components", () => {

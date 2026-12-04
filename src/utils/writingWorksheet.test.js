@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
+import { getWorksheetLayout, getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
 
 test("extracts Chinese words from lines and common separators", () => {
   assert.deepEqual(parseWritingWords("我们，想\n学习; hello 你好"), {
@@ -52,6 +52,15 @@ test("fits at most seven characters on each A4 page, including multi-character w
   const pages = paginateWritingWords(["我们", "想", "学习", "你好", "谢谢"]);
   assert.deepEqual(pages.map((page) => page.map(({ char }) => char).join("")), ["我们想学习你好", "谢谢"]);
   assert.deepEqual(pages[1][0], { word: "谢谢", wordIndex: 4, char: "谢", charIndex: 0 });
+});
+
+test("reserves space for bilingual meanings and for inline notes", () => {
+  const bilingual = getWorksheetLayout({ showMeanings: true });
+  const inline = getWorksheetLayout({ showMeanings: true, notePlacement: "inline", hasNotes: true });
+  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: bilingual }).map((page) => page.length), [5, 1]);
+  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: inline }).map((page) => page.length), [2, 2, 2]);
+  assert.ok(inline.gridTop + inline.gridSize < inline.pitch);
+  assert.ok(inline.top + 2 * inline.pitch < 140);
 });
 
 test("keeps heading, stroke guide and writing grid in separate vertical bands", () => {

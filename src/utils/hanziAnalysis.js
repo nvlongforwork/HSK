@@ -12,6 +12,15 @@ export function paginateAnalysisEntries(entries) {
   return pages;
 }
 
+export function getAnalysisBlocks(entry, { showRadical = false, showStory = false, language = "en" } = {}) {
+  const blocks = [];
+  if (showRadical) blocks.push(language === "vi"
+    ? `Bộ thủ: ${entry.radical || "Chưa có dữ liệu"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Thành phần: ${entry.parts.join(" + ")}.` : ""}`
+    : `Radical: ${entry.radical || "Unavailable"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Parts: ${entry.parts.join(" + ")}.` : ""}`);
+  if (showStory) blocks.push(`${language === "vi" ? "Hình thành chữ" : "Formation note"}: ${entry.story}`);
+  return blocks;
+}
+
 export async function loadHanziDictionary() {
   if (!dictionaryPromise) {
     const base = import.meta.env?.BASE_URL || "/";
@@ -71,7 +80,7 @@ const viHints = {
   "一": "Một nét ngang biểu thị số một.",
 };
 
-export function analyzeCharacters(characters, dictionary, language = "en") {
+export function analyzeCharacters(characters, dictionary, language = "en", { readings = {} } = {}) {
   return [...new Set(characters)].map((char) => {
     const entry = dictionary.get(char);
     const radical = entry?.radical || null;
@@ -86,18 +95,18 @@ export function analyzeCharacters(characters, dictionary, language = "en") {
       story = viHints[char];
     } else if (etymology.type === "pictophonetic" && etymology.semantic && etymology.phonetic) {
       story = language === "vi"
-        ? `Chữ hình thanh: ${etymology.semantic} là phần gợi nghĩa${viRadicalMeanings[etymology.semantic] ? ` (${viRadicalMeanings[etymology.semantic]})` : ""}; ${etymology.phonetic} là phần gợi âm. Âm đọc có thể đã thay đổi theo thời gian.${etymology.hint && !viRadicalMeanings[etymology.semantic] ? ` Ghi chú nguồn (EN): ${etymology.hint}.` : ""}`
+        ? `Chữ hình thanh: ${etymology.semantic} là phần gợi nghĩa${viRadicalMeanings[etymology.semantic] ? ` (${viRadicalMeanings[etymology.semantic]})` : ""}; ${etymology.phonetic} là phần gợi âm. Âm đọc có thể đã thay đổi theo thời gian.`
         : `Meaning component: ${etymology.semantic}${etymology.hint ? ` (${etymology.hint})` : ""}; sound component: ${etymology.phonetic}. Pronunciation may have changed over time.`;
     } else if (language === "en" && etymology.hint) {
       story = etymology.hint.replaceAll("\u00a0", " ");
     } else {
       story = language === "vi"
-        ? `Nguồn phân loại chữ này là ${etymology.type === "pictographic" ? "chữ tượng hình" : etymology.type === "ideographic" ? "chữ biểu ý" : "chữ hình thanh"}. ${parts.length ? `Cấu tạo hiện nay gồm ${parts.join(" và ")}.` : "Dạng chữ hiện nay đã thay đổi."}${etymology.hint ? ` Ghi chú giải thích của nguồn (EN): ${etymology.hint.replaceAll("\u00a0", " ")}` : ""}`
+        ? `Nguồn phân loại chữ này là ${etymology.type === "pictographic" ? "chữ tượng hình" : etymology.type === "ideographic" ? "chữ biểu ý" : "chữ hình thanh"}. ${parts.length ? `Cấu tạo hiện nay gồm ${parts.join(" và ")}.` : "Dạng chữ hiện nay đã thay đổi."}`
         : `The source classifies this as ${etymology.type}. ${parts.length ? `Its present-day components include ${parts.join(" and ")}.` : "Its present-day form has changed."}`;
     }
     return {
       char,
-      pinyin: entry?.pinyin?.[0] || "",
+      pinyin: readings[char] || entry?.pinyin?.[0] || "",
       radical,
       radicalMeaning: language === "vi" ? viRadicalMeanings[radical] || "" : radicalEntry?.definition?.split(";")[0] || "",
       parts,

@@ -47,4 +47,11 @@ test("adds sourced note pages only for the selected options and preserves practi
   const fiveNotes = "我们想学习".split("").map((char) => ({ ...common.analysis[0], char }));
   const threePages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
   assert.equal(pages(threePages), 3);
+  const sixCharacters = "我们想学习你";
+  const sixNotes = [...sixCharacters].map((char) => ({ ...common.analysis[0], char }));
+  const bilingual = Object.fromEntries([...sixCharacters].map((char) => [char, { en: "example", vi: "ví dụ" }]));
+  const separate = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true });
+  const inline = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true, notePlacement: "inline" });
+  assert.equal(pages(separate), 4);
+  assert.equal(pages(inline), 3);
 });

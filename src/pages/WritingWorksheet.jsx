@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import { getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
 import { analyzeCharacters, loadHanziDictionary, paginateAnalysisEntries } from "../utils/hanziAnalysis";
+import { getWorksheetCharacterReadings, getWorksheetMeaning } from "../utils/worksheetMeanings";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
 import pinyinFontUrl from "../assets/fonts/Cohaerentia-Regular.ttf?url";
 import fallbackPinyinFontUrl from "@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf?url";
@@ -18,7 +19,9 @@ const labels = {
     empty: "Enter Chinese characters to see the worksheet.", invalid: `Enter 1–${MAX_CHARACTERS} Chinese characters.`,
     characters: "characters", pages: "pages", back: "Back to home", notice: "Stroke guides are available for supported characters. Tracing grids remain available for other characters.",
     error: "Could not create the PDF. Please try again.",
-    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Selected notes appear as extra A4 pages in the preview and PDF. Each distinct character is explained once.",
+    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose whether character notes appear on separate pages or below the writing rows.",
+    meanings: "English and Vietnamese meanings", meaningsHint: "HSK 1 meanings are filled in. Add or edit meanings for other words and sentences before downloading.", meaningsToggle: "Include both meanings on writing pages", enMeaning: "English meaning", viMeaning: "Vietnamese meaning",
+    notePlacement: "Notes layout", separate: "Separate A4 pages", inline: "Below writing practice", noteLanguage: "Note explanation", english: "English", vietnamese: "Vietnamese",
     analysisLoading: "Loading character notes…", analysisError: "Character notes are unavailable. Try again in a moment.",
     radicalLabel: "Dictionary radical", parts: "Visible components", formation: "Formation note", missingRadical: "No radical listed", source: "Character data: Make Me a Hanzi (LGPL-3.0+). Formation notes describe a source interpretation, not a verified timeline.",
   },
@@ -31,7 +34,9 @@ const labels = {
     empty: "Nhập chữ Hán để xem phiếu tập viết.", invalid: `Hãy nhập từ 1 đến ${MAX_CHARACTERS} chữ Hán.`,
     characters: "chữ", pages: "trang", back: "Về trang chủ", notice: "Thứ tự nét có sẵn cho các chữ được hỗ trợ. Các chữ khác vẫn có ô tập viết.",
     error: "Chưa tạo được PDF. Vui lòng thử lại.",
-    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Mục đã chọn sẽ hiện trên các trang A4 bổ sung trong phần xem trước và PDF. Mỗi chữ khác nhau chỉ giải thích một lần.",
+    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết.",
+    meanings: "Nghĩa tiếng Anh và tiếng Việt", meaningsHint: "Từ HSK 1 được điền nghĩa sẵn. Bạn có thể thêm hoặc sửa nghĩa của từ và câu khác trước khi tải PDF.", meaningsToggle: "Hiện cả hai nghĩa trên trang luyện viết", enMeaning: "Nghĩa tiếng Anh", viMeaning: "Nghĩa tiếng Việt",
+    notePlacement: "Bố cục ghi chú", separate: "Trang A4 riêng", inline: "Dưới phần luyện viết", noteLanguage: "Ngôn ngữ giải thích", english: "Tiếng Anh", vietnamese: "Tiếng Việt",
     analysisLoading: "Đang tải thông tin chữ Hán…", analysisError: "Chưa tải được thông tin chữ Hán. Vui lòng thử lại sau.",
     radicalLabel: "Bộ thủ tra từ điển", parts: "Các thành phần nhìn thấy", formation: "Gợi ý hình thành chữ", missingRadical: "Chưa có dữ liệu bộ thủ", source: "Dữ liệu chữ: Make Me a Hanzi (LGPL-3.0+). Ghi chú nguồn gốc là cách lý giải theo nguồn, không phải dòng thời gian đã được xác nhận.",
   },
@@ -49,15 +54,25 @@ export default function WritingWorksheet() {
   const [error, setError] = useState("");
   const [showRadical, setShowRadical] = useState(false);
   const [showStory, setShowStory] = useState(false);
+  const [showMeanings, setShowMeanings] = useState(true);
+  const [meaningOverrides, setMeaningOverrides] = useState({});
+  const [notePlacement, setNotePlacement] = useState("separate");
+  const [noteLanguage, setNoteLanguage] = useState(language);
   const [analysis, setAnalysis] = useState([]);
   const [analysisLoading, setAnalysisLoading] = useState(false);
   const [analysisError, setAnalysisError] = useState("");
   const parsed = useMemo(() => parseWritingWords(input, { sentenceMode }), [input, sentenceMode]);
-  const notePages = useMemo(() => parsed.valid && (showRadical || showStory) && !analysisLoading && !analysisError
-    ? paginateAnalysisEntries(analysis) : [], [parsed.valid, showRadical, showStory, analysisLoading, analysisError, analysis]);
+  const meaningEntries = useMemo(() => [...new Map(parsed.entries.map((entry) => [typeof entry === "string" ? entry : entry.text, entry])).values()], [parsed]);
+  const meanings = useMemo(() => Object.fromEntries(meaningEntries.map((entry) => {
+    const word = typeof entry === "string" ? entry : entry.text;
+    return [word, getWorksheetMeaning(entry, meaningOverrides)];
+  })), [meaningEntries, meaningOverrides]);
+  const hasNotes = showRadical || showStory;
+  const notePages = useMemo(() => parsed.valid && hasNotes && notePlacement === "separate" && !analysisLoading && !analysisError
+    ? paginateAnalysisEntries(analysis) : [], [parsed.valid, hasNotes, notePlacement, analysisLoading, analysisError, analysis]);
 
   useEffect(() => {
-    if (!parsed.valid || (!showRadical && !showStory)) return;
+    if (!parsed.valid || !hasNotes) return;
     let active = true;
     const timer = window.setTimeout(async () => {
       setAnalysis([]);
@@ -65,7 +80,7 @@ export default function WritingWorksheet() {
       setAnalysisError("");
       try {
         const dictionary = await loadHanziDictionary();
-        if (active) setAnalysis(analyzeCharacters([...parsed.words.join("")], dictionary, language));
+        if (active) setAnalysis(analyzeCharacters([...parsed.words.join("")], dictionary, noteLanguage, { readings: getWorksheetCharacterReadings(parsed.entries) }));
       } catch {
         if (active) { setAnalysis([]); setAnalysisError(copy.analysisError); }
       } finally {
@@ -73,7 +88,7 @@ export default function WritingWorksheet() {
       }
     }, 0);
     return () => { active = false; window.clearTimeout(timer); };
-  }, [parsed, showRadical, showStory, language, copy.analysisError]);
+  }, [parsed, hasNotes, noteLanguage, copy.analysisError]);
 
   useEffect(() => {
     if (!parsed.valid) return;
@@ -88,7 +103,7 @@ export default function WritingWorksheet() {
           document.fonts.load('16px "Worksheet Pinyin"', `${parsed.entries.map((entry) => typeof entry === "string" ? getWorksheetPinyin(entry) : entry.pinyin).join(" ")} Name Date Score`),
         ]);
         if (active) {
-          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title });
+          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, language: noteLanguage });
           setPreview(pages.map((canvas) => canvas.toDataURL("image/png")));
         }
       } catch {
@@ -98,7 +113,7 @@ export default function WritingWorksheet() {
       }
     }, 350);
     return () => { active = false; window.clearTimeout(timer); };
-  }, [parsed, title, copy.error]);
+  }, [parsed, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, noteLanguage, copy.error]);
 
   async function downloadPdf() {
     if (!parsed.valid || exporting) return;
@@ -112,9 +127,9 @@ export default function WritingWorksheet() {
         document.fonts.load('16px "Worksheet Pinyin"', `${parsed.entries.map((entry) => typeof entry === "string" ? getWorksheetPinyin(entry) : entry.pinyin).join(" ")} Name Date Score`),
       ]);
       const { createWritingWorksheetPdf } = await import("../utils/writingWorksheetPdf");
-      const notes = (showRadical || showStory)
-        ? analyzeCharacters([...chars], await loadHanziDictionary(), language) : [];
-      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, analysis: notes, showRadical, showStory, language });
+      const notes = hasNotes
+        ? analyzeCharacters([...chars], await loadHanziDictionary(), noteLanguage, { readings: getWorksheetCharacterReadings(parsed.entries) }) : [];
+      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, meanings, showMeanings, analysis: notes, showRadical, showStory, notePlacement, language: noteLanguage });
       const file = new Blob([pdf], { type: "application/pdf" });
       const url = URL.createObjectURL(file);
       const link = document.createElement("a");
@@ -152,11 +167,39 @@ export default function WritingWorksheet() {
             <input type="checkbox" checked={sentenceMode} onChange={(event) => setSentenceMode(event.target.checked)} />
             {copy.sentenceMode}
           </label>
+          <label className="worksheet-sentence-option">
+            <input type="checkbox" checked={showMeanings} onChange={(event) => setShowMeanings(event.target.checked)} />
+            {copy.meaningsToggle}
+          </label>
+          {showMeanings && parsed.valid && <details className="worksheet-meanings-editor">
+            <summary>{copy.meanings} ({meaningEntries.length})</summary>
+            <p>{copy.meaningsHint}</p>
+            {meaningEntries.map((entry) => {
+              const word = typeof entry === "string" ? entry : entry.text;
+              return <div key={word} className="worksheet-meaning-item">
+                <strong lang="zh">{typeof entry === "string" ? word : entry.display}</strong>
+                <label>{copy.enMeaning}<input type="text" maxLength="75" value={meanings[word]?.en || ""} placeholder={copy.enMeaning}
+                  onChange={(event) => setMeaningOverrides((current) => ({ ...current, [word]: { ...current[word], en: event.target.value } }))} /></label>
+                <label>{copy.viMeaning}<input type="text" maxLength="75" value={meanings[word]?.vi || ""} placeholder={copy.viMeaning}
+                  onChange={(event) => setMeaningOverrides((current) => ({ ...current, [word]: { ...current[word], vi: event.target.value } }))} /></label>
+              </div>;
+            })}
+          </details>}
           <div className="worksheet-analysis-options" role="group" aria-label={copy.analysisHint}>
             <button type="button" className={showRadical ? "is-selected" : ""} aria-pressed={showRadical} onClick={() => setShowRadical((selected) => !selected)}>⌕ {copy.radical}</button>
             <button type="button" className={showStory ? "is-selected" : ""} aria-pressed={showStory} onClick={() => setShowStory((selected) => !selected)}>✦ {copy.story}</button>
             <p>{copy.analysisHint}</p>
           </div>
+          {hasNotes && <div className="worksheet-note-settings">
+            <fieldset><legend>{copy.notePlacement}</legend>
+              <label><input type="radio" name="note-placement" checked={notePlacement === "separate"} onChange={() => setNotePlacement("separate")} />{copy.separate}</label>
+              <label><input type="radio" name="note-placement" checked={notePlacement === "inline"} onChange={() => setNotePlacement("inline")} />{copy.inline}</label>
+            </fieldset>
+            <fieldset><legend>{copy.noteLanguage}</legend>
+              <label><input type="radio" name="note-language" checked={noteLanguage === "en"} onChange={() => setNoteLanguage("en")} />{copy.english}</label>
+              <label><input type="radio" name="note-language" checked={noteLanguage === "vi"} onChange={() => setNoteLanguage("vi")} />{copy.vietnamese}</label>
+            </fieldset>
+          </div>}
           <label htmlFor="worksheet-title">{copy.paperTitle}</label>
           <input id="worksheet-title" type="text" maxLength="40" value={title} placeholder={copy.paperPlaceholder}
             onChange={(event) => setTitle(event.target.value)} />
@@ -180,7 +223,7 @@ export default function WritingWorksheet() {
             <div className="worksheet-preview-pages">
               {preview.map((url, index) => <img key={index} src={url} alt={`${copy.preview} ${index + 1}`} />)}
               {notePages.map((entries, pageIndex) => <section className="worksheet-note-page" key={pageIndex} aria-label={`${copy.preview} ${preview.length + pageIndex + 1}`}>
-                <h3>{language === "vi" ? "Tìm hiểu cấu tạo chữ Hán" : "Character notes"}</h3>
+                <h3>{noteLanguage === "vi" ? "Tìm hiểu cấu tạo chữ Hán" : "Character notes"}</h3>
                 <div className="worksheet-note-page-content">
                   {entries.map((entry) => <article key={entry.char} className="worksheet-note-card">
                     <div className="worksheet-note-head"><strong lang="zh">{entry.char}</strong><span>{entry.pinyin}</span></div>
