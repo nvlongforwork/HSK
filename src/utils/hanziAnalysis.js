@@ -2,6 +2,15 @@
 // public/hanzi-dictionary/. Keep its COPYING and LGPL notices with the data.
 const SOURCE = "https://github.com/skishore/makemeahanzi";
 let dictionaryPromise;
+export const ANALYSIS_ENTRIES_PER_PAGE = 4;
+
+export function paginateAnalysisEntries(entries) {
+  const pages = [];
+  for (let i = 0; i < entries.length; i += ANALYSIS_ENTRIES_PER_PAGE) {
+    pages.push(entries.slice(i, i + ANALYSIS_ENTRIES_PER_PAGE));
+  }
+  return pages;
+}
 
 export async function loadHanziDictionary() {
   if (!dictionaryPromise) {

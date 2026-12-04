@@ -44,4 +44,7 @@ test("adds sourced note pages only for the selected options and preserves practi
   assert.equal(pages(plain), 1);
   assert.equal(pages(annotated), 2);
   assert.doesNotMatch(Buffer.from(annotated).toString("latin1"), /\/Subtype \/Image/);
+  const fiveNotes = "我们想学习".split("").map((char) => ({ ...common.analysis[0], char }));
+  const threePages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
+  assert.equal(pages(threePages), 3);
 });

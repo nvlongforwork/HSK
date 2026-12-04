@@ -2,6 +2,7 @@ import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import svgpath from "svgpath";
 import { getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS, WORKSHEET_ROW } from "./writingWorksheet.js";
+import { paginateAnalysisEntries } from "./hanziAnalysis.js";
 
 const pt = (mm) => mm * 72 / 25.4;
 const color = (hex) => rgb(...[1, 3, 5].map((offset) => parseInt(hex.slice(offset, offset + 2), 16) / 255));
@@ -138,7 +139,9 @@ function addAnalysisPages(doc, entries, options, fonts) {
     label(page, `Make Me a Hanzi · github.com/skishore/makemeahanzi · LGPL-3.0+ · ${number}`, 14, 288, 2.8, pinyinFont, color("#666666"), 182);
   };
   newPage();
-  entries.forEach((entry) => {
+  paginateAnalysisEntries(entries).forEach((group, groupIndex) => {
+    if (groupIndex) newPage();
+    group.forEach((entry) => {
     const blocks = [];
     if (showRadical) {
       blocks.push(language === "vi"
@@ -157,6 +160,7 @@ function addAnalysisPages(doc, entries, options, fonts) {
     }));
     y += height;
     rule(page, 14, y - 2, 196, y - 2, GUIDE, 0.18);
+    });
   });
 }
 

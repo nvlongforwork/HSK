@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
-import { analyzeCharacters, splitDecomposition } from "./hanziAnalysis.js";
+import { analyzeCharacters, paginateAnalysisEntries, splitDecomposition } from "./hanziAnalysis.js";
 
 const data = new Map(gunzipSync(readFileSync(new URL("../../public/hanzi-dictionary/dictionary.txt.gz", import.meta.url))).toString("utf8")
   .trim().split("\n").map((line) => { const entry = JSON.parse(line); return [entry.character, entry]; }));
@@ -22,4 +22,10 @@ test("parses nested IDS without inventing unknown components", () => {
   assert.deepEqual(splitDecomposition("⿱⿱⺍冖子"), ["⿱⺍冖", "子"]);
   assert.deepEqual(splitDecomposition("⿱亻？"), ["亻"]);
   assert.deepEqual(splitDecomposition("？"), []);
+});
+
+test("groups the same four notes per preview and PDF page", () => {
+  const notes = analyzeCharacters("我们想学习", data, "vi");
+  assert.deepEqual(paginateAnalysisEntries(notes).map((page) => page.map((entry) => entry.char).join("")), ["我们想学", "习"]);
+  assert.deepEqual(paginateAnalysisEntries([]), []);
 });

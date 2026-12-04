@@ -40,7 +40,8 @@ the dataset (LGPL-3.0-or-later). Notes identify each distinct character's
 dictionary radical, visible IDS components, and the source's formation
 classification when available. Missing etymology is shown as missing; the
 notes must not be mistaken for a verified chronology of ancient glyphs.
-Enabled notes appear below the preview and on separate A4 pages in the PDF.
+Enabled notes appear as separate A4 pages in both the preview and the PDF,
+with the same four distinct characters per notes page.
 
 The header offers English–Chinese (default) and Vietnamese–Chinese. Click the
 language buttons or press **Alt + L** to switch. The choice is saved locally in

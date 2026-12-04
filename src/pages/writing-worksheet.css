@@ -22,14 +22,17 @@
 .worksheet-analysis-options button.is-selected { color: white; background: var(--red-primary); border-color: var(--red-primary); }
 .worksheet-analysis-options button:focus-visible { outline: 3px solid var(--gold-primary); outline-offset: 2px; }
 .worksheet-analysis-options p { font-size: 12px; line-height: 1.5; color: var(--ink-light); margin: 0; }
-.worksheet-character-notes { margin-top: 20px; padding: 18px; border-radius: 12px; background: #fff; border: 1px solid #e8ddd4; }
-.worksheet-character-notes h3 { font: 700 19px var(--font-serif); margin: 0 0 12px; color: var(--red-dark); }
-.worksheet-note-card { border-top: 1px solid #f0e8e1; padding: 14px 0; }
+.worksheet-note-page { box-sizing: border-box; position: relative; width: min(100%, 640px); aspect-ratio: 210 / 297; background: white; box-shadow: 0 9px 30px #20101a2b; padding: 6.7% 7% 7%; container-type: inline-size; overflow: hidden; display: flex; flex-direction: column; }
+.worksheet-note-page h3 { font: 700 clamp(13px, 3.4cqw, 21px) Arial, sans-serif; border-bottom: 1px solid #dedede; padding-bottom: 2%; margin: 0 0 3%; color: var(--ink-dark); }
+.worksheet-note-page-content { flex: 1; display: grid; grid-template-rows: repeat(4, minmax(0, 1fr)); min-height: 0; }
+.worksheet-note-card { border-bottom: 1px solid #ededed; padding: 3% 2%; overflow: hidden; }
 .worksheet-note-head { display: flex; align-items: baseline; gap: 12px; }
-.worksheet-note-head strong { font: 34px "Worksheet Brush", serif; color: var(--ink-dark); }
-.worksheet-note-head span { color: var(--ink-light); }
-.worksheet-note-card p { font-size: 14px; line-height: 1.6; margin: 5px 0 0; color: var(--ink-dark); overflow-wrap: anywhere; }
-.worksheet-note-card b { color: var(--red-dark); }
+.worksheet-note-head strong { font: clamp(17px, 5cqw, 32px) "Worksheet Brush", serif; color: var(--ink-dark); }
+.worksheet-note-head span { color: var(--ink-light); font-size: clamp(9px, 2.1cqw, 14px); }
+.worksheet-note-card p { font-size: clamp(8px, 2cqw, 12px); line-height: 1.45; margin: 1% 0 0; color: var(--ink-dark); overflow-wrap: anywhere; }
+.worksheet-note-card b { color: var(--ink-dark); }
+.worksheet-note-page-source { position: absolute; bottom: 2.6%; left: 7%; margin: 0; color: #666; font: clamp(6px, 1.4cqw, 9px) Arial, sans-serif; }
+.worksheet-note-status { margin-top: 12px; }
 .worksheet-note-source { font: 12px/1.5 Arial, sans-serif; color: var(--ink-light); }
 .worksheet-note-source a { color: var(--red-primary); }
 .worksheet-example { align-self: flex-start; background: transparent; color: var(--red-primary); border: 0; font: 600 14px Arial, sans-serif; cursor: pointer; padding: 8px 0; }

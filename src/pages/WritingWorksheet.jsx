@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import { getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
-import { analyzeCharacters, loadHanziDictionary } from "../utils/hanziAnalysis";
+import { analyzeCharacters, loadHanziDictionary, paginateAnalysisEntries } from "../utils/hanziAnalysis";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
 import pinyinFontUrl from "../assets/fonts/Cohaerentia-Regular.ttf?url";
 import fallbackPinyinFontUrl from "@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf?url";
@@ -18,7 +18,7 @@ const labels = {
     empty: "Enter Chinese characters to see the worksheet.", invalid: `Enter 1–${MAX_CHARACTERS} Chinese characters.`,
     characters: "characters", pages: "pages", back: "Back to home", notice: "Stroke guides are available for supported characters. Tracing grids remain available for other characters.",
     error: "Could not create the PDF. Please try again.",
-    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Selected notes appear here and on extra pages in the PDF. Each distinct character is explained once.",
+    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Selected notes appear as extra A4 pages in the preview and PDF. Each distinct character is explained once.",
     analysisLoading: "Loading character notes…", analysisError: "Character notes are unavailable. Try again in a moment.",
     radicalLabel: "Dictionary radical", parts: "Visible components", formation: "Formation note", missingRadical: "No radical listed", source: "Character data: Make Me a Hanzi (LGPL-3.0+). Formation notes describe a source interpretation, not a verified timeline.",
   },
@@ -31,7 +31,7 @@ const labels = {
     empty: "Nhập chữ Hán để xem phiếu tập viết.", invalid: `Hãy nhập từ 1 đến ${MAX_CHARACTERS} chữ Hán.`,
     characters: "chữ", pages: "trang", back: "Về trang chủ", notice: "Thứ tự nét có sẵn cho các chữ được hỗ trợ. Các chữ khác vẫn có ô tập viết.",
     error: "Chưa tạo được PDF. Vui lòng thử lại.",
-    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Mục đã chọn sẽ hiện tại đây và trên các trang bổ sung trong PDF. Mỗi chữ khác nhau chỉ giải thích một lần.",
+    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Mục đã chọn sẽ hiện trên các trang A4 bổ sung trong phần xem trước và PDF. Mỗi chữ khác nhau chỉ giải thích một lần.",
     analysisLoading: "Đang tải thông tin chữ Hán…", analysisError: "Chưa tải được thông tin chữ Hán. Vui lòng thử lại sau.",
     radicalLabel: "Bộ thủ tra từ điển", parts: "Các thành phần nhìn thấy", formation: "Gợi ý hình thành chữ", missingRadical: "Chưa có dữ liệu bộ thủ", source: "Dữ liệu chữ: Make Me a Hanzi (LGPL-3.0+). Ghi chú nguồn gốc là cách lý giải theo nguồn, không phải dòng thời gian đã được xác nhận.",
   },
@@ -53,6 +53,8 @@ export default function WritingWorksheet() {
   const [analysisLoading, setAnalysisLoading] = useState(false);
   const [analysisError, setAnalysisError] = useState("");
   const parsed = useMemo(() => parseWritingWords(input, { sentenceMode }), [input, sentenceMode]);
+  const notePages = useMemo(() => parsed.valid && (showRadical || showStory) && !analysisLoading && !analysisError
+    ? paginateAnalysisEntries(analysis) : [], [parsed.valid, showRadical, showStory, analysisLoading, analysisError, analysis]);
 
   useEffect(() => {
     if (!parsed.valid || (!showRadical && !showStory)) return;
@@ -170,23 +172,28 @@ export default function WritingWorksheet() {
         <section className="worksheet-preview" aria-label={copy.preview}>
           <div className="worksheet-preview-heading">
             <h2>{copy.preview}</h2>
-            {preview.length > 0 && parsed.valid && <span>{preview.length} {copy.pages}</span>}
+            {preview.length > 0 && parsed.valid && <span>{preview.length + notePages.length} {copy.pages}</span>}
           </div>
           <p>{copy.previewHint}</p>
           {parsed.valid && preparing && <div className="worksheet-loading" role="status">{copy.creating}</div>}
           {!parsed.valid ? <div className="worksheet-empty"><span aria-hidden="true">田</span>{copy.empty}</div> :
             <div className="worksheet-preview-pages">
               {preview.map((url, index) => <img key={index} src={url} alt={`${copy.preview} ${index + 1}`} />)}
+              {notePages.map((entries, pageIndex) => <section className="worksheet-note-page" key={pageIndex} aria-label={`${copy.preview} ${preview.length + pageIndex + 1}`}>
+                <h3>{language === "vi" ? "Tìm hiểu cấu tạo chữ Hán" : "Character notes"}</h3>
+                <div className="worksheet-note-page-content">
+                  {entries.map((entry) => <article key={entry.char} className="worksheet-note-card">
+                    <div className="worksheet-note-head"><strong lang="zh">{entry.char}</strong><span>{entry.pinyin}</span></div>
+                    {showRadical && <p><b>{copy.radicalLabel}:</b> {entry.radical || copy.missingRadical}{entry.radicalMeaning && ` · ${entry.radicalMeaning}`}{entry.parts.length > 0 && <> <b>{copy.parts}:</b> {entry.parts.join(" + ")}</>}</p>}
+                    {showStory && <p><b>{copy.formation}:</b> {entry.story}</p>}
+                  </article>)}
+                </div>
+                <p className="worksheet-note-page-source">Make Me a Hanzi · github.com/skishore/makemeahanzi · LGPL-3.0+ · {pageIndex + 1}</p>
+              </section>)}
             </div>}
-          {parsed.valid && (showRadical || showStory) && <div className="worksheet-character-notes" aria-live="polite">
-            <h3>{[showRadical && copy.radical, showStory && copy.story].filter(Boolean).join(" · ")}</h3>
+          {parsed.valid && (showRadical || showStory) && <div className="worksheet-note-status" aria-live="polite">
             {analysisLoading && <p role="status">{copy.analysisLoading}</p>}
             {analysisError && <p className="worksheet-error" role="alert">{analysisError}</p>}
-            {!analysisLoading && !analysisError && analysis.map((entry) => <article key={entry.char} className="worksheet-note-card">
-              <div className="worksheet-note-head"><strong lang="zh">{entry.char}</strong><span>{entry.pinyin}</span></div>
-              {showRadical && <p><b>{copy.radicalLabel}:</b> {entry.radical || copy.missingRadical}{entry.radicalMeaning && ` · ${entry.radicalMeaning}`}{entry.parts.length > 0 && <> <b>{copy.parts}:</b> {entry.parts.join(" + ")}</>}</p>}
-              {showStory && <p><b>{copy.formation}:</b> {entry.story}</p>}
-            </article>)}
             {!analysisLoading && !analysisError && analysis.length > 0 && <p className="worksheet-note-source">{copy.source} <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi ↗</a></p>}
           </div>}
         </section>
