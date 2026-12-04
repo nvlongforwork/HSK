@@ -20,7 +20,7 @@ const labels = {
     characters: "characters", pages: "pages", back: "Back to home", notice: "Stroke guides are available for supported characters. Tracing grids remain available for other characters.",
     error: "Could not create the PDF. Please try again.",
     radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose whether character notes appear on separate pages or below the writing rows.",
-    meanings: "English and Vietnamese meanings", meaningsHint: "HSK 1 meanings are filled in. Add or edit meanings for other words and sentences before downloading.", meaningsToggle: "Include both meanings on writing pages", enMeaning: "English meaning", viMeaning: "Vietnamese meaning",
+    meanings: "English and Vietnamese meanings", meaningsHint: "Type a meaning to show it beside pinyin. Blank fields are omitted. HSK 1 suggestions appear as placeholders only.", meaningsToggle: "Add meanings beside pinyin", enMeaning: "English meaning", viMeaning: "Vietnamese meaning",
     notePlacement: "Notes layout", separate: "Separate A4 pages", inline: "Below writing practice", noteLanguage: "Note explanation", english: "English", vietnamese: "Vietnamese",
     analysisLoading: "Loading character notes…", analysisError: "Character notes are unavailable. Try again in a moment.",
     radicalLabel: "Dictionary radical", parts: "Visible components", formation: "Formation note", missingRadical: "No radical listed", source: "Character data: Make Me a Hanzi (LGPL-3.0+). Formation notes describe a source interpretation, not a verified timeline.",
@@ -35,7 +35,7 @@ const labels = {
     characters: "chữ", pages: "trang", back: "Về trang chủ", notice: "Thứ tự nét có sẵn cho các chữ được hỗ trợ. Các chữ khác vẫn có ô tập viết.",
     error: "Chưa tạo được PDF. Vui lòng thử lại.",
     radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết.",
-    meanings: "Nghĩa tiếng Anh và tiếng Việt", meaningsHint: "Từ HSK 1 được điền nghĩa sẵn. Bạn có thể thêm hoặc sửa nghĩa của từ và câu khác trước khi tải PDF.", meaningsToggle: "Hiện cả hai nghĩa trên trang luyện viết", enMeaning: "Nghĩa tiếng Anh", viMeaning: "Nghĩa tiếng Việt",
+    meanings: "Nghĩa tiếng Anh và tiếng Việt", meaningsHint: "Nhập nghĩa để hiện cạnh pinyin. Để trống thì không in. Nghĩa HSK 1 chỉ là gợi ý trong ô nhập.", meaningsToggle: "Thêm nghĩa cạnh pinyin", enMeaning: "Nghĩa tiếng Anh", viMeaning: "Nghĩa tiếng Việt",
     notePlacement: "Bố cục ghi chú", separate: "Trang A4 riêng", inline: "Dưới phần luyện viết", noteLanguage: "Ngôn ngữ giải thích", english: "Tiếng Anh", vietnamese: "Tiếng Việt",
     analysisLoading: "Đang tải thông tin chữ Hán…", analysisError: "Chưa tải được thông tin chữ Hán. Vui lòng thử lại sau.",
     radicalLabel: "Bộ thủ tra từ điển", parts: "Các thành phần nhìn thấy", formation: "Gợi ý hình thành chữ", missingRadical: "Chưa có dữ liệu bộ thủ", source: "Dữ liệu chữ: Make Me a Hanzi (LGPL-3.0+). Ghi chú nguồn gốc là cách lý giải theo nguồn, không phải dòng thời gian đã được xác nhận.",
@@ -65,7 +65,7 @@ export default function WritingWorksheet() {
   const meaningEntries = useMemo(() => [...new Map(parsed.entries.map((entry) => [typeof entry === "string" ? entry : entry.text, entry])).values()], [parsed]);
   const meanings = useMemo(() => Object.fromEntries(meaningEntries.map((entry) => {
     const word = typeof entry === "string" ? entry : entry.text;
-    return [word, getWorksheetMeaning(entry, meaningOverrides)];
+    return [word, { en: meaningOverrides[word]?.en || "", vi: meaningOverrides[word]?.vi || "" }];
   })), [meaningEntries, meaningOverrides]);
   const hasNotes = showRadical || showStory;
   const notePages = useMemo(() => parsed.valid && hasNotes && notePlacement === "separate" && !analysisLoading && !analysisError
@@ -171,16 +171,16 @@ export default function WritingWorksheet() {
             <input type="checkbox" checked={showMeanings} onChange={(event) => setShowMeanings(event.target.checked)} />
             {copy.meaningsToggle}
           </label>
-          {showMeanings && parsed.valid && <details className="worksheet-meanings-editor">
+          {showMeanings && parsed.valid && <details className="worksheet-meanings-editor" open={meaningEntries.length <= 4}>
             <summary>{copy.meanings} ({meaningEntries.length})</summary>
             <p>{copy.meaningsHint}</p>
             {meaningEntries.map((entry) => {
               const word = typeof entry === "string" ? entry : entry.text;
               return <div key={word} className="worksheet-meaning-item">
                 <strong lang="zh">{typeof entry === "string" ? word : entry.display}</strong>
-                <label>{copy.enMeaning}<input type="text" maxLength="75" value={meanings[word]?.en || ""} placeholder={copy.enMeaning}
+                <label>{copy.enMeaning}<input type="text" maxLength="75" value={meanings[word]?.en || ""} placeholder={getWorksheetMeaning(entry).en || copy.enMeaning}
                   onChange={(event) => setMeaningOverrides((current) => ({ ...current, [word]: { ...current[word], en: event.target.value } }))} /></label>
-                <label>{copy.viMeaning}<input type="text" maxLength="75" value={meanings[word]?.vi || ""} placeholder={copy.viMeaning}
+                <label>{copy.viMeaning}<input type="text" maxLength="75" value={meanings[word]?.vi || ""} placeholder={getWorksheetMeaning(entry).vi || copy.viMeaning}
                   onChange={(event) => setMeaningOverrides((current) => ({ ...current, [word]: { ...current[word], vi: event.target.value } }))} /></label>
               </div>;
             })}

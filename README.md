@@ -42,11 +42,11 @@ classification when available. Missing etymology is shown as missing; the
 notes must not be mistaken for a verified chronology of ancient glyphs.
 Enabled notes appear as separate A4 pages in both the preview and the PDF,
 with the same four distinct characters per notes page.
-The worksheet now fills in English and Vietnamese meanings for 173 HSK 1
-words from the existing HSK-MEDIA vocabulary and app translations. Both
-meanings can be edited; unknown words or sentences get blank fields instead of
-guessed translations. Including meanings reduces writing rows to five per A4
-page. Character notes can instead be placed below the writing practice on the
+The worksheet offers English and Vietnamese meaning suggestions for 173 HSK 1
+words from the existing HSK-MEDIA vocabulary and app translations. Suggestions
+stay in input placeholders; only meanings actually entered by the user appear
+beside the pinyin in the A4 preview and PDF. Empty fields print nothing and
+seven writing rows still fit per A4 page. Character notes can instead be placed below the writing practice on the
 same sheet (two characters per page), in which case they appear there in both
 preview and PDF. Notes have a separate English/Vietnamese explanation choice
 and show a pinyin reading for each character.

@@ -52,6 +52,6 @@ test("adds sourced note pages only for the selected options and preserves practi
   const bilingual = Object.fromEntries([...sixCharacters].map((char) => [char, { en: "example", vi: "ví dụ" }]));
   const separate = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true });
   const inline = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true, notePlacement: "inline" });
-  assert.equal(pages(separate), 4);
+  assert.equal(pages(separate), 3);
   assert.equal(pages(inline), 3);
 });

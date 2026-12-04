@@ -1,7 +1,7 @@
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import svgpath from "svgpath";
-import { getWorksheetLayout, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
+import { getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
 import { getAnalysisBlocks, paginateAnalysisEntries } from "./hanziAnalysis.js";
 
 const pt = (mm) => mm * 72 / 25.4;
@@ -221,9 +221,10 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
   const fontFile = fontkit.create(new Uint8Array(latinBytes));
   const needsFallback = (value) => [...value].some((char) => !fontFile.hasGlyphForCodePoint(char.codePointAt(0)));
   const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
-  const layout = getWorksheetLayout({ showMeanings, notePlacement, hasNotes: inlineNotes });
+  const layout = getWorksheetLayout({ notePlacement, hasNotes: inlineNotes });
   const pages = paginateWritingWords(words, { layout });
-  const fallbackFont = showMeanings || (showRadical || showStory) || pages.some((rows) => rows.some(({ word, sentencePinyin, reading }) =>
+  const hasMeanings = showMeanings && Object.values(meanings).some((meaning) => meaning?.en?.trim() || meaning?.vi?.trim());
+  const fallbackFont = hasMeanings || (showRadical || showStory) || pages.some((rows) => rows.some(({ word, sentencePinyin, reading }) =>
     needsFallback(sentencePinyin || getWorksheetPinyin(word)) || (reading && needsFallback(reading))))
     ? await doc.embedFont(fallbackPinyinFontBytes || await fetchFont(fallbackPinyinFontUrl))
     : null;
@@ -248,18 +249,16 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
           needsFallback(sentencePinyin) ? fallbackFont : pinyinFont, color("#74747c"), 78);
       }
       const firstOnPage = rowIndex === 0 || charIndex === 0;
+      const columns = getWorksheetMeaningColumns(showMeanings && (sentence ? charIndex === 0 || rowIndex === 0 : firstOnPage) ? meanings[word] : null);
       label(page, sentence ? "-" : firstOnPage ? `${wordIndex + 1}.` : "-", 14, y + layout.headerBaseline, 4.2, latinFont, color("#666666"));
-      label(page, sentence ? char : firstOnPage ? word : char, 23, y + layout.headerBaseline, layout.headerFont, brushFont, color("#252329"), 90);
+      label(page, sentence ? char : firstOnPage ? word : char, 23, y + layout.headerBaseline, layout.headerFont, brushFont, color("#252329"), columns.wordWidth);
       if (sentence || firstOnPage) {
         const rowReading = sentence ? reading : getWorksheetPinyin(word);
-        label(page, rowReading, 117, y + layout.headerBaseline, layout.pinyinFont,
-          needsFallback(rowReading) ? fallbackFont : pinyinFont, color("#74747c"), 78);
+        label(page, rowReading, columns.pinyinX, y + layout.headerBaseline, layout.pinyinFont,
+          needsFallback(rowReading) ? fallbackFont : pinyinFont, color("#74747c"), columns.pinyinWidth);
       }
-      if (showMeanings && (sentence ? charIndex === 0 || rowIndex === 0 : firstOnPage)) {
-        const meaning = meanings[word] || {};
-        label(page, `EN: ${meaning.en || "________________"}`, 14, y + 10, 3.1, fallbackFont, color("#35343a"), 178);
-        label(page, `VI: ${meaning.vi || "________________"}`, 14, y + 14.3, 3.1, fallbackFont, color("#35343a"), 178);
-      }
+      if (columns.en) label(page, `EN: ${columns.en}`, columns.enX, y + layout.headerBaseline, 3.1, fallbackFont, color("#35343a"), columns.enWidth);
+      if (columns.vi) label(page, `VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, 3.1, fallbackFont, color("#35343a"), columns.viWidth);
       characterRow(page, row, y, strokesByCharacter[char], brushFont, latinFont, layout);
     });
     if (inlineNotes) {

@@ -16,13 +16,26 @@ export const WORKSHEET_ROW = Object.freeze({
   sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 16.5,
 });
 
-export function getWorksheetLayout({ showMeanings = false, notePlacement = "separate", hasNotes = false } = {}) {
+export function getWorksheetLayout({ notePlacement = "separate", hasNotes = false } = {}) {
   return {
     ...WORKSHEET_ROW,
-    pitch: showMeanings ? 44 : WORKSHEET_ROW.pitch,
-    strokesTop: showMeanings ? 17 : WORKSHEET_ROW.strokesTop,
-    gridTop: showMeanings ? 25.5 : WORKSHEET_ROW.gridTop,
-    maxCharactersPerPage: hasNotes && notePlacement === "inline" ? 2 : showMeanings ? 5 : MAX_CHARACTERS_PER_PAGE,
+    maxCharactersPerPage: hasNotes && notePlacement === "inline" ? 2 : MAX_CHARACTERS_PER_PAGE,
+  };
+}
+
+export function getWorksheetMeaningColumns(meaning) {
+  const en = meaning?.en?.trim() || "";
+  const vi = meaning?.vi?.trim() || "";
+  const hasMeaning = Boolean(en || vi);
+  return {
+    en, vi,
+    wordWidth: hasMeaning ? 58 : 90,
+    pinyinX: hasMeaning ? 85 : 117,
+    pinyinWidth: hasMeaning ? 34 : 78,
+    enX: 122,
+    enWidth: vi ? 36 : 73,
+    viX: en ? 160 : 122,
+    viWidth: en ? 35 : 73,
   };
 }
 
@@ -276,7 +289,7 @@ function drawInlineNotes(ctx, rows, analysis, options, startY) {
 
 export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en" } = {}) {
   const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
-  const layout = getWorksheetLayout({ showMeanings, notePlacement, hasNotes: inlineNotes });
+  const layout = getWorksheetLayout({ notePlacement, hasNotes: inlineNotes });
   return paginateWritingWords(words, { layout }).map((rows, pageIndex) => {
     const { canvas, ctx } = makePage(dpi, pageIndex + 1, title);
     const positioned = layoutWorksheetRows(rows, { layout });
@@ -294,24 +307,24 @@ export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, tit
         ctx.fillText(sentencePinyin, 117, sentenceY + layout.headerBaseline, 78);
       }
       const firstOnPage = rowIndex === 0 || charIndex === 0;
+      const columns = getWorksheetMeaningColumns(showMeanings && (sentence ? charIndex === 0 || rowIndex === 0 : firstOnPage) ? meanings[word] : null);
       ctx.textAlign = "left";
       ctx.fillStyle = "#666";
       ctx.font = "4.2px Arial, sans-serif";
       ctx.fillText(sentence ? "–" : firstOnPage ? `${wordIndex + 1}.` : "–", 14, y + layout.headerBaseline);
       ctx.fillStyle = "#252329";
       ctx.font = `${layout.headerFont}px "Worksheet Brush", "KaiTi", serif`;
-      ctx.fillText(sentence ? char : firstOnPage ? word : char, 23, y + layout.headerBaseline, 90);
+      ctx.fillText(sentence ? char : firstOnPage ? word : char, 23, y + layout.headerBaseline, columns.wordWidth);
       if (sentence || firstOnPage) {
         ctx.fillStyle = "#74747c";
         ctx.font = `${layout.pinyinFont}px "Worksheet Pinyin", "Noto Sans", sans-serif`;
-        ctx.fillText(sentence ? reading : getWorksheetPinyin(word), 117, y + layout.headerBaseline, 78);
+        ctx.fillText(sentence ? reading : getWorksheetPinyin(word), columns.pinyinX, y + layout.headerBaseline, columns.pinyinWidth);
       }
-      if (showMeanings && (sentence ? charIndex === 0 || rowIndex === 0 : firstOnPage)) {
-        const meaning = meanings[word] || {};
+      if (columns.en || columns.vi) {
         ctx.fillStyle = "#35343a";
         ctx.font = "3.1px Arial, sans-serif";
-        ctx.fillText(`EN: ${meaning.en || "________________"}`, 14, y + 10, 178);
-        ctx.fillText(`VI: ${meaning.vi || "________________"}`, 14, y + 14.3, 178);
+        if (columns.en) ctx.fillText(`EN: ${columns.en}`, columns.enX, y + layout.headerBaseline, columns.enWidth);
+        if (columns.vi) ctx.fillText(`VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, columns.viWidth);
       }
       drawCharacterRow(ctx, char, y, strokesByCharacter[char], layout);
     });
