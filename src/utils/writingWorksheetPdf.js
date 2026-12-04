@@ -25,6 +25,24 @@ function label(page, value, x, baselineY, size, font, ink, maxWidth) {
   page.drawText(text, { x: pt(x), y: pageY(baselineY), size: fontSize, font, color: ink });
 }
 
+// Keep the worksheet's meaning text in the pinyin face, using Noto Sans only
+// for Vietnamese letters that Cohaerentia does not contain.
+function pinyinStyleLabel(page, value, x, baselineY, size, pinyinFont, fallbackFont, fontFile, ink, maxWidth) {
+  const runs = [];
+  for (const char of value) {
+    const font = fontFile.hasGlyphForCodePoint(char.codePointAt(0)) ? pinyinFont : fallbackFont;
+    if (runs.at(-1)?.font === font) runs.at(-1).text += char;
+    else runs.push({ font, text: char });
+  }
+  const fullWidth = runs.reduce((sum, run) => sum + run.font.widthOfTextAtSize(run.text, pt(size)), 0);
+  const fontSize = maxWidth && fullWidth > pt(maxWidth) ? pt(size) * pt(maxWidth) / fullWidth : pt(size);
+  let cursor = pt(x);
+  for (const run of runs) {
+    page.drawText(run.text, { x: cursor, y: pageY(baselineY), size: fontSize, font: run.font, color: ink });
+    cursor += run.font.widthOfTextAtSize(run.text, fontSize);
+  }
+}
+
 function grid(page, x, y, size) {
   page.drawRectangle({ x: pt(x), y: pageY(y + size), width: pt(size), height: pt(size), borderColor: GRID, borderWidth: pt(0.22) });
   rule(page, x, y, x + size, y + size, GUIDE, 0.14);
@@ -257,8 +275,8 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
         label(page, rowReading, columns.pinyinX, y + layout.headerBaseline, layout.pinyinFont,
           needsFallback(rowReading) ? fallbackFont : pinyinFont, color("#74747c"), columns.pinyinWidth);
       }
-      if (columns.en) label(page, `EN: ${columns.en}`, columns.enX, y + layout.headerBaseline, 3.1, fallbackFont, color("#35343a"), columns.enWidth);
-      if (columns.vi) label(page, `VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, 3.1, fallbackFont, color("#35343a"), columns.viWidth);
+      if (columns.en) pinyinStyleLabel(page, `EN: ${columns.en}`, columns.enX, y + layout.headerBaseline, layout.pinyinFont, pinyinFont, fallbackFont, fontFile, color("#74747c"), columns.enWidth);
+      if (columns.vi) pinyinStyleLabel(page, `VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, layout.pinyinFont, pinyinFont, fallbackFont, fontFile, color("#74747c"), columns.viWidth);
       characterRow(page, row, y, strokesByCharacter[char], brushFont, latinFont, layout);
     });
     if (inlineNotes) {

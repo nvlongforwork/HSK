@@ -48,7 +48,8 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
   let page = [];
   let usedHeight = 0;
   const maxRows = layout.maxCharactersPerPage || MAX_CHARACTERS_PER_PAGE;
-  const pageHeight = maxRows * layout.pitch;
+  // The inline-note layout has room for its sentence heading above two writing rows.
+  const pageHeight = maxRows * layout.pitch + (maxRows === 2 ? layout.sentenceHeaderHeight : 0);
 
   words.forEach((entry, wordIndex) => {
     const word = typeof entry === "string" ? entry : entry.text;
@@ -321,8 +322,8 @@ export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, tit
         ctx.fillText(sentence ? reading : getWorksheetPinyin(word), columns.pinyinX, y + layout.headerBaseline, columns.pinyinWidth);
       }
       if (columns.en || columns.vi) {
-        ctx.fillStyle = "#35343a";
-        ctx.font = "3.1px Arial, sans-serif";
+        ctx.fillStyle = "#74747c";
+        ctx.font = `${layout.pinyinFont}px "Worksheet Pinyin", "Worksheet Fallback", sans-serif`;
         if (columns.en) ctx.fillText(`EN: ${columns.en}`, columns.enX, y + layout.headerBaseline, columns.enWidth);
         if (columns.vi) ctx.fillText(`VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, columns.viWidth);
       }

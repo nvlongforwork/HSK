@@ -15,8 +15,8 @@ export function paginateAnalysisEntries(entries) {
 export function getAnalysisBlocks(entry, { showRadical = false, showStory = false, language = "en" } = {}) {
   const blocks = [];
   if (showRadical) blocks.push(language === "vi"
-    ? `Bộ thủ: ${entry.radical || "Chưa có dữ liệu"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Thành phần: ${entry.parts.join(" + ")}.` : ""}`
-    : `Radical: ${entry.radical || "Unavailable"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Parts: ${entry.parts.join(" + ")}.` : ""}`);
+    ? `Bộ thủ: ${entry.radical || "Chưa có dữ liệu"}${entry.radicalPinyin || entry.radicalMeaning ? ` (${[entry.radicalPinyin, entry.radicalMeaning].filter(Boolean).join(" · ")})` : ""}. ${entry.parts.length ? `Thành phần: ${entry.parts.join(" + ")}.` : ""}`
+    : `Radical: ${entry.radical || "Unavailable"}${entry.radicalPinyin || entry.radicalMeaning ? ` (${[entry.radicalPinyin, entry.radicalMeaning].filter(Boolean).join(" · ")})` : ""}. ${entry.parts.length ? `Parts: ${entry.parts.join(" + ")}.` : ""}`);
   if (showStory) blocks.push(`${language === "vi" ? "Hình thành chữ" : "Formation note"}: ${entry.story}`);
   return blocks;
 }
@@ -56,7 +56,8 @@ export function splitDecomposition(value) {
   return Array.from({ length: IDS_ARITY[operator] }, () => read()).filter((part) => part && !part.includes("？"));
 }
 
-const radicalForms = { "亻": "人", "氵": "水", "扌": "手", "忄": "心", "艹": "艸", "讠": "言", "钅": "金", "饣": "食", "纟": "糸", "辶": "辵", "礻": "示", "衤": "衣", "犭": "犬", "刂": "刀", "灬": "火", "阝": "阜", "⻊": "足" };
+const radicalForms = { "亻": "人", "氵": "水", "扌": "手", "忄": "心", "艹": "艸", "讠": "言", "钅": "金", "饣": "食", "纟": "糸", "辶": "辵", "礻": "示", "衤": "衣", "犭": "犬", "刂": "刀", "灬": "火", "阝": "阜", "⻊": "足", "⺼": "肉", "⺌": "小" };
+const radicalReadings = { "子": "zǐ", "阝": "fù / yì" };
 const viRadicalMeanings = {
   "⺼": "thịt", "一": "một", "丨": "nét dọc", "丷": "hai nét", "丿": "nét phẩy", "乙": "nét gấp", "亅": "nét móc", "二": "hai", "亠": "đầu", "人": "người", "亻": "người", "儿": "chân người", "八": "tám", "冂": "vùng bao", "冖": "mái che", "冫": "băng", "几": "bàn nhỏ", "凵": "vật chứa", "刀": "dao", "刂": "dao", "匕": "thìa", "匸": "che giấu", "十": "mười", "厶": "riêng tư", "又": "bàn tay", "口": "miệng", "囗": "vây quanh", "土": "đất", "夕": "chiều tối", "大": "lớn", "女": "phụ nữ", "子": "đứa trẻ", "宀": "mái nhà", "寸": "tấc", "小": "nhỏ", "山": "núi", "工": "công việc", "巾": "khăn", "干": "cái khiên", "广": "mái nhà", "廾": "hai tay", "彡": "nét lông", "彳": "bước đi", "心": "tim, tâm trí", "戈": "binh khí", "扌": "bàn tay", "日": "mặt trời", "曰": "nói", "月": "mặt trăng", "木": "cây", "欠": "ngáp", "气": "khí", "水": "nước", "氵": "nước", "火": "lửa", "灬": "lửa", "爫": "móng vuốt", "父": "cha", "犭": "thú vật", "王": "vua", "生": "sinh ra", "白": "trắng", "目": "mắt", "禾": "lúa", "立": "đứng", "米": "gạo", "糸": "tơ", "老": "già", "艹": "cỏ", "衣": "áo", "西": "phía tây", "见": "nhìn thấy", "讠": "lời nói", "走": "đi, chạy", "车": "xe", "辶": "di chuyển", "里": "bên trong", "钅": "kim loại", "门": "cửa", "阝": "gò đất hoặc làng", "雨": "mưa", "面": "mặt", "飞": "bay", "饣": "đồ ăn", "高": "cao",
 };
@@ -85,6 +86,8 @@ export function analyzeCharacters(characters, dictionary, language = "en", { rea
     const entry = dictionary.get(char);
     const radical = entry?.radical || null;
     const radicalEntry = dictionary.get(radical) || dictionary.get(radicalForms[radical]);
+    const canonicalRadical = dictionary.get(radicalForms[radical]);
+    const radicalPinyin = radicalReadings[radical] || radicalEntry?.pinyin?.[0] || canonicalRadical?.pinyin?.[0] || "";
     const parts = splitDecomposition(entry?.decomposition)
       .flatMap((part) => [...part].filter((symbol) => !IDS_ARITY[symbol]));
     const etymology = entry?.etymology;
@@ -108,6 +111,7 @@ export function analyzeCharacters(characters, dictionary, language = "en", { rea
       char,
       pinyin: readings[char] || entry?.pinyin?.[0] || "",
       radical,
+      radicalPinyin,
       radicalMeaning: language === "vi" ? viRadicalMeanings[radical] || "" : radicalEntry?.definition?.split(";")[0] || "",
       parts,
       story,

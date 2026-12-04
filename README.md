@@ -49,7 +49,10 @@ beside the pinyin in the A4 preview and PDF. Empty fields print nothing and
 seven writing rows still fit per A4 page. Character notes can instead be placed below the writing practice on the
 same sheet (two characters per page), in which case they appear there in both
 preview and PDF. Notes have a separate English/Vietnamese explanation choice
-and show a pinyin reading for each character.
+and show pinyin for each character and its dictionary radical. The meaning
+labels use the pinyin typeface, with glyph fallback for unsupported Vietnamese
+letters. In inline-note mode the first two characters of a sentence remain
+together even when the sentence heading takes extra space.
 
 The header offers English–Chinese (default) and Vietnamese–Chinese. Click the
 language buttons or press **Alt + L** to switch. The choice is saved locally in

@@ -74,6 +74,13 @@ test("keeps heading, stroke guide and writing grid in separate vertical bands", 
   assert.ok(WORKSHEET_ROW.top + 6 * WORKSHEET_ROW.pitch + WORKSHEET_ROW.gridTop + WORKSHEET_ROW.gridSize < 288);
 });
 
+test("keeps the first two sentence characters together with inline notes", () => {
+  const inline = getWorksheetLayout({ notePlacement: "inline", hasNotes: true });
+  const pages = paginateWritingWords(parseWritingWords("我爱你", { sentenceMode: true }).entries, { layout: inline });
+  assert.deepEqual(pages.map((rows) => rows.map((row) => row.char).join("")), ["我爱", "你"]);
+  assert.equal(layoutWorksheetRows(pages[0], { layout: inline })[1].y, inline.top + inline.sentenceHeaderHeight + inline.pitch);
+});
+
 test("keeps HSK 1 tone marks, neutral tones, initials and textbook polyphonic readings", () => {
   for (const [word, expected] of Object.entries({
     我们: "wǒmen", 你们: "nǐmen", 想: "xiǎng", 学习: "xuéxí",

@@ -101,6 +101,7 @@ export default function WritingWorksheet() {
           loadStrokeData([...chars]),
           document.fonts.load('32px "Worksheet Brush"', chars),
           document.fonts.load('16px "Worksheet Pinyin"', `${parsed.entries.map((entry) => typeof entry === "string" ? getWorksheetPinyin(entry) : entry.pinyin).join(" ")} Name Date Score`),
+          document.fonts.load('16px "Worksheet Fallback"', Object.values(meanings).map(({ en, vi }) => `${en} ${vi}`).join(" ")),
         ]);
         if (active) {
           const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, language: noteLanguage });
@@ -227,7 +228,7 @@ export default function WritingWorksheet() {
                 <div className="worksheet-note-page-content">
                   {entries.map((entry) => <article key={entry.char} className="worksheet-note-card">
                     <div className="worksheet-note-head"><strong lang="zh">{entry.char}</strong><span>{entry.pinyin}</span></div>
-                    {showRadical && <p><b>{copy.radicalLabel}:</b> {entry.radical || copy.missingRadical}{entry.radicalMeaning && ` · ${entry.radicalMeaning}`}{entry.parts.length > 0 && <> <b>{copy.parts}:</b> {entry.parts.join(" + ")}</>}</p>}
+                    {showRadical && <p><b>{copy.radicalLabel}:</b> {entry.radical || copy.missingRadical}{entry.radicalPinyin && ` (${entry.radicalPinyin})`}{entry.radicalMeaning && ` · ${entry.radicalMeaning}`}{entry.parts.length > 0 && <> <b>{copy.parts}:</b> {entry.parts.join(" + ")}</>}</p>}
                     {showStory && <p><b>{copy.formation}:</b> {entry.story}</p>}
                   </article>)}
                 </div>
