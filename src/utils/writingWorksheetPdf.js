@@ -86,8 +86,82 @@ function characterRow(page, row, y, strokes, brushFont, latinFont) {
   }
 }
 
+function addAnalysisPages(doc, entries, options, fonts) {
+  const { showRadical, showStory, language } = options;
+  if ((!showRadical && !showStory) || !entries?.length) return;
+  const { brushFont, fallbackFont, pinyinFont } = fonts;
+  // The writing font does not include a few Unicode component and IDS symbols.
+  const printable = (value) => String(value).replaceAll("⺍", language === "vi" ? "ba nét nhỏ" : "three dots")
+    .replaceAll("⺼", "肉").replaceAll("⺌", "小").replaceAll("⻊", "足")
+    .replace(/[⿰-⿻]/gu, "");
+  const isHan = (char) => /\p{Script=Han}/u.test(char);
+  const chooseFont = (char) => isHan(char) ? brushFont : fallbackFont;
+  const glyphWidth = (char, size) => chooseFont(char).widthOfTextAtSize(char, pt(size)) / pt(1);
+  const linesFor = (text, maxWidth, size) => {
+    const lines = [""];
+    let width = 0;
+    for (const char of text) {
+      if (char === "\n") { lines.push(""); width = 0; continue; }
+      const nextWidth = glyphWidth(char, size);
+      if (width + nextWidth > maxWidth && lines.at(-1)) { lines.push(""); width = 0; }
+      lines[lines.length - 1] += char;
+      width += nextWidth;
+    }
+    return lines;
+  };
+  const drawMixed = (page, text, x, baseline, size, ink) => {
+    let cursor = x;
+    let run = "";
+    let currentFont = null;
+    const flush = () => {
+      if (!run) return;
+      page.drawText(run, { x: pt(cursor), y: pageY(baseline), size: pt(size), font: currentFont, color: ink });
+      cursor += currentFont.widthOfTextAtSize(run, pt(size)) / pt(1);
+      run = "";
+    };
+    for (const char of text) {
+      const font = chooseFont(char);
+      if (font !== currentFont) { flush(); currentFont = font; }
+      run += char;
+    }
+    flush();
+  };
+  let page;
+  let y;
+  let number = 0;
+  const newPage = () => {
+    page = doc.addPage([pt(PAGE_WIDTH_MM), pt(PAGE_HEIGHT_MM)]);
+    number++;
+    y = 32;
+    drawMixed(page, language === "vi" ? "Tìm hiểu cấu tạo chữ Hán" : "Character notes", 14, 20, 6, INK);
+    rule(page, 14, 24, 196, 24, GUIDE, 0.3);
+    label(page, `Make Me a Hanzi · github.com/skishore/makemeahanzi · LGPL-3.0+ · ${number}`, 14, 288, 2.8, pinyinFont, color("#666666"), 182);
+  };
+  newPage();
+  entries.forEach((entry) => {
+    const blocks = [];
+    if (showRadical) {
+      blocks.push(language === "vi"
+        ? `Bộ thủ: ${entry.radical || "Chưa có dữ liệu"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Thành phần: ${entry.parts.join(" + ")}.` : ""}`
+        : `Radical: ${entry.radical || "Unavailable"}${entry.radicalMeaning ? ` (${entry.radicalMeaning})` : ""}. ${entry.parts.length ? `Parts: ${entry.parts.join(" + ")}.` : ""}`);
+    }
+    if (showStory) blocks.push(`${language === "vi" ? "Hình thành chữ" : "Formation note"}: ${entry.story}`);
+    const wrapped = blocks.map((block) => linesFor(printable(block), 167, 3.7));
+    const height = 11 + wrapped.flat().length * 5.1 + 4;
+    if (y + height > 278) newPage();
+    drawMixed(page, printable(`${entry.char}  ${entry.pinyin}`), 16, y + 5, 5.5, INK);
+    let textY = y + 11;
+    wrapped.forEach((lines) => lines.forEach((lineText) => {
+      drawMixed(page, lineText, 18, textY, 3.7, SOFT_INK);
+      textY += 5.1;
+    }));
+    y += height;
+    rule(page, 14, y - 2, 196, y - 2, GUIDE, 0.18);
+  });
+}
+
 /** Return a genuine vector A4 PDF: outlines/text/grid paths, no JPEG page images. */
-export async function createWritingWorksheetPdf(words, strokesByCharacter, { title = "", fontBytes, fontUrl, pinyinFontBytes, pinyinFontUrl, fallbackPinyinFontBytes, fallbackPinyinFontUrl } = {}) {
+export async function createWritingWorksheetPdf(words, strokesByCharacter, { title = "", fontBytes, fontUrl, pinyinFontBytes, pinyinFontUrl, fallbackPinyinFontBytes, fallbackPinyinFontUrl, analysis = [], showRadical = false, showStory = false, language = "en" } = {}) {
   if (!words?.length) throw new Error("Enter at least one Chinese word");
   const fetchFont = async (url) => {
     const response = await fetch(url);
@@ -106,7 +180,7 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
   const fontFile = fontkit.create(new Uint8Array(latinBytes));
   const needsFallback = (value) => [...value].some((char) => !fontFile.hasGlyphForCodePoint(char.codePointAt(0)));
   const pages = paginateWritingWords(words);
-  const fallbackFont = pages.some((rows) => rows.some(({ word, sentencePinyin, reading }) =>
+  const fallbackFont = (showRadical || showStory) || pages.some((rows) => rows.some(({ word, sentencePinyin, reading }) =>
     needsFallback(sentencePinyin || getWorksheetPinyin(word)) || (reading && needsFallback(reading))))
     ? await doc.embedFont(fallbackPinyinFontBytes || await fetchFont(fallbackPinyinFontUrl))
     : null;
@@ -140,5 +214,6 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
       characterRow(page, row, y, strokesByCharacter[char], brushFont, latinFont);
     });
   });
+  addAnalysisPages(doc, analysis, { showRadical, showStory, language }, { brushFont, pinyinFont, fallbackFont });
   return doc.save({ useObjectStreams: false });
 }

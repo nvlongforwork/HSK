@@ -32,3 +32,16 @@ test("uses a fallback for uncommon pinyin marks absent from Cohaerentia", async 
   const pdf = await createWritingWorksheetPdf(["嗯"], {}, { fontBytes, pinyinFontBytes, fallbackPinyinFontBytes });
   assert.match(Buffer.from(pdf).toString("latin1"), /^%PDF-1\./);
 });
+
+test("adds sourced note pages only for the selected options and preserves practice pages", async () => {
+  const fontBytes = readFileSync(new URL("../../node_modules/@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf", import.meta.url));
+  const pinyinFontBytes = readFileSync(new URL("../assets/fonts/Cohaerentia-Regular.ttf", import.meta.url));
+  const fallbackPinyinFontBytes = readFileSync(new URL("../../node_modules/@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf", import.meta.url));
+  const common = { fontBytes, pinyinFontBytes, fallbackPinyinFontBytes, analysis: [{ char: "想", pinyin: "xiǎng", radical: "心", radicalMeaning: "heart", parts: ["相", "心"], story: "Chữ 心 gợi nghĩa; 相 gợi âm." }], language: "vi" };
+  const plain = await createWritingWorksheetPdf(["想"], {}, common);
+  const annotated = await createWritingWorksheetPdf(["想"], {}, { ...common, showRadical: true, showStory: true });
+  const pages = (pdf) => (Buffer.from(pdf).toString("latin1").match(/\/Type \/Page\b/g) || []).length;
+  assert.equal(pages(plain), 1);
+  assert.equal(pages(annotated), 2);
+  assert.doesNotMatch(Buffer.from(annotated).toString("latin1"), /\/Subtype \/Image/);
+});

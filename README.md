@@ -32,6 +32,16 @@ The Writing Worksheet serves Hanzi Writer stroke data from the app's own
 copies the JSON files from `hanzi-writer-data` and its `ARPHICPL.TXT` license
 into `dist/strokes/`. A failed request can be retried on the next preview.
 
+Writing Worksheet's two optional character-note buttons load the unmodified
+`public/hanzi-dictionary/dictionary.txt.gz` (the losslessly compressed original
+dictionary) from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi)
+only when selected. Its `COPYING` and `LGPL` notices are distributed alongside
+the dataset (LGPL-3.0-or-later). Notes identify each distinct character's
+dictionary radical, visible IDS components, and the source's formation
+classification when available. Missing etymology is shown as missing; the
+notes must not be mistaken for a verified chronology of ancient glyphs.
+Enabled notes appear below the preview and on separate A4 pages in the PDF.
+
 The header offers English–Chinese (default) and Vietnamese–Chinese. Click the
 language buttons or press **Alt + L** to switch. The choice is saved locally in
 `hsk-language`; if browser storage is blocked, switching still works for the
