@@ -5,7 +5,9 @@ import { pinyin } from "pinyin-pro";
 
 export function getWorksheetMeaning(entry, overrides = {}) {
   const word = typeof entry === "string" ? entry : entry.text;
-  const original = typeof entry === "string" ? hsk1Meanings[word] : hsk1ExampleMeanings[entry.display];
+  const original = typeof entry === "string"
+    ? hsk1Meanings[word] || hsk1ExampleMeanings[word] || hsk1ExampleMeanings[`${word}！`] || hsk1ExampleMeanings[`${word}。`] || hsk1ExampleMeanings[`${word}？`]
+    : hsk1ExampleMeanings[entry.display];
   return { en: overrides[word]?.en ?? original?.en ?? "", vi: overrides[word]?.vi ?? original?.vi ?? "" };
 }
 
