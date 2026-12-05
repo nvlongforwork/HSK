@@ -5,15 +5,16 @@ import { getAnalysisBlocks } from "./hanziAnalysis.js";
 export const PAGE_WIDTH_MM = 210;
 export const PAGE_HEIGHT_MM = 297;
 export const MAX_CHARACTERS = 60;
-export const MAX_CHARACTERS_PER_PAGE = 7;
+export const MAX_CHARACTERS_PER_PAGE = 4;
 export const WORKSHEET_HEADER_FIELDS = Object.freeze([
   { label: "Name", x: 14, lineStart: 26, lineEnd: 101 },
   { label: "Date", x: 111, lineStart: 122, lineEnd: 150 },
   { label: "Score", x: 158, lineStart: 171, lineEnd: 196 },
 ]);
 export const WORKSHEET_ROW = Object.freeze({
-  top: 38, pitch: 35, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
-  sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 16.5,
+  top: 38, pitch: 52, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
+  sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 33,
+  gridCount: 5, modelCount: 2,
 });
 
 export function getWorksheetLayout({ notePlacement = "separate", hasNotes = false } = {}) {
@@ -48,8 +49,8 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
   let page = [];
   let usedHeight = 0;
   const maxRows = layout.maxCharactersPerPage || MAX_CHARACTERS_PER_PAGE;
-  // The inline-note layout has room for its sentence heading above two writing rows.
-  const pageHeight = maxRows * layout.pitch + (maxRows === 2 ? layout.sentenceHeaderHeight : 0);
+  // Reserve room for one sentence heading without reducing the number of writing rows.
+  const pageHeight = maxRows * layout.pitch + layout.sentenceHeaderHeight;
 
   words.forEach((entry, wordIndex) => {
     const word = typeof entry === "string" ? entry : entry.text;
@@ -186,6 +187,7 @@ function drawGridModel(ctx, strokes, x, y, size, fill) {
 function drawCharacterRow(ctx, char, y, strokes, layout) {
   const startX = 14;
   const size = layout.gridSize;
+  const gridX = startX + (182 - layout.gridCount * size) / 2;
 
   if (strokes?.length) {
     const stepSize = Math.min(layout.strokesMaxSize, 174 / strokes.length - 0.7);
@@ -200,16 +202,16 @@ function drawCharacterRow(ctx, char, y, strokes, layout) {
   }
 
   const gridY = y + layout.gridTop;
-  for (let i = 0; i < 11; i++) {
-    const x = startX + i * size;
+  for (let i = 0; i < layout.gridCount; i++) {
+    const x = gridX + i * size;
     drawGrid(ctx, x, gridY, size);
-    if (i < 5) {
+    if (i < layout.modelCount) {
       const fill = i === 0 ? "#343236" : "#d2d2d2";
       if (strokes?.length) {
         drawGridModel(ctx, strokes, x, gridY, size, fill);
       } else {
         ctx.fillStyle = fill;
-        ctx.font = `12.3px "Worksheet Brush", "KaiTi", "Noto Serif SC", serif`;
+        ctx.font = `${size * 12.3 / 16.5}px "Worksheet Brush", "KaiTi", "Noto Serif SC", serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText(char, x + size / 2, gridY + size / 2 + 0.4, size - 1);

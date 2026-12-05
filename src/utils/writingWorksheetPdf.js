@@ -87,17 +87,19 @@ function characterRow(page, row, y, strokes, brushFont, latinFont, layout) {
     label(page, "Stroke guide unavailable", 14, y + layout.strokesTop + 5, 3.2, latinFont, color("#979797"));
   }
   const gridY = y + layout.gridTop;
-  for (let i = 0; i < 11; i++) {
-    const x = 14 + i * layout.gridSize;
+  const gridX = 14 + (182 - layout.gridCount * layout.gridSize) / 2;
+  for (let i = 0; i < layout.gridCount; i++) {
+    const x = gridX + i * layout.gridSize;
     grid(page, x, gridY, layout.gridSize);
-    if (i < 5) {
+    if (i < layout.modelCount) {
       if (strokes?.length) {
         gridModel(page, strokes, x, gridY, layout.gridSize, i === 0 ? INK : TRACE);
       } else {
-        const fontSize = pt(12.3);
+        const fontSize = pt(layout.gridSize * 12.3 / 16.5);
         const glyphWidth = brushFont.widthOfTextAtSize(char, fontSize);
         page.drawText(char, {
-          x: pt(x + 8.25) - glyphWidth / 2, y: pageY(gridY + 12.7),
+          x: pt(x + layout.gridSize / 2) - glyphWidth / 2,
+          y: pageY(gridY + layout.gridSize * 12.7 / 16.5),
           size: fontSize, font: brushFont, color: i === 0 ? INK : TRACE,
         });
       }

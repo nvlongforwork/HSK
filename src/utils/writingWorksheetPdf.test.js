@@ -12,7 +12,7 @@ test("Cohaerentia contains every HSK 1 tone mark and worksheet header letter", (
   }
 });
 
-test("exports seven soft vector character models per A4 page without raster images", async () => {
+test("exports enlarged vector character grids on A4 pages without raster images", async () => {
   const fontBytes = readFileSync(new URL("../../node_modules/@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf", import.meta.url));
   const pinyinFontBytes = readFileSync(new URL("../assets/fonts/Cohaerentia-Regular.ttf", import.meta.url));
   const pdf = await createWritingWorksheetPdf(["你".repeat(8)], {
@@ -45,13 +45,13 @@ test("adds sourced note pages only for the selected options and preserves practi
   assert.equal(pages(annotated), 2);
   assert.doesNotMatch(Buffer.from(annotated).toString("latin1"), /\/Subtype \/Image/);
   const fiveNotes = "我们想学习".split("").map((char) => ({ ...common.analysis[0], char }));
-  const threePages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
-  assert.equal(pages(threePages), 3);
+  const fourPages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
+  assert.equal(pages(fourPages), 4);
   const sixCharacters = "我们想学习你";
   const sixNotes = [...sixCharacters].map((char) => ({ ...common.analysis[0], char }));
   const bilingual = Object.fromEntries([...sixCharacters].map((char) => [char, { en: "example", vi: "ví dụ" }]));
   const separate = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true });
   const inline = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true, notePlacement: "inline" });
-  assert.equal(pages(separate), 3);
+  assert.equal(pages(separate), 4);
   assert.equal(pages(inline), 3);
 });
