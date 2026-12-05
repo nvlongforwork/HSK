@@ -5,16 +5,16 @@ import { getAnalysisBlocks } from "./hanziAnalysis.js";
 export const PAGE_WIDTH_MM = 210;
 export const PAGE_HEIGHT_MM = 297;
 export const MAX_CHARACTERS = 60;
-export const MAX_CHARACTERS_PER_PAGE = 4;
+export const MAX_CHARACTERS_PER_PAGE = 2;
 export const WORKSHEET_HEADER_FIELDS = Object.freeze([
   { label: "Name", x: 14, lineStart: 26, lineEnd: 101 },
   { label: "Date", x: 111, lineStart: 122, lineEnd: 150 },
   { label: "Score", x: 158, lineStart: 171, lineEnd: 196 },
 ]);
 export const WORKSHEET_ROW = Object.freeze({
-  top: 38, pitch: 52, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
+  top: 38, pitch: 86, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
   sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 33,
-  gridCount: 5, modelCount: 2,
+  gridCount: 5, modelCount: 2, gridRows: 2, gridRowGap: 2,
 });
 
 export function getWorksheetLayout({ notePlacement = "separate", hasNotes = false } = {}) {
@@ -49,7 +49,7 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
   let page = [];
   let usedHeight = 0;
   const maxRows = layout.maxCharactersPerPage || MAX_CHARACTERS_PER_PAGE;
-  // Reserve room for one sentence heading without reducing the number of writing rows.
+  // Reserve room for one sentence heading without reducing the number of characters.
   const pageHeight = maxRows * layout.pitch + layout.sentenceHeaderHeight;
 
   words.forEach((entry, wordIndex) => {
@@ -201,20 +201,22 @@ function drawCharacterRow(ctx, char, y, strokes, layout) {
     ctx.fillText("笔顺暂不可用 / Stroke guide unavailable", startX, y + layout.strokesTop + 5);
   }
 
-  const gridY = y + layout.gridTop;
-  for (let i = 0; i < layout.gridCount; i++) {
-    const x = gridX + i * size;
-    drawGrid(ctx, x, gridY, size);
-    if (i < layout.modelCount) {
-      const fill = i === 0 ? "#343236" : "#d2d2d2";
-      if (strokes?.length) {
-        drawGridModel(ctx, strokes, x, gridY, size, fill);
-      } else {
-        ctx.fillStyle = fill;
-        ctx.font = `${size * 12.3 / 16.5}px "Worksheet Brush", "KaiTi", "Noto Serif SC", serif`;
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText(char, x + size / 2, gridY + size / 2 + 0.4, size - 1);
+  for (let gridRow = 0; gridRow < layout.gridRows; gridRow++) {
+    const gridY = y + layout.gridTop + gridRow * (size + layout.gridRowGap);
+    for (let i = 0; i < layout.gridCount; i++) {
+      const x = gridX + i * size;
+      drawGrid(ctx, x, gridY, size);
+      if (gridRow === 0 && i < layout.modelCount) {
+        const fill = i === 0 ? "#343236" : "#d2d2d2";
+        if (strokes?.length) {
+          drawGridModel(ctx, strokes, x, gridY, size, fill);
+        } else {
+          ctx.fillStyle = fill;
+          ctx.font = `${size * 12.3 / 16.5}px "Worksheet Brush", "KaiTi", "Noto Serif SC", serif`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(char, x + size / 2, gridY + size / 2 + 0.4, size - 1);
+        }
       }
     }
   }
@@ -260,30 +262,30 @@ function drawInlineNotes(ctx, rows, analysis, options, startY) {
   y += 4;
   ctx.strokeStyle = "#dddddd";
   line(ctx, 14, y, 196, y);
-  for (const char of [...new Set(rows.map((row) => row.char))]) {
-    const entry = lookup.get(char);
-    if (!entry) continue;
-    y += 7;
+  const entries = [...new Set(rows.map((row) => row.char))].map((char) => lookup.get(char)).filter(Boolean);
+  const columnWidth = entries.length > 1 ? 84 : 176;
+  for (const [index, entry] of entries.entries()) {
+    const x = 14 + index * 93;
+    let noteY = y + 7;
     ctx.fillStyle = "#252329";
     ctx.font = '5px "Worksheet Brush", serif';
-    ctx.fillText(char, 15, y);
+    ctx.fillText(entry.char, x + 1, noteY);
     ctx.font = '3.8px "Worksheet Pinyin", Arial, sans-serif';
-    ctx.fillText(entry.pinyin, 25, y);
-    y += 5;
+    ctx.fillText(entry.pinyin, x + 11, noteY);
+    noteY += 5;
     ctx.font = "3.2px Arial, sans-serif";
     for (const block of getAnalysisBlocks(entry, options)) {
       let text = "";
       for (const symbol of block) {
-        if (text && ctx.measureText(text + symbol).width > 176) {
-          ctx.fillText(text, 17, y);
-          y += 4.3;
+        if (text && ctx.measureText(text + symbol).width > columnWidth) {
+          ctx.fillText(text, x + 3, noteY);
+          noteY += 4.3;
           text = "";
         }
         text += symbol;
       }
-      if (text) { ctx.fillText(text, 17, y); y += 4.3; }
+      if (text) { ctx.fillText(text, x + 3, noteY); noteY += 4.3; }
     }
-    y += 2;
   }
   ctx.fillStyle = "#888";
   ctx.font = "2.5px Arial, sans-serif";

@@ -46,9 +46,10 @@ The worksheet offers English and Vietnamese meaning suggestions for 173 HSK 1
 words from the existing HSK-MEDIA vocabulary and app translations. Suggestions
 stay in input placeholders; only meanings actually entered by the user appear
 beside the pinyin in the A4 preview and PDF. Empty fields print nothing and
-four writing rows with 33 mm grids fit per A4 page. Each row has five grids:
-one model, one tracing guide, and three blank practice grids. Character notes can instead be placed below the writing practice on the
-same sheet (two characters per page), in which case they appear there in both
+two characters with two rows each fit per A4 page. Each row has five 33 mm grids:
+the first row has one model, one tracing guide, and three blank grids; the
+second row has five blank grids. Character notes can instead be placed below the writing practice on the
+same sheet (two characters per page, with notes in two columns), in which case they appear there in both
 preview and PDF. Notes have a separate English/Vietnamese explanation choice
 and show pinyin for each character and its dictionary radical. The meaning
 labels use the pinyin typeface, with glyph fallback for unsupported Vietnamese

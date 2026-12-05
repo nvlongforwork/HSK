@@ -20,8 +20,8 @@ test("exports enlarged vector character grids on A4 pages without raster images"
   }, { fontBytes, pinyinFontBytes });
   const content = Buffer.from(pdf).toString("latin1");
   assert.match(content, /^%PDF-1\./);
-  assert.equal((content.match(/\/Type \/Page\b/g) || []).length, 2);
-  assert.equal((content.match(/\/MediaBox \[ 0 0 595\.2755905511812 841\.8897637795276 \]/g) || []).length, 2);
+  assert.equal((content.match(/\/Type \/Page\b/g) || []).length, 4);
+  assert.equal((content.match(/\/MediaBox \[ 0 0 595\.2755905511812 841\.8897637795276 \]/g) || []).length, 4);
   assert.doesNotMatch(content, /\/Subtype \/Image/);
 });
 
@@ -45,13 +45,13 @@ test("adds sourced note pages only for the selected options and preserves practi
   assert.equal(pages(annotated), 2);
   assert.doesNotMatch(Buffer.from(annotated).toString("latin1"), /\/Subtype \/Image/);
   const fiveNotes = "我们想学习".split("").map((char) => ({ ...common.analysis[0], char }));
-  const fourPages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
-  assert.equal(pages(fourPages), 4);
+  const fivePages = await createWritingWorksheetPdf(["我们想学习"], {}, { ...common, analysis: fiveNotes, showRadical: true });
+  assert.equal(pages(fivePages), 5);
   const sixCharacters = "我们想学习你";
   const sixNotes = [...sixCharacters].map((char) => ({ ...common.analysis[0], char }));
   const bilingual = Object.fromEntries([...sixCharacters].map((char) => [char, { en: "example", vi: "ví dụ" }]));
   const separate = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true });
   const inline = await createWritingWorksheetPdf([sixCharacters], {}, { ...common, analysis: sixNotes, meanings: bilingual, showMeanings: true, showStory: true, notePlacement: "inline" });
-  assert.equal(pages(separate), 4);
+  assert.equal(pages(separate), 5);
   assert.equal(pages(inline), 3);
 });

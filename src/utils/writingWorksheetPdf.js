@@ -86,22 +86,24 @@ function characterRow(page, row, y, strokes, brushFont, latinFont, layout) {
   } else {
     label(page, "Stroke guide unavailable", 14, y + layout.strokesTop + 5, 3.2, latinFont, color("#979797"));
   }
-  const gridY = y + layout.gridTop;
   const gridX = 14 + (182 - layout.gridCount * layout.gridSize) / 2;
-  for (let i = 0; i < layout.gridCount; i++) {
-    const x = gridX + i * layout.gridSize;
-    grid(page, x, gridY, layout.gridSize);
-    if (i < layout.modelCount) {
-      if (strokes?.length) {
-        gridModel(page, strokes, x, gridY, layout.gridSize, i === 0 ? INK : TRACE);
-      } else {
-        const fontSize = pt(layout.gridSize * 12.3 / 16.5);
-        const glyphWidth = brushFont.widthOfTextAtSize(char, fontSize);
-        page.drawText(char, {
-          x: pt(x + layout.gridSize / 2) - glyphWidth / 2,
-          y: pageY(gridY + layout.gridSize * 12.7 / 16.5),
-          size: fontSize, font: brushFont, color: i === 0 ? INK : TRACE,
-        });
+  for (let gridRow = 0; gridRow < layout.gridRows; gridRow++) {
+    const gridY = y + layout.gridTop + gridRow * (layout.gridSize + layout.gridRowGap);
+    for (let i = 0; i < layout.gridCount; i++) {
+      const x = gridX + i * layout.gridSize;
+      grid(page, x, gridY, layout.gridSize);
+      if (gridRow === 0 && i < layout.modelCount) {
+        if (strokes?.length) {
+          gridModel(page, strokes, x, gridY, layout.gridSize, i === 0 ? INK : TRACE);
+        } else {
+          const fontSize = pt(layout.gridSize * 12.3 / 16.5);
+          const glyphWidth = brushFont.widthOfTextAtSize(char, fontSize);
+          page.drawText(char, {
+            x: pt(x + layout.gridSize / 2) - glyphWidth / 2,
+            y: pageY(gridY + layout.gridSize * 12.7 / 16.5),
+            size: fontSize, font: brushFont, color: i === 0 ? INK : TRACE,
+          });
+        }
       }
     }
   }
@@ -135,17 +137,18 @@ function addInlineNotes(page, entries, options, fonts, startY) {
   draw(options.language === "vi" ? "Ghi chú chữ Hán" : "Character notes", 14, y, 5, INK);
   y += 4;
   rule(page, 14, y, 196, y, GUIDE, 0.24);
-  for (const entry of entries) {
-    y += 7;
-    draw(`${entry.char}  ${entry.pinyin}`, 15, y, 4.4, INK);
-    y += 5;
+  const columnWidth = entries.length > 1 ? 84 : 176;
+  for (const [index, entry] of entries.entries()) {
+    const x = 14 + index * 93;
+    let noteY = y + 7;
+    draw(`${entry.char}  ${entry.pinyin}`, x + 1, noteY, 4.4, INK);
+    noteY += 5;
     for (const block of getAnalysisBlocks(entry, options)) {
-      for (const row of wrap(block, 176, 3.2)) {
-        draw(row, 17, y, 3.2, SOFT_INK);
-        y += 4.3;
+      for (const row of wrap(block, columnWidth, 3.2)) {
+        draw(row, x + 3, noteY, 3.2, SOFT_INK);
+        noteY += 4.3;
       }
     }
-    y += 2;
   }
   label(page, "Make Me a Hanzi · LGPL-3.0+", 14, 288, 2.5, pinyinFont, color("#777777"));
 }
