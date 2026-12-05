@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
-import { getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
+import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
 import { analyzeCharacters, loadHanziDictionary, paginateAnalysisEntries } from "../utils/hanziAnalysis";
 import { getWorksheetCharacterReadings, getWorksheetMeaning } from "../utils/worksheetMeanings";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
@@ -19,7 +19,7 @@ const labels = {
     empty: "Enter Chinese characters to see the worksheet.", invalid: `Enter 1–${MAX_CHARACTERS} Chinese characters.`,
     characters: "characters", pages: "pages", back: "Back to home", notice: "Stroke guides are available for supported characters. Tracing grids remain available for other characters.",
     error: "Could not create the PDF. Please try again.",
-    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose whether character notes appear on separate pages or below the writing rows.",
+    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose separate notes or notes below the writing rows. When three characters fill a page, their notes continue on the next page.",
     meanings: "English and Vietnamese meanings", meaningsHint: "Type a meaning to show it beside pinyin. Blank fields are omitted. HSK 1 suggestions appear as placeholders only.", meaningsToggle: "Add meanings beside pinyin", enMeaning: "English meaning", viMeaning: "Vietnamese meaning",
     notePlacement: "Notes layout", separate: "Separate A4 pages", inline: "Below writing practice", noteLanguage: "Note explanation", english: "English", vietnamese: "Vietnamese",
     analysisLoading: "Loading character notes…", analysisError: "Character notes are unavailable. Try again in a moment.",
@@ -34,7 +34,7 @@ const labels = {
     empty: "Nhập chữ Hán để xem phiếu tập viết.", invalid: `Hãy nhập từ 1 đến ${MAX_CHARACTERS} chữ Hán.`,
     characters: "chữ", pages: "trang", back: "Về trang chủ", notice: "Thứ tự nét có sẵn cho các chữ được hỗ trợ. Các chữ khác vẫn có ô tập viết.",
     error: "Chưa tạo được PDF. Vui lòng thử lại.",
-    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết.",
+    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết. Nếu trang có đủ ba chữ, ghi chú sẽ chuyển sang trang kế tiếp.",
     meanings: "Nghĩa tiếng Anh và tiếng Việt", meaningsHint: "Nhập nghĩa để hiện cạnh pinyin. Để trống thì không in. Nghĩa HSK 1 chỉ là gợi ý trong ô nhập.", meaningsToggle: "Thêm nghĩa cạnh pinyin", enMeaning: "Nghĩa tiếng Anh", viMeaning: "Nghĩa tiếng Việt",
     notePlacement: "Bố cục ghi chú", separate: "Trang A4 riêng", inline: "Dưới phần luyện viết", noteLanguage: "Ngôn ngữ giải thích", english: "Tiếng Anh", vietnamese: "Tiếng Việt",
     analysisLoading: "Đang tải thông tin chữ Hán…", analysisError: "Chưa tải được thông tin chữ Hán. Vui lòng thử lại sau.",
@@ -68,8 +68,9 @@ export default function WritingWorksheet() {
     return [word, { en: meaningOverrides[word]?.en || "", vi: meaningOverrides[word]?.vi || "" }];
   })), [meaningEntries, meaningOverrides]);
   const hasNotes = showRadical || showStory;
-  const notePages = useMemo(() => parsed.valid && hasNotes && notePlacement === "separate" && !analysisLoading && !analysisError
-    ? paginateAnalysisEntries(analysis) : [], [parsed.valid, hasNotes, notePlacement, analysisLoading, analysisError, analysis]);
+  const notePages = useMemo(() => parsed.valid && hasNotes && !analysisLoading && !analysisError
+    ? paginateAnalysisEntries(notePlacement === "separate" ? analysis : getOverflowNoteEntries(parsed.entries, analysis, getWorksheetLayout()))
+    : [], [parsed, hasNotes, notePlacement, analysisLoading, analysisError, analysis]);
 
   useEffect(() => {
     if (!parsed.valid || !hasNotes) return;

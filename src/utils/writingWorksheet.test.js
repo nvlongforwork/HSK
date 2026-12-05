@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
+import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
 
 test("extracts Chinese words from lines and common separators", () => {
   assert.deepEqual(parseWritingWords("我们，想\n学习; hello 你好"), {
@@ -30,61 +30,65 @@ test("a sentence gets a full reading and a contextual reading for every characte
 test("shows the sentence heading only once and keeps each character's two rows together", () => {
   const { entries } = parseWritingWords("我喜欢学习汉语。");
   const pages = paginateWritingWords(entries);
-  assert.deepEqual(pages.map((page) => page.map(({ char }) => char).join("")), ["我喜", "欢学", "习汉", "语"]);
+  assert.deepEqual(pages.map((page) => page.map(({ char }) => char).join("")), ["我喜欢", "学习汉", "语"]);
   assert.equal(layoutWorksheetRows(pages[0])[0].sentenceY, WORKSHEET_ROW.top);
   assert.equal(layoutWorksheetRows(pages[0])[0].y, WORKSHEET_ROW.top + WORKSHEET_ROW.sentenceHeaderHeight);
   assert.equal(layoutWorksheetRows(pages[0])[1].sentenceY, null);
   assert.equal(layoutWorksheetRows(pages[1])[0].sentenceY, null);
   assert.equal(layoutWorksheetRows(pages[1])[0].y, WORKSHEET_ROW.top);
   const mixed = paginateWritingWords([...entries, "好"]);
-  assert.equal(mixed[3][1].char, "好");
-  assert.equal(layoutWorksheetRows(mixed[3])[1].sentenceY, null);
+  assert.equal(mixed[2][1].char, "好");
+  assert.equal(layoutWorksheetRows(mixed[2])[1].sentenceY, null);
   const longSentence = paginateWritingWords(parseWritingWords("我喜欢学习汉语我喜欢学习汉语。").entries);
-  assert.deepEqual(longSentence.map((page) => page.length), [2, 2, 2, 2, 2, 2, 2]);
+  assert.deepEqual(longSentence.map((page) => page.length), [3, 3, 3, 3, 2]);
   assert.ok(longSentence.slice(1).every((page) => layoutWorksheetRows(page)[0].sentenceY === null));
 });
 
-test("gives each character two rows of 33 mm grids and fits two characters per A4 page", () => {
-  assert.equal(MAX_CHARACTERS_PER_PAGE, 2);
-  assert.equal(WORKSHEET_ROW.gridSize, 33);
+test("gives each character two rows of 30.5 mm grids and fits three characters per A4 page", () => {
+  assert.equal(MAX_CHARACTERS_PER_PAGE, 3);
+  assert.equal(WORKSHEET_ROW.gridSize, 30.5);
   assert.equal(WORKSHEET_ROW.gridCount, 5);
   assert.equal(WORKSHEET_ROW.modelCount, 2);
   assert.equal(WORKSHEET_ROW.gridRows, 2);
   assert.ok(14 + (182 - WORKSHEET_ROW.gridCount * WORKSHEET_ROW.gridSize) / 2 >= 14);
   assert.ok(14 + (182 + WORKSHEET_ROW.gridCount * WORKSHEET_ROW.gridSize) / 2 <= 196);
   assert.deepEqual([1, 7, 8, 14, 15].map((n) => paginateWritingWords(["我".repeat(n)]).map((page) => page.length)), [
-    [1], [2, 2, 2, 1], [2, 2, 2, 2], [2, 2, 2, 2, 2, 2, 2], [2, 2, 2, 2, 2, 2, 2, 1],
+    [1], [3, 3, 1], [3, 3, 2], [3, 3, 3, 3, 2], [3, 3, 3, 3, 3],
   ]);
   const pages = paginateWritingWords(["我们", "想", "学习", "你好", "谢谢"]);
-  assert.deepEqual(pages.map((page) => page.map(({ char }) => char).join("")), ["我们", "想学", "习你", "好谢", "谢"]);
-  assert.deepEqual(pages[4][0], { word: "谢谢", wordIndex: 4, char: "谢", charIndex: 1 });
+  assert.deepEqual(pages.map((page) => page.map(({ char }) => char).join("")), ["我们想", "学习你", "好谢谢"]);
+  assert.deepEqual(pages[2][2], { word: "谢谢", wordIndex: 4, char: "谢", charIndex: 1 });
 });
 
-test("keeps two characters per page when meanings or inline notes are selected", () => {
+test("keeps three characters per page when meanings or inline notes are selected", () => {
   const bilingual = getWorksheetLayout({ showMeanings: true });
   const inline = getWorksheetLayout({ showMeanings: true, notePlacement: "inline", hasNotes: true });
-  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: bilingual }).map((page) => page.length), [2, 2, 2]);
-  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: inline }).map((page) => page.length), [2, 2, 2]);
+  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: bilingual }).map((page) => page.length), [3, 3]);
+  assert.deepEqual(paginateWritingWords(["我们想学习你"], { layout: inline }).map((page) => page.length), [3, 3]);
   assert.equal(bilingual.pitch, WORKSHEET_ROW.pitch);
   assert.equal(getWorksheetMeaningColumns({ en: "", vi: "" }).pinyinX, 117);
   assert.equal(getWorksheetMeaningColumns({ en: "we", vi: "chúng ta" }).pinyinX, 85);
   assert.equal(getWorksheetMeaningColumns({ en: " ", vi: "" }).en, "");
   assert.ok(inline.gridTop + inline.gridRows * inline.gridSize + inline.gridRowGap < inline.pitch);
-  assert.ok(inline.top + inline.sentenceHeaderHeight + 2 * inline.pitch < 220);
+  assert.ok(inline.top + inline.sentenceHeaderHeight + 3 * inline.pitch < 290);
 });
 
 test("keeps heading, stroke guide and writing grid in separate vertical bands", () => {
   assert.ok(WORKSHEET_ROW.headerBaseline + WORKSHEET_ROW.headerFont * 0.25 < WORKSHEET_ROW.strokesTop);
   assert.ok(WORKSHEET_ROW.strokesTop + WORKSHEET_ROW.strokesMaxSize < WORKSHEET_ROW.gridTop);
   assert.ok(WORKSHEET_ROW.gridTop + WORKSHEET_ROW.gridRows * WORKSHEET_ROW.gridSize + WORKSHEET_ROW.gridRowGap < WORKSHEET_ROW.pitch);
-  assert.ok(WORKSHEET_ROW.top + WORKSHEET_ROW.sentenceHeaderHeight + WORKSHEET_ROW.pitch + WORKSHEET_ROW.gridTop + WORKSHEET_ROW.gridRows * WORKSHEET_ROW.gridSize + WORKSHEET_ROW.gridRowGap < 288);
+  assert.ok(WORKSHEET_ROW.top + WORKSHEET_ROW.sentenceHeaderHeight + 2 * WORKSHEET_ROW.pitch + WORKSHEET_ROW.gridTop + WORKSHEET_ROW.gridRows * WORKSHEET_ROW.gridSize + WORKSHEET_ROW.gridRowGap < 288);
 });
 
-test("keeps the first two sentence characters together with inline notes", () => {
+test("keeps three-character sentences together and moves full-page inline notes to another page", () => {
   const inline = getWorksheetLayout({ notePlacement: "inline", hasNotes: true });
   const pages = paginateWritingWords(parseWritingWords("我爱你", { sentenceMode: true }).entries, { layout: inline });
-  assert.deepEqual(pages.map((rows) => rows.map((row) => row.char).join("")), ["我爱", "你"]);
+  assert.deepEqual(pages.map((rows) => rows.map((row) => row.char).join("")), ["我爱你"]);
   assert.equal(layoutWorksheetRows(pages[0], { layout: inline })[1].y, inline.top + inline.sentenceHeaderHeight + inline.pitch);
+  const shifted = paginateWritingWords(parseWritingWords("学\n我爱你", { sentenceMode: true }).entries, { layout: inline });
+  assert.deepEqual(shifted.map((rows) => rows.map((row) => row.char).join("")), ["学", "我爱你"]);
+  assert.deepEqual(getOverflowNoteEntries(parseWritingWords("我爱你", { sentenceMode: true }).entries,
+    [..."我爱你"].map((char) => ({ char })), inline).map(({ char }) => char), ["我", "爱", "你"]);
 });
 
 test("keeps HSK 1 tone marks, neutral tones, initials and textbook polyphonic readings", () => {

@@ -5,22 +5,22 @@ import { getAnalysisBlocks } from "./hanziAnalysis.js";
 export const PAGE_WIDTH_MM = 210;
 export const PAGE_HEIGHT_MM = 297;
 export const MAX_CHARACTERS = 60;
-export const MAX_CHARACTERS_PER_PAGE = 2;
+export const MAX_CHARACTERS_PER_PAGE = 3;
 export const WORKSHEET_HEADER_FIELDS = Object.freeze([
   { label: "Name", x: 14, lineStart: 26, lineEnd: 101 },
   { label: "Date", x: 111, lineStart: 122, lineEnd: 150 },
   { label: "Score", x: 158, lineStart: 171, lineEnd: 196 },
 ]);
 export const WORKSHEET_ROW = Object.freeze({
-  top: 38, pitch: 86, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
-  sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 33,
+  top: 38, pitch: 80.5, headerBaseline: 5, headerFont: 5.5, pinyinFont: 3.8,
+  sentenceHeaderHeight: 9, strokesTop: 8, strokesMaxSize: 6.5, gridTop: 16.5, gridSize: 30.5,
   gridCount: 5, modelCount: 2, gridRows: 2, gridRowGap: 2,
 });
 
-export function getWorksheetLayout({ notePlacement = "separate", hasNotes = false } = {}) {
+export function getWorksheetLayout() {
   return {
     ...WORKSHEET_ROW,
-    maxCharactersPerPage: hasNotes && notePlacement === "inline" ? 2 : MAX_CHARACTERS_PER_PAGE,
+    maxCharactersPerPage: MAX_CHARACTERS_PER_PAGE,
   };
 }
 
@@ -54,6 +54,14 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
 
   words.forEach((entry, wordIndex) => {
     const word = typeof entry === "string" ? entry : entry.text;
+    const sentenceLength = typeof entry !== "string" && entry.sentence ? [...word].length : 0;
+    if (page.length && sentenceLength && sentenceLength <= maxRows
+      && (page.length + sentenceLength > maxRows
+        || usedHeight + sentenceLength * layout.pitch + layout.sentenceHeaderHeight > pageHeight)) {
+      pages.push(page);
+      page = [];
+      usedHeight = 0;
+    }
     [...word].forEach((char, charIndex) => {
       const sentence = typeof entry !== "string" && entry.sentence;
       const header = sentence && charIndex === 0;
@@ -75,6 +83,15 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
   });
   if (page.length) pages.push(page);
   return pages;
+}
+
+export function getOverflowNoteEntries(words, analysis, layout = getWorksheetLayout()) {
+  const byChar = new Map(analysis.map((entry) => [entry.char, entry]));
+  const seen = new Set();
+  return paginateWritingWords(words, { layout }).filter((rows) => rows.length > 2)
+    .flatMap((rows) => rows.map((row) => row.char))
+    .filter((char) => byChar.has(char) && !seen.has(char) && seen.add(char))
+    .map((char) => byChar.get(char));
 }
 
 export function layoutWorksheetRows(rows, { layout = WORKSHEET_ROW } = {}) {
@@ -333,7 +350,7 @@ export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, tit
       }
       drawCharacterRow(ctx, char, y, strokesByCharacter[char], layout);
     });
-    if (inlineNotes) drawInlineNotes(ctx, rows, analysis, { showRadical, showStory, language }, positioned.at(-1).y + layout.pitch - 2);
+    if (inlineNotes && rows.length <= 2) drawInlineNotes(ctx, rows, analysis, { showRadical, showStory, language }, positioned.at(-1).y + layout.pitch - 2);
     return canvas;
   });
 }

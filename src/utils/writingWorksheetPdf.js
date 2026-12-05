@@ -1,7 +1,7 @@
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import svgpath from "svgpath";
-import { getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
+import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
 import { getAnalysisBlocks, paginateAnalysisEntries } from "./hanziAnalysis.js";
 
 const pt = (mm) => mm * 72 / 25.4;
@@ -284,12 +284,13 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
       if (columns.vi) pinyinStyleLabel(page, `VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, layout.pinyinFont, pinyinFont, fallbackFont, fontFile, color("#74747c"), columns.viWidth);
       characterRow(page, row, y, strokesByCharacter[char], brushFont, latinFont, layout);
     });
-    if (inlineNotes) {
+    if (inlineNotes && rows.length <= 2) {
       const byChar = new Map(analysis.map((entry) => [entry.char, entry]));
       const notes = [...new Set(rows.map((row) => row.char))].map((char) => byChar.get(char)).filter(Boolean);
       addInlineNotes(page, notes, { showRadical, showStory, language }, { brushFont, fallbackFont, pinyinFont }, positioned.at(-1).y + layout.pitch - 2);
     }
   });
-  if (!inlineNotes) addAnalysisPages(doc, analysis, { showRadical, showStory, language }, { brushFont, pinyinFont, fallbackFont });
+  const separateNotes = inlineNotes ? getOverflowNoteEntries(words, analysis, layout) : analysis;
+  addAnalysisPages(doc, separateNotes, { showRadical, showStory, language }, { brushFont, pinyinFont, fallbackFont });
   return doc.save({ useObjectStreams: false });
 }
