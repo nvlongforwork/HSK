@@ -32,6 +32,31 @@ The Writing Worksheet serves Hanzi Writer stroke data from the app's own
 copies the JSON files from `hanzi-writer-data` and its `ARPHICPL.TXT` license
 into `dist/strokes/`. A failed request can be retried on the next preview.
 
+Writing Worksheet's two optional character-note buttons load the unmodified
+`public/hanzi-dictionary/dictionary.txt.gz` (the losslessly compressed original
+dictionary) from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi)
+only when selected. Its `COPYING` and `LGPL` notices are distributed alongside
+the dataset (LGPL-3.0-or-later). Notes identify each distinct character's
+dictionary radical, visible IDS components, and the source's formation
+classification when available. Missing etymology is shown as missing; the
+notes must not be mistaken for a verified chronology of ancient glyphs.
+Enabled notes appear as separate A4 pages in both the preview and the PDF,
+with the same four distinct characters per notes page.
+The worksheet offers English and Vietnamese meaning suggestions for 173 HSK 1
+words from the existing HSK-MEDIA vocabulary and app translations. Suggestions
+stay in input placeholders; only meanings actually entered by the user appear
+beside the pinyin in the A4 preview and PDF. Empty fields print nothing and
+three characters with two rows each fit per A4 page. Each row has five 30.5 mm grids:
+the first row has one model, one tracing guide, and three blank grids; the
+second row has five blank grids. Character notes can instead be placed below the writing practice on the
+same sheet (up to two notes in columns below the writing), in which case they appear there in both
+preview and PDF. A full three-character practice page puts its notes on the next A4 page.
+Notes have a separate English/Vietnamese explanation choice
+and show pinyin for each character and its dictionary radical. The meaning
+labels use the pinyin typeface, with glyph fallback for unsupported Vietnamese
+letters. In inline-note mode the first three characters of a sentence remain
+together even when the sentence heading takes extra space.
+
 The header offers English–Chinese (default) and Vietnamese–Chinese. Click the
 language buttons or press **Alt + L** to switch. The choice is saved locally in
 `hsk-language`; if browser storage is blocked, switching still works for the
