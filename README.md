@@ -48,7 +48,10 @@ stay in input placeholders; only meanings actually entered by the user appear
 beside the pinyin in the A4 preview and PDF. Empty fields print nothing and
 three characters with two rows each fit per A4 page. Each row has five 30.5 mm grids:
 the first row has one model, one tracing guide, and three blank grids; the
-second row has five blank grids. Character notes can instead be placed below the writing practice on the
+additional rows have five blank grids. Users may choose one to four rows per
+character; A4 pagination adjusts automatically, and the default remains two.
+The editing controls stay visible beside the scrolling preview on desktop.
+Character notes can instead be placed below the writing practice on the
 same sheet (up to two notes in columns below the writing), in which case they appear there in both
 preview and PDF. A full three-character practice page puts its notes on the next A4 page.
 Notes have a separate English/Vietnamese explanation choice

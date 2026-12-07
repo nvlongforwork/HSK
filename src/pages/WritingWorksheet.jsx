@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
-import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
+import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
 import { analyzeCharacters, loadHanziDictionary, paginateAnalysisEntries } from "../utils/hanziAnalysis";
 import { getWorksheetCharacterReadings, getWorksheetMeaning } from "../utils/worksheetMeanings";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
@@ -12,14 +12,15 @@ import "./writing-worksheet.css";
 const labels = {
   en: {
     title: "Create a writing worksheet", subtitle: "Make printable Chinese character practice pages in minutes.",
-    input: "Characters, words or sentences to practise", hint: `Enter words on separate lines or separate them with commas. For a short sentence without punctuation, select “Treat each line as a sentence”. A sentence and its pinyin appear above the character rows. Up to ${MAX_CHARACTERS_PER_PAGE} individual characters fit on each A4 page.`,
+    input: "Characters, words or sentences to practise", hint: (capacity) => `Enter words on separate lines or separate them with commas. For a short sentence without punctuation, select “Treat each line as a sentence”. A sentence and its pinyin appear above the character rows. Up to ${capacity} characters fit on each A4 page with this row setting.`,
     paperTitle: "Title on the worksheet (optional)", paperPlaceholder: "Chinese writing practice",
     example: "Try words", exampleSentence: "Try a sentence", sentenceMode: "Treat each line as a sentence", create: "Download A4 PDF", creating: "Creating PDF…",
-    preview: "A4 preview", previewHint: "Each character has two rows of five large squares. The first has a model and tracing guide; the second is blank for practice.",
+    preview: "A4 preview", previewHint: (rows) => `Each character has ${rows} ${rows === 1 ? "row" : "rows"} of five squares. The first has a model and tracing guide; the remaining squares are blank for practice.`,
+    rowCount: "Writing rows per character", rowUnit: "row(s)",
     empty: "Enter Chinese characters to see the worksheet.", invalid: `Enter 1–${MAX_CHARACTERS} Chinese characters.`,
     characters: "characters", pages: "pages", back: "Back to home", notice: "Stroke guides are available for supported characters. Tracing grids remain available for other characters.",
     error: "Could not create the PDF. Please try again.",
-    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose separate notes or notes below the writing rows. When three characters fill a page, their notes continue on the next page.",
+    radical: "Analyse radicals", story: "How the character formed", analysisHint: "Choose separate notes or notes below the writing rows. When there is no space below, notes continue on the next page.",
     meanings: "English and Vietnamese meanings", meaningsHint: "Type a meaning to show it beside pinyin. Blank fields are omitted. HSK 1 suggestions appear as placeholders only.", meaningsToggle: "Add meanings beside pinyin", enMeaning: "English meaning", viMeaning: "Vietnamese meaning",
     notePlacement: "Notes layout", separate: "Separate A4 pages", inline: "Below writing practice", noteLanguage: "Note explanation", english: "English", vietnamese: "Vietnamese",
     analysisLoading: "Loading character notes…", analysisError: "Character notes are unavailable. Try again in a moment.",
@@ -27,14 +28,15 @@ const labels = {
   },
   vi: {
     title: "Tạo writing worksheet", subtitle: "Tạo trang luyện viết chữ Hán để in cho học sinh.",
-    input: "Chữ, từ hoặc câu cần tập viết", hint: `Nhập mỗi từ trên một dòng hoặc ngăn cách bằng dấu phẩy. Với câu ngắn không có dấu câu, chọn “Xem mỗi dòng là một câu”. Câu và pinyin sẽ hiện trước các hàng tập viết từng chữ. Chữ lẻ tối đa ${MAX_CHARACTERS_PER_PAGE} chữ trên mỗi trang A4.`,
+    input: "Chữ, từ hoặc câu cần tập viết", hint: (capacity) => `Nhập mỗi từ trên một dòng hoặc ngăn cách bằng dấu phẩy. Với câu ngắn không có dấu câu, chọn “Xem mỗi dòng là một câu”. Câu và pinyin sẽ hiện trước các hàng tập viết từng chữ. Với số hàng đang chọn, tối đa ${capacity} chữ trên mỗi trang A4.`,
     paperTitle: "Tiêu đề trên phiếu (không bắt buộc)", paperPlaceholder: "Luyện viết chữ Hán",
     example: "Thử từ vựng", exampleSentence: "Thử một câu", sentenceMode: "Xem mỗi dòng là một câu", create: "Tải PDF khổ A4", creating: "Đang tạo PDF…",
-    preview: "Xem trước khổ A4", previewHint: "Mỗi chữ có hai hàng, mỗi hàng năm ô lớn. Hàng đầu có chữ mẫu và chữ mờ; hàng dưới để tự viết.",
+    preview: "Xem trước khổ A4", previewHint: (rows) => `Mỗi chữ có ${rows} hàng, mỗi hàng năm ô. Hàng đầu có chữ mẫu và chữ mờ; các ô còn lại để tự viết.`,
+    rowCount: "Số hàng luyện viết cho mỗi chữ", rowUnit: "hàng",
     empty: "Nhập chữ Hán để xem phiếu tập viết.", invalid: `Hãy nhập từ 1 đến ${MAX_CHARACTERS} chữ Hán.`,
     characters: "chữ", pages: "trang", back: "Về trang chủ", notice: "Thứ tự nét có sẵn cho các chữ được hỗ trợ. Các chữ khác vẫn có ô tập viết.",
     error: "Chưa tạo được PDF. Vui lòng thử lại.",
-    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết. Nếu trang có đủ ba chữ, ghi chú sẽ chuyển sang trang kế tiếp.",
+    radical: "Phân tích bộ thủ", story: "Câu chuyện hình thành chữ", analysisHint: "Chọn đặt ghi chú ở trang riêng hoặc ngay dưới phần luyện viết. Nếu không đủ chỗ bên dưới, ghi chú sẽ chuyển sang trang kế tiếp.",
     meanings: "Nghĩa tiếng Anh và tiếng Việt", meaningsHint: "Nhập nghĩa để hiện cạnh pinyin. Để trống thì không in. Nghĩa HSK 1 chỉ là gợi ý trong ô nhập.", meaningsToggle: "Thêm nghĩa cạnh pinyin", enMeaning: "Nghĩa tiếng Anh", viMeaning: "Nghĩa tiếng Việt",
     notePlacement: "Bố cục ghi chú", separate: "Trang A4 riêng", inline: "Dưới phần luyện viết", noteLanguage: "Ngôn ngữ giải thích", english: "Tiếng Anh", vietnamese: "Tiếng Việt",
     analysisLoading: "Đang tải thông tin chữ Hán…", analysisError: "Chưa tải được thông tin chữ Hán. Vui lòng thử lại sau.",
@@ -47,6 +49,7 @@ export default function WritingWorksheet() {
   const copy = labels[language];
   const [input, setInput] = useState("");
   const [sentenceMode, setSentenceMode] = useState(false);
+  const [gridRows, setGridRows] = useState(2);
   const [title, setTitle] = useState("");
   const [preview, setPreview] = useState([]);
   const [preparing, setPreparing] = useState(false);
@@ -62,6 +65,7 @@ export default function WritingWorksheet() {
   const [analysisLoading, setAnalysisLoading] = useState(false);
   const [analysisError, setAnalysisError] = useState("");
   const parsed = useMemo(() => parseWritingWords(input, { sentenceMode }), [input, sentenceMode]);
+  const pageCapacity = getWorksheetLayout({ gridRows }).maxCharactersPerPage;
   const meaningEntries = useMemo(() => [...new Map(parsed.entries.map((entry) => [typeof entry === "string" ? entry : entry.text, entry])).values()], [parsed]);
   const meanings = useMemo(() => Object.fromEntries(meaningEntries.map((entry) => {
     const word = typeof entry === "string" ? entry : entry.text;
@@ -69,8 +73,8 @@ export default function WritingWorksheet() {
   })), [meaningEntries, meaningOverrides]);
   const hasNotes = showRadical || showStory;
   const notePages = useMemo(() => parsed.valid && hasNotes && !analysisLoading && !analysisError
-    ? paginateAnalysisEntries(notePlacement === "separate" ? analysis : getOverflowNoteEntries(parsed.entries, analysis, getWorksheetLayout()))
-    : [], [parsed, hasNotes, notePlacement, analysisLoading, analysisError, analysis]);
+    ? paginateAnalysisEntries(notePlacement === "separate" ? analysis : getOverflowNoteEntries(parsed.entries, analysis, getWorksheetLayout({ gridRows })))
+    : [], [parsed, hasNotes, notePlacement, analysisLoading, analysisError, analysis, gridRows]);
 
   useEffect(() => {
     if (!parsed.valid || !hasNotes) return;
@@ -105,7 +109,7 @@ export default function WritingWorksheet() {
           document.fonts.load('16px "Worksheet Fallback"', Object.values(meanings).map(({ en, vi }) => `${en} ${vi}`).join(" ")),
         ]);
         if (active) {
-          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, language: noteLanguage });
+          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, language: noteLanguage, gridRows });
           setPreview(pages.map((canvas) => canvas.toDataURL("image/png")));
         }
       } catch {
@@ -115,7 +119,7 @@ export default function WritingWorksheet() {
       }
     }, 350);
     return () => { active = false; window.clearTimeout(timer); };
-  }, [parsed, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, noteLanguage, copy.error]);
+  }, [parsed, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, noteLanguage, gridRows, copy.error]);
 
   async function downloadPdf() {
     if (!parsed.valid || exporting) return;
@@ -131,7 +135,7 @@ export default function WritingWorksheet() {
       const { createWritingWorksheetPdf } = await import("../utils/writingWorksheetPdf");
       const notes = hasNotes
         ? analyzeCharacters([...chars], await loadHanziDictionary(), noteLanguage, { readings: getWorksheetCharacterReadings(parsed.entries) }) : [];
-      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, meanings, showMeanings, analysis: notes, showRadical, showStory, notePlacement, language: noteLanguage });
+      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, meanings, showMeanings, analysis: notes, showRadical, showStory, notePlacement, language: noteLanguage, gridRows });
       const file = new Blob([pdf], { type: "application/pdf" });
       const url = URL.createObjectURL(file);
       const link = document.createElement("a");
@@ -160,7 +164,7 @@ export default function WritingWorksheet() {
       <div className="worksheet-layout">
         <section className="worksheet-controls" aria-label={copy.title}>
           <label htmlFor="worksheet-words">{copy.input}</label>
-          <p id="worksheet-input-hint">{copy.hint}</p>
+          <p id="worksheet-input-hint">{copy.hint(pageCapacity)}</p>
           <textarea id="worksheet-words" aria-describedby="worksheet-input-hint" rows="8" value={input}
             placeholder={"我们\n想\n学习"} onChange={(event) => { setInput(event.target.value); setError(""); }} />
           <button className="worksheet-example" type="button" onClick={() => { setInput("我们\n想\n学习"); setSentenceMode(false); }}>{copy.example} ↗</button>
@@ -169,6 +173,12 @@ export default function WritingWorksheet() {
             <input type="checkbox" checked={sentenceMode} onChange={(event) => setSentenceMode(event.target.checked)} />
             {copy.sentenceMode}
           </label>
+          <div className="worksheet-rows-setting">
+            <label htmlFor="worksheet-grid-rows">{copy.rowCount}</label>
+            <select id="worksheet-grid-rows" value={gridRows} onChange={(event) => setGridRows(Number(event.target.value))}>
+              {[1, 2, 3, 4].map((count) => <option key={count} value={count}>{count} {copy.rowUnit}</option>)}
+            </select>
+          </div>
           <label className="worksheet-sentence-option">
             <input type="checkbox" checked={showMeanings} onChange={(event) => setShowMeanings(event.target.checked)} />
             {copy.meaningsToggle}
@@ -219,7 +229,7 @@ export default function WritingWorksheet() {
             <h2>{copy.preview}</h2>
             {preview.length > 0 && parsed.valid && <span>{preview.length + notePages.length} {copy.pages}</span>}
           </div>
-          <p>{copy.previewHint}</p>
+          <p>{copy.previewHint(gridRows)}</p>
           {parsed.valid && preparing && <div className="worksheet-loading" role="status">{copy.creating}</div>}
           {!parsed.valid ? <div className="worksheet-empty"><span aria-hidden="true">田</span>{copy.empty}</div> :
             <div className="worksheet-preview-pages">

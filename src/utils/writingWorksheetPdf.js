@@ -1,7 +1,7 @@
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import svgpath from "svgpath";
-import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
+import { canFitInlineNotes, getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, PAGE_HEIGHT_MM, PAGE_WIDTH_MM, paginateWritingWords, WORKSHEET_HEADER_FIELDS } from "./writingWorksheet.js";
 import { getAnalysisBlocks, paginateAnalysisEntries } from "./hanziAnalysis.js";
 
 const pt = (mm) => mm * 72 / 25.4;
@@ -225,7 +225,7 @@ function addAnalysisPages(doc, entries, options, fonts) {
 }
 
 /** Return a genuine vector A4 PDF: outlines/text/grid paths, no JPEG page images. */
-export async function createWritingWorksheetPdf(words, strokesByCharacter, { title = "", fontBytes, fontUrl, pinyinFontBytes, pinyinFontUrl, fallbackPinyinFontBytes, fallbackPinyinFontUrl, meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en" } = {}) {
+export async function createWritingWorksheetPdf(words, strokesByCharacter, { title = "", fontBytes, fontUrl, pinyinFontBytes, pinyinFontUrl, fallbackPinyinFontBytes, fallbackPinyinFontUrl, meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en", gridRows = 2 } = {}) {
   if (!words?.length) throw new Error("Enter at least one Chinese word");
   const fetchFont = async (url) => {
     const response = await fetch(url);
@@ -244,7 +244,7 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
   const fontFile = fontkit.create(new Uint8Array(latinBytes));
   const needsFallback = (value) => [...value].some((char) => !fontFile.hasGlyphForCodePoint(char.codePointAt(0)));
   const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
-  const layout = getWorksheetLayout({ notePlacement, hasNotes: inlineNotes });
+  const layout = getWorksheetLayout({ gridRows });
   const pages = paginateWritingWords(words, { layout });
   const hasMeanings = showMeanings && Object.values(meanings).some((meaning) => meaning?.en?.trim() || meaning?.vi?.trim());
   const fallbackFont = hasMeanings || (showRadical || showStory) || pages.some((rows) => rows.some(({ word, sentencePinyin, reading }) =>
@@ -284,7 +284,7 @@ export async function createWritingWorksheetPdf(words, strokesByCharacter, { tit
       if (columns.vi) pinyinStyleLabel(page, `VI: ${columns.vi}`, columns.viX, y + layout.headerBaseline, layout.pinyinFont, pinyinFont, fallbackFont, fontFile, color("#74747c"), columns.viWidth);
       characterRow(page, row, y, strokesByCharacter[char], brushFont, latinFont, layout);
     });
-    if (inlineNotes && rows.length <= 2) {
+    if (inlineNotes && canFitInlineNotes(rows, layout)) {
       const byChar = new Map(analysis.map((entry) => [entry.char, entry]));
       const notes = [...new Set(rows.map((row) => row.char))].map((char) => byChar.get(char)).filter(Boolean);
       addInlineNotes(page, notes, { showRadical, showStory, language }, { brushFont, fallbackFont, pinyinFont }, positioned.at(-1).y + layout.pitch - 2);

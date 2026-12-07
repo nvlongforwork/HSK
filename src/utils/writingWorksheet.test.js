@@ -91,6 +91,24 @@ test("keeps three-character sentences together and moves full-page inline notes 
     [..."我爱你"].map((char) => ({ char })), inline).map(({ char }) => char), ["我", "爱", "你"]);
 });
 
+test("chooses one to four writing rows per character and paginates within A4", () => {
+  const sentence = parseWritingWords("我爱你", { sentenceMode: true }).entries;
+  const capacities = [5, 3, 2, 1];
+  for (const [index, capacity] of capacities.entries()) {
+    const layout = getWorksheetLayout({ gridRows: index + 1 });
+    assert.equal(layout.gridRows, index + 1);
+    assert.equal(layout.maxCharactersPerPage, capacity);
+    assert.ok(layout.top + layout.sentenceHeaderHeight + (capacity - 1) * layout.pitch
+      + layout.gridTop + layout.gridRows * layout.gridSize + (layout.gridRows - 1) * layout.gridRowGap <= 288);
+    assert.deepEqual(paginateWritingWords(sentence, { layout }).map((page) => page.length),
+      index < 2 ? [3] : index === 2 ? [2, 1] : [1, 1, 1]);
+  }
+  const notes = [..."我爱你"].map((char) => ({ char }));
+  assert.deepEqual(getOverflowNoteEntries(sentence, notes, getWorksheetLayout({ gridRows: 3 })).map(({ char }) => char), ["我", "爱"]);
+  assert.deepEqual(getOverflowNoteEntries(sentence, notes, getWorksheetLayout({ gridRows: 4 })), []);
+  assert.equal(getWorksheetLayout({ gridRows: 99 }).gridRows, 4);
+});
+
 test("keeps HSK 1 tone marks, neutral tones, initials and textbook polyphonic readings", () => {
   for (const [word, expected] of Object.entries({
     我们: "wǒmen", 你们: "nǐmen", 想: "xiǎng", 学习: "xuéxí",
