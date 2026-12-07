@@ -17,10 +17,16 @@ export const WORKSHEET_ROW = Object.freeze({
   gridCount: 5, modelCount: 2, gridRows: 2, gridRowGap: 2,
 });
 
-export function getWorksheetLayout() {
+export function getWorksheetLayout({ gridRows = WORKSHEET_ROW.gridRows } = {}) {
+  const rows = Number.isInteger(Number(gridRows)) ? Math.max(1, Math.min(4, Number(gridRows))) : WORKSHEET_ROW.gridRows;
+  const gridHeight = WORKSHEET_ROW.gridTop + rows * WORKSHEET_ROW.gridSize + (rows - 1) * WORKSHEET_ROW.gridRowGap;
+  const pitch = gridHeight + 1;
+  const availableHeight = PAGE_HEIGHT_MM - 9 - WORKSHEET_ROW.top - WORKSHEET_ROW.sentenceHeaderHeight;
   return {
     ...WORKSHEET_ROW,
-    maxCharactersPerPage: MAX_CHARACTERS_PER_PAGE,
+    gridRows: rows,
+    pitch,
+    maxCharactersPerPage: Math.max(1, Math.floor((availableHeight - gridHeight) / pitch) + 1),
   };
 }
 
@@ -88,10 +94,16 @@ export function paginateWritingWords(words, { layout = WORKSHEET_ROW } = {}) {
 export function getOverflowNoteEntries(words, analysis, layout = getWorksheetLayout()) {
   const byChar = new Map(analysis.map((entry) => [entry.char, entry]));
   const seen = new Set();
-  return paginateWritingWords(words, { layout }).filter((rows) => rows.length > 2)
+  return paginateWritingWords(words, { layout }).filter((rows) => !canFitInlineNotes(rows, layout))
     .flatMap((rows) => rows.map((row) => row.char))
     .filter((char) => byChar.has(char) && !seen.has(char) && seen.add(char))
     .map((char) => byChar.get(char));
+}
+
+export function canFitInlineNotes(rows, layout = getWorksheetLayout()) {
+  if (!rows.length || rows.length > 2) return false;
+  const lastRow = layoutWorksheetRows(rows, { layout }).at(-1);
+  return lastRow.y + layout.pitch - 2 <= 210;
 }
 
 export function layoutWorksheetRows(rows, { layout = WORKSHEET_ROW } = {}) {
@@ -309,9 +321,9 @@ function drawInlineNotes(ctx, rows, analysis, options, startY) {
   ctx.fillText("Make Me a Hanzi · LGPL-3.0+", 14, 288);
 }
 
-export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en" } = {}) {
+export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en", gridRows = 2 } = {}) {
   const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
-  const layout = getWorksheetLayout({ notePlacement, hasNotes: inlineNotes });
+  const layout = getWorksheetLayout({ gridRows });
   return paginateWritingWords(words, { layout }).map((rows, pageIndex) => {
     const { canvas, ctx } = makePage(dpi, pageIndex + 1, title);
     const positioned = layoutWorksheetRows(rows, { layout });
@@ -350,7 +362,7 @@ export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, tit
       }
       drawCharacterRow(ctx, char, y, strokesByCharacter[char], layout);
     });
-    if (inlineNotes && rows.length <= 2) drawInlineNotes(ctx, rows, analysis, { showRadical, showStory, language }, positioned.at(-1).y + layout.pitch - 2);
+    if (inlineNotes && canFitInlineNotes(rows, layout)) drawInlineNotes(ctx, rows, analysis, { showRadical, showStory, language }, positioned.at(-1).y + layout.pitch - 2);
     return canvas;
   });
 }

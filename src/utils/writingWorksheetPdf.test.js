@@ -58,4 +58,8 @@ test("adds sourced note pages only for the selected options and preserves practi
   const sentenceNotes = [..."我爱你"].map((char) => ({ ...common.analysis[0], char }));
   const sentencePdf = await createWritingWorksheetPdf(threeCharacterSentence, {}, { ...common, analysis: sentenceNotes, showRadical: true, notePlacement: "inline" });
   assert.equal(pages(sentencePdf), 2);
+  const threeRowsPdf = await createWritingWorksheetPdf(threeCharacterSentence, {}, { ...common, analysis: sentenceNotes, showRadical: true, notePlacement: "inline", gridRows: 3 });
+  const fourRowsPdf = await createWritingWorksheetPdf(threeCharacterSentence, {}, { ...common, analysis: sentenceNotes, showRadical: true, notePlacement: "inline", gridRows: 4 });
+  assert.equal(pages(threeRowsPdf), 3);
+  assert.equal(pages(fourRowsPdf), 3);
 });
