@@ -4,7 +4,6 @@ import { getAnalysisBlocks } from "./hanziAnalysis.js";
 
 export const PAGE_WIDTH_MM = 210;
 export const PAGE_HEIGHT_MM = 297;
-export const MAX_CHARACTERS = 60;
 export const MAX_CHARACTERS_PER_PAGE = 3;
 export const WORKSHEET_HEADER_FIELDS = Object.freeze([
   { label: "Name", x: 14, lineStart: 26, lineEnd: 101 },
@@ -137,7 +136,7 @@ export function parseWritingWords(input, { sentenceMode = false } = {}) {
   });
   const words = entries.map((entry) => typeof entry === "string" ? entry : entry.text);
   const characters = words.reduce((total, word) => total + [...word].length, 0);
-  return { words, entries, characters, valid: characters > 0 && characters <= MAX_CHARACTERS };
+  return { words, entries, characters, valid: characters > 0 };
 }
 
 const strokeCache = new Map();
@@ -160,13 +159,17 @@ async function fetchStrokes(char) {
 
 export async function loadStrokeData(characters) {
   const unique = [...new Set(characters)];
-  const entries = await Promise.all(unique.map(async (char) => {
-    if (!strokeCache.has(char)) {
-      strokeCache.set(char, fetchStrokes(char));
+  const entries = new Array(unique.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(12, unique.length) }, async () => {
+    while (next < unique.length) {
+      const index = next++;
+      const char = unique[index];
+      if (!strokeCache.has(char)) strokeCache.set(char, fetchStrokes(char));
+      const strokes = await strokeCache.get(char);
+      if (!strokes) strokeCache.delete(char);
+      entries[index] = [char, strokes];
     }
-    const strokes = await strokeCache.get(char);
-    if (!strokes) strokeCache.delete(char);
-    return [char, strokes];
   }));
   return Object.fromEntries(entries);
 }
@@ -321,10 +324,10 @@ function drawInlineNotes(ctx, rows, analysis, options, startY) {
   ctx.fillText("Make Me a Hanzi · LGPL-3.0+", 14, 288);
 }
 
-export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en", gridRows = 2 } = {}) {
+export function renderWorksheetPages(words, strokesByCharacter, { dpi = 110, title = "", meanings = {}, showMeanings = false, analysis = [], showRadical = false, showStory = false, notePlacement = "separate", language = "en", gridRows = 2, pageLimit = Infinity } = {}) {
   const inlineNotes = notePlacement === "inline" && (showRadical || showStory);
   const layout = getWorksheetLayout({ gridRows });
-  return paginateWritingWords(words, { layout }).map((rows, pageIndex) => {
+  return paginateWritingWords(words, { layout }).slice(0, pageLimit).map((rows, pageIndex) => {
     const { canvas, ctx } = makePage(dpi, pageIndex + 1, title);
     const positioned = layoutWorksheetRows(rows, { layout });
     positioned.forEach(({ word, wordIndex, char, charIndex, sentence, sentencePinyin, reading, y, sentenceY }, rowIndex) => {
