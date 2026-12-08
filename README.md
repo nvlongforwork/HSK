@@ -51,6 +51,8 @@ the first row has one model, one tracing guide, and three blank grids; the
 additional rows have five blank grids. Users may choose one to four rows per
 character; A4 pagination adjusts automatically, and the default remains two.
 The editing controls stay visible beside the scrolling preview on desktop.
+The input has no character cap. For longer worksheets, the preview reveals six
+A4 pages at a time, while the downloaded PDF always contains every page.
 Character notes can instead be placed below the writing practice on the
 same sheet (up to two notes in columns below the writing), in which case they appear there in both
 preview and PDF. A full three-character practice page puts its notes on the next A4 page.

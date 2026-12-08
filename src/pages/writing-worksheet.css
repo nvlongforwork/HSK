@@ -71,6 +71,9 @@
 .worksheet-empty { min-height: 460px; background: white; border: 1px dashed #d6c7ba; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 14px; color: var(--ink-light); text-align: center; padding: 20px; font-size: 16px; }
 .worksheet-empty span { width: 96px; height: 96px; border: 1px solid #d3c7be; background: linear-gradient(45deg, transparent 49.5%, #e4e1de 50%, transparent 50.5%), linear-gradient(-45deg, transparent 49.5%, #e4e1de 50%, transparent 50.5%); color: #aaa; font: 60px/95px var(--font-serif); }
 .worksheet-loading { text-align: center; font-size: 14px; color: var(--ink-light); margin-bottom: 12px; }
+.worksheet-show-more { display: block; margin: 20px auto 0; padding: 11px 18px; border: 1px solid #d9c0a6; border-radius: 10px; background: white; color: var(--red-dark); font: 700 13px Arial, sans-serif; cursor: pointer; }
+.worksheet-show-more:hover { background: #fff6ef; }
+.worksheet-show-more:focus-visible { outline: 3px solid var(--gold-primary); outline-offset: 2px; }
 @media (max-width: 880px) { .worksheet-layout { grid-template-columns: 1fr; } .worksheet-controls { max-width: none; } }
 @media (max-width: 560px) { .worksheet-page { padding: 20px 16px 48px; } .worksheet-controls, .worksheet-preview { padding: 16px; } }
 @font-face {

@@ -1,13 +1,16 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
+import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetMeaningColumns, getWorksheetPinyin, layoutWorksheetRows, loadStrokeData, MAX_CHARACTERS_PER_PAGE, paginateWritingWords, parseWritingWords, WORKSHEET_ROW } from "./writingWorksheet.js";
 
 test("extracts Chinese words from lines and common separators", () => {
   assert.deepEqual(parseWritingWords("我们，想\n学习; hello 你好"), {
     words: ["我们", "想", "学习", "你好"], entries: ["我们", "想", "学习", "你好"], characters: 7, valid: true,
   });
   assert.equal(parseWritingWords("ABC 123").valid, false);
-  assert.equal(parseWritingWords("我".repeat(MAX_CHARACTERS + 1)).valid, false);
+  const longInput = parseWritingWords("我\n".repeat(121));
+  assert.equal(longInput.valid, true);
+  assert.equal(longInput.characters, 121);
+  assert.equal(paginateWritingWords(longInput.entries).length, 41);
 });
 
 test("a sentence gets a full reading and a contextual reading for every character", () => {
