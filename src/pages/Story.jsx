@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import { SpeakerIcon } from "../components/AudioButton";
 import useMandarinVoice from "../hooks/useMandarinVoice";
@@ -276,6 +276,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
 
 export default function Story() {
   const { level, storyId } = useParams();
+  const navigate = useNavigate();
   const { language } = useLanguage();
   const vi = language === "vi";
   const currentLevel = /^[1-6]$/.test(level || "") ? Number(level) : 1;
@@ -283,6 +284,7 @@ export default function Story() {
   const [catalogError, setCatalogError] = useState(false);
   const [story, setStory] = useState(null);
   const [storyError, setStoryError] = useState(null);
+  const storyListRef = useRef(null);
   const [theme, setTheme] = useState(() => {
     try { return window.localStorage.getItem("hsk-story-theme") === "dark" ? "dark" : "light"; }
     catch { return "light"; }
@@ -309,6 +311,16 @@ export default function Story() {
     if (storyId) window.scrollTo(0, 0);
   }, [storyId]);
   useEffect(() => {
+    const list = storyListRef.current;
+    const selected = list?.querySelector('[aria-current="page"]');
+    if (!selected || !list.clientHeight) return;
+    const top = selected.offsetTop;
+    if (top < list.scrollTop) list.scrollTop = Math.max(0, top - 12);
+    else if (top + selected.offsetHeight > list.scrollTop + list.clientHeight) {
+      list.scrollTop = top + selected.offsetHeight - list.clientHeight + 12;
+    }
+  }, [storyId, currentLevel, catalog]);
+  useEffect(() => {
     if (!entry) return;
     const controller = new AbortController();
     Promise.all([fetchStoryJson(entry.file, controller.signal), entry.dictionary
@@ -333,19 +345,28 @@ export default function Story() {
       </nav>
       {catalogError ? <p className="story-empty" role="alert">{vi ? "Chưa tải được danh mục truyện. Hãy thử tải lại trang." : "Could not load stories. Please reload the page."}</p>
         : catalog === null ? <p className="story-empty" role="status">{vi ? "Đang tải truyện…" : "Loading stories…"}</p>
-        : <div className="story-layout">
-          <aside className="story-list" aria-label={vi ? `Truyện HSK ${currentLevel}` : `HSK ${currentLevel} stories`}>
-            <h2>HSK {currentLevel} <small>· {levelStories.length} {vi ? "truyện" : "stories"}</small></h2>
-            {levelStories.map((item, index) => <Link key={item.id} to={`/story/${currentLevel}/${item.id}`} className={storyId === item.id ? "is-selected" : ""}><span className="story-list-number">{index + 1}.</span><span className="story-list-title">{item.title}</span><span aria-hidden="true">›</span></Link>)}
-            {!levelStories.length && <p>{vi ? "Chưa có truyện ở cấp độ này. Truyện sẽ xuất hiện tại đây khi được thêm vào." : "No stories in this level yet. New stories will appear here when added."}</p>}
-          </aside>
-          <section className="story-content" aria-label={vi ? "Nội dung truyện" : "Story content"}>
-            {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
-              : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
-              : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} theme={theme} onThemeChange={changeTheme} />
-              : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
-          </section>
+        : <div className="story-shell">
+          <div className="story-mobile-picker">
+            <label htmlFor="story-mobile-select">{vi ? `Chọn truyện HSK ${currentLevel}` : `Choose an HSK ${currentLevel} story`}</label>
+            <select id="story-mobile-select" value={entry?.id || ""} onChange={(event) => navigate(`/story/${currentLevel}/${event.target.value}`)} disabled={!levelStories.length}>
+              <option value="">{vi ? "Chọn truyện" : "Choose a story"}</option>
+              {levelStories.map((item, index) => <option key={item.id} value={item.id}>{index + 1}. {item.title}</option>)}
+            </select>
+          </div>
+          <div className="story-layout">
+            <aside ref={storyListRef} className="story-list" aria-label={vi ? `Truyện HSK ${currentLevel}` : `HSK ${currentLevel} stories`}>
+              <h2>HSK {currentLevel} <small>· {levelStories.length} {vi ? "truyện" : "stories"}</small></h2>
+              {levelStories.map((item, index) => <Link key={item.id} to={`/story/${currentLevel}/${item.id}`} className={storyId === item.id ? "is-selected" : ""} aria-current={storyId === item.id ? "page" : undefined}><span className="story-list-number">{index + 1}.</span><span className="story-list-title">{item.title}</span><span aria-hidden="true">›</span></Link>)}
+              {!levelStories.length && <p>{vi ? "Chưa có truyện ở cấp độ này. Truyện sẽ xuất hiện tại đây khi được thêm vào." : "No stories in this level yet. New stories will appear here when added."}</p>}
+            </aside>
+            <section className="story-content" aria-label={vi ? "Nội dung truyện" : "Story content"}>
+              {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
+                : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
+                : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
+                : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} theme={theme} onThemeChange={changeTheme} />
+                : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
+            </section>
+          </div>
         </div>}
     </main>
   );
