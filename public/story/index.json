@@ -1,1 +1,222 @@
-[]
+[
+  {
+    "level": 1,
+    "id": "story-01",
+    "title": "王老师的新学生",
+    "subtitle": {
+      "vi": "Những học viên mới của cô Vương",
+      "en": "Teacher Wang's new students"
+    },
+    "file": "hsk1/story-01.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-02",
+    "title": "白家月的一天",
+    "subtitle": {
+      "vi": "Một ngày của Bạch Gia Nguyệt",
+      "en": "A day in Bai Jiayue's life"
+    },
+    "file": "hsk1/story-02.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-03",
+    "title": "小明想要一个小狗",
+    "subtitle": {
+      "vi": "Tiểu Minh muốn có một chú chó con",
+      "en": "Xiaoming wants a puppy"
+    },
+    "file": "hsk1/story-03.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-04",
+    "title": "去超市买东西",
+    "subtitle": {
+      "vi": "Đi siêu thị mua đồ",
+      "en": "Shopping at the supermarket"
+    },
+    "file": "hsk1/story-04.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-05",
+    "title": "下雨了",
+    "subtitle": {
+      "vi": "Trời mưa rồi",
+      "en": "It's raining"
+    },
+    "file": "hsk1/story-05.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-06",
+    "title": "李文生病了",
+    "subtitle": {
+      "vi": "Lý Văn bị ốm",
+      "en": "Li Wen is sick"
+    },
+    "file": "hsk1/story-06.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-07",
+    "title": "安妮买衣服",
+    "subtitle": {
+      "vi": "Annie mua quần áo",
+      "en": "Annie buys clothes"
+    },
+    "file": "hsk1/story-07.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-08",
+    "title": "陈天中想家",
+    "subtitle": {
+      "vi": "Trần Thiên Trung nhớ nhà",
+      "en": "Chen Tianzhong misses home"
+    },
+    "file": "hsk1/story-08.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-09",
+    "title": "医生的一天",
+    "subtitle": {
+      "vi": "Một ngày của bác sĩ",
+      "en": "A day in a doctor's life"
+    },
+    "file": "hsk1/story-09.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-10",
+    "title": "星期天去看电影",
+    "subtitle": {
+      "vi": "Chủ nhật đi xem phim",
+      "en": "Going to the movies on Sunday"
+    },
+    "file": "hsk1/story-10.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-11",
+    "title": "小山请朋友吃越南菜",
+    "subtitle": {
+      "vi": "Tiểu Sơn mời bạn ăn món Việt",
+      "en": "Xiaoshan invites friends to try Vietnamese food"
+    },
+    "file": "hsk1/story-11.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-12",
+    "title": "手机在哪儿？",
+    "subtitle": {
+      "vi": "Điện thoại đâu rồi?",
+      "en": "Where is the phone?"
+    },
+    "file": "hsk1/story-12.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-13",
+    "title": "下雪了",
+    "subtitle": {
+      "vi": "Tuyết rơi rồi",
+      "en": "It's snowing"
+    },
+    "file": "hsk1/story-13.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-14",
+    "title": "坐火车去西安",
+    "subtitle": {
+      "vi": "Đi tàu hỏa đến Tây An",
+      "en": "Taking the train to Xi'an"
+    },
+    "file": "hsk1/story-14.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-15",
+    "title": "一杯茶",
+    "subtitle": {
+      "vi": "Một cốc trà",
+      "en": "A cup of tea"
+    },
+    "file": "hsk1/story-15.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-16",
+    "title": "和王老师去北京",
+    "subtitle": {
+      "vi": "Cùng cô Vương đến Bắc Kinh",
+      "en": "Going to Beijing with Teacher Wang"
+    },
+    "file": "hsk1/story-16.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-17",
+    "title": "学写汉字",
+    "subtitle": {
+      "vi": "Học viết chữ Hán",
+      "en": "Learning to write Chinese characters"
+    },
+    "file": "hsk1/story-17.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-18",
+    "title": "一个电话",
+    "subtitle": {
+      "vi": "Một cuộc điện thoại",
+      "en": "A phone call"
+    },
+    "file": "hsk1/story-18.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-19",
+    "title": "爸爸做饭",
+    "subtitle": {
+      "vi": "Bố nấu cơm",
+      "en": "Dad cooks dinner"
+    },
+    "file": "hsk1/story-19.json",
+    "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 1,
+    "id": "story-20",
+    "title": "再见，王老师！",
+    "subtitle": {
+      "vi": "Tạm biệt cô Vương!",
+      "en": "Goodbye, Teacher Wang!"
+    },
+    "file": "hsk1/story-20.json",
+    "dictionary": "hsk1/dictionary.json"
+  }
+]

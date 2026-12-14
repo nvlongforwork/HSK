@@ -8,7 +8,9 @@ export function validateCatalog(value) {
       || typeof item.id !== "string" || !/^[a-z0-9-]+$/.test(item.id)
       || !item.title || typeof item.title !== "string"
       || typeof item.file !== "string" || !levelPath.test(item.file)
-      || !item.file.startsWith(`hsk${item.level}/`)) {
+      || !item.file.startsWith(`hsk${item.level}/`)
+      || (item.dictionary !== undefined && (typeof item.dictionary !== "string"
+        || !levelPath.test(item.dictionary) || !item.dictionary.startsWith(`hsk${item.level}/`)))) {
       throw new Error("Invalid story entry in index.");
     }
     const key = `${item.level}/${item.id}`;
@@ -18,14 +20,20 @@ export function validateCatalog(value) {
   });
 }
 
-export function validateStory(value) {
+export function validateStory(value, dictionary = {}) {
   if (!value || typeof value !== "object" || !Array.isArray(value.paragraphs) || !value.paragraphs.length) {
     throw new Error("A story needs at least one paragraph.");
   }
   const paragraphs = value.paragraphs.map((paragraph) => {
     if (!Array.isArray(paragraph) || !paragraph.length) throw new Error("Story paragraphs cannot be empty.");
     return paragraph.map((token) => {
-      if (typeof token === "string" && token.length) return token;
+      if (typeof token === "string" && token.length) {
+        if (!dictionary[token]) return token;
+        token = { text: token, ...dictionary[token] };
+      }
+      if (Array.isArray(token) && token.length === 3 && dictionary[token[0]]) {
+        token = { text: token[0], pinyin: token[1], meaning: { ...dictionary[token[0]].meaning, vi: token[2] } };
+      }
       if (!token || typeof token !== "object" || typeof token.text !== "string" || !token.text
         || typeof token.pinyin !== "string" || !token.pinyin
         || !token.meaning || typeof token.meaning.vi !== "string" || !token.meaning.vi
@@ -35,7 +43,20 @@ export function validateStory(value) {
       return token;
     });
   });
-  return { paragraphs, title: value.title };
+  const wordlist = (value.wordlist || []).map((word) => {
+    const data = dictionary[word];
+    if (typeof word !== "string" || !data?.pinyin || !data.meaning?.vi || !data.meaning?.en
+      || !paragraphs.some((paragraph) => paragraph.some((token) => typeof token !== "string" && token.text === word))) {
+      throw new Error("Wordlist entries must be annotated words used in the story.");
+    }
+    return { text: word, ...data };
+  });
+  if (new Set(wordlist.map(({ text }) => text)).size !== wordlist.length) throw new Error("Duplicate wordlist entry.");
+  if (value.translations?.vi && (!Array.isArray(value.translations.vi)
+    || value.translations.vi.length !== paragraphs.length || value.translations.vi.some((line) => typeof line !== "string"))) {
+    throw new Error("Translations must match the story paragraphs.");
+  }
+  return { paragraphs, wordlist, translations: value.translations || {}, title: value.title };
 }
 
 export function storySpeechText(paragraph) {

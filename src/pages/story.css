@@ -9,6 +9,7 @@
 .story-layout { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); align-items: start; gap: 22px; }
 .story-list, .story-content { background: white; border: 1px solid #e9d9c4; border-radius: 18px; box-shadow: var(--shadow-sm); }
 .story-list { padding: 18px; }
+.story-list { max-height: min(75vh, 820px); overflow-y: auto; }
 .story-list h2 { font-size: 20px; color: var(--red-dark); margin-bottom: 14px; }
 .story-list small { color: var(--ink-light); font: 400 14px/1.4 Arial, sans-serif; }
 .story-list a { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 9px; font-size: 17px; }
@@ -16,6 +17,7 @@
 .story-list p { color: var(--ink-light); font-size: 16px; line-height: 1.6; }
 .story-content { min-height: 340px; padding: clamp(20px, 3vw, 38px); }
 .story-content > h2 { color: var(--red-dark); font-size: clamp(24px, 2.6vw, 32px); margin-bottom: 18px; }
+.story-subtitle { color: var(--ink-medium); margin: -13px 0 20px; font-size: 18px; }
 .story-empty { color: var(--ink-light); text-align: center; padding: 65px 15px; font-size: 18px; }
 .story-empty > span { display: block; color: #dfb78f; font-size: 60px; }
 .story-toolbar, .story-player { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 16px; border-radius: 12px; font: 15px/1.4 Arial, sans-serif; }
@@ -33,6 +35,9 @@
 .story-text { padding: 12px 0 30px; }
 .story-paragraph { margin: 0 0 1em; padding: 6px 10px; border-left: 3px solid transparent; font-size: var(--story-font-size); line-height: 2.15; overflow-wrap: anywhere; }
 .story-paragraph.is-speaking { border-color: var(--red-primary); background: #fff9e9; }
+.story-paragraph-block { padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid #eee3d7; }
+.story-paragraph-block .story-paragraph { margin-bottom: 0; }
+.story-paragraph-translation { color: var(--ink-medium); font-size: 17px; line-height: 1.65; padding: 0 10px; }
 .story-word-wrap { display: inline-block; vertical-align: top; }
 .story-word { position: relative; display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; max-width: 180px; min-height: 1em; margin: 0 1px; padding: 0 2px; border: 0; border-radius: 5px; background: transparent; color: var(--ink-dark); font: inherit; cursor: help; }
 .story-word:hover, .story-word:focus-visible { background: #ffefd1; outline: 2px solid var(--gold-primary); outline-offset: 2px; }
@@ -44,10 +49,23 @@
 .story-tooltip span { display: block; }
 .story-word:hover .story-tooltip, .story-word:focus-visible .story-tooltip, .story-word.is-open .story-tooltip { display: block; }
 .story-word:focus-visible, .story-levels a:focus-visible, .story-list a:focus-visible, .story-toolbar button:focus-visible, .story-player button:focus-visible, .story-player select:focus-visible { outline: 3px solid var(--gold-primary); outline-offset: 3px; }
+.story-wordlist { padding-top: 22px; border-top: 2px solid #e9d9c4; }
+.story-wordlist h3 { color: var(--red-dark); font-size: 24px; line-height: 1.35; }
+.story-wordlist h3 small { color: var(--ink-light); font: 400 15px/1.4 Arial, sans-serif; }
+.story-wordlist > p { margin: 6px 0 16px; color: var(--ink-medium); font-size: 15px; }
+.story-wordlist-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 11px; }
+.story-wordlist-card { position: relative; min-height: 132px; padding: 12px 44px 12px 14px; border: 1px solid #ead7ba; border-radius: 13px; background: #fffaf3; color: var(--ink-dark); text-align: left; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.story-wordlist-card:hover { border-color: var(--red-primary); background: #fff0e6; }
+.story-wordlist-card:focus-visible { outline: 3px solid var(--gold-primary); outline-offset: 3px; }
+.story-wordlist-card:disabled { cursor: not-allowed; opacity: .7; }
+.story-wordlist-character { font: 700 28px/1.4 var(--font-serif); }
+.story-wordlist-pinyin { color: var(--red-primary); font: 16px/1.4 Arial, sans-serif; }
+.story-wordlist-meaning { color: var(--ink-medium); font: 15px/1.4 Arial, sans-serif; overflow-wrap: anywhere; }
+.story-wordlist-sound { position: absolute; right: 10px; top: 12px; }
 @media (max-width: 730px) {
   .story-page { padding: 22px 15px 50px; }
   .story-levels { grid-template-columns: repeat(3, 1fr); }
   .story-layout { grid-template-columns: 1fr; }
-  .story-list { padding: 14px; }
+  .story-list { padding: 14px; max-height: 270px; }
   .story-content { padding: 20px 14px; }
 }

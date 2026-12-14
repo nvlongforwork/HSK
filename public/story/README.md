@@ -1,15 +1,21 @@
 # HSK story content
 
-Stories are stored in `hsk1/` through `hsk6/`. No stories have been supplied yet.
-Add one UTF-8 JSON file per story and register it in `index.json`:
+Stories are stored in `hsk1/` through `hsk6/`. HSK 1 contains 20 stories
+converted from the user-supplied `20 truyện ngắn New HSK 1.html` with
+`scripts/import_new_hsk1_stories.py`. Its original paragraph order, Vietnamese
+translations, contextual pinyin and curated key-word lists are preserved.
+The 312 source words are annotated in `hsk1/dictionary.json` with source
+Vietnamese meanings and English glosses. HSK 2–6 await story material.
+
+Add one UTF-8 JSON file per new story and register it in `index.json`:
 
 ```json
 [
-  { "level": 1, "id": "example-story", "title": "故事标题", "file": "hsk1/example-story.json" }
+  { "level": 2, "id": "example-story", "title": "故事标题", "file": "hsk2/example-story.json" }
 ]
 ```
 
-The file `hsk1/example-story.json` would contain:
+The file `hsk2/example-story.json` would contain:
 
 ```json
 {
@@ -22,13 +28,19 @@ The file `hsk1/example-story.json` would contain:
       { "text": "学生", "pinyin": "xué sheng", "meaning": { "vi": "học sinh", "en": "student" } },
       "。"
     ]
-  ]
+  ],
+  "wordlist": []
 }
 ```
 
 Each paragraph is an array of words in reading order; punctuation and whitespace
-may be plain strings. Every word needs pinyin and meanings in both languages so
-the hover tip and the show-all controls can display accurate annotations.
+may be plain strings. Every annotated word needs pinyin and meanings in both
+languages. When using a shared dictionary, add `"dictionary": "hsk2/dictionary.json"`
+to the index entry and use its word keys as paragraph tokens and in `wordlist`.
+Context-specific readings may be written as `["word", "pinyin", "Vietnamese meaning"]`.
+Only key words actually appearing in the story belong in `wordlist`; they appear
+under the story with a pronunciation button. `translations.vi`, when supplied,
+must have one Vietnamese string per paragraph.
 The reader speaks the Chinese text with the browser's Mandarin speech voice;
-its availability and sound depend on the device. These example entries explain
-the format and are not published as real stories.
+its availability and sound depend on the device. The example explains the format
+and is not published as a real story.

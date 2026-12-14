@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { validateCatalog, validateStory, storySpeechText, storySpeechSegments } from "../story/storyData.js";
 
 test("story catalog only accepts matching level paths and distinct IDs", () => {
@@ -17,4 +18,21 @@ test("annotated words require both meanings and keep punctuation in speech", () 
   assert.deepEqual(storySpeechSegments([token, "！", token, "。"]), ["你好！", "你好。"]);
   assert.equal(storySpeechSegments([{ ...token, text: "我".repeat(330) }]).join("").length, 330);
   assert.throws(() => validateStory({ paragraphs: [[{ ...token, meaning: { en: "hello" } }]] }), /meanings/);
+});
+
+test("the supplied 20 HSK 1 stories have complete annotations, translations and key-word lists", () => {
+  const read = (path) => JSON.parse(readFileSync(new URL(`../../public/story/${path}`, import.meta.url), "utf8"));
+  const catalog = validateCatalog(read("index.json"));
+  const dictionary = read("hsk1/dictionary.json");
+  assert.equal(catalog.length, 20);
+  assert.equal(Object.keys(dictionary).length, 312);
+  for (const entry of catalog) {
+    assert.equal(entry.level, 1);
+    const story = validateStory(read(entry.file), read(entry.dictionary));
+    assert.ok(story.paragraphs.length >= 9, entry.title);
+    assert.ok(story.wordlist.length >= 10, entry.title);
+    assert.equal(story.translations.vi.length, story.paragraphs.length);
+    assert.ok(story.paragraphs.every((paragraph) => storySpeechText(paragraph).length > 0));
+    assert.ok(story.paragraphs.every((paragraph) => paragraph.every((token) => typeof token !== "string" || !/\p{Script=Han}/u.test(token))));
+  }
 });

@@ -1,11 +1,19 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
+import { SpeakerIcon } from "../components/AudioButton";
+import useMandarinVoice from "../hooks/useMandarinVoice";
 import { validateCatalog, validateStory } from "../story/storyData";
 import useStoryNarration from "../story/useStoryNarration";
 import "./story.css";
 
 const base = `${import.meta.env.BASE_URL}story/`;
+
+async function fetchStoryJson(path, signal) {
+  const response = await fetch(`${base}${path}`, { signal });
+  if (!response.ok) throw new Error(`Story data unavailable: ${path}`);
+  return response.json();
+}
 
 function StoryWord({ token, showPinyin, showMeaning, language }) {
   const [open, setOpen] = useState(false);
@@ -28,10 +36,59 @@ function StoryWord({ token, showPinyin, showMeaning, language }) {
   );
 }
 
+function StoryWordlist({ words, narration, language }) {
+  const voice = useMandarinVoice(words.length > 0);
+  const [playingWord, setPlayingWord] = useState("");
+  const playbackId = useRef(0);
+  const vi = language === "vi";
+
+  useEffect(() => () => {
+    playbackId.current += 1;
+    window.speechSynthesis?.cancel();
+  }, []);
+
+  if (!words.length) return null;
+
+  const playWord = (word) => {
+    if (!voice || !window.speechSynthesis) return;
+    narration.stop();
+    const id = ++playbackId.current;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(word.text);
+    utterance.voice = voice;
+    utterance.lang = voice.lang;
+    utterance.rate = 0.85;
+    utterance.onstart = () => { if (playbackId.current === id) setPlayingWord(word.text); };
+    const finish = () => { if (playbackId.current === id) setPlayingWord(""); };
+    utterance.onend = finish;
+    utterance.onerror = finish;
+    window.speechSynthesis.speak(utterance);
+  };
+
+  return (
+    <section className="story-wordlist" aria-label={vi ? "Từ cần nhớ" : "Key vocabulary"}>
+      <h3>{vi ? "Từ cần nhớ" : "Key words to remember"} <small>· {words.length} {vi ? "từ" : "words"}</small></h3>
+      <p>{vi ? "Bấm vào từng từ để nghe phát âm tiếng Trung." : "Select a word to hear its Mandarin pronunciation."}</p>
+      <div className="story-wordlist-grid">
+        {words.map((word) => <button key={word.text} type="button" onClick={() => playWord(word)}
+          disabled={!voice} className="story-wordlist-card"
+          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}`}>
+          <span className="story-wordlist-character" lang="zh-CN">{word.text}</span>
+          <span className="story-wordlist-pinyin" lang="zh-Latn">{word.pinyin}</span>
+          <span className="story-wordlist-meaning" lang={language}>{word.meaning[language]}</span>
+          <span className="story-wordlist-sound" aria-hidden="true"><SpeakerIcon size="30px" playing={playingWord === word.text} /></span>
+        </button>)}
+      </div>
+      {!voice && <p role="status">{vi ? "Thiết bị chưa có giọng tiếng Trung; hãy bật giọng đọc tiếng Trung để nghe từ." : "Enable a Mandarin voice on your device to listen to words."}</p>}
+    </section>
+  );
+}
+
 function StoryReader({ story, language }) {
   const [size, setSize] = useState(32);
   const [showPinyin, setShowPinyin] = useState(false);
   const [showMeaning, setShowMeaning] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
   const narration = useStoryNarration(story.paragraphs);
   const vi = language === "vi";
 
@@ -46,6 +103,7 @@ function StoryReader({ story, language }) {
         </div>
         <label className="story-check"><input type="checkbox" checked={showPinyin} onChange={(event) => setShowPinyin(event.target.checked)} />{vi ? "Hiện tất cả pinyin" : "Show all pinyin"}</label>
         <label className="story-check"><input type="checkbox" checked={showMeaning} onChange={(event) => setShowMeaning(event.target.checked)} />{vi ? "Hiện tất cả nghĩa" : "Show all meanings"}</label>
+        {story.translations.vi?.length > 0 && <label className="story-check"><input type="checkbox" checked={showTranslation} onChange={(event) => setShowTranslation(event.target.checked)} />{vi ? "Bản dịch từng đoạn" : "Vietnamese paragraph translation"}</label>}
       </div>
 
       <div className="story-player" aria-label={vi ? "Nghe truyện" : "Listen to story"}>
@@ -66,11 +124,15 @@ function StoryReader({ story, language }) {
       <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
       <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
         {story.paragraphs.map((paragraph, pIndex) => (
-          <p key={pIndex} className={narration.index === pIndex ? "story-paragraph is-speaking" : "story-paragraph"}>
-            {paragraph.map((token, index) => <StoryWord key={index} token={token} showPinyin={showPinyin} showMeaning={showMeaning} language={language} />)}
-          </p>
+          <div key={pIndex} className="story-paragraph-block">
+            <p className={narration.index === pIndex ? "story-paragraph is-speaking" : "story-paragraph"}>
+              {paragraph.map((token, index) => <StoryWord key={index} token={token} showPinyin={showPinyin} showMeaning={showMeaning} language={language} />)}
+            </p>
+            {showTranslation && story.translations.vi?.[pIndex] && <p className="story-paragraph-translation" lang="vi">{story.translations.vi[pIndex]}</p>}
+          </div>
         ))}
       </div>
+      <StoryWordlist words={story.wordlist} narration={narration} language={language} />
     </article>
   );
 }
@@ -87,8 +149,7 @@ export default function Story() {
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`${base}index.json`, { signal: controller.signal })
-      .then((response) => { if (!response.ok) throw new Error("Story index unavailable"); return response.json(); })
+    fetchStoryJson("index.json", controller.signal)
       .then((data) => { setCatalog(validateCatalog(data)); setCatalogError(false); })
       .catch((error) => { if (error.name !== "AbortError") setCatalogError(true); });
     return () => controller.abort();
@@ -98,9 +159,9 @@ export default function Story() {
   useEffect(() => {
     if (!entry) return;
     const controller = new AbortController();
-    fetch(`${base}${entry.file}`, { signal: controller.signal })
-      .then((response) => { if (!response.ok) throw new Error("Story unavailable"); return response.json(); })
-      .then((data) => { setStory({ key: `${entry.level}/${entry.id}`, content: validateStory(data) }); setStoryError(null); })
+    Promise.all([fetchStoryJson(entry.file, controller.signal), entry.dictionary
+      ? fetchStoryJson(entry.dictionary, controller.signal) : Promise.resolve({})])
+      .then(([data, dictionary]) => { setStory({ key: `${entry.level}/${entry.id}`, content: validateStory(data, dictionary) }); setStoryError(null); })
       .catch((error) => { if (error.name !== "AbortError") setStoryError(`${entry.level}/${entry.id}`); });
     return () => controller.abort();
   }, [entry]);
@@ -127,7 +188,7 @@ export default function Story() {
             {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
               : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
               : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-              : entry && story ? <><h2>{entry.title}</h2><StoryReader key={`${entry.level}/${entry.id}`} story={story.content} language={language} /></>
+              : entry && story ? <><h2>{entry.title}</h2>{entry.subtitle?.[language] && <p className="story-subtitle">{entry.subtitle[language]}</p>}<StoryReader key={`${entry.level}/${entry.id}`} story={story.content} language={language} /></>
               : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
           </section>
         </div>}
