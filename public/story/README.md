@@ -22,7 +22,18 @@ dictionary has 573 words, with English glosses from the existing app vocabulary
 and `src/data/hsk2StoryEnglishGlosses.json`. HSK 1/2 levels in this set follow
 the supplied HTML vocabulary labels; proper names and places labelled 0 are
 shown as unclassified. They are not independently verified against the 2025
-official syllabus. HSK 3–6 await story material.
+official syllabus.
+
+HSK 3 contains the 50-part series `Chiếc va li nhầm · Series 50 tập New HSK
+1–3.html`, imported with `scripts/import_new_hsk3_stories.py`. Its 773-word
+dictionary preserves the source's contextual pinyin, Vietnamese meanings and
+HSK 1/2/3 labels; English glosses are supplied from existing vocabulary and
+`src/data/hsk3StoryEnglishGlosses.json`. Each episode keeps its original
+paragraph order, Vietnamese translations, five key words and complete
+vocabulary list. The HSK 1/2/3 labels follow the supplied HTML and are not
+independently verified against the official 2025 syllabus. Five alternate
+readings use a trailing `#` in the internal dictionary key; the reader hides
+that marker in displayed Hanzi and speech. HSK 4–6 await story material.
 
 Add one UTF-8 JSON file per new story and register it in `index.json`:
 

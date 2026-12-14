@@ -1,5 +1,9 @@
 const levelPath = /^hsk([1-6])\/([a-z0-9-]+)\.json$/;
 
+export function displayStoryWord(word) {
+  return word.replace(/#$/, "");
+}
+
 export function validateCatalog(value) {
   if (!Array.isArray(value)) throw new Error("Story index must be an array.");
   const ids = new Set();
@@ -66,7 +70,7 @@ export function validateStory(value, dictionary = {}) {
 }
 
 export function storySpeechText(paragraph) {
-  return paragraph.map((token) => typeof token === "string" ? token : token.text).join("");
+  return paragraph.map((token) => typeof token === "string" ? token : displayStoryWord(token.text)).join("");
 }
 
 // Short utterances keep speech synthesis reliable for longer stories.

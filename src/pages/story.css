@@ -148,8 +148,10 @@
 .story-vocabulary-level { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 9px; font: 700 calc(12px * var(--story-font-scale))/1.3 Arial, sans-serif; }
 .story-vocabulary-level.is-level-1 { background: #fbe6e8; color: #8b0000; }
 .story-vocabulary-level.is-level-2 { background: #fff0c7; color: #795400; }
+.story-vocabulary-level.is-level-3 { background: #a91e35; color: #fff; }
 .story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-1 { background: #a52338; color: #fff; }
 .story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-2 { background: #e8ba50; color: #38170c; }
+.story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-3 { background: #fffaf0; color: #8b0000; }
 .story-vocabulary-sound { position: absolute; right: 10px; top: 12px; }
 .story-vocabulary > p { margin: 12px 0 0; color: var(--story-muted); font-size: calc(14px * var(--story-font-scale)); }
 .story-neighbors { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 20px; border-top: 2px solid var(--story-border); }

@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import { SpeakerIcon } from "../components/AudioButton";
 import useMandarinVoice from "../hooks/useMandarinVoice";
-import { validateCatalog, validateStory } from "../story/storyData";
+import { displayStoryWord, validateCatalog, validateStory } from "../story/storyData";
 import useStoryNarration from "../story/useStoryNarration";
 import "./story.css";
 
@@ -33,9 +33,9 @@ function StoryWord({ token, showPinyin, showMeaning, isKey, language }) {
   return (
     <span className="story-word-wrap">
       <button type="button" className={`story-word${isKey ? " is-key" : ""}${open ? " is-open" : ""}`} lang="zh-CN"
-        aria-label={`${token.text}, ${token.pinyin}, ${meaning}`}
+        aria-label={`${displayStoryWord(token.text)}, ${token.pinyin}, ${meaning}`}
         aria-expanded={open} onClick={() => setOpen((value) => !value)} onBlur={() => setOpen(false)}>
-        <span className="story-hanzi">{token.text}</span>
+        <span className="story-hanzi">{displayStoryWord(token.text)}</span>
         {showPinyin && <span className="story-annotation" lang="zh-Latn">{token.pinyin}</span>}
         {showMeaning && <span className="story-annotation story-meaning" lang={language}>{meaning}</span>}
         <span className="story-tooltip" role="tooltip">
@@ -62,7 +62,7 @@ function useStoryWordAudio(narration, enabled) {
     narration.stop();
     const id = ++playbackId.current;
     window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(word.text);
+    const utterance = new SpeechSynthesisUtterance(displayStoryWord(word.text));
     utterance.voice = voice;
     utterance.lang = voice.lang;
     utterance.rate = 0.85;
@@ -87,8 +87,8 @@ function StoryWordlist({ words, audio, language, storyLevel }) {
       <div className="story-wordlist-grid">
         {words.map((word) => <button key={word.text} type="button" onClick={() => playWord(word)}
           disabled={!voice} className="story-wordlist-card"
-          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}, ${word.level ? `New HSK ${word.level}` : (vi ? "chưa phân cấp" : "unclassified")}`}>
-          <span className="story-wordlist-character" lang="zh-CN">{word.text}</span>
+          aria-label={`${vi ? "Nghe" : "Listen to"} ${displayStoryWord(word.text)}, ${word.pinyin}, ${word.meaning[language]}, ${word.level ? `New HSK ${word.level}` : (vi ? "chưa phân cấp" : "unclassified")}`}>
+          <span className="story-wordlist-character" lang="zh-CN">{displayStoryWord(word.text)}</span>
           <span className="story-wordlist-pinyin" lang="zh-Latn">{word.pinyin}</span>
           <span className="story-wordlist-meaning" lang={language}>{word.meaning[language]}</span>
           <span className={`story-wordlist-level${word.level ? "" : " is-unclassified"}`}>{word.level ? `New HSK ${word.level}` : (vi ? "Chưa phân cấp" : "Unclassified")}</span>
@@ -96,31 +96,31 @@ function StoryWordlist({ words, audio, language, storyLevel }) {
         </button>)}
       </div>
       {storyLevel === 1 && <p className="story-syllabus-note">{vi ? "Cấp độ đối chiếu theo " : "Levels checked against the "}<a href={syllabusUrl} target="_blank" rel="noopener noreferrer">{vi ? "đề cương New HSK 2025" : "official New HSK 2025 syllabus"}</a>. {vi ? "Từ không khớp mục từ trong danh sách được ghi Chưa phân cấp." : "Words without an exact headword match are marked Unclassified."}</p>}
-      {storyLevel === 2 && <p className="story-syllabus-note">{vi ? "Nhãn HSK 1/2 theo danh sách từ của tài liệu truyện được cung cấp. Tên riêng ghi Chưa phân cấp." : "HSK 1/2 labels follow the vocabulary list in the supplied stories. Names are marked Unclassified."}</p>}
+      {storyLevel >= 2 && <p className="story-syllabus-note">{vi ? `Nhãn HSK 1–${storyLevel} theo danh sách từ của tài liệu truyện được cung cấp. Tên riêng ghi Chưa phân cấp.` : `HSK 1–${storyLevel} labels follow the vocabulary list in the supplied stories. Names are marked Unclassified.`}</p>}
       {!voice && <p role="status">{vi ? "Thiết bị chưa có giọng tiếng Trung; hãy bật giọng đọc tiếng Trung để nghe từ." : "Enable a Mandarin voice on your device to listen to words."}</p>}
     </section>
   );
 }
 
-function StoryVocabulary({ words, audio, language }) {
+function StoryVocabulary({ words, audio, language, storyLevel }) {
   const [filter, setFilter] = useState(0);
   const vi = language === "vi";
   if (!words.length) return null;
-  const levelOne = words.filter((word) => word.level === 1).length;
-  const levelTwo = words.filter((word) => word.level === 2).length;
+  const levels = Array.from({ length: storyLevel }, (_, index) => index + 1);
+  const counts = levels.map((level) => `HSK ${level}: ${words.filter((word) => word.level === level).length}`).join(" · ");
   const visible = filter ? words.filter((word) => word.level === filter) : words;
   return (
     <details className="story-vocabulary" open>
-      <summary>{vi ? "Từ vựng trong truyện" : "Vocabulary in this story"} <small>· {words.length} {vi ? "từ" : "words"} (HSK 1: {levelOne} · HSK 2: {levelTwo})</small></summary>
+      <summary>{vi ? "Từ vựng trong truyện" : "Vocabulary in this story"} <small>· {words.length} {vi ? "từ" : "words"} ({counts})</small></summary>
       <div className="story-vocabulary-filters" role="group" aria-label={vi ? "Lọc từ vựng theo cấp độ" : "Filter vocabulary by level"}>
-        {[[0, vi ? "Tất cả" : "All"], [1, vi ? "Chỉ HSK 1" : "HSK 1 only"], [2, vi ? "Chỉ HSK 2" : "HSK 2 only"]].map(([value, label]) => (
+        {[[0, vi ? "Tất cả" : "All"], ...levels.map((level) => [level, vi ? `Chỉ HSK ${level}` : `HSK ${level} only`])].map(([value, label]) => (
           <button key={value} type="button" aria-pressed={filter === value} onClick={() => setFilter(value)}>{label}</button>
         ))}
       </div>
       <div className="story-vocabulary-grid">
         {visible.map((word) => <button key={word.text} type="button" className="story-vocabulary-card" onClick={() => audio.playWord(word)} disabled={!audio.voice}
-          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}, HSK ${word.level}`}>
-          <span className="story-vocabulary-hanzi" lang="zh-CN">{word.text}</span>
+          aria-label={`${vi ? "Nghe" : "Listen to"} ${displayStoryWord(word.text)}, ${word.pinyin}, ${word.meaning[language]}, HSK ${word.level}`}>
+          <span className="story-vocabulary-hanzi" lang="zh-CN">{displayStoryWord(word.text)}</span>
           <span className="story-vocabulary-pinyin" lang="zh-Latn">{word.pinyin}</span>
           <span className="story-vocabulary-meaning" lang={language}>{word.meaning[language]}</span>
           <span className={`story-vocabulary-level is-level-${word.level}`}>HSK {word.level}</span>
@@ -258,7 +258,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
           </div>
         ))}
       </div>
-      <StoryVocabulary words={story.vocabulary} audio={wordAudio} language={language} />
+      <StoryVocabulary words={story.vocabulary} audio={wordAudio} language={language} storyLevel={level} />
       <nav className="story-neighbors" aria-label={vi ? "Chuyển truyện" : "Story navigation"}>
         {previous && <Link to={`/story/${level}/${previous.id}`} rel="prev">
           <span>{vi ? "← Truyện trước" : "← Previous story"}</span>

@@ -718,5 +718,505 @@
     },
     "file": "hsk2/story-50.json",
     "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-01",
+    "title": "机场的“杨同乐”",
+    "subtitle": {
+      "vi": "Một “Dương Đồng Lạc” ở sân bay"
+    },
+    "file": "hsk3/story-01.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-02",
+    "title": "不是我的箱子",
+    "subtitle": {
+      "vi": "Không phải va li của tôi"
+    },
+    "file": "hsk3/story-02.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-03",
+    "title": "照片后面的字",
+    "subtitle": {
+      "vi": "Dòng chữ sau tấm ảnh"
+    },
+    "file": "hsk3/story-03.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-04",
+    "title": "看不清楚的号码",
+    "subtitle": {
+      "vi": "Số điện thoại mờ"
+    },
+    "file": "hsk3/story-04.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-05",
+    "title": "本子里的画",
+    "subtitle": {
+      "vi": "Những bức vẽ trong cuốn sổ"
+    },
+    "file": "hsk3/story-05.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-06",
+    "title": "商场里的老人",
+    "subtitle": {
+      "vi": "Ông cụ trước cửa trung tâm thương mại"
+    },
+    "file": "hsk3/story-06.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-07",
+    "title": "他还在北京",
+    "subtitle": {
+      "vi": "Ông ấy vẫn còn ở Bắc Kinh"
+    },
+    "file": "hsk3/story-07.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-08",
+    "title": "在动物园",
+    "subtitle": {
+      "vi": "Ở vườn thú"
+    },
+    "file": "hsk3/story-08.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-09",
+    "title": "一飞的电话",
+    "subtitle": {
+      "vi": "Cuộc gọi của Nhất Phi"
+    },
+    "file": "hsk3/story-09.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-10",
+    "title": "黄色头发的女孩儿",
+    "subtitle": {
+      "vi": "Cô gái tóc vàng"
+    },
+    "file": "hsk3/story-10.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-11",
+    "title": "旧报纸上的照片",
+    "subtitle": {
+      "vi": "Tấm ảnh trên tờ báo cũ"
+    },
+    "file": "hsk3/story-11.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-12",
+    "title": "新邻居",
+    "subtitle": {
+      "vi": "Hàng xóm mới"
+    },
+    "file": "hsk3/story-12.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-13",
+    "title": "宾馆的电话",
+    "subtitle": {
+      "vi": "Cuộc gọi từ khách sạn"
+    },
+    "file": "hsk3/story-13.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-14",
+    "title": "没有人的房间",
+    "subtitle": {
+      "vi": "Căn phòng không người"
+    },
+    "file": "hsk3/story-14.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-15",
+    "title": "医院里的老人",
+    "subtitle": {
+      "vi": "Ông cụ trong bệnh viện"
+    },
+    "file": "hsk3/story-15.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-16",
+    "title": "张爷爷",
+    "subtitle": {
+      "vi": "Ông Trương"
+    },
+    "file": "hsk3/story-16.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-17",
+    "title": "一九八六年的冬天",
+    "subtitle": {
+      "vi": "Mùa đông năm 1986"
+    },
+    "file": "hsk3/story-17.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-18",
+    "title": "老地方",
+    "subtitle": {
+      "vi": "Chỗ cũ"
+    },
+    "file": "hsk3/story-18.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-19",
+    "title": "第四十年",
+    "subtitle": {
+      "vi": "Năm thứ bốn mươi"
+    },
+    "file": "hsk3/story-19.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-20",
+    "title": "同乐的打算",
+    "subtitle": {
+      "vi": "Dự định của Đồng Lạc"
+    },
+    "file": "hsk3/story-20.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-21",
+    "title": "作业完成了",
+    "subtitle": {
+      "vi": "Bài tập đã xong"
+    },
+    "file": "hsk3/story-21.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-22",
+    "title": "没有她的名字",
+    "subtitle": {
+      "vi": "Không có tên bà"
+    },
+    "file": "hsk3/story-22.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-23",
+    "title": "楼下的茶",
+    "subtitle": {
+      "vi": "Chén trà ở tầng dưới"
+    },
+    "file": "hsk3/story-23.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-24",
+    "title": "玛丽奶奶去哪儿了",
+    "subtitle": {
+      "vi": "Bà Mary đi đâu rồi"
+    },
+    "file": "hsk3/story-24.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-25",
+    "title": "没有人接的电话",
+    "subtitle": {
+      "vi": "Cuộc gọi không ai nghe"
+    },
+    "file": "hsk3/story-25.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-26",
+    "title": "张爷爷想出院",
+    "subtitle": {
+      "vi": "Ông Trương muốn xuất viện"
+    },
+    "file": "hsk3/story-26.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-27",
+    "title": "大雪",
+    "subtitle": {
+      "vi": "Tuyết lớn"
+    },
+    "file": "hsk3/story-27.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-28",
+    "title": "一飞回来了",
+    "subtitle": {
+      "vi": "Nhất Phi về rồi"
+    },
+    "file": "hsk3/story-28.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-29",
+    "title": "晚上十点的医院",
+    "subtitle": {
+      "vi": "Bệnh viện lúc mười giờ tối"
+    },
+    "file": "hsk3/story-29.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-30",
+    "title": "四十年后的见面",
+    "subtitle": {
+      "vi": "Gặp lại sau bốn mươi năm"
+    },
+    "file": "hsk3/story-30.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-31",
+    "title": "两个老人的话",
+    "subtitle": {
+      "vi": "Chuyện của hai ông bà"
+    },
+    "file": "hsk3/story-31.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-32",
+    "title": "张爷爷出院了",
+    "subtitle": {
+      "vi": "Ông Trương xuất viện"
+    },
+    "file": "hsk3/story-32.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-33",
+    "title": "河边变了",
+    "subtitle": {
+      "vi": "Bờ sông đã khác xưa"
+    },
+    "file": "hsk3/story-33.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-34",
+    "title": "问路",
+    "subtitle": {
+      "vi": "Hỏi đường"
+    },
+    "file": "hsk3/story-34.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-35",
+    "title": "老张饭馆",
+    "subtitle": {
+      "vi": "Quán Lão Trương"
+    },
+    "file": "hsk3/story-35.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-36",
+    "title": "找不到的箱子",
+    "subtitle": {
+      "vi": "Chiếc hộp không tìm thấy"
+    },
+    "file": "hsk3/story-36.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-37",
+    "title": "小明的发现",
+    "subtitle": {
+      "vi": "Phát hiện của Tiểu Minh"
+    },
+    "file": "hsk3/story-37.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-38",
+    "title": "等到春节再打开",
+    "subtitle": {
+      "vi": "Đợi đến Tết hãy mở"
+    },
+    "file": "hsk3/story-38.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-39",
+    "title": "一飞的担心",
+    "subtitle": {
+      "vi": "Nỗi lo của Nhất Phi"
+    },
+    "file": "hsk3/story-39.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-40",
+    "title": "一飞生气了",
+    "subtitle": {
+      "vi": "Nhất Phi giận rồi"
+    },
+    "file": "hsk3/story-40.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-41",
+    "title": "李文的办法",
+    "subtitle": {
+      "vi": "Cách của Lý Văn"
+    },
+    "file": "hsk3/story-41.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-42",
+    "title": "李文和家月的打算",
+    "subtitle": {
+      "vi": "Dự định của Lý Văn và Gia Nguyệt"
+    },
+    "file": "hsk3/story-42.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-43",
+    "title": "准备过年",
+    "subtitle": {
+      "vi": "Chuẩn bị đón Tết"
+    },
+    "file": "hsk3/story-43.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-44",
+    "title": "学包饺子",
+    "subtitle": {
+      "vi": "Học gói sủi cảo"
+    },
+    "file": "hsk3/story-44.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-45",
+    "title": "春节的晚上",
+    "subtitle": {
+      "vi": "Đêm Tết"
+    },
+    "file": "hsk3/story-45.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-46",
+    "title": "箱子里的东西",
+    "subtitle": {
+      "vi": "Đồ trong hộp"
+    },
+    "file": "hsk3/story-46.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-47",
+    "title": "两张纸",
+    "subtitle": {
+      "vi": "Hai tờ giấy"
+    },
+    "file": "hsk3/story-47.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-48",
+    "title": "同乐的问题",
+    "subtitle": {
+      "vi": "Câu hỏi của Đồng Lạc"
+    },
+    "file": "hsk3/story-48.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-49",
+    "title": "我愿意",
+    "subtitle": {
+      "vi": "Em đồng ý"
+    },
+    "file": "hsk3/story-49.json",
+    "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 3,
+    "id": "story-50",
+    "title": "新的一年",
+    "subtitle": {
+      "vi": "Một năm mới"
+    },
+    "file": "hsk3/story-50.json",
+    "dictionary": "hsk3/dictionary.json"
   }
 ]
