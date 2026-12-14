@@ -84,16 +84,91 @@ function StoryWordlist({ words, narration, language }) {
   );
 }
 
-function StoryReader({ story, language }) {
+function StoryReader({ story, title, subtitle, language }) {
   const [size, setSize] = useState(32);
   const [showPinyin, setShowPinyin] = useState(false);
   const [showMeaning, setShowMeaning] = useState(false);
   const [showTranslation, setShowTranslation] = useState(false);
+  const [fullscreenMode, setFullscreenMode] = useState("off");
+  const [fullscreenPending, setFullscreenPending] = useState(false);
+  const readerRef = useRef(null);
+  const fullscreenButtonRef = useRef(null);
   const narration = useStoryNarration(story.paragraphs);
   const vi = language === "vi";
+  const isFullscreen = fullscreenMode !== "off";
+
+  useEffect(() => {
+    const reader = readerRef.current;
+    const syncFullscreen = () => {
+      if (document.fullscreenElement === reader) {
+        setFullscreenMode("native");
+      } else {
+        setFullscreenMode((mode) => mode === "native" ? "off" : mode);
+      }
+    };
+    document.addEventListener("fullscreenchange", syncFullscreen);
+    return () => {
+      document.removeEventListener("fullscreenchange", syncFullscreen);
+      if (document.fullscreenElement === reader) document.exitFullscreen().catch(() => {});
+    };
+  }, []);
+
+  useEffect(() => {
+    if (fullscreenMode !== "fallback") return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const handleEscape = (event) => {
+      if (event.key === "Escape") {
+        setFullscreenMode("off");
+        fullscreenButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", handleEscape);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleEscape);
+    };
+  }, [fullscreenMode]);
+
+  const toggleFullscreen = async () => {
+    if (fullscreenMode === "fallback") {
+      setFullscreenMode("off");
+      return;
+    }
+    if (fullscreenMode === "native") {
+      if (document.fullscreenElement === readerRef.current) {
+        try { await document.exitFullscreen(); } catch { setFullscreenMode("off"); }
+      } else {
+        setFullscreenMode("off");
+      }
+      return;
+    }
+    if (!readerRef.current || fullscreenPending) return;
+    setFullscreenPending(true);
+    try {
+      if (!readerRef.current.requestFullscreen) throw new Error("Fullscreen API unavailable");
+      await readerRef.current.requestFullscreen();
+      setFullscreenMode("native");
+    } catch {
+      setFullscreenMode("fallback");
+    } finally {
+      setFullscreenPending(false);
+    }
+  };
 
   return (
-    <article className="story-reader">
+    <article ref={readerRef} className={fullscreenMode === "fallback" ? "story-reader story-reader--fullscreen" : "story-reader"}>
+      <div className="story-reader-topbar">
+        <div>
+          <h2>{title}</h2>
+          {subtitle && <p className="story-subtitle">{subtitle}</p>}
+        </div>
+        <button ref={fullscreenButtonRef} type="button" className="story-fullscreen-button"
+          onClick={toggleFullscreen} disabled={fullscreenPending} aria-pressed={isFullscreen}>
+          <span aria-hidden="true">{isFullscreen ? "⤢" : "⛶"}</span>
+          {isFullscreen ? (vi ? "Thoát toàn màn hình" : "Exit full screen") : (vi ? "Đọc toàn màn hình" : "Full-screen reading")}
+        </button>
+      </div>
       <div className="story-toolbar" aria-label={vi ? "Công cụ đọc" : "Reading controls"}>
         <div className="story-control-group">
           <span>{vi ? "Cỡ chữ" : "Text size"}</span>
@@ -188,7 +263,7 @@ export default function Story() {
             {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
               : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
               : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-              : entry && story ? <><h2>{entry.title}</h2>{entry.subtitle?.[language] && <p className="story-subtitle">{entry.subtitle[language]}</p>}<StoryReader key={`${entry.level}/${entry.id}`} story={story.content} language={language} /></>
+              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} language={language} />
               : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
           </section>
         </div>}
