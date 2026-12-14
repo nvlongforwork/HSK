@@ -15,7 +15,9 @@ HSK 1 headwords and are marked unclassified.
 HSK 2 contains 50 stories imported from the user-supplied
 `50 truyện ngắn New HSK 1–2.html` with `scripts/import_new_hsk2_stories.py`.
 All paragraph tokens, contextual readings, Vietnamese paragraph translations,
-and the source's twelve curated key words per story are preserved. Its shared
+the source's twelve curated key words and complete per-story vocabulary list
+are preserved. The full vocabulary appears below the story with HSK 1/2 filters,
+while the twelve key words remain above the text. Its shared
 dictionary has 573 words, with English glosses from the existing app vocabulary
 and `src/data/hsk2StoryEnglishGlosses.json`. HSK 1/2 levels in this set follow
 the supplied HTML vocabulary labels; proper names and places labelled 0 are

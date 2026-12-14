@@ -18,6 +18,7 @@ test("annotated words require both meanings and keep punctuation in speech", () 
   assert.deepEqual(storySpeechSegments([token, "！", token, "。"]), ["你好！", "你好。"]);
   assert.equal(storySpeechSegments([{ ...token, text: "我".repeat(330) }]).join("").length, 330);
   assert.throws(() => validateStory({ paragraphs: [[{ ...token, meaning: { en: "hello" } }]] }), /meanings/);
+  assert.throws(() => validateStory({ paragraphs: [[token]], vocabulary: ["你好", "你好"] }, { "你好": token }), /Duplicate Vocabulary/);
 });
 
 test("the supplied 20 HSK 1 stories have complete annotations, translations and key-word lists", () => {
@@ -58,6 +59,9 @@ test("the supplied 50 HSK 2 stories keep ordered paragraphs, translations and cu
     assert.equal(entry.dictionary, "hsk2/dictionary.json");
     const story = validateStory(read(entry.file), dictionary);
     assert.equal(story.wordlist.length, 12, entry.id);
+    assert.ok(story.vocabulary.length >= 130 && story.vocabulary.length <= 180, entry.id);
+    assert.ok(story.vocabulary.every((word) => word.level === 1 || word.level === 2), entry.id);
+    assert.ok(story.wordlist.every((word) => story.vocabulary.some((item) => item.text === word.text)), entry.id);
     assert.equal(story.translations.vi.length, story.paragraphs.length, entry.id);
     assert.ok(story.paragraphs.length > 0 && story.paragraphs.every((paragraph) => storySpeechText(paragraph).length > 0));
     assert.ok(story.paragraphs.every((paragraph) => paragraph.every((token) => typeof token !== "string" || !/\p{Script=Han}/u.test(token))));

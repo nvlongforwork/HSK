@@ -1,8 +1,9 @@
 """Import the user-supplied 50 New HSK 1–2 stories into the HSK 2 shelf.
 
 Usage: python3 scripts/import_new_hsk2_stories.py '/path/to/50 truyện ngắn New HSK 1–2.html'
-The source's word readings, Vietnamese meanings, level labels and curated
-12-word key lists are preserved. English glosses are added for the bilingual UI.
+The source's word readings, Vietnamese meanings, level labels, curated
+12-word key lists and complete per-story vocabulary are preserved.
+English glosses are added for the bilingual UI.
 """
 
 import json
@@ -57,6 +58,7 @@ def convert(source):
             "paragraphs": [tokens for tokens, _ in story["p"]],
             "translations": {"vi": [translated for _, translated in story["p"]]},
             "wordlist": story["k"],
+            "vocabulary": story["v"],
         }
         write_json(OUTPUT / f"hsk2/{story_id}.json", content)
         catalog.append({

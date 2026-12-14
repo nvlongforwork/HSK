@@ -47,18 +47,15 @@ function StoryWord({ token, showPinyin, showMeaning, isKey, language }) {
   );
 }
 
-function StoryWordlist({ words, narration, language, storyLevel }) {
-  const voice = useMandarinVoice(words.length > 0);
+function useStoryWordAudio(narration, enabled) {
+  const voice = useMandarinVoice(enabled);
   const [playingWord, setPlayingWord] = useState("");
   const playbackId = useRef(0);
-  const vi = language === "vi";
 
   useEffect(() => () => {
     playbackId.current += 1;
     window.speechSynthesis?.cancel();
   }, []);
-
-  if (!words.length) return null;
 
   const playWord = (word) => {
     if (!voice || !window.speechSynthesis) return;
@@ -75,6 +72,13 @@ function StoryWordlist({ words, narration, language, storyLevel }) {
     utterance.onerror = finish;
     window.speechSynthesis.speak(utterance);
   };
+  return { voice, playingWord, playWord };
+}
+
+function StoryWordlist({ words, audio, language, storyLevel }) {
+  const { voice, playingWord, playWord } = audio;
+  const vi = language === "vi";
+  if (!words.length) return null;
 
   return (
     <section className="story-wordlist" aria-label={vi ? "Từ cần nhớ" : "Key vocabulary"}>
@@ -98,6 +102,36 @@ function StoryWordlist({ words, narration, language, storyLevel }) {
   );
 }
 
+function StoryVocabulary({ words, audio, language }) {
+  const [filter, setFilter] = useState(0);
+  const vi = language === "vi";
+  if (!words.length) return null;
+  const levelOne = words.filter((word) => word.level === 1).length;
+  const levelTwo = words.filter((word) => word.level === 2).length;
+  const visible = filter ? words.filter((word) => word.level === filter) : words;
+  return (
+    <details className="story-vocabulary" open>
+      <summary>{vi ? "Từ vựng trong truyện" : "Vocabulary in this story"} <small>· {words.length} {vi ? "từ" : "words"} (HSK 1: {levelOne} · HSK 2: {levelTwo})</small></summary>
+      <div className="story-vocabulary-filters" role="group" aria-label={vi ? "Lọc từ vựng theo cấp độ" : "Filter vocabulary by level"}>
+        {[[0, vi ? "Tất cả" : "All"], [1, vi ? "Chỉ HSK 1" : "HSK 1 only"], [2, vi ? "Chỉ HSK 2" : "HSK 2 only"]].map(([value, label]) => (
+          <button key={value} type="button" aria-pressed={filter === value} onClick={() => setFilter(value)}>{label}</button>
+        ))}
+      </div>
+      <div className="story-vocabulary-grid">
+        {visible.map((word) => <button key={word.text} type="button" className="story-vocabulary-card" onClick={() => audio.playWord(word)} disabled={!audio.voice}
+          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}, HSK ${word.level}`}>
+          <span className="story-vocabulary-hanzi" lang="zh-CN">{word.text}</span>
+          <span className="story-vocabulary-pinyin" lang="zh-Latn">{word.pinyin}</span>
+          <span className="story-vocabulary-meaning" lang={language}>{word.meaning[language]}</span>
+          <span className={`story-vocabulary-level is-level-${word.level}`}>HSK {word.level}</span>
+          <span className="story-vocabulary-sound" aria-hidden="true"><SpeakerIcon size="23px" playing={audio.playingWord === word.text} /></span>
+        </button>)}
+      </div>
+      {!audio.voice && <p role="status">{vi ? "Thiết bị chưa có giọng tiếng Trung để phát âm từ." : "No Mandarin voice is available for word audio on this device."}</p>}
+    </details>
+  );
+}
+
 function StoryReader({ story, title, subtitle, number, level, previous, next, language, theme, onThemeChange }) {
   const [size, setSize] = useState(32);
   const [showPinyin, setShowPinyin] = useState(false);
@@ -108,6 +142,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
   const readerRef = useRef(null);
   const fullscreenButtonRef = useRef(null);
   const narration = useStoryNarration(story.paragraphs);
+  const wordAudio = useStoryWordAudio(narration, story.wordlist.length > 0 || story.vocabulary.length > 0);
   const vi = language === "vi";
   const isFullscreen = fullscreenMode !== "off";
   const keyWords = new Set(story.wordlist.map((word) => word.text));
@@ -212,7 +247,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
         {narration.status === "error" && <span role="alert">{vi ? "Không thể phát giọng đọc trên thiết bị này." : "Speech playback failed on this device."}</span>}
       </div>
 
-      <StoryWordlist words={story.wordlist} narration={narration} language={language} storyLevel={level} />
+      <StoryWordlist words={story.wordlist} audio={wordAudio} language={language} storyLevel={level} />
       <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
       <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
         {story.paragraphs.map((paragraph, pIndex) => (
@@ -224,6 +259,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
           </div>
         ))}
       </div>
+      <StoryVocabulary words={story.vocabulary} audio={wordAudio} language={language} />
       <nav className="story-neighbors" aria-label={vi ? "Chuyển truyện" : "Story navigation"}>
         {previous && <Link to={`/story/${level}/${previous.id}`} rel="prev">
           <span>{vi ? "← Truyện trước" : "← Previous story"}</span>

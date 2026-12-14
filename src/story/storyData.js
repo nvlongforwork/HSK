@@ -43,20 +43,26 @@ export function validateStory(value, dictionary = {}) {
       return token;
     });
   });
-  const wordlist = (value.wordlist || []).map((word) => {
-    const data = dictionary[word];
-    if (typeof word !== "string" || !data?.pinyin || !data.meaning?.vi || !data.meaning?.en
-      || !paragraphs.some((paragraph) => paragraph.some((token) => typeof token !== "string" && token.text === word))) {
-      throw new Error("Wordlist entries must be annotated words used in the story.");
-    }
-    return { text: word, ...data };
-  });
-  if (new Set(wordlist.map(({ text }) => text)).size !== wordlist.length) throw new Error("Duplicate wordlist entry.");
+  const resolveWords = (words, label) => {
+    if (!Array.isArray(words)) throw new Error(`${label} must be an array.`);
+    const resolved = words.map((word) => {
+      const data = dictionary[word];
+      if (typeof word !== "string" || !data?.pinyin || !data.meaning?.vi || !data.meaning?.en
+        || !paragraphs.some((paragraph) => paragraph.some((token) => typeof token !== "string" && token.text === word))) {
+        throw new Error(`${label} entries must be annotated words used in the story.`);
+      }
+      return { text: word, ...data };
+    });
+    if (new Set(resolved.map(({ text }) => text)).size !== resolved.length) throw new Error(`Duplicate ${label} entry.`);
+    return resolved;
+  };
+  const wordlist = resolveWords(value.wordlist || [], "Wordlist");
+  const vocabulary = resolveWords(value.vocabulary || [], "Vocabulary");
   if (value.translations?.vi && (!Array.isArray(value.translations.vi)
     || value.translations.vi.length !== paragraphs.length || value.translations.vi.some((line) => typeof line !== "string"))) {
     throw new Error("Translations must match the story paragraphs.");
   }
-  return { paragraphs, wordlist, translations: value.translations || {}, title: value.title };
+  return { paragraphs, wordlist, vocabulary, translations: value.translations || {}, title: value.title };
 }
 
 export function storySpeechText(paragraph) {
