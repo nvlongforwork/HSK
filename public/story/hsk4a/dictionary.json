@@ -1,0 +1,7914 @@
+{
+  "第": {
+    "pinyin": "dì",
+    "level": 1,
+    "meaning": {
+      "vi": "thứ (số thứ tự)",
+      "en": "ordinal prefix"
+    }
+  },
+  "一": {
+    "pinyin": "yī",
+    "level": 1,
+    "meaning": {
+      "vi": "một",
+      "en": "one"
+    }
+  },
+  "个": {
+    "pinyin": "gè",
+    "level": 1,
+    "meaning": {
+      "vi": "cái, người (lượng từ)",
+      "en": "(measure word)"
+    }
+  },
+  "快递": {
+    "pinyin": "kuàidì",
+    "level": 4,
+    "meaning": {
+      "vi": "chuyển phát nhanh",
+      "en": "courier delivery; parcel"
+    }
+  },
+  "九": {
+    "pinyin": "jiǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "chín",
+      "en": "nine"
+    }
+  },
+  "月": {
+    "pinyin": "yuè",
+    "level": 1,
+    "meaning": {
+      "vi": "tháng",
+      "en": "month"
+    }
+  },
+  "的": {
+    "pinyin": "de",
+    "level": 1,
+    "meaning": {
+      "vi": "của",
+      "en": "(possessive particle)"
+    }
+  },
+  "北京": {
+    "pinyin": "Běijīng",
+    "level": null,
+    "meaning": {
+      "vi": "Bắc Kinh",
+      "en": "Beijing"
+    }
+  },
+  "天气": {
+    "pinyin": "tiānqì",
+    "level": 1,
+    "meaning": {
+      "vi": "thời tiết",
+      "en": "weather"
+    }
+  },
+  "不": {
+    "pinyin": "bù",
+    "level": 1,
+    "meaning": {
+      "vi": "không",
+      "en": "not, no"
+    }
+  },
+  "冷": {
+    "pinyin": "lěng",
+    "level": 1,
+    "meaning": {
+      "vi": "lạnh",
+      "en": "cold"
+    }
+  },
+  "也": {
+    "pinyin": "yě",
+    "level": 1,
+    "meaning": {
+      "vi": "cũng",
+      "en": "also"
+    }
+  },
+  "热": {
+    "pinyin": "rè",
+    "level": 1,
+    "meaning": {
+      "vi": "nóng",
+      "en": "hot"
+    }
+  },
+  "是": {
+    "pinyin": "shì",
+    "level": 1,
+    "meaning": {
+      "vi": "là",
+      "en": "is, am, are"
+    }
+  },
+  "年": {
+    "pinyin": "nián",
+    "level": 1,
+    "meaning": {
+      "vi": "năm",
+      "en": "year"
+    }
+  },
+  "里": {
+    "pinyin": "li",
+    "level": 1,
+    "meaning": {
+      "vi": "trong",
+      "en": "inside; in"
+    }
+  },
+  "最": {
+    "pinyin": "zuì",
+    "level": 2,
+    "meaning": {
+      "vi": "nhất",
+      "en": "most"
+    }
+  },
+  "舒服": {
+    "pinyin": "shūfu",
+    "level": 2,
+    "meaning": {
+      "vi": "dễ chịu, khỏe",
+      "en": "comfortable; feel well"
+    }
+  },
+  "季节": {
+    "pinyin": "jìjié",
+    "level": 3,
+    "meaning": {
+      "vi": "mùa",
+      "en": "season"
+    }
+  },
+  "白家月": {
+    "pinyin": "Bái Jiāyuè",
+    "level": null,
+    "meaning": {
+      "vi": "Bạch Gia Nguyệt (người Pháp)",
+      "en": "Bai Jiayue (from France)"
+    }
+  },
+  "来": {
+    "pinyin": "lái",
+    "level": 1,
+    "meaning": {
+      "vi": "đến",
+      "en": "to come"
+    }
+  },
+  "留学": {
+    "pinyin": "liúxué",
+    "level": 3,
+    "meaning": {
+      "vi": "du học",
+      "en": "study abroad"
+    }
+  },
+  "已经": {
+    "pinyin": "yǐjīng",
+    "level": 2,
+    "meaning": {
+      "vi": "đã",
+      "en": "already"
+    }
+  },
+  "星期": {
+    "pinyin": "xīngqī",
+    "level": 1,
+    "meaning": {
+      "vi": "tuần, thứ",
+      "en": "week, day of the week"
+    }
+  },
+  "了": {
+    "pinyin": "le",
+    "level": 1,
+    "meaning": {
+      "vi": "rồi, đã",
+      "en": "(particle)"
+    }
+  },
+  "她": {
+    "pinyin": "tā",
+    "level": 1,
+    "meaning": {
+      "vi": "cô ấy, bà ấy",
+      "en": "she, her"
+    }
+  },
+  "在": {
+    "pinyin": "zài",
+    "level": 1,
+    "meaning": {
+      "vi": "ở, đang",
+      "en": "at, in; to be at"
+    }
+  },
+  "学校": {
+    "pinyin": "xuéxiào",
+    "level": 1,
+    "meaning": {
+      "vi": "trường học",
+      "en": "school"
+    }
+  },
+  "附近": {
+    "pinyin": "fùjìn",
+    "level": 3,
+    "meaning": {
+      "vi": "gần đây, lân cận",
+      "en": "nearby"
+    }
+  },
+  "租": {
+    "pinyin": "zū",
+    "level": 4,
+    "meaning": {
+      "vi": "thuê",
+      "en": "to rent"
+    }
+  },
+  "间": {
+    "pinyin": "jiān",
+    "level": 4,
+    "meaning": {
+      "vi": "gian, phòng (lượng từ)",
+      "en": "room; measure word for rooms"
+    }
+  },
+  "小": {
+    "pinyin": "xiǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "nhỏ",
+      "en": "small"
+    }
+  },
+  "房子": {
+    "pinyin": "fángzi",
+    "level": 2,
+    "meaning": {
+      "vi": "ngôi nhà",
+      "en": "house"
+    }
+  },
+  "旧": {
+    "pinyin": "jiù",
+    "level": 3,
+    "meaning": {
+      "vi": "cũ",
+      "en": "old; used"
+    }
+  },
+  "小区": {
+    "pinyin": "xiǎoqū",
+    "level": 3,
+    "meaning": {
+      "vi": "khu dân cư",
+      "en": "residential community"
+    }
+  },
+  "楼": {
+    "pinyin": "lóu",
+    "level": 2,
+    "meaning": {
+      "vi": "tòa nhà; tầng",
+      "en": "building; floor"
+    }
+  },
+  "高": {
+    "pinyin": "gāo",
+    "level": 2,
+    "meaning": {
+      "vi": "cao",
+      "en": "tall; high"
+    }
+  },
+  "周围": {
+    "pinyin": "zhōuwéi",
+    "level": 4,
+    "meaning": {
+      "vi": "xung quanh",
+      "en": "surroundings; around"
+    }
+  },
+  "有": {
+    "pinyin": "yǒu",
+    "level": 1,
+    "meaning": {
+      "vi": "có",
+      "en": "to have"
+    }
+  },
+  "很": {
+    "pinyin": "hěn",
+    "level": 1,
+    "meaning": {
+      "vi": "rất",
+      "en": "very"
+    }
+  },
+  "多": {
+    "pinyin": "duō",
+    "level": 1,
+    "meaning": {
+      "vi": "nhiều",
+      "en": "many, much"
+    }
+  },
+  "树": {
+    "pinyin": "shù",
+    "level": 3,
+    "meaning": {
+      "vi": "cây",
+      "en": "tree"
+    }
+  },
+  "房东": {
+    "pinyin": "fángdōng",
+    "level": 4,
+    "meaning": {
+      "vi": "chủ nhà",
+      "en": "landlord"
+    }
+  },
+  "位": {
+    "pinyin": "wèi",
+    "level": 2,
+    "meaning": {
+      "vi": "vị (lượng từ lịch sự)",
+      "en": "polite measure word for people"
+    }
+  },
+  "六": {
+    "pinyin": "liù",
+    "level": 1,
+    "meaning": {
+      "vi": "sáu",
+      "en": "six"
+    }
+  },
+  "十": {
+    "pinyin": "shí",
+    "level": 1,
+    "meaning": {
+      "vi": "mười",
+      "en": "ten"
+    }
+  },
+  "岁": {
+    "pinyin": "suì",
+    "level": 1,
+    "meaning": {
+      "vi": "tuổi",
+      "en": "years old"
+    }
+  },
+  "阿姨": {
+    "pinyin": "āyí",
+    "level": 3,
+    "meaning": {
+      "vi": "cô, dì",
+      "en": "auntie"
+    }
+  },
+  "姓": {
+    "pinyin": "xìng",
+    "level": 2,
+    "meaning": {
+      "vi": "họ (là)",
+      "en": "to be surnamed; surname"
+    }
+  },
+  "大家": {
+    "pinyin": "dàjiā",
+    "level": 1,
+    "meaning": {
+      "vi": "mọi người",
+      "en": "everyone"
+    }
+  },
+  "都": {
+    "pinyin": "dōu",
+    "level": 1,
+    "meaning": {
+      "vi": "đều",
+      "en": "all, both"
+    }
+  },
+  "叫": {
+    "pinyin": "jiào",
+    "level": 1,
+    "meaning": {
+      "vi": "tên là, gọi",
+      "en": "to be called, to call"
+    }
+  },
+  "高阿姨": {
+    "pinyin": "Gāo āyí",
+    "level": null,
+    "meaning": {
+      "vi": "cô Cao (chủ nhà)",
+      "en": "Auntie Gao (the landlord)"
+    }
+  },
+  "热情": {
+    "pinyin": "rèqíng",
+    "level": 3,
+    "meaning": {
+      "vi": "nhiệt tình",
+      "en": "warm; enthusiastic"
+    }
+  },
+  "天": {
+    "pinyin": "tiān",
+    "level": 1,
+    "meaning": {
+      "vi": "ngày; trời",
+      "en": "day; sky"
+    }
+  },
+  "就": {
+    "pinyin": "jiù",
+    "level": 2,
+    "meaning": {
+      "vi": "thì, liền, ngay",
+      "en": "then; right away"
+    }
+  },
+  "给": {
+    "pinyin": "gěi",
+    "level": 1,
+    "meaning": {
+      "vi": "cho, đưa",
+      "en": "give; for"
+    }
+  },
+  "家月": {
+    "pinyin": "Jiāyuè",
+    "level": null,
+    "meaning": {
+      "vi": "Gia Nguyệt",
+      "en": "Jiayue (given name)"
+    }
+  },
+  "送": {
+    "pinyin": "sòng",
+    "level": 2,
+    "meaning": {
+      "vi": "tặng; tiễn, đưa",
+      "en": "give; see someone off"
+    }
+  },
+  "碗": {
+    "pinyin": "wǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "bát",
+      "en": "bowl"
+    }
+  },
+  "饺子": {
+    "pinyin": "jiǎozi",
+    "level": 1,
+    "meaning": {
+      "vi": "sủi cảo",
+      "en": "dumplings"
+    }
+  },
+  "理想": {
+    "pinyin": "lǐxiǎng",
+    "level": 4,
+    "meaning": {
+      "vi": "lý tưởng, ước mơ",
+      "en": "ideal; aspiration"
+    }
+  },
+  "想": {
+    "pinyin": "xiǎng",
+    "level": 1,
+    "meaning": {
+      "vi": "muốn, nhớ, nghĩ",
+      "en": "to want, to think"
+    }
+  },
+  "写": {
+    "pinyin": "xiě",
+    "level": 1,
+    "meaning": {
+      "vi": "viết",
+      "en": "to write"
+    }
+  },
+  "书": {
+    "pinyin": "shū",
+    "level": 1,
+    "meaning": {
+      "vi": "sách",
+      "en": "book"
+    }
+  },
+  "成为": {
+    "pinyin": "chéngwéi",
+    "level": 4,
+    "meaning": {
+      "vi": "trở thành",
+      "en": "to become"
+    }
+  },
+  "会": {
+    "pinyin": "huì",
+    "level": 1,
+    "meaning": {
+      "vi": "biết, sẽ",
+      "en": "can (learned ability)"
+    }
+  },
+  "讲": {
+    "pinyin": "jiǎng",
+    "level": 3,
+    "meaning": {
+      "vi": "kể, nói",
+      "en": "tell; speak"
+    }
+  },
+  "故事": {
+    "pinyin": "gùshi",
+    "level": 3,
+    "meaning": {
+      "vi": "câu chuyện",
+      "en": "story"
+    }
+  },
+  "人": {
+    "pinyin": "rén",
+    "level": 1,
+    "meaning": {
+      "vi": "người",
+      "en": "person, people"
+    }
+  },
+  "不过": {
+    "pinyin": "búguò",
+    "level": 4,
+    "meaning": {
+      "vi": "nhưng, có điều",
+      "en": "however"
+    }
+  },
+  "中国": {
+    "pinyin": "Zhōngguó",
+    "level": null,
+    "meaning": {
+      "vi": "Trung Quốc",
+      "en": "China"
+    }
+  },
+  "以后": {
+    "pinyin": "yǐhòu",
+    "level": 3,
+    "meaning": {
+      "vi": "sau này",
+      "en": "after; later"
+    }
+  },
+  "每": {
+    "pinyin": "měi",
+    "level": 2,
+    "meaning": {
+      "vi": "mỗi",
+      "en": "each; every"
+    }
+  },
+  "忙": {
+    "pinyin": "máng",
+    "level": 1,
+    "meaning": {
+      "vi": "bận",
+      "en": "busy"
+    }
+  },
+  "方面": {
+    "pinyin": "fāngmiàn",
+    "level": 4,
+    "meaning": {
+      "vi": "phương diện, mặt",
+      "en": "aspect"
+    }
+  },
+  "要": {
+    "pinyin": "yào",
+    "level": 1,
+    "meaning": {
+      "vi": "muốn, cần, sẽ",
+      "en": "want; need; will"
+    }
+  },
+  "适应": {
+    "pinyin": "shìyìng",
+    "level": 4,
+    "meaning": {
+      "vi": "thích nghi",
+      "en": "to adapt"
+    }
+  },
+  "新": {
+    "pinyin": "xīn",
+    "level": 1,
+    "meaning": {
+      "vi": "mới",
+      "en": "new"
+    }
+  },
+  "另": {
+    "pinyin": "lìng",
+    "level": 4,
+    "meaning": {
+      "vi": "khác",
+      "en": "other; another"
+    }
+  },
+  "还": {
+    "pinyin": "hái",
+    "level": 1,
+    "meaning": {
+      "vi": "còn, vẫn",
+      "en": "still; also"
+    }
+  },
+  "办": {
+    "pinyin": "bàn",
+    "level": 3,
+    "meaning": {
+      "vi": "làm, giải quyết",
+      "en": "to handle; to arrange"
+    }
+  },
+  "各种": {
+    "pinyin": "gèzhǒng",
+    "level": 4,
+    "meaning": {
+      "vi": "các loại",
+      "en": "all kinds of"
+    }
+  },
+  "事情": {
+    "pinyin": "shìqing",
+    "level": 2,
+    "meaning": {
+      "vi": "việc, chuyện",
+      "en": "matter; thing"
+    }
+  },
+  "字": {
+    "pinyin": "zì",
+    "level": 1,
+    "meaning": {
+      "vi": "chữ",
+      "en": "character, word"
+    }
+  },
+  "没": {
+    "pinyin": "méi",
+    "level": 1,
+    "meaning": {
+      "vi": "không, chưa",
+      "en": "not; have not"
+    }
+  },
+  "日记": {
+    "pinyin": "rìjì",
+    "level": 2,
+    "meaning": {
+      "vi": "nhật ký",
+      "en": "diary"
+    }
+  },
+  "要是": {
+    "pinyin": "yàoshi",
+    "level": 4,
+    "meaning": {
+      "vi": "nếu",
+      "en": "if"
+    }
+  },
+  "我": {
+    "pinyin": "wǒ",
+    "level": 1,
+    "meaning": {
+      "vi": "tôi",
+      "en": "I, me"
+    }
+  },
+  "能": {
+    "pinyin": "néng",
+    "level": 1,
+    "meaning": {
+      "vi": "có thể",
+      "en": "can (permission)"
+    }
+  },
+  "现在": {
+    "pinyin": "xiànzài",
+    "level": 1,
+    "meaning": {
+      "vi": "bây giờ",
+      "en": "now"
+    }
+  },
+  "张": {
+    "pinyin": "zhāng",
+    "level": 3,
+    "meaning": {
+      "vi": "(lượng từ) tấm, tờ",
+      "en": "measure word for flat objects"
+    }
+  },
+  "纸": {
+    "pinyin": "zhǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "giấy",
+      "en": "paper"
+    }
+  },
+  "条": {
+    "pinyin": "tiáo",
+    "level": 2,
+    "meaning": {
+      "vi": "cái, con (lượng từ: quần, cá, đường)",
+      "en": "measure word for long narrow things"
+    }
+  },
+  "告诉": {
+    "pinyin": "gàosu",
+    "level": 2,
+    "meaning": {
+      "vi": "nói cho biết",
+      "en": "tell"
+    }
+  },
+  "应该": {
+    "pinyin": "yīnggāi",
+    "level": 3,
+    "meaning": {
+      "vi": "nên",
+      "en": "should; ought to"
+    }
+  },
+  "怎么": {
+    "pinyin": "zěnme",
+    "level": 1,
+    "meaning": {
+      "vi": "thế nào, sao",
+      "en": "how"
+    }
+  },
+  "做": {
+    "pinyin": "zuò",
+    "level": 1,
+    "meaning": {
+      "vi": "làm",
+      "en": "to do, to make, to cook"
+    }
+  },
+  "好": {
+    "pinyin": "hǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "tốt, khỏe",
+      "en": "good, well"
+    }
+  },
+  "完": {
+    "pinyin": "wán",
+    "level": 2,
+    "meaning": {
+      "vi": "xong, hết",
+      "en": "finish; complete"
+    }
+  },
+  "自己": {
+    "pinyin": "zìjǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "tự mình, bản thân",
+      "en": "oneself"
+    }
+  },
+  "笑": {
+    "pinyin": "xiào",
+    "level": 2,
+    "meaning": {
+      "vi": "cười",
+      "en": "laugh; smile"
+    }
+  },
+  "四": {
+    "pinyin": "sì",
+    "level": 1,
+    "meaning": {
+      "vi": "bốn",
+      "en": "four"
+    }
+  },
+  "早上": {
+    "pinyin": "zǎoshang",
+    "level": 1,
+    "meaning": {
+      "vi": "buổi sáng",
+      "en": "morning"
+    }
+  },
+  "门": {
+    "pinyin": "mén",
+    "level": 2,
+    "meaning": {
+      "vi": "cửa",
+      "en": "door"
+    }
+  },
+  "外": {
+    "pinyin": "wài",
+    "level": 1,
+    "meaning": {
+      "vi": "ngoài",
+      "en": "outside"
+    }
+  },
+  "你": {
+    "pinyin": "nǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn, anh, chị",
+      "en": "you"
+    }
+  },
+  "打开": {
+    "pinyin": "dǎkāi",
+    "level": 2,
+    "meaning": {
+      "vi": "mở ra",
+      "en": "open; turn on"
+    }
+  },
+  "年轻": {
+    "pinyin": "niánqīng",
+    "level": 3,
+    "meaning": {
+      "vi": "trẻ",
+      "en": "young"
+    }
+  },
+  "小伙子": {
+    "pinyin": "xiǎohuǒzi",
+    "level": 4,
+    "meaning": {
+      "vi": "chàng trai",
+      "en": "young man"
+    }
+  },
+  "站": {
+    "pinyin": "zhàn",
+    "level": 2,
+    "meaning": {
+      "vi": "trạm, bến; đứng",
+      "en": "station; stop; stand"
+    }
+  },
+  "门口": {
+    "pinyin": "ménkǒu",
+    "level": 2,
+    "meaning": {
+      "vi": "cửa, cổng",
+      "en": "doorway; entrance"
+    }
+  },
+  "手": {
+    "pinyin": "shǒu",
+    "level": 2,
+    "meaning": {
+      "vi": "tay",
+      "en": "hand"
+    }
+  },
+  "拿": {
+    "pinyin": "ná",
+    "level": 2,
+    "meaning": {
+      "vi": "cầm, lấy",
+      "en": "take; hold"
+    }
+  },
+  "着": {
+    "pinyin": "zhe",
+    "level": 2,
+    "meaning": {
+      "vi": "(trợ từ: đang, vẫn)",
+      "en": "aspect particle indicating an ongoing state"
+    }
+  },
+  "箱子": {
+    "pinyin": "xiāngzi",
+    "level": 3,
+    "meaning": {
+      "vi": "va li, hòm",
+      "en": "suitcase; box"
+    }
+  },
+  "他": {
+    "pinyin": "tā",
+    "level": 1,
+    "meaning": {
+      "vi": "anh ấy, ông ấy",
+      "en": "he, him"
+    }
+  },
+  "说": {
+    "pinyin": "shuō",
+    "level": 1,
+    "meaning": {
+      "vi": "nói",
+      "en": "to speak, to say"
+    }
+  },
+  "马": {
+    "pinyin": "mǎ",
+    "level": 3,
+    "meaning": {
+      "vi": "ngựa",
+      "en": "horse"
+    }
+  },
+  "小马": {
+    "pinyin": "Xiǎo Mǎ",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Mã (anh giao hàng)",
+      "en": "Xiao Ma (the courier)"
+    }
+  },
+  "行": {
+    "pinyin": "xíng",
+    "level": 2,
+    "meaning": {
+      "vi": "được, ổn",
+      "en": "okay; all right"
+    }
+  },
+  "这个": {
+    "pinyin": "zhège",
+    "level": 1,
+    "meaning": {
+      "vi": "cái này",
+      "en": "this one"
+    }
+  },
+  "觉得": {
+    "pinyin": "juéde",
+    "level": 1,
+    "meaning": {
+      "vi": "cảm thấy",
+      "en": "feel; think"
+    }
+  },
+  "奇怪": {
+    "pinyin": "qíguài",
+    "level": 3,
+    "meaning": {
+      "vi": "kỳ lạ",
+      "en": "strange"
+    }
+  },
+  "因为": {
+    "pinyin": "yīnwèi",
+    "level": 2,
+    "meaning": {
+      "vi": "bởi vì",
+      "en": "because"
+    }
+  },
+  "这": {
+    "pinyin": "zhè",
+    "level": 1,
+    "meaning": {
+      "vi": "này",
+      "en": "this"
+    }
+  },
+  "几": {
+    "pinyin": "jǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "mấy",
+      "en": "how many; which"
+    }
+  },
+  "并": {
+    "pinyin": "bìng",
+    "level": 4,
+    "meaning": {
+      "vi": "hơn nữa; (phủ định) hoàn toàn không",
+      "en": "and; (with negation) not at all"
+    }
+  },
+  "没有": {
+    "pinyin": "méiyǒu",
+    "level": 1,
+    "meaning": {
+      "vi": "không có",
+      "en": "don't have"
+    }
+  },
+  "网上": {
+    "pinyin": "wǎngshang",
+    "level": 2,
+    "meaning": {
+      "vi": "trên mạng",
+      "en": "online"
+    }
+  },
+  "买": {
+    "pinyin": "mǎi",
+    "level": 1,
+    "meaning": {
+      "vi": "mua",
+      "en": "to buy"
+    }
+  },
+  "任何": {
+    "pinyin": "rènhé",
+    "level": 4,
+    "meaning": {
+      "vi": "bất cứ",
+      "en": "any"
+    }
+  },
+  "东西": {
+    "pinyin": "dōngxi",
+    "level": 1,
+    "meaning": {
+      "vi": "đồ vật",
+      "en": "thing, stuff"
+    }
+  },
+  "看": {
+    "pinyin": "kàn",
+    "level": 1,
+    "meaning": {
+      "vi": "xem, nhìn",
+      "en": "to look, to read"
+    }
+  },
+  "上": {
+    "pinyin": "shàng",
+    "level": 1,
+    "meaning": {
+      "vi": "lên, trên",
+      "en": "on, above"
+    }
+  },
+  "地址": {
+    "pinyin": "dìzhǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "địa chỉ",
+      "en": "address"
+    }
+  },
+  "寄": {
+    "pinyin": "jì",
+    "level": 4,
+    "meaning": {
+      "vi": "gửi (thư, đồ)",
+      "en": "to send by post"
+    }
+  },
+  "就是": {
+    "pinyin": "jiùshì",
+    "level": 4,
+    "meaning": {
+      "vi": "chính là; chỉ là",
+      "en": "precisely; just"
+    }
+  },
+  "住": {
+    "pinyin": "zhù",
+    "level": 1,
+    "meaning": {
+      "vi": "ở, sống",
+      "en": "to live"
+    }
+  },
+  "时间": {
+    "pinyin": "shíjiān",
+    "level": 1,
+    "meaning": {
+      "vi": "thời gian",
+      "en": "time"
+    }
+  },
+  "上面": {
+    "pinyin": "shàngmiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "bên trên",
+      "en": "above; on top"
+    }
+  },
+  "明年": {
+    "pinyin": "míngnián",
+    "level": 1,
+    "meaning": {
+      "vi": "năm sau",
+      "en": "next year"
+    }
+  },
+  "可能": {
+    "pinyin": "kěnéng",
+    "level": 2,
+    "meaning": {
+      "vi": "có thể, có lẽ",
+      "en": "possibly; maybe"
+    }
+  },
+  "错": {
+    "pinyin": "cuò",
+    "level": 2,
+    "meaning": {
+      "vi": "sai",
+      "en": "wrong"
+    }
+  },
+  "吧": {
+    "pinyin": "ba",
+    "level": 1,
+    "meaning": {
+      "vi": "nhé, đi (gợi ý)",
+      "en": "suggestion particle"
+    }
+  },
+  "第一次": {
+    "pinyin": "dì-yī cì",
+    "level": 2,
+    "meaning": {
+      "vi": "lần đầu tiên",
+      "en": "the first time"
+    }
+  },
+  "见到": {
+    "pinyin": "jiàndào",
+    "level": 2,
+    "meaning": {
+      "vi": "gặp được",
+      "en": "see; meet"
+    }
+  },
+  "这样": {
+    "pinyin": "zhèyàng",
+    "level": 2,
+    "meaning": {
+      "vi": "như thế này",
+      "en": "like this; this way"
+    }
+  },
+  "骑": {
+    "pinyin": "qí",
+    "level": 3,
+    "meaning": {
+      "vi": "cưỡi, đạp (xe)",
+      "en": "ride (a bike or horse)"
+    }
+  },
+  "电动车": {
+    "pinyin": "diàndòngchē",
+    "level": 4,
+    "meaning": {
+      "vi": "xe điện",
+      "en": "electric scooter"
+    }
+  },
+  "走": {
+    "pinyin": "zǒu",
+    "level": 2,
+    "meaning": {
+      "vi": "đi",
+      "en": "walk; go"
+    }
+  },
+  "回": {
+    "pinyin": "huí",
+    "level": 1,
+    "meaning": {
+      "vi": "về",
+      "en": "to return"
+    }
+  },
+  "到": {
+    "pinyin": "dào",
+    "level": 1,
+    "meaning": {
+      "vi": "đến",
+      "en": "to arrive"
+    }
+  },
+  "房间": {
+    "pinyin": "fángjiān",
+    "level": 1,
+    "meaning": {
+      "vi": "căn phòng",
+      "en": "room"
+    }
+  },
+  "里面": {
+    "pinyin": "lǐmiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "bên trong",
+      "en": "inside"
+    }
+  },
+  "把": {
+    "pinyin": "bǎ",
+    "level": 3,
+    "meaning": {
+      "vi": "(giới từ “bǎ”) đem, lấy",
+      "en": "bǎ (disposal construction marker)"
+    }
+  },
+  "黑色": {
+    "pinyin": "hēisè",
+    "level": 2,
+    "meaning": {
+      "vi": "màu đen",
+      "en": "black"
+    }
+  },
+  "伞": {
+    "pinyin": "sǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "ô, dù",
+      "en": "umbrella"
+    }
+  },
+  "还有": {
+    "pinyin": "háiyǒu",
+    "level": 2,
+    "meaning": {
+      "vi": "còn có",
+      "en": "also; still have"
+    }
+  },
+  "知道": {
+    "pinyin": "zhīdào",
+    "level": 1,
+    "meaning": {
+      "vi": "biết",
+      "en": "know"
+    }
+  },
+  "那": {
+    "pinyin": "nà",
+    "level": 1,
+    "meaning": {
+      "vi": "kia, đó",
+      "en": "that"
+    }
+  },
+  "好像": {
+    "pinyin": "hǎoxiàng",
+    "level": 3,
+    "meaning": {
+      "vi": "hình như",
+      "en": "seem; as if"
+    }
+  },
+  "提醒": {
+    "pinyin": "tíxǐng",
+    "level": 4,
+    "meaning": {
+      "vi": "nhắc nhở",
+      "en": "to remind"
+    }
+  },
+  "明天": {
+    "pinyin": "míngtiān",
+    "level": 1,
+    "meaning": {
+      "vi": "ngày mai",
+      "en": "tomorrow"
+    }
+  },
+  "下午": {
+    "pinyin": "xiàwǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "buổi chiều",
+      "en": "afternoon (PM)"
+    }
+  },
+  "别": {
+    "pinyin": "bié",
+    "level": 2,
+    "meaning": {
+      "vi": "đừng",
+      "en": "don't"
+    }
+  },
+  "去": {
+    "pinyin": "qù",
+    "level": 1,
+    "meaning": {
+      "vi": "đi",
+      "en": "to go"
+    }
+  },
+  "图书馆": {
+    "pinyin": "túshūguǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "thư viện",
+      "en": "library"
+    }
+  },
+  "家里": {
+    "pinyin": "jiāli",
+    "level": 2,
+    "meaning": {
+      "vi": "trong nhà, ở nhà",
+      "en": "at home; in the family"
+    }
+  },
+  "记得": {
+    "pinyin": "jìde",
+    "level": 2,
+    "meaning": {
+      "vi": "nhớ",
+      "en": "remember"
+    }
+  },
+  "带": {
+    "pinyin": "dài",
+    "level": 3,
+    "meaning": {
+      "vi": "mang, dẫn",
+      "en": "bring; take along"
+    }
+  },
+  "久": {
+    "pinyin": "jiǔ",
+    "level": 3,
+    "meaning": {
+      "vi": "lâu",
+      "en": "long (time)"
+    }
+  },
+  "想法": {
+    "pinyin": "xiǎngfǎ",
+    "level": 4,
+    "meaning": {
+      "vi": "suy nghĩ, ý tưởng",
+      "en": "idea; thought"
+    }
+  },
+  "一定": {
+    "pinyin": "yídìng",
+    "level": 3,
+    "meaning": {
+      "vi": "nhất định",
+      "en": "certainly; surely"
+    }
+  },
+  "安妮": {
+    "pinyin": "Ānní",
+    "level": null,
+    "meaning": {
+      "vi": "Annie (người Canada)",
+      "en": "Annie (from Canada)"
+    }
+  },
+  "跟": {
+    "pinyin": "gēn",
+    "level": 2,
+    "meaning": {
+      "vi": "với, cùng; theo",
+      "en": "with; follow"
+    }
+  },
+  "玩": {
+    "pinyin": "wán",
+    "level": 1,
+    "meaning": {
+      "vi": "chơi",
+      "en": "play"
+    }
+  },
+  "游戏": {
+    "pinyin": "yóuxì",
+    "level": 3,
+    "meaning": {
+      "vi": "trò chơi",
+      "en": "game"
+    }
+  },
+  "朋友": {
+    "pinyin": "péngyou",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn bè",
+      "en": "friend"
+    }
+  },
+  "同学": {
+    "pinyin": "tóngxué",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn học",
+      "en": "classmate"
+    }
+  },
+  "性格": {
+    "pinyin": "xìnggé",
+    "level": 4,
+    "meaning": {
+      "vi": "tính cách",
+      "en": "personality"
+    }
+  },
+  "十分": {
+    "pinyin": "shífēn",
+    "level": 4,
+    "meaning": {
+      "vi": "vô cùng",
+      "en": "very; extremely"
+    }
+  },
+  "幽默": {
+    "pinyin": "yōumò",
+    "level": 4,
+    "meaning": {
+      "vi": "hài hước",
+      "en": "humorous"
+    }
+  },
+  "喜欢": {
+    "pinyin": "xǐhuan",
+    "level": 1,
+    "meaning": {
+      "vi": "thích",
+      "en": "to like"
+    }
+  },
+  "别人": {
+    "pinyin": "biérén",
+    "level": 3,
+    "meaning": {
+      "vi": "người khác",
+      "en": "other people"
+    }
+  },
+  "再说": {
+    "pinyin": "zàishuō",
+    "level": 4,
+    "meaning": {
+      "vi": "hơn nữa; để sau hãy nói",
+      "en": "besides; talk about it later"
+    }
+  },
+  "过": {
+    "pinyin": "guo",
+    "level": 2,
+    "meaning": {
+      "vi": "đã từng (trợ từ)",
+      "en": "experiential aspect particle"
+    }
+  },
+  "本": {
+    "pinyin": "běn",
+    "level": 1,
+    "meaning": {
+      "vi": "quyển",
+      "en": "(MW for books)"
+    }
+  },
+  "得": {
+    "pinyin": "de",
+    "level": 2,
+    "meaning": {
+      "vi": "(trợ từ bổ ngữ)",
+      "en": "complement particle"
+    }
+  },
+  "出": {
+    "pinyin": "chū",
+    "level": 2,
+    "meaning": {
+      "vi": "ra",
+      "en": "go out; come out"
+    }
+  },
+  "一样": {
+    "pinyin": "yíyàng",
+    "level": 3,
+    "meaning": {
+      "vi": "giống nhau",
+      "en": "the same; alike"
+    }
+  },
+  "打电话": {
+    "pinyin": "dǎ diànhuà",
+    "level": 1,
+    "meaning": {
+      "vi": "gọi điện thoại",
+      "en": "to make a phone call"
+    }
+  },
+  "听": {
+    "pinyin": "tīng",
+    "level": 1,
+    "meaning": {
+      "vi": "nghe",
+      "en": "to listen"
+    }
+  },
+  "大": {
+    "pinyin": "dà",
+    "level": 1,
+    "meaning": {
+      "vi": "to, lớn",
+      "en": "big"
+    }
+  },
+  "起来": {
+    "pinyin": "qǐlai",
+    "level": 2,
+    "meaning": {
+      "vi": "dậy, đứng lên",
+      "en": "get up; rise"
+    }
+  },
+  "太": {
+    "pinyin": "tài",
+    "level": 1,
+    "meaning": {
+      "vi": "quá",
+      "en": "too (excessively)"
+    }
+  },
+  "浪漫": {
+    "pinyin": "làngmàn",
+    "level": 4,
+    "meaning": {
+      "vi": "lãng mạn",
+      "en": "romantic"
+    }
+  },
+  "真": {
+    "pinyin": "zhēn",
+    "level": 1,
+    "meaning": {
+      "vi": "thật",
+      "en": "really"
+    }
+  },
+  "这么": {
+    "pinyin": "zhème",
+    "level": 2,
+    "meaning": {
+      "vi": "như thế này",
+      "en": "like this; so"
+    }
+  },
+  "放": {
+    "pinyin": "fàng",
+    "level": 3,
+    "meaning": {
+      "vi": "đặt, để; thả",
+      "en": "put; let go"
+    }
+  },
+  "下": {
+    "pinyin": "xià",
+    "level": 1,
+    "meaning": {
+      "vi": "xuống, dưới; sau",
+      "en": "under, below"
+    }
+  },
+  "手机": {
+    "pinyin": "shǒujī",
+    "level": 1,
+    "meaning": {
+      "vi": "điện thoại di động",
+      "en": "mobile phone"
+    }
+  },
+  "外面": {
+    "pinyin": "wàimiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "bên ngoài",
+      "en": "outside"
+    }
+  },
+  "蓝": {
+    "pinyin": "lán",
+    "level": 3,
+    "meaning": {
+      "vi": "xanh lam",
+      "en": "blue"
+    }
+  },
+  "太阳": {
+    "pinyin": "tàiyáng",
+    "level": 3,
+    "meaning": {
+      "vi": "mặt trời",
+      "en": "sun"
+    }
+  },
+  "像": {
+    "pinyin": "xiàng",
+    "level": 3,
+    "meaning": {
+      "vi": "giống",
+      "en": "resemble; like"
+    }
+  },
+  "下雨": {
+    "pinyin": "xià yǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "mưa",
+      "en": "to rain"
+    }
+  },
+  "晚上": {
+    "pinyin": "wǎnshang",
+    "level": 1,
+    "meaning": {
+      "vi": "buổi tối",
+      "en": "evening"
+    }
+  },
+  "和": {
+    "pinyin": "hé",
+    "level": 1,
+    "meaning": {
+      "vi": "và",
+      "en": "and"
+    }
+  },
+  "桌子": {
+    "pinyin": "zhuōzi",
+    "level": 1,
+    "meaning": {
+      "vi": "cái bàn",
+      "en": "table, desk"
+    }
+  },
+  "还是": {
+    "pinyin": "háishi",
+    "level": 2,
+    "meaning": {
+      "vi": "hay là; vẫn; tốt hơn là",
+      "en": "or; still; better to"
+    }
+  },
+  "份": {
+    "pinyin": "fèn",
+    "level": 4,
+    "meaning": {
+      "vi": "phần, bản, suất",
+      "en": "portion; copy (measure word)"
+    }
+  },
+  "材料": {
+    "pinyin": "cáiliào",
+    "level": 4,
+    "meaning": {
+      "vi": "tài liệu, hồ sơ; vật liệu",
+      "en": "material; documents"
+    }
+  },
+  "交": {
+    "pinyin": "jiāo",
+    "level": 4,
+    "meaning": {
+      "vi": "nộp, giao; kết (bạn)",
+      "en": "to hand in; to make friends"
+    }
+  },
+  "不管": {
+    "pinyin": "bùguǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "bất kể, dù",
+      "en": "no matter"
+    }
+  },
+  "谁": {
+    "pinyin": "shéi",
+    "level": 1,
+    "meaning": {
+      "vi": "ai",
+      "en": "who"
+    }
+  },
+  "怕": {
+    "pinyin": "pà",
+    "level": 3,
+    "meaning": {
+      "vi": "sợ",
+      "en": "fear; be afraid"
+    }
+  },
+  "可是": {
+    "pinyin": "kěshì",
+    "level": 3,
+    "meaning": {
+      "vi": "nhưng",
+      "en": "but; however"
+    }
+  },
+  "睡觉": {
+    "pinyin": "shuìjiào",
+    "level": 1,
+    "meaning": {
+      "vi": "đi ngủ",
+      "en": "to sleep"
+    }
+  },
+  "以前": {
+    "pinyin": "yǐqián",
+    "level": 3,
+    "meaning": {
+      "vi": "trước đây",
+      "en": "before; previously"
+    }
+  },
+  "黑": {
+    "pinyin": "hēi",
+    "level": 2,
+    "meaning": {
+      "vi": "đen",
+      "en": "black"
+    }
+  },
+  "进": {
+    "pinyin": "jìn",
+    "level": 2,
+    "meaning": {
+      "vi": "vào",
+      "en": "enter"
+    }
+  },
+  "书包": {
+    "pinyin": "shūbāo",
+    "level": 2,
+    "meaning": {
+      "vi": "cặp sách",
+      "en": "schoolbag"
+    }
+  },
+  "电梯": {
+    "pinyin": "diàntī",
+    "level": 3,
+    "meaning": {
+      "vi": "thang máy",
+      "en": "elevator"
+    }
+  },
+  "老人": {
+    "pinyin": "lǎorén",
+    "level": 3,
+    "meaning": {
+      "vi": "người già",
+      "en": "elderly person"
+    }
+  },
+  "二": {
+    "pinyin": "èr",
+    "level": 1,
+    "meaning": {
+      "vi": "hai",
+      "en": "two"
+    }
+  },
+  "出门": {
+    "pinyin": "chūmén",
+    "level": 2,
+    "meaning": {
+      "vi": "ra khỏi nhà",
+      "en": "go out of the house"
+    }
+  },
+  "时候": {
+    "pinyin": "shíhou",
+    "level": 1,
+    "meaning": {
+      "vi": "lúc, khi",
+      "en": "time, moment"
+    }
+  },
+  "刚": {
+    "pinyin": "gāng",
+    "level": 3,
+    "meaning": {
+      "vi": "vừa mới",
+      "en": "just now"
+    }
+  },
+  "风": {
+    "pinyin": "fēng",
+    "level": 3,
+    "meaning": {
+      "vi": "gió",
+      "en": "wind"
+    }
+  },
+  "接着": {
+    "pinyin": "jiēzhe",
+    "level": 4,
+    "meaning": {
+      "vi": "tiếp theo, tiếp đó",
+      "en": "then; next"
+    }
+  },
+  "起": {
+    "pinyin": "qǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "dậy; (từ…) trở đi",
+      "en": "to rise; final character in 对不起"
+    }
+  },
+  "雨": {
+    "pinyin": "yǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "mưa",
+      "en": "rain"
+    }
+  },
+  "路上": {
+    "pinyin": "lùshang",
+    "level": 2,
+    "meaning": {
+      "vi": "trên đường",
+      "en": "on the way"
+    }
+  },
+  "跑": {
+    "pinyin": "pǎo",
+    "level": 2,
+    "meaning": {
+      "vi": "chạy",
+      "en": "run"
+    }
+  },
+  "只有": {
+    "pinyin": "zhǐyǒu",
+    "level": 3,
+    "meaning": {
+      "vi": "chỉ có",
+      "en": "only; only have"
+    }
+  },
+  "急": {
+    "pinyin": "jí",
+    "level": 3,
+    "meaning": {
+      "vi": "gấp, vội",
+      "en": "urgent; anxious"
+    }
+  },
+  "慢": {
+    "pinyin": "màn",
+    "level": 2,
+    "meaning": {
+      "vi": "chậm",
+      "en": "slow"
+    }
+  },
+  "地": {
+    "pinyin": "de",
+    "level": 2,
+    "meaning": {
+      "vi": "(trợ từ trạng ngữ: một cách)",
+      "en": "adverbial particle"
+    }
+  },
+  "从": {
+    "pinyin": "cóng",
+    "level": 2,
+    "meaning": {
+      "vi": "từ",
+      "en": "from"
+    }
+  },
+  "心里": {
+    "pinyin": "xīnlǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "trong lòng",
+      "en": "in one's heart; in one's mind"
+    }
+  },
+  "种": {
+    "pinyin": "zhǒng",
+    "level": 3,
+    "meaning": {
+      "vi": "loại",
+      "en": "kind; type"
+    }
+  },
+  "感觉": {
+    "pinyin": "gǎnjué",
+    "level": 4,
+    "meaning": {
+      "vi": "cảm giác; cảm thấy",
+      "en": "feeling; to feel"
+    }
+  },
+  "一共": {
+    "pinyin": "yígòng",
+    "level": 3,
+    "meaning": {
+      "vi": "tổng cộng",
+      "en": "altogether; in total"
+    }
+  },
+  "八": {
+    "pinyin": "bā",
+    "level": 1,
+    "meaning": {
+      "vi": "tám",
+      "en": "eight"
+    }
+  },
+  "层": {
+    "pinyin": "céng",
+    "level": 3,
+    "meaning": {
+      "vi": "tầng",
+      "en": "floor; layer"
+    }
+  },
+  "七": {
+    "pinyin": "qī",
+    "level": 1,
+    "meaning": {
+      "vi": "bảy",
+      "en": "seven"
+    }
+  },
+  "头发": {
+    "pinyin": "tóufa",
+    "level": 3,
+    "meaning": {
+      "vi": "tóc",
+      "en": "hair"
+    }
+  },
+  "白色": {
+    "pinyin": "báisè",
+    "level": 2,
+    "meaning": {
+      "vi": "màu trắng",
+      "en": "white"
+    }
+  },
+  "提": {
+    "pinyin": "tí",
+    "level": 4,
+    "meaning": {
+      "vi": "xách; nhắc đến",
+      "en": "to carry; to mention"
+    }
+  },
+  "重": {
+    "pinyin": "zhòng",
+    "level": 4,
+    "meaning": {
+      "vi": "nặng",
+      "en": "heavy"
+    }
+  },
+  "袋子": {
+    "pinyin": "dàizi",
+    "level": 4,
+    "meaning": {
+      "vi": "cái túi",
+      "en": "bag"
+    }
+  },
+  "问": {
+    "pinyin": "wèn",
+    "level": 1,
+    "meaning": {
+      "vi": "hỏi",
+      "en": "to ask"
+    }
+  },
+  "五": {
+    "pinyin": "wǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "năm (số 5)",
+      "en": "five"
+    }
+  },
+  "三": {
+    "pinyin": "sān",
+    "level": 1,
+    "meaning": {
+      "vi": "ba",
+      "en": "three"
+    }
+  },
+  "突然": {
+    "pinyin": "tūrán",
+    "level": 3,
+    "meaning": {
+      "vi": "đột nhiên",
+      "en": "suddenly"
+    }
+  },
+  "停": {
+    "pinyin": "tíng",
+    "level": 4,
+    "meaning": {
+      "vi": "dừng",
+      "en": "to stop"
+    }
+  },
+  "灯": {
+    "pinyin": "dēng",
+    "level": 3,
+    "meaning": {
+      "vi": "đèn",
+      "en": "lamp; light"
+    }
+  },
+  "一下#": {
+    "pinyin": "yíxià",
+    "level": 4,
+    "meaning": {
+      "vi": "bỗng chốc, một cái là",
+      "en": "in an instant"
+    }
+  },
+  "紧张": {
+    "pinyin": "jǐnzhāng",
+    "level": 4,
+    "meaning": {
+      "vi": "căng thẳng, hồi hộp",
+      "en": "nervous; tense"
+    }
+  },
+  "开始": {
+    "pinyin": "kāishǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "bắt đầu",
+      "en": "begin; start"
+    }
+  },
+  "咳嗽": {
+    "pinyin": "késou",
+    "level": 4,
+    "meaning": {
+      "vi": "ho",
+      "en": "to cough"
+    }
+  },
+  "咳": {
+    "pinyin": "ké",
+    "level": 4,
+    "meaning": {
+      "vi": "ho",
+      "en": "to cough"
+    }
+  },
+  "厉害": {
+    "pinyin": "lìhai",
+    "level": 4,
+    "meaning": {
+      "vi": "giỏi, ghê gớm",
+      "en": "formidable; severe"
+    }
+  },
+  "有点儿": {
+    "pinyin": "yǒudiǎnr",
+    "level": 1,
+    "meaning": {
+      "vi": "hơi, có chút",
+      "en": "a little; somewhat"
+    }
+  },
+  "害怕": {
+    "pinyin": "hàipà",
+    "level": 3,
+    "meaning": {
+      "vi": "sợ",
+      "en": "to be afraid"
+    }
+  },
+  "必须": {
+    "pinyin": "bìxū",
+    "level": 3,
+    "meaning": {
+      "vi": "phải, bắt buộc",
+      "en": "must; have to"
+    }
+  },
+  "用": {
+    "pinyin": "yòng",
+    "level": 2,
+    "meaning": {
+      "vi": "dùng",
+      "en": "use"
+    }
+  },
+  "照": {
+    "pinyin": "zhào",
+    "level": 3,
+    "meaning": {
+      "vi": "chụp; chiếu",
+      "en": "photograph; shine"
+    }
+  },
+  "打": {
+    "pinyin": "dǎ",
+    "level": 2,
+    "meaning": {
+      "vi": "đánh, chơi (bóng)",
+      "en": "hit; play (a ball sport)"
+    }
+  },
+  "电话": {
+    "pinyin": "diànhuà",
+    "level": 1,
+    "meaning": {
+      "vi": "điện thoại",
+      "en": "telephone, phone"
+    }
+  },
+  "那边": {
+    "pinyin": "nàbiān",
+    "level": 1,
+    "meaning": {
+      "vi": "bên kia",
+      "en": "that side"
+    }
+  },
+  "由于": {
+    "pinyin": "yóuyú",
+    "level": 4,
+    "meaning": {
+      "vi": "do, bởi vì",
+      "en": "due to"
+    }
+  },
+  "整个": {
+    "pinyin": "zhěnggè",
+    "level": 4,
+    "meaning": {
+      "vi": "toàn bộ",
+      "en": "whole; entire"
+    }
+  },
+  "电": {
+    "pinyin": "diàn",
+    "level": 3,
+    "meaning": {
+      "vi": "điện",
+      "en": "electricity"
+    }
+  },
+  "请": {
+    "pinyin": "qǐng",
+    "level": 1,
+    "meaning": {
+      "vi": "mời, xin",
+      "en": "please (polite)"
+    }
+  },
+  "不要": {
+    "pinyin": "búyào",
+    "level": 1,
+    "meaning": {
+      "vi": "đừng",
+      "en": "don't; do not want"
+    }
+  },
+  "着急": {
+    "pinyin": "zháojí",
+    "level": 3,
+    "meaning": {
+      "vi": "sốt ruột",
+      "en": "anxious; worried"
+    }
+  },
+  "我们": {
+    "pinyin": "wǒmen",
+    "level": 1,
+    "meaning": {
+      "vi": "chúng tôi",
+      "en": "we, us"
+    }
+  },
+  "马上": {
+    "pinyin": "mǎshàng",
+    "level": 3,
+    "meaning": {
+      "vi": "ngay lập tức",
+      "en": "immediately"
+    }
+  },
+  "让": {
+    "pinyin": "ràng",
+    "level": 2,
+    "meaning": {
+      "vi": "để, bảo, khiến",
+      "en": "let; make; ask"
+    }
+  },
+  "坐": {
+    "pinyin": "zuò",
+    "level": 1,
+    "meaning": {
+      "vi": "ngồi, đi (xe)",
+      "en": "to sit"
+    }
+  },
+  "矿泉水": {
+    "pinyin": "kuàngquánshuǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "nước khoáng",
+      "en": "mineral water"
+    }
+  },
+  "爷爷": {
+    "pinyin": "yéye",
+    "level": 2,
+    "meaning": {
+      "vi": "ông nội",
+      "en": "grandfather"
+    }
+  },
+  "您": {
+    "pinyin": "nín",
+    "level": 1,
+    "meaning": {
+      "vi": "ngài, ông, bà (kính trọng)",
+      "en": "you (polite, respectful)"
+    }
+  },
+  "先": {
+    "pinyin": "xiān",
+    "level": 3,
+    "meaning": {
+      "vi": "trước",
+      "en": "first; beforehand"
+    }
+  },
+  "喝": {
+    "pinyin": "hē",
+    "level": 1,
+    "meaning": {
+      "vi": "uống",
+      "en": "to drink"
+    }
+  },
+  "一点儿": {
+    "pinyin": "yìdiǎnr",
+    "level": 1,
+    "meaning": {
+      "vi": "một chút",
+      "en": "a little, a bit"
+    }
+  },
+  "水": {
+    "pinyin": "shuǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "nước",
+      "en": "water"
+    }
+  },
+  "担心": {
+    "pinyin": "dānxīn",
+    "level": 3,
+    "meaning": {
+      "vi": "lo lắng",
+      "en": "worry"
+    }
+  },
+  "陪": {
+    "pinyin": "péi",
+    "level": 4,
+    "meaning": {
+      "vi": "đi cùng, ở bên",
+      "en": "to accompany"
+    }
+  },
+  "慢慢": {
+    "pinyin": "mànmàn",
+    "level": 2,
+    "meaning": {
+      "vi": "từ từ",
+      "en": "slowly"
+    }
+  },
+  "谢谢": {
+    "pinyin": "xièxie",
+    "level": 1,
+    "meaning": {
+      "vi": "cảm ơn",
+      "en": "thank you"
+    }
+  },
+  "孩子": {
+    "pinyin": "háizi",
+    "level": 1,
+    "meaning": {
+      "vi": "đứa trẻ, con",
+      "en": "child"
+    }
+  },
+  "周": {
+    "pinyin": "zhōu",
+    "level": 2,
+    "meaning": {
+      "vi": "tuần",
+      "en": "week"
+    }
+  },
+  "前边": {
+    "pinyin": "qiánbian",
+    "level": 1,
+    "meaning": {
+      "vi": "phía trước",
+      "en": "in front"
+    }
+  },
+  "街": {
+    "pinyin": "jiē",
+    "level": 3,
+    "meaning": {
+      "vi": "phố",
+      "en": "street"
+    }
+  },
+  "开": {
+    "pinyin": "kāi",
+    "level": 1,
+    "meaning": {
+      "vi": "mở, lái",
+      "en": "to drive, to open"
+    }
+  },
+  "家": {
+    "pinyin": "jiā",
+    "level": 1,
+    "meaning": {
+      "vi": "nhà",
+      "en": "home, family"
+    }
+  },
+  "书店": {
+    "pinyin": "shūdiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "hiệu sách",
+      "en": "bookshop"
+    }
+  },
+  "今天": {
+    "pinyin": "jīntiān",
+    "level": 1,
+    "meaning": {
+      "vi": "hôm nay",
+      "en": "today"
+    }
+  },
+  "这些": {
+    "pinyin": "zhèxiē",
+    "level": 1,
+    "meaning": {
+      "vi": "những cái này",
+      "en": "these"
+    }
+  },
+  "送给": {
+    "pinyin": "sònggěi",
+    "level": 2,
+    "meaning": {
+      "vi": "tặng cho",
+      "en": "give to"
+    }
+  },
+  "他们": {
+    "pinyin": "tāmen",
+    "level": 1,
+    "meaning": {
+      "vi": "họ",
+      "en": "they; them"
+    }
+  },
+  "名字": {
+    "pinyin": "míngzi",
+    "level": 1,
+    "meaning": {
+      "vi": "tên",
+      "en": "name"
+    }
+  },
+  "好听": {
+    "pinyin": "hǎotīng",
+    "level": 1,
+    "meaning": {
+      "vi": "hay (nghe)",
+      "en": "pleasant to hear"
+    }
+  },
+  "周爷爷": {
+    "pinyin": "Zhōu yéye",
+    "level": null,
+    "meaning": {
+      "vi": "ông Chu",
+      "en": "Grandpa Zhou"
+    }
+  },
+  "爱": {
+    "pinyin": "ài",
+    "level": 1,
+    "meaning": {
+      "vi": "yêu",
+      "en": "to love, to like"
+    }
+  },
+  "怎么样": {
+    "pinyin": "zěnmeyàng",
+    "level": 1,
+    "meaning": {
+      "vi": "thế nào",
+      "en": "how"
+    }
+  },
+  "相信": {
+    "pinyin": "xiāngxìn",
+    "level": 3,
+    "meaning": {
+      "vi": "tin",
+      "en": "believe"
+    }
+  },
+  "为了": {
+    "pinyin": "wèile",
+    "level": 3,
+    "meaning": {
+      "vi": "để, vì",
+      "en": "in order to; for"
+    }
+  },
+  "一直": {
+    "pinyin": "yìzhí",
+    "level": 3,
+    "meaning": {
+      "vi": "luôn, suốt",
+      "en": "always; continuously"
+    }
+  },
+  "聊": {
+    "pinyin": "liáo",
+    "level": 3,
+    "meaning": {
+      "vi": "tán gẫu",
+      "en": "chat"
+    }
+  },
+  "认真": {
+    "pinyin": "rènzhēn",
+    "level": 3,
+    "meaning": {
+      "vi": "nghiêm túc, chăm chỉ",
+      "en": "serious; conscientious"
+    }
+  },
+  "不用": {
+    "pinyin": "búyòng",
+    "level": 3,
+    "meaning": {
+      "vi": "không cần",
+      "en": "no need to"
+    }
+  },
+  "等": {
+    "pinyin": "děng",
+    "level": 2,
+    "meaning": {
+      "vi": "đợi",
+      "en": "wait"
+    }
+  },
+  "实际上": {
+    "pinyin": "shíjìshang",
+    "level": 4,
+    "meaning": {
+      "vi": "thực ra",
+      "en": "in fact"
+    }
+  },
+  "想到": {
+    "pinyin": "xiǎngdào",
+    "level": 2,
+    "meaning": {
+      "vi": "nghĩ đến",
+      "en": "think of"
+    }
+  },
+  "小时": {
+    "pinyin": "xiǎoshí",
+    "level": 1,
+    "meaning": {
+      "vi": "tiếng đồng hồ",
+      "en": "hour"
+    }
+  },
+  "终于": {
+    "pinyin": "zhōngyú",
+    "level": 3,
+    "meaning": {
+      "vi": "cuối cùng",
+      "en": "finally; at last"
+    }
+  },
+  "又": {
+    "pinyin": "yòu",
+    "level": 2,
+    "meaning": {
+      "vi": "lại",
+      "en": "again"
+    }
+  },
+  "护士": {
+    "pinyin": "hùshi",
+    "level": 4,
+    "meaning": {
+      "vi": "y tá",
+      "en": "nurse"
+    }
+  },
+  "及时": {
+    "pinyin": "jíshí",
+    "level": 4,
+    "meaning": {
+      "vi": "kịp thời",
+      "en": "in time; promptly"
+    }
+  },
+  "查": {
+    "pinyin": "chá",
+    "level": 3,
+    "meaning": {
+      "vi": "tra, kiểm tra",
+      "en": "to check; to look up"
+    }
+  },
+  "体温": {
+    "pinyin": "tǐwēn",
+    "level": 4,
+    "meaning": {
+      "vi": "thân nhiệt",
+      "en": "body temperature"
+    }
+  },
+  "没什么": {
+    "pinyin": "méi shénme",
+    "level": 2,
+    "meaning": {
+      "vi": "không có gì",
+      "en": "it's nothing"
+    }
+  },
+  "事": {
+    "pinyin": "shì",
+    "level": 1,
+    "meaning": {
+      "vi": "việc",
+      "en": "matter; thing"
+    }
+  },
+  "累": {
+    "pinyin": "lèi",
+    "level": 2,
+    "meaning": {
+      "vi": "mệt",
+      "en": "tired"
+    }
+  },
+  "对": {
+    "pinyin": "duì",
+    "level": 1,
+    "meaning": {
+      "vi": "đúng; với",
+      "en": "right; toward"
+    }
+  },
+  "有时": {
+    "pinyin": "yǒushí",
+    "level": 2,
+    "meaning": {
+      "vi": "đôi khi",
+      "en": "sometimes"
+    }
+  },
+  "茶": {
+    "pinyin": "chá",
+    "level": 1,
+    "meaning": {
+      "vi": "trà",
+      "en": "tea"
+    }
+  },
+  "的话": {
+    "pinyin": "dehuà",
+    "level": 3,
+    "meaning": {
+      "vi": "nếu… thì",
+      "en": "if; in the case that"
+    }
+  },
+  "遇到": {
+    "pinyin": "yùdào",
+    "level": 3,
+    "meaning": {
+      "vi": "gặp phải",
+      "en": "meet; come across"
+    }
+  },
+  "难受": {
+    "pinyin": "nánshòu",
+    "level": 4,
+    "meaning": {
+      "vi": "khó chịu",
+      "en": "uncomfortable; unwell"
+    }
+  },
+  "笔记本": {
+    "pinyin": "bǐjìběn",
+    "level": 3,
+    "meaning": {
+      "vi": "sổ ghi chép; máy tính xách tay",
+      "en": "notebook; laptop"
+    }
+  },
+  "两": {
+    "pinyin": "liǎng",
+    "level": 1,
+    "meaning": {
+      "vi": "hai",
+      "en": "two"
+    }
+  },
+  "句子": {
+    "pinyin": "jùzi",
+    "level": 3,
+    "meaning": {
+      "vi": "câu",
+      "en": "sentence"
+    }
+  },
+  "收到": {
+    "pinyin": "shōudào",
+    "level": 3,
+    "meaning": {
+      "vi": "nhận được",
+      "en": "receive"
+    }
+  },
+  "来自": {
+    "pinyin": "láizì",
+    "level": 3,
+    "meaning": {
+      "vi": "đến từ",
+      "en": "come from"
+    }
+  },
+  "中午": {
+    "pinyin": "zhōngwǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "buổi trưa",
+      "en": "noon, midday"
+    }
+  },
+  "陈天中": {
+    "pinyin": "Chén Tiānzhōng",
+    "level": null,
+    "meaning": {
+      "vi": "Trần Thiên Trung (người Thái)",
+      "en": "Chen Tianzhong (from Thailand)"
+    }
+  },
+  "食堂": {
+    "pinyin": "shítáng",
+    "level": 4,
+    "meaning": {
+      "vi": "nhà ăn",
+      "en": "canteen"
+    }
+  },
+  "吃": {
+    "pinyin": "chī",
+    "level": 1,
+    "meaning": {
+      "vi": "ăn",
+      "en": "to eat"
+    }
+  },
+  "午餐": {
+    "pinyin": "wǔcān",
+    "level": 4,
+    "meaning": {
+      "vi": "bữa trưa",
+      "en": "lunch"
+    }
+  },
+  "天中": {
+    "pinyin": "Tiānzhōng",
+    "level": null,
+    "meaning": {
+      "vi": "Thiên Trung",
+      "en": "Tianzhong (given name)"
+    }
+  },
+  "泰国": {
+    "pinyin": "Tàiguó",
+    "level": null,
+    "meaning": {
+      "vi": "Thái Lan",
+      "en": "Thailand"
+    }
+  },
+  "她们": {
+    "pinyin": "tāmen",
+    "level": 1,
+    "meaning": {
+      "vi": "các cô ấy",
+      "en": "they (women)"
+    }
+  },
+  "不仅": {
+    "pinyin": "bùjǐn",
+    "level": 4,
+    "meaning": {
+      "vi": "không chỉ",
+      "en": "not only"
+    }
+  },
+  "学习": {
+    "pinyin": "xuéxí",
+    "level": 1,
+    "meaning": {
+      "vi": "học tập",
+      "en": "to study"
+    }
+  },
+  "技术": {
+    "pinyin": "jìshù",
+    "level": 4,
+    "meaning": {
+      "vi": "kỹ thuật, công nghệ",
+      "en": "technology; skill"
+    }
+  },
+  "感兴趣": {
+    "pinyin": "gǎn xìngqù",
+    "level": 3,
+    "meaning": {
+      "vi": "có hứng thú",
+      "en": "to be interested in"
+    }
+  },
+  "电脑": {
+    "pinyin": "diànnǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "máy tính",
+      "en": "computer"
+    }
+  },
+  "问题": {
+    "pinyin": "wèntí",
+    "level": 1,
+    "meaning": {
+      "vi": "câu hỏi, vấn đề",
+      "en": "question; problem"
+    }
+  },
+  "找": {
+    "pinyin": "zhǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "tìm",
+      "en": "look for"
+    }
+  },
+  "昨天": {
+    "pinyin": "zuótiān",
+    "level": 1,
+    "meaning": {
+      "vi": "hôm qua",
+      "en": "yesterday"
+    }
+  },
+  "遍": {
+    "pinyin": "biàn",
+    "level": 2,
+    "meaning": {
+      "vi": "lượt, lần (từ đầu đến cuối)",
+      "en": "time (from beginning to end)"
+    }
+  },
+  "白天": {
+    "pinyin": "báitiān",
+    "level": 1,
+    "meaning": {
+      "vi": "ban ngày",
+      "en": "daytime"
+    }
+  },
+  "说话": {
+    "pinyin": "shuōhuà",
+    "level": 1,
+    "meaning": {
+      "vi": "nói chuyện",
+      "en": "to speak, to talk"
+    }
+  },
+  "号码": {
+    "pinyin": "hàomǎ",
+    "level": 3,
+    "meaning": {
+      "vi": "số",
+      "en": "number"
+    }
+  },
+  "扫码": {
+    "pinyin": "sǎomǎ",
+    "level": 4,
+    "meaning": {
+      "vi": "quét mã",
+      "en": "to scan a QR code"
+    }
+  },
+  "一会儿": {
+    "pinyin": "yíhuìr",
+    "level": 2,
+    "meaning": {
+      "vi": "một lát",
+      "en": "a little while"
+    }
+  },
+  "才": {
+    "pinyin": "cái",
+    "level": 2,
+    "meaning": {
+      "vi": "mới (muộn hơn dự kiến)",
+      "en": "only then; not until"
+    }
+  },
+  "公司": {
+    "pinyin": "gōngsī",
+    "level": 1,
+    "meaning": {
+      "vi": "công ty",
+      "en": "company"
+    }
+  },
+  "网站": {
+    "pinyin": "wǎngzhàn",
+    "level": 3,
+    "meaning": {
+      "vi": "trang web",
+      "en": "website"
+    }
+  },
+  "查找": {
+    "pinyin": "cházhǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "tra tìm",
+      "en": "to search for"
+    }
+  },
+  "从来": {
+    "pinyin": "cónglái",
+    "level": 4,
+    "meaning": {
+      "vi": "từ trước tới nay",
+      "en": "ever; always (often with negation)"
+    }
+  },
+  "边": {
+    "pinyin": "biān",
+    "level": 1,
+    "meaning": {
+      "vi": "bên, phía",
+      "en": "side"
+    }
+  },
+  "一起": {
+    "pinyin": "yìqǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "cùng nhau",
+      "en": "together"
+    }
+  },
+  "最后": {
+    "pinyin": "zuìhòu",
+    "level": 3,
+    "meaning": {
+      "vi": "cuối cùng",
+      "en": "finally; last"
+    }
+  },
+  "笔": {
+    "pinyin": "bǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "bút",
+      "en": "pen"
+    }
+  },
+  "总是": {
+    "pinyin": "zǒngshì",
+    "level": 3,
+    "meaning": {
+      "vi": "luôn luôn",
+      "en": "always"
+    }
+  },
+  "长": {
+    "pinyin": "cháng",
+    "level": 2,
+    "meaning": {
+      "vi": "dài",
+      "en": "long"
+    }
+  },
+  "甚至": {
+    "pinyin": "shènzhì",
+    "level": 4,
+    "meaning": {
+      "vi": "thậm chí",
+      "en": "even"
+    }
+  },
+  "那个": {
+    "pinyin": "nàge",
+    "level": 1,
+    "meaning": {
+      "vi": "cái kia",
+      "en": "that one"
+    }
+  },
+  "身": {
+    "pinyin": "shēn",
+    "level": 4,
+    "meaning": {
+      "vi": "thân, người",
+      "en": "body; oneself"
+    }
+  },
+  "难": {
+    "pinyin": "nán",
+    "level": 3,
+    "meaning": {
+      "vi": "khó",
+      "en": "difficult"
+    }
+  },
+  "呢": {
+    "pinyin": "ne",
+    "level": 1,
+    "meaning": {
+      "vi": "thì sao; đang",
+      "en": "(follow-up question particle)"
+    }
+  },
+  "花": {
+    "pinyin": "huā",
+    "level": 2,
+    "meaning": {
+      "vi": "hoa; tiêu (tiền)",
+      "en": "flower; spend (money)"
+    }
+  },
+  "互相": {
+    "pinyin": "hùxiāng",
+    "level": 4,
+    "meaning": {
+      "vi": "lẫn nhau",
+      "en": "each other"
+    }
+  },
+  "回答": {
+    "pinyin": "huídá",
+    "level": 2,
+    "meaning": {
+      "vi": "trả lời",
+      "en": "answer; reply"
+    }
+  },
+  "哪里": {
+    "pinyin": "nǎlǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "ở đâu",
+      "en": "where"
+    }
+  },
+  "地方": {
+    "pinyin": "dìfang",
+    "level": 3,
+    "meaning": {
+      "vi": "nơi, chỗ",
+      "en": "place"
+    }
+  },
+  "而且": {
+    "pinyin": "érqiě",
+    "level": 3,
+    "meaning": {
+      "vi": "mà còn",
+      "en": "moreover; and"
+    }
+  },
+  "付": {
+    "pinyin": "fù",
+    "level": 4,
+    "meaning": {
+      "vi": "trả (tiền)",
+      "en": "to pay"
+    }
+  },
+  "钱": {
+    "pinyin": "qián",
+    "level": 1,
+    "meaning": {
+      "vi": "tiền",
+      "en": "money"
+    }
+  },
+  "重要": {
+    "pinyin": "zhòngyào",
+    "level": 3,
+    "meaning": {
+      "vi": "quan trọng",
+      "en": "important"
+    }
+  },
+  "信息": {
+    "pinyin": "xìnxī",
+    "level": 2,
+    "meaning": {
+      "vi": "tin nhắn",
+      "en": "message; information"
+    }
+  },
+  "饭": {
+    "pinyin": "fàn",
+    "level": 1,
+    "meaning": {
+      "vi": "cơm, bữa ăn",
+      "en": "rice, meal"
+    }
+  },
+  "好好": {
+    "pinyin": "hǎohǎo",
+    "level": 2,
+    "meaning": {
+      "vi": "cho tốt, cẩn thận",
+      "en": "properly; well"
+    }
+  },
+  "调查": {
+    "pinyin": "diàochá",
+    "level": 4,
+    "meaning": {
+      "vi": "điều tra",
+      "en": "to investigate; survey"
+    }
+  },
+  "一下": {
+    "pinyin": "yíxià",
+    "level": 1,
+    "meaning": {
+      "vi": "một chút, thử",
+      "en": "a little; briefly"
+    }
+  },
+  "吗": {
+    "pinyin": "ma",
+    "level": 1,
+    "meaning": {
+      "vi": "không? (câu hỏi)",
+      "en": "question particle"
+    }
+  },
+  "负责": {
+    "pinyin": "fùzé",
+    "level": 4,
+    "meaning": {
+      "vi": "phụ trách, chịu trách nhiệm",
+      "en": "to be responsible for"
+    }
+  },
+  "下来": {
+    "pinyin": "xiàlai",
+    "level": 2,
+    "meaning": {
+      "vi": "xuống (đây)",
+      "en": "come down (toward the speaker)"
+    }
+  },
+  "啊": {
+    "pinyin": "a",
+    "level": 2,
+    "meaning": {
+      "vi": "à, nhỉ (trợ từ)",
+      "en": "exclamatory particle"
+    }
+  },
+  "哪儿": {
+    "pinyin": "nǎr",
+    "level": 1,
+    "meaning": {
+      "vi": "ở đâu",
+      "en": "where"
+    }
+  },
+  "只": {
+    "pinyin": "zhǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "chỉ",
+      "en": "only"
+    }
+  },
+  "它": {
+    "pinyin": "tā",
+    "level": 1,
+    "meaning": {
+      "vi": "nó (con vật)",
+      "en": "it (animal or object)"
+    }
+  },
+  "生活": {
+    "pinyin": "shēnghuó",
+    "level": 3,
+    "meaning": {
+      "vi": "cuộc sống",
+      "en": "life; live"
+    }
+  },
+  "变": {
+    "pinyin": "biàn",
+    "level": 3,
+    "meaning": {
+      "vi": "thay đổi, biến thành",
+      "en": "change; become"
+    }
+  },
+  "什么": {
+    "pinyin": "shénme",
+    "level": 1,
+    "meaning": {
+      "vi": "cái gì",
+      "en": "what"
+    }
+  },
+  "过去": {
+    "pinyin": "guòqu",
+    "level": 2,
+    "meaning": {
+      "vi": "qua đó",
+      "en": "go over there"
+    }
+  },
+  "奖学金": {
+    "pinyin": "jiǎngxuéjīn",
+    "level": 4,
+    "meaning": {
+      "vi": "học bổng",
+      "en": "scholarship"
+    }
+  },
+  "万": {
+    "pinyin": "wàn",
+    "level": 2,
+    "meaning": {
+      "vi": "vạn (mười nghìn)",
+      "en": "ten thousand"
+    }
+  },
+  "块": {
+    "pinyin": "kuài",
+    "level": 1,
+    "meaning": {
+      "vi": "đồng (tiền)",
+      "en": "yuan (spoken)"
+    }
+  },
+  "申请": {
+    "pinyin": "shēnqǐng",
+    "level": 4,
+    "meaning": {
+      "vi": "xin, đăng ký",
+      "en": "to apply for"
+    }
+  },
+  "可以": {
+    "pinyin": "kěyǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "có thể, được",
+      "en": "can; may"
+    }
+  },
+  "减轻": {
+    "pinyin": "jiǎnqīng",
+    "level": 4,
+    "meaning": {
+      "vi": "giảm nhẹ",
+      "en": "to reduce; ease"
+    }
+  },
+  "压力": {
+    "pinyin": "yālì",
+    "level": 4,
+    "meaning": {
+      "vi": "áp lực",
+      "en": "pressure; stress"
+    }
+  },
+  "工作": {
+    "pinyin": "gōngzuò",
+    "level": 1,
+    "meaning": {
+      "vi": "làm việc, công việc",
+      "en": "to work; job"
+    }
+  },
+  "更": {
+    "pinyin": "gèng",
+    "level": 2,
+    "meaning": {
+      "vi": "càng, hơn",
+      "en": "even more"
+    }
+  },
+  "准备": {
+    "pinyin": "zhǔnbèi",
+    "level": 2,
+    "meaning": {
+      "vi": "chuẩn bị",
+      "en": "prepare; get ready"
+    }
+  },
+  "老师": {
+    "pinyin": "lǎoshī",
+    "level": 1,
+    "meaning": {
+      "vi": "thầy cô",
+      "en": "teacher"
+    }
+  },
+  "们": {
+    "pinyin": "men",
+    "level": 1,
+    "meaning": {
+      "vi": "(số nhiều)",
+      "en": "plural suffix"
+    }
+  },
+  "往往": {
+    "pinyin": "wǎngwǎng",
+    "level": 4,
+    "meaning": {
+      "vi": "thường thường",
+      "en": "often"
+    }
+  },
+  "为什么": {
+    "pinyin": "wèi shénme",
+    "level": 2,
+    "meaning": {
+      "vi": "tại sao",
+      "en": "why"
+    }
+  },
+  "选择": {
+    "pinyin": "xuǎnzé",
+    "level": 3,
+    "meaning": {
+      "vi": "lựa chọn",
+      "en": "to choose; choice"
+    }
+  },
+  "于是": {
+    "pinyin": "yúshì",
+    "level": 4,
+    "meaning": {
+      "vi": "thế là",
+      "en": "thereupon; so"
+    }
+  },
+  "历史": {
+    "pinyin": "lìshǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "lịch sử",
+      "en": "history"
+    }
+  },
+  "文化": {
+    "pinyin": "wénhuà",
+    "level": 3,
+    "meaning": {
+      "vi": "văn hóa",
+      "en": "culture"
+    }
+  },
+  "经济": {
+    "pinyin": "jīngjì",
+    "level": 4,
+    "meaning": {
+      "vi": "kinh tế",
+      "en": "economy; financial situation"
+    }
+  },
+  "发展": {
+    "pinyin": "fāzhǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "phát triển",
+      "en": "develop; development"
+    }
+  },
+  "读": {
+    "pinyin": "dú",
+    "level": 1,
+    "meaning": {
+      "vi": "đọc",
+      "en": "to read (aloud)"
+    }
+  },
+  "非常": {
+    "pinyin": "fēicháng",
+    "level": 1,
+    "meaning": {
+      "vi": "vô cùng",
+      "en": "very; extremely"
+    }
+  },
+  "熟": {
+    "pinyin": "shú",
+    "level": 4,
+    "meaning": {
+      "vi": "chín; quen",
+      "en": "ripe; familiar"
+    }
+  },
+  "报纸": {
+    "pinyin": "bàozhǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "báo (giấy)",
+      "en": "newspaper"
+    }
+  },
+  "新闻": {
+    "pinyin": "xīnwén",
+    "level": 3,
+    "meaning": {
+      "vi": "tin tức",
+      "en": "news"
+    }
+  },
+  "有意思": {
+    "pinyin": "yǒu yìsi",
+    "level": 2,
+    "meaning": {
+      "vi": "thú vị",
+      "en": "interesting"
+    }
+  },
+  "清楚": {
+    "pinyin": "qīngchu",
+    "level": 3,
+    "meaning": {
+      "vi": "rõ ràng",
+      "en": "clear; clearly"
+    }
+  },
+  "再": {
+    "pinyin": "zài",
+    "level": 1,
+    "meaning": {
+      "vi": "lại, nữa",
+      "en": "again"
+    }
+  },
+  "赶快": {
+    "pinyin": "gǎnkuài",
+    "level": 4,
+    "meaning": {
+      "vi": "mau, nhanh chóng",
+      "en": "hurry up"
+    }
+  },
+  "次": {
+    "pinyin": "cì",
+    "level": 2,
+    "meaning": {
+      "vi": "lần",
+      "en": "time; occasion"
+    }
+  },
+  "红色": {
+    "pinyin": "hóngsè",
+    "level": 2,
+    "meaning": {
+      "vi": "màu đỏ",
+      "en": "red color"
+    }
+  },
+  "帽子": {
+    "pinyin": "màozi",
+    "level": 4,
+    "meaning": {
+      "vi": "mũ",
+      "en": "hat"
+    }
+  },
+  "王老师": {
+    "pinyin": "Wáng lǎoshī",
+    "level": null,
+    "meaning": {
+      "vi": "cô Vương",
+      "en": "Teacher Wang"
+    }
+  },
+  "学": {
+    "pinyin": "xué",
+    "level": 1,
+    "meaning": {
+      "vi": "học",
+      "en": "study; learn"
+    }
+  },
+  "中文": {
+    "pinyin": "Zhōngwén",
+    "level": null,
+    "meaning": {
+      "vi": "tiếng Trung",
+      "en": "Chinese language"
+    }
+  },
+  "那些": {
+    "pinyin": "nàxiē",
+    "level": 1,
+    "meaning": {
+      "vi": "những cái kia",
+      "en": "those"
+    }
+  },
+  "真正": {
+    "pinyin": "zhēnzhèng",
+    "level": 4,
+    "meaning": {
+      "vi": "thực sự, chân chính",
+      "en": "genuine; truly"
+    }
+  },
+  "冬天": {
+    "pinyin": "dōngtiān",
+    "level": 3,
+    "meaning": {
+      "vi": "mùa đông",
+      "en": "winter"
+    }
+  },
+  "快": {
+    "pinyin": "kuài",
+    "level": 2,
+    "meaning": {
+      "vi": "nhanh",
+      "en": "fast; quick"
+    }
+  },
+  "戴": {
+    "pinyin": "dài",
+    "level": 4,
+    "meaning": {
+      "vi": "đeo, đội",
+      "en": "to wear (accessories)"
+    }
+  },
+  "认识": {
+    "pinyin": "rènshi",
+    "level": 1,
+    "meaning": {
+      "vi": "quen biết",
+      "en": "to know (person)"
+    }
+  },
+  "王一飞": {
+    "pinyin": "Wáng Yīfēi",
+    "level": null,
+    "meaning": {
+      "vi": "Vương Nhất Phi (cô giáo)",
+      "en": "Wang Yifei (teacher)"
+    }
+  },
+  "国家": {
+    "pinyin": "guójiā",
+    "level": 3,
+    "meaning": {
+      "vi": "quốc gia",
+      "en": "country"
+    }
+  },
+  "教": {
+    "pinyin": "jiāo",
+    "level": 2,
+    "meaning": {
+      "vi": "dạy",
+      "en": "teach"
+    }
+  },
+  "去年": {
+    "pinyin": "qùnián",
+    "level": 1,
+    "meaning": {
+      "vi": "năm ngoái",
+      "en": "last year"
+    }
+  },
+  "联系": {
+    "pinyin": "liánxì",
+    "level": 4,
+    "meaning": {
+      "vi": "liên lạc",
+      "en": "to contact"
+    }
+  },
+  "既然": {
+    "pinyin": "jìrán",
+    "level": 4,
+    "meaning": {
+      "vi": "đã... thì",
+      "en": "since; now that"
+    }
+  },
+  "怎么办": {
+    "pinyin": "zěnme bàn",
+    "level": 3,
+    "meaning": {
+      "vi": "làm sao bây giờ",
+      "en": "what should I do?"
+    }
+  },
+  "出来": {
+    "pinyin": "chūlai",
+    "level": 2,
+    "meaning": {
+      "vi": "đi ra",
+      "en": "come out"
+    }
+  },
+  "红": {
+    "pinyin": "hóng",
+    "level": 2,
+    "meaning": {
+      "vi": "đỏ",
+      "en": "red"
+    }
+  },
+  "照片": {
+    "pinyin": "zhàopiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "bức ảnh",
+      "en": "photo"
+    }
+  },
+  "好看": {
+    "pinyin": "hǎokàn",
+    "level": 1,
+    "meaning": {
+      "vi": "đẹp, hay",
+      "en": "good-looking; enjoyable to watch"
+    }
+  },
+  "大小": {
+    "pinyin": "dàxiǎo",
+    "level": 3,
+    "meaning": {
+      "vi": "kích cỡ",
+      "en": "size"
+    }
+  },
+  "正好": {
+    "pinyin": "zhènghǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "vừa đúng",
+      "en": "just right"
+    }
+  },
+  "为": {
+    "pinyin": "wèi",
+    "level": 3,
+    "meaning": {
+      "vi": "vì, cho",
+      "en": "for; on behalf of"
+    }
+  },
+  "明白": {
+    "pinyin": "míngbai",
+    "level": 3,
+    "meaning": {
+      "vi": "hiểu, rõ",
+      "en": "understand; clear"
+    }
+  },
+  "件": {
+    "pinyin": "jiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "chiếc (áo), việc",
+      "en": "piece; measure word for clothes"
+    }
+  },
+  "了解": {
+    "pinyin": "liǎojiě",
+    "level": 3,
+    "meaning": {
+      "vi": "hiểu rõ, tìm hiểu",
+      "en": "to understand; learn about"
+    }
+  },
+  "比": {
+    "pinyin": "bǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "hơn, so với",
+      "en": "compared with; than"
+    }
+  },
+  "本子": {
+    "pinyin": "běnzi",
+    "level": 2,
+    "meaning": {
+      "vi": "quyển vở",
+      "en": "notebook"
+    }
+  },
+  "下边": {
+    "pinyin": "xiàbian",
+    "level": 2,
+    "meaning": {
+      "vi": "phía dưới",
+      "en": "below; underneath"
+    }
+  },
+  "决定": {
+    "pinyin": "juédìng",
+    "level": 3,
+    "meaning": {
+      "vi": "quyết định",
+      "en": "decide; decision"
+    }
+  },
+  "上午": {
+    "pinyin": "shàngwǔ",
+    "level": 1,
+    "meaning": {
+      "vi": "buổi sáng",
+      "en": "morning (AM)"
+    }
+  },
+  "早": {
+    "pinyin": "zǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "sớm",
+      "en": "early"
+    }
+  },
+  "办公室": {
+    "pinyin": "bàngōngshì",
+    "level": 3,
+    "meaning": {
+      "vi": "văn phòng",
+      "en": "office"
+    }
+  },
+  "学生": {
+    "pinyin": "xuésheng",
+    "level": 1,
+    "meaning": {
+      "vi": "học sinh",
+      "en": "student"
+    }
+  },
+  "大厅": {
+    "pinyin": "dàtīng",
+    "level": 4,
+    "meaning": {
+      "vi": "sảnh lớn",
+      "en": "main hall"
+    }
+  },
+  "有的": {
+    "pinyin": "yǒude",
+    "level": 1,
+    "meaning": {
+      "vi": "có cái, có người",
+      "en": "some; certain ones"
+    }
+  },
+  "进去": {
+    "pinyin": "jìnqu",
+    "level": 2,
+    "meaning": {
+      "vi": "đi vào",
+      "en": "go in"
+    }
+  },
+  "中间": {
+    "pinyin": "zhōngjiān",
+    "level": 3,
+    "meaning": {
+      "vi": "ở giữa",
+      "en": "middle; between"
+    }
+  },
+  "看见": {
+    "pinyin": "kànjiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "nhìn thấy",
+      "en": "to see"
+    }
+  },
+  "高兴": {
+    "pinyin": "gāoxìng",
+    "level": 1,
+    "meaning": {
+      "vi": "vui",
+      "en": "happy"
+    }
+  },
+  "帮忙": {
+    "pinyin": "bāngmáng",
+    "level": 2,
+    "meaning": {
+      "vi": "giúp đỡ",
+      "en": "help; lend a hand"
+    }
+  },
+  "一些": {
+    "pinyin": "yìxiē",
+    "level": 1,
+    "meaning": {
+      "vi": "một ít, vài",
+      "en": "some; a few"
+    }
+  },
+  "不错": {
+    "pinyin": "búcuò",
+    "level": 2,
+    "meaning": {
+      "vi": "không tệ, khá tốt",
+      "en": "not bad, pretty good"
+    }
+  },
+  "没错": {
+    "pinyin": "méi cuò",
+    "level": 2,
+    "meaning": {
+      "vi": "đúng rồi",
+      "en": "that's right"
+    }
+  },
+  "奶奶": {
+    "pinyin": "nǎinai",
+    "level": 2,
+    "meaning": {
+      "vi": "bà nội",
+      "en": "paternal grandmother"
+    }
+  },
+  "远": {
+    "pinyin": "yuǎn",
+    "level": 2,
+    "meaning": {
+      "vi": "xa",
+      "en": "far"
+    }
+  },
+  "那里": {
+    "pinyin": "nàlǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "chỗ kia",
+      "en": "there"
+    }
+  },
+  "长城": {
+    "pinyin": "Chángchéng",
+    "level": null,
+    "meaning": {
+      "vi": "Vạn Lý Trường Thành",
+      "en": "the Great Wall"
+    }
+  },
+  "大熊猫": {
+    "pinyin": "dàxióngmāo",
+    "level": 3,
+    "meaning": {
+      "vi": "gấu trúc lớn",
+      "en": "giant panda"
+    }
+  },
+  "毛": {
+    "pinyin": "máo",
+    "level": 3,
+    "meaning": {
+      "vi": "hào (1/10 đồng); lông",
+      "en": "mao (one tenth of a yuan); fur"
+    }
+  },
+  "看来": {
+    "pinyin": "kànlái",
+    "level": 3,
+    "meaning": {
+      "vi": "xem ra",
+      "en": "it seems"
+    }
+  },
+  "然后": {
+    "pinyin": "ránhòu",
+    "level": 3,
+    "meaning": {
+      "vi": "sau đó",
+      "en": "then; afterwards"
+    }
+  },
+  "安静": {
+    "pinyin": "ānjìng",
+    "level": 3,
+    "meaning": {
+      "vi": "yên tĩnh",
+      "en": "quiet"
+    }
+  },
+  "眼睛": {
+    "pinyin": "yǎnjing",
+    "level": 2,
+    "meaning": {
+      "vi": "mắt",
+      "en": "eyes"
+    }
+  },
+  "当": {
+    "pinyin": "dāng",
+    "level": 4,
+    "meaning": {
+      "vi": "làm, đảm nhận; khi",
+      "en": "to act as; when"
+    }
+  },
+  "感动": {
+    "pinyin": "gǎndòng",
+    "level": 4,
+    "meaning": {
+      "vi": "cảm động",
+      "en": "to be moved"
+    }
+  },
+  "好多": {
+    "pinyin": "hǎoduō",
+    "level": 3,
+    "meaning": {
+      "vi": "rất nhiều",
+      "en": "many; a lot"
+    }
+  },
+  "情况": {
+    "pinyin": "qíngkuàng",
+    "level": 4,
+    "meaning": {
+      "vi": "tình hình",
+      "en": "situation"
+    }
+  },
+  "而": {
+    "pinyin": "ér",
+    "level": 4,
+    "meaning": {
+      "vi": "mà, còn",
+      "en": "and; whereas"
+    }
+  },
+  "帮": {
+    "pinyin": "bāng",
+    "level": 2,
+    "meaning": {
+      "vi": "giúp",
+      "en": "help"
+    }
+  },
+  "那么": {
+    "pinyin": "nàme",
+    "level": 2,
+    "meaning": {
+      "vi": "như thế; vậy thì",
+      "en": "like that; then"
+    }
+  },
+  "只能": {
+    "pinyin": "zhǐ néng",
+    "level": 3,
+    "meaning": {
+      "vi": "chỉ có thể",
+      "en": "can only"
+    }
+  },
+  "通知": {
+    "pinyin": "tōngzhī",
+    "level": 4,
+    "meaning": {
+      "vi": "thông báo",
+      "en": "to notify; notice"
+    }
+  },
+  "获得": {
+    "pinyin": "huòdé",
+    "level": 4,
+    "meaning": {
+      "vi": "giành được, đạt được",
+      "en": "to obtain"
+    }
+  },
+  "发": {
+    "pinyin": "fā",
+    "level": 2,
+    "meaning": {
+      "vi": "gửi",
+      "en": "send"
+    }
+  },
+  "祝": {
+    "pinyin": "zhù",
+    "level": 4,
+    "meaning": {
+      "vi": "chúc",
+      "en": "to wish"
+    }
+  },
+  "愉快": {
+    "pinyin": "yúkuài",
+    "level": 4,
+    "meaning": {
+      "vi": "vui vẻ",
+      "en": "pleasant; happy"
+    }
+  },
+  "表现": {
+    "pinyin": "biǎoxiàn",
+    "level": 4,
+    "meaning": {
+      "vi": "biểu hiện, thể hiện",
+      "en": "performance; to show"
+    }
+  },
+  "印象": {
+    "pinyin": "yìnxiàng",
+    "level": 4,
+    "meaning": {
+      "vi": "ấn tượng",
+      "en": "impression"
+    }
+  },
+  "深": {
+    "pinyin": "shēn",
+    "level": 4,
+    "meaning": {
+      "vi": "sâu; đậm",
+      "en": "deep"
+    }
+  },
+  "吃饭": {
+    "pinyin": "chī fàn",
+    "level": 2,
+    "meaning": {
+      "vi": "ăn cơm",
+      "en": "to eat a meal"
+    }
+  },
+  "介绍": {
+    "pinyin": "jièshào",
+    "level": 2,
+    "meaning": {
+      "vi": "giới thiệu",
+      "en": "introduce"
+    }
+  },
+  "结果": {
+    "pinyin": "jiéguǒ",
+    "level": 4,
+    "meaning": {
+      "vi": "kết quả; kết quả là",
+      "en": "result; as a result"
+    }
+  },
+  "课": {
+    "pinyin": "kè",
+    "level": 1,
+    "meaning": {
+      "vi": "bài học, tiết học",
+      "en": "class; lesson"
+    }
+  },
+  "后面": {
+    "pinyin": "hòumiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "phía sau",
+      "en": "behind"
+    }
+  },
+  "屋子": {
+    "pinyin": "wūzi",
+    "level": 3,
+    "meaning": {
+      "vi": "căn phòng",
+      "en": "room; house"
+    }
+  },
+  "大大": {
+    "pinyin": "Dàda",
+    "level": null,
+    "meaning": {
+      "vi": "Đại Đại (tên chú chó)",
+      "en": "Dada (a dog's name)"
+    }
+  },
+  "正在": {
+    "pinyin": "zhèngzài",
+    "level": 1,
+    "meaning": {
+      "vi": "đang",
+      "en": "in the process of"
+    }
+  },
+  "按照": {
+    "pinyin": "ànzhào",
+    "level": 4,
+    "meaning": {
+      "vi": "theo, dựa theo",
+      "en": "according to"
+    }
+  },
+  "顺序": {
+    "pinyin": "shùnxù",
+    "level": 4,
+    "meaning": {
+      "vi": "thứ tự",
+      "en": "order; sequence"
+    }
+  },
+  "你们": {
+    "pinyin": "nǐmen",
+    "level": 1,
+    "meaning": {
+      "vi": "các bạn",
+      "en": "you (plural)"
+    }
+  },
+  "倒": {
+    "pinyin": "dào",
+    "level": 4,
+    "meaning": {
+      "vi": "đổ, rót",
+      "en": "to pour"
+    }
+  },
+  "杯": {
+    "pinyin": "bēi",
+    "level": 1,
+    "meaning": {
+      "vi": "cốc, ly (lượng từ)",
+      "en": "cup; measure word for drinks"
+    }
+  },
+  "车": {
+    "pinyin": "chē",
+    "level": 1,
+    "meaning": {
+      "vi": "xe",
+      "en": "car, vehicle"
+    }
+  },
+  "关": {
+    "pinyin": "guān",
+    "level": 3,
+    "meaning": {
+      "vi": "đóng, tắt",
+      "en": "to concern; middle character in 没关系"
+    }
+  },
+  "当然": {
+    "pinyin": "dāngrán",
+    "level": 3,
+    "meaning": {
+      "vi": "đương nhiên",
+      "en": "of course"
+    }
+  },
+  "费": {
+    "pinyin": "fèi",
+    "level": 4,
+    "meaning": {
+      "vi": "phí",
+      "en": "fee; expense"
+    }
+  },
+  "现金": {
+    "pinyin": "xiànjīn",
+    "level": 4,
+    "meaning": {
+      "vi": "tiền mặt",
+      "en": "cash"
+    }
+  },
+  "不少": {
+    "pinyin": "bù shǎo",
+    "level": 2,
+    "meaning": {
+      "vi": "không ít",
+      "en": "quite a few; not a little"
+    }
+  },
+  "支付": {
+    "pinyin": "zhīfù",
+    "level": 4,
+    "meaning": {
+      "vi": "thanh toán",
+      "en": "to pay"
+    }
+  },
+  "少": {
+    "pinyin": "shǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "ít",
+      "en": "few, little"
+    }
+  },
+  "所以": {
+    "pinyin": "suǒyǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "cho nên",
+      "en": "so; therefore"
+    }
+  },
+  "发现": {
+    "pinyin": "fāxiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "phát hiện",
+      "en": "discover; find"
+    }
+  },
+  "不太": {
+    "pinyin": "bú tài",
+    "level": 2,
+    "meaning": {
+      "vi": "không… lắm",
+      "en": "not very"
+    }
+  },
+  "今年": {
+    "pinyin": "jīnnián",
+    "level": 1,
+    "meaning": {
+      "vi": "năm nay",
+      "en": "this year"
+    }
+  },
+  "专业": {
+    "pinyin": "zhuānyè",
+    "level": 4,
+    "meaning": {
+      "vi": "chuyên ngành",
+      "en": "major; specialization"
+    }
+  },
+  "硕士": {
+    "pinyin": "shuòshì",
+    "level": 4,
+    "meaning": {
+      "vi": "thạc sĩ",
+      "en": "master's degree"
+    }
+  },
+  "毕业": {
+    "pinyin": "bìyè",
+    "level": 4,
+    "meaning": {
+      "vi": "tốt nghiệp",
+      "en": "to graduate"
+    }
+  },
+  "后来": {
+    "pinyin": "hòulái",
+    "level": 3,
+    "meaning": {
+      "vi": "sau đó, về sau",
+      "en": "later; afterwards"
+    }
+  },
+  "虽然": {
+    "pinyin": "suīrán",
+    "level": 2,
+    "meaning": {
+      "vi": "tuy, mặc dù",
+      "en": "although"
+    }
+  },
+  "辛苦": {
+    "pinyin": "xīnkǔ",
+    "level": 4,
+    "meaning": {
+      "vi": "vất vả",
+      "en": "hard; tiring"
+    }
+  },
+  "但是": {
+    "pinyin": "dànshì",
+    "level": 2,
+    "meaning": {
+      "vi": "nhưng",
+      "en": "but; however"
+    }
+  },
+  "开心": {
+    "pinyin": "kāixīn",
+    "level": 3,
+    "meaning": {
+      "vi": "vui vẻ",
+      "en": "happy"
+    }
+  },
+  "熟悉": {
+    "pinyin": "shúxi",
+    "level": 4,
+    "meaning": {
+      "vi": "quen thuộc",
+      "en": "familiar with"
+    }
+  },
+  "哪": {
+    "pinyin": "nǎ",
+    "level": 1,
+    "meaning": {
+      "vi": "nào",
+      "en": "which"
+    }
+  },
+  "店": {
+    "pinyin": "diàn",
+    "level": 1,
+    "meaning": {
+      "vi": "cửa hàng, tiệm",
+      "en": "shop; store"
+    }
+  },
+  "哪个": {
+    "pinyin": "nǎge",
+    "level": 1,
+    "meaning": {
+      "vi": "cái nào",
+      "en": "which one"
+    }
+  },
+  "老": {
+    "pinyin": "lǎo",
+    "level": 2,
+    "meaning": {
+      "vi": "già, cũ",
+      "en": "old"
+    }
+  },
+  "可": {
+    "pinyin": "kě",
+    "level": 3,
+    "meaning": {
+      "vi": "nhưng; có thể",
+      "en": "but; may"
+    }
+  },
+  "旁边": {
+    "pinyin": "pángbiān",
+    "level": 2,
+    "meaning": {
+      "vi": "bên cạnh",
+      "en": "beside; next to"
+    }
+  },
+  "往": {
+    "pinyin": "wǎng",
+    "level": 2,
+    "meaning": {
+      "vi": "về phía",
+      "en": "toward"
+    }
+  },
+  "右": {
+    "pinyin": "yòu",
+    "level": 2,
+    "meaning": {
+      "vi": "phải",
+      "en": "right (side)"
+    }
+  },
+  "步": {
+    "pinyin": "bù",
+    "level": 4,
+    "meaning": {
+      "vi": "bước",
+      "en": "step"
+    }
+  },
+  "顺便": {
+    "pinyin": "shùnbiàn",
+    "level": 4,
+    "meaning": {
+      "vi": "tiện thể",
+      "en": "by the way; while at it"
+    }
+  },
+  "声": {
+    "pinyin": "shēng",
+    "level": 3,
+    "meaning": {
+      "vi": "tiếng",
+      "en": "sound; voice"
+    }
+  },
+  "愿意": {
+    "pinyin": "yuànyì",
+    "level": 3,
+    "meaning": {
+      "vi": "bằng lòng",
+      "en": "be willing to"
+    }
+  },
+  "有关": {
+    "pinyin": "yǒuguān",
+    "level": 3,
+    "meaning": {
+      "vi": "có liên quan",
+      "en": "related to"
+    }
+  },
+  "相同": {
+    "pinyin": "xiāngtóng",
+    "level": 4,
+    "meaning": {
+      "vi": "giống nhau",
+      "en": "the same"
+    }
+  },
+  "回家": {
+    "pinyin": "huí jiā",
+    "level": 2,
+    "meaning": {
+      "vi": "về nhà",
+      "en": "go home"
+    }
+  },
+  "到处": {
+    "pinyin": "dàochù",
+    "level": 3,
+    "meaning": {
+      "vi": "khắp nơi",
+      "en": "everywhere"
+    }
+  },
+  "前": {
+    "pinyin": "qián",
+    "level": 1,
+    "meaning": {
+      "vi": "trước",
+      "en": "before; in front"
+    }
+  },
+  "养": {
+    "pinyin": "yǎng",
+    "level": 3,
+    "meaning": {
+      "vi": "nuôi",
+      "en": "to raise; keep"
+    }
+  },
+  "黄色": {
+    "pinyin": "huángsè",
+    "level": 3,
+    "meaning": {
+      "vi": "màu vàng",
+      "en": "yellow"
+    }
+  },
+  "猫": {
+    "pinyin": "māo",
+    "level": 1,
+    "meaning": {
+      "vi": "mèo",
+      "en": "cat"
+    }
+  },
+  "椅子": {
+    "pinyin": "yǐzi",
+    "level": 1,
+    "meaning": {
+      "vi": "cái ghế",
+      "en": "chair"
+    }
+  },
+  "只是": {
+    "pinyin": "zhǐshì",
+    "level": 3,
+    "meaning": {
+      "vi": "chỉ là",
+      "en": "only; just"
+    }
+  },
+  "睡": {
+    "pinyin": "shuì",
+    "level": 1,
+    "meaning": {
+      "vi": "ngủ",
+      "en": "sleep"
+    }
+  },
+  "极": {
+    "pinyin": "jí",
+    "level": 3,
+    "meaning": {
+      "vi": "cực kỳ",
+      "en": "extremely"
+    }
+  },
+  "放心": {
+    "pinyin": "fàngxīn",
+    "level": 3,
+    "meaning": {
+      "vi": "yên tâm",
+      "en": "rest assured"
+    }
+  },
+  "一边": {
+    "pinyin": "yìbiān",
+    "level": 3,
+    "meaning": {
+      "vi": "vừa… vừa…",
+      "en": "while; at the same time"
+    }
+  },
+  "生意": {
+    "pinyin": "shēngyi",
+    "level": 4,
+    "meaning": {
+      "vi": "việc buôn bán",
+      "en": "business"
+    }
+  },
+  "网购": {
+    "pinyin": "wǎnggòu",
+    "level": 4,
+    "meaning": {
+      "vi": "mua hàng online",
+      "en": "online shopping"
+    }
+  },
+  "价格": {
+    "pinyin": "jiàgé",
+    "level": 4,
+    "meaning": {
+      "vi": "giá cả",
+      "en": "price"
+    }
+  },
+  "这里": {
+    "pinyin": "zhèlǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "ở đây",
+      "en": "here"
+    }
+  },
+  "便宜": {
+    "pinyin": "piányi",
+    "level": 1,
+    "meaning": {
+      "vi": "rẻ",
+      "en": "inexpensive"
+    }
+  },
+  "客人": {
+    "pinyin": "kèrén",
+    "level": 2,
+    "meaning": {
+      "vi": "khách",
+      "en": "guest; customer"
+    }
+  },
+  "林小云": {
+    "pinyin": "Lín Xiǎoyún",
+    "level": null,
+    "meaning": {
+      "vi": "Lâm Tiểu Vân (vợ quá cố của ông Chu)",
+      "en": "Lin Xiaoyun (Grandpa Zhou's late wife)"
+    }
+  },
+  "离开": {
+    "pinyin": "líkāi",
+    "level": 3,
+    "meaning": {
+      "vi": "rời đi",
+      "en": "leave; depart"
+    }
+  },
+  "管": {
+    "pinyin": "guǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "quản, lo",
+      "en": "to manage; take care of"
+    }
+  },
+  "坚持": {
+    "pinyin": "jiānchí",
+    "level": 3,
+    "meaning": {
+      "vi": "kiên trì",
+      "en": "to persist"
+    }
+  },
+  "房租": {
+    "pinyin": "fángzū",
+    "level": 4,
+    "meaning": {
+      "vi": "tiền thuê nhà",
+      "en": "rent (payment)"
+    }
+  },
+  "加": {
+    "pinyin": "jiā",
+    "level": 3,
+    "meaning": {
+      "vi": "thêm, cộng",
+      "en": "to add"
+    }
+  },
+  "千": {
+    "pinyin": "qiān",
+    "level": 1,
+    "meaning": {
+      "vi": "nghìn",
+      "en": "thousand"
+    }
+  },
+  "变成": {
+    "pinyin": "biànchéng",
+    "level": 3,
+    "meaning": {
+      "vi": "trở thành",
+      "en": "become; turn into"
+    }
+  },
+  "贵": {
+    "pinyin": "guì",
+    "level": 1,
+    "meaning": {
+      "vi": "đắt",
+      "en": "expensive"
+    }
+  },
+  "卖": {
+    "pinyin": "mài",
+    "level": 1,
+    "meaning": {
+      "vi": "bán",
+      "en": "sell"
+    }
+  },
+  "办法": {
+    "pinyin": "bànfǎ",
+    "level": 3,
+    "meaning": {
+      "vi": "cách, biện pháp",
+      "en": "way; method"
+    }
+  },
+  "离": {
+    "pinyin": "lí",
+    "level": 2,
+    "meaning": {
+      "vi": "cách (xa/gần)",
+      "en": "away from; from"
+    }
+  },
+  "市区": {
+    "pinyin": "shìqū",
+    "level": 4,
+    "meaning": {
+      "vi": "nội thành",
+      "en": "urban area"
+    }
+  },
+  "近": {
+    "pinyin": "jìn",
+    "level": 2,
+    "meaning": {
+      "vi": "gần",
+      "en": "near"
+    }
+  },
+  "交通": {
+    "pinyin": "jiāotōng",
+    "level": 4,
+    "meaning": {
+      "vi": "giao thông",
+      "en": "traffic; transportation"
+    }
+  },
+  "方便": {
+    "pinyin": "fāngbiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "tiện lợi",
+      "en": "convenient"
+    }
+  },
+  "咖啡店": {
+    "pinyin": "kāfēidiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "quán cà phê",
+      "en": "coffee shop"
+    }
+  },
+  "打算": {
+    "pinyin": "dǎsuàn",
+    "level": 3,
+    "meaning": {
+      "vi": "định, dự định",
+      "en": "plan; intend"
+    }
+  },
+  "见": {
+    "pinyin": "jiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "gặp",
+      "en": "meet; see"
+    }
+  },
+  "小云": {
+    "pinyin": "Xiǎoyún",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Vân",
+      "en": "Xiaoyun"
+    }
+  },
+  "常": {
+    "pinyin": "cháng",
+    "level": 2,
+    "meaning": {
+      "vi": "thường",
+      "en": "often"
+    }
+  },
+  "难过": {
+    "pinyin": "nánguò",
+    "level": 3,
+    "meaning": {
+      "vi": "buồn",
+      "en": "sad; upset"
+    }
+  },
+  "几乎": {
+    "pinyin": "jīhū",
+    "level": 3,
+    "meaning": {
+      "vi": "hầu như",
+      "en": "almost"
+    }
+  },
+  "楼下": {
+    "pinyin": "lóuxià",
+    "level": 2,
+    "meaning": {
+      "vi": "dưới lầu",
+      "en": "downstairs"
+    }
+  },
+  "研究生": {
+    "pinyin": "yánjiūshēng",
+    "level": 4,
+    "meaning": {
+      "vi": "nghiên cứu sinh, cao học",
+      "en": "graduate student"
+    }
+  },
+  "星期天": {
+    "pinyin": "Xīngqītiān",
+    "level": 1,
+    "meaning": {
+      "vi": "Chủ nhật",
+      "en": "Sunday"
+    }
+  },
+  "下楼": {
+    "pinyin": "xià lóu",
+    "level": 2,
+    "meaning": {
+      "vi": "xuống lầu",
+      "en": "go downstairs"
+    }
+  },
+  "垃圾": {
+    "pinyin": "lājī",
+    "level": 4,
+    "meaning": {
+      "vi": "rác",
+      "en": "trash"
+    }
+  },
+  "身边": {
+    "pinyin": "shēnbiān",
+    "level": 3,
+    "meaning": {
+      "vi": "bên cạnh",
+      "en": "at one's side"
+    }
+  },
+  "个子": {
+    "pinyin": "gèzi",
+    "level": 2,
+    "meaning": {
+      "vi": "vóc dáng",
+      "en": "height; stature"
+    }
+  },
+  "穿": {
+    "pinyin": "chuān",
+    "level": 1,
+    "meaning": {
+      "vi": "mặc",
+      "en": "wear"
+    }
+  },
+  "大衣": {
+    "pinyin": "dàyī",
+    "level": 3,
+    "meaning": {
+      "vi": "áo khoác dài",
+      "en": "overcoat"
+    }
+  },
+  "儿子": {
+    "pinyin": "érzi",
+    "level": 1,
+    "meaning": {
+      "vi": "con trai",
+      "en": "son"
+    }
+  },
+  "高远": {
+    "pinyin": "Gāo Yuǎn",
+    "level": null,
+    "meaning": {
+      "vi": "Cao Viễn (cháu cô Cao)",
+      "en": "Gao Yuan (Auntie Gao's grandson)"
+    }
+  },
+  "北京大学": {
+    "pinyin": "Běijīng Dàxué",
+    "level": null,
+    "meaning": {
+      "vi": "Đại học Bắc Kinh",
+      "en": "Peking University"
+    }
+  },
+  "周末": {
+    "pinyin": "zhōumò",
+    "level": 3,
+    "meaning": {
+      "vi": "cuối tuần",
+      "en": "weekend"
+    }
+  },
+  "常常": {
+    "pinyin": "chángcháng",
+    "level": 3,
+    "meaning": {
+      "vi": "thường thường",
+      "en": "often"
+    }
+  },
+  "回来": {
+    "pinyin": "huílai",
+    "level": 2,
+    "meaning": {
+      "vi": "trở về",
+      "en": "to come back"
+    }
+  },
+  "楼上": {
+    "pinyin": "lóushàng",
+    "level": 2,
+    "meaning": {
+      "vi": "trên lầu",
+      "en": "upstairs"
+    }
+  },
+  "法国": {
+    "pinyin": "Fǎguó",
+    "level": null,
+    "meaning": {
+      "vi": "nước Pháp",
+      "en": "France"
+    }
+  },
+  "特别": {
+    "pinyin": "tèbié",
+    "level": 3,
+    "meaning": {
+      "vi": "đặc biệt",
+      "en": "especially; special"
+    }
+  },
+  "差": {
+    "pinyin": "chà",
+    "level": 3,
+    "meaning": {
+      "vi": "kém, thiếu",
+      "en": "lack; fall short"
+    }
+  },
+  "研究": {
+    "pinyin": "yánjiū",
+    "level": 4,
+    "meaning": {
+      "vi": "nghiên cứu",
+      "en": "to research; research"
+    }
+  },
+  "简单": {
+    "pinyin": "jiǎndān",
+    "level": 3,
+    "meaning": {
+      "vi": "đơn giản",
+      "en": "simple"
+    }
+  },
+  "聪明": {
+    "pinyin": "cōngming",
+    "level": 3,
+    "meaning": {
+      "vi": "thông minh",
+      "en": "clever; smart"
+    }
+  },
+  "做饭": {
+    "pinyin": "zuò fàn",
+    "level": 1,
+    "meaning": {
+      "vi": "nấu cơm",
+      "en": "cook a meal"
+    }
+  },
+  "听说": {
+    "pinyin": "tīngshuō",
+    "level": 3,
+    "meaning": {
+      "vi": "nghe nói",
+      "en": "hear that; be told"
+    }
+  },
+  "最近": {
+    "pinyin": "zuìjìn",
+    "level": 3,
+    "meaning": {
+      "vi": "gần đây",
+      "en": "recently"
+    }
+  },
+  "不好意思": {
+    "pinyin": "bù hǎoyìsi",
+    "level": 2,
+    "meaning": {
+      "vi": "ngại quá, xin lỗi",
+      "en": "sorry; embarrassed"
+    }
+  },
+  "点": {
+    "pinyin": "diǎn",
+    "level": 1,
+    "meaning": {
+      "vi": "giờ",
+      "en": "o'clock"
+    }
+  },
+  "提供": {
+    "pinyin": "tígōng",
+    "level": 4,
+    "meaning": {
+      "vi": "cung cấp",
+      "en": "to provide"
+    }
+  },
+  "帮助": {
+    "pinyin": "bāngzhù",
+    "level": 3,
+    "meaning": {
+      "vi": "giúp đỡ",
+      "en": "help; assist"
+    }
+  },
+  "同意": {
+    "pinyin": "tóngyì",
+    "level": 3,
+    "meaning": {
+      "vi": "đồng ý",
+      "en": "agree"
+    }
+  },
+  "上楼": {
+    "pinyin": "shàng lóu",
+    "level": 2,
+    "meaning": {
+      "vi": "lên lầu",
+      "en": "go upstairs"
+    }
+  },
+  "商店": {
+    "pinyin": "shāngdiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "cửa hàng",
+      "en": "shop, store"
+    }
+  },
+  "颜色": {
+    "pinyin": "yánsè",
+    "level": 2,
+    "meaning": {
+      "vi": "màu sắc",
+      "en": "color"
+    }
+  },
+  "实在": {
+    "pinyin": "shízài",
+    "level": 4,
+    "meaning": {
+      "vi": "thật sự",
+      "en": "indeed; really"
+    }
+  },
+  "引起": {
+    "pinyin": "yǐnqǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "gây ra",
+      "en": "to cause; arouse"
+    }
+  },
+  "兴趣": {
+    "pinyin": "xìngqù",
+    "level": 3,
+    "meaning": {
+      "vi": "hứng thú",
+      "en": "interest"
+    }
+  },
+  "客气": {
+    "pinyin": "kèqi",
+    "level": 3,
+    "meaning": {
+      "vi": "khách sáo",
+      "en": "polite; formal"
+    }
+  },
+  "总": {
+    "pinyin": "zǒng",
+    "level": 3,
+    "meaning": {
+      "vi": "luôn, lúc nào cũng",
+      "en": "always"
+    }
+  },
+  "懂": {
+    "pinyin": "dǒng",
+    "level": 2,
+    "meaning": {
+      "vi": "hiểu",
+      "en": "understand"
+    }
+  },
+  "那儿": {
+    "pinyin": "nàr",
+    "level": 1,
+    "meaning": {
+      "vi": "chỗ đó",
+      "en": "there"
+    }
+  },
+  "床": {
+    "pinyin": "chuáng",
+    "level": 2,
+    "meaning": {
+      "vi": "giường",
+      "en": "bed"
+    }
+  },
+  "页": {
+    "pinyin": "yè",
+    "level": 3,
+    "meaning": {
+      "vi": "trang",
+      "en": "page"
+    }
+  },
+  "晚饭": {
+    "pinyin": "wǎnfàn",
+    "level": 1,
+    "meaning": {
+      "vi": "bữa tối",
+      "en": "dinner"
+    }
+  },
+  "客厅": {
+    "pinyin": "kètīng",
+    "level": 4,
+    "meaning": {
+      "vi": "phòng khách",
+      "en": "living room"
+    }
+  },
+  "鲜花": {
+    "pinyin": "xiānhuā",
+    "level": 4,
+    "meaning": {
+      "vi": "hoa tươi",
+      "en": "fresh flowers"
+    }
+  },
+  "姐姐": {
+    "pinyin": "jiějie",
+    "level": 1,
+    "meaning": {
+      "vi": "chị gái",
+      "en": "older sister"
+    }
+  },
+  "王一雪": {
+    "pinyin": "Wáng Yīxuě",
+    "level": null,
+    "meaning": {
+      "vi": "Vương Nhất Tuyết",
+      "en": "Wang Yixue"
+    }
+  },
+  "丈夫": {
+    "pinyin": "zhàngfu",
+    "level": 2,
+    "meaning": {
+      "vi": "chồng",
+      "en": "husband"
+    }
+  },
+  "刘明": {
+    "pinyin": "Liú Míng",
+    "level": null,
+    "meaning": {
+      "vi": "Lưu Minh (bác sĩ)",
+      "en": "Liu Ming (a doctor)"
+    }
+  },
+  "小雪": {
+    "pinyin": "Xiǎoxuě",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Tuyết",
+      "en": "Xiaoxue (given name)"
+    }
+  },
+  "小明": {
+    "pinyin": "Xiǎomíng",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Minh",
+      "en": "Xiaoming (given name)"
+    }
+  },
+  "过来": {
+    "pinyin": "guòlai",
+    "level": 2,
+    "meaning": {
+      "vi": "qua đây",
+      "en": "come over here"
+    }
+  },
+  "外国": {
+    "pinyin": "wàiguó",
+    "level": 2,
+    "meaning": {
+      "vi": "nước ngoài",
+      "en": "foreign country"
+    }
+  },
+  "先生": {
+    "pinyin": "xiānsheng",
+    "level": 1,
+    "meaning": {
+      "vi": "ông, anh (lịch sự)",
+      "en": "Mr., sir"
+    }
+  },
+  "杨同乐": {
+    "pinyin": "Yáng Tónglè",
+    "level": null,
+    "meaning": {
+      "vi": "Dương Đồng Lạc",
+      "en": "Yang Tongle"
+    }
+  },
+  "同事": {
+    "pinyin": "tóngshì",
+    "level": 3,
+    "meaning": {
+      "vi": "đồng nghiệp",
+      "en": "colleague"
+    }
+  },
+  "男朋友": {
+    "pinyin": "nánpéngyou",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn trai",
+      "en": "boyfriend"
+    }
+  },
+  "春天": {
+    "pinyin": "chūntiān",
+    "level": 3,
+    "meaning": {
+      "vi": "mùa xuân",
+      "en": "spring"
+    }
+  },
+  "结婚": {
+    "pinyin": "jiéhūn",
+    "level": 3,
+    "meaning": {
+      "vi": "kết hôn",
+      "en": "marry; get married"
+    }
+  },
+  "上海": {
+    "pinyin": "Shànghǎi",
+    "level": null,
+    "meaning": {
+      "vi": "Thượng Hải",
+      "en": "Shanghai"
+    }
+  },
+  "见面": {
+    "pinyin": "jiànmiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "gặp mặt",
+      "en": "meet"
+    }
+  },
+  "以为": {
+    "pinyin": "yǐwéi",
+    "level": 3,
+    "meaning": {
+      "vi": "tưởng rằng",
+      "en": "think mistakenly; assume"
+    }
+  },
+  "挺": {
+    "pinyin": "tǐng",
+    "level": 3,
+    "meaning": {
+      "vi": "khá, rất",
+      "en": "quite; rather"
+    }
+  },
+  "脸": {
+    "pinyin": "liǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "mặt",
+      "en": "face"
+    }
+  },
+  "杨叔叔": {
+    "pinyin": "Yáng shūshu",
+    "level": null,
+    "meaning": {
+      "vi": "chú Dương",
+      "en": "Uncle Yang"
+    }
+  },
+  "旅游": {
+    "pinyin": "lǚyóu",
+    "level": 2,
+    "meaning": {
+      "vi": "du lịch",
+      "en": "travel; tourism"
+    }
+  },
+  "计划": {
+    "pinyin": "jìhuà",
+    "level": 4,
+    "meaning": {
+      "vi": "kế hoạch",
+      "en": "plan; to plan"
+    }
+  },
+  "哈尔滨": {
+    "pinyin": "Hā’ěrbīn",
+    "level": null,
+    "meaning": {
+      "vi": "Cáp Nhĩ Tân (thành phố phía bắc Trung Quốc)",
+      "en": "Harbin (city in northeastern China)"
+    }
+  },
+  "开车": {
+    "pinyin": "kāichē",
+    "level": 1,
+    "meaning": {
+      "vi": "lái xe",
+      "en": "drive"
+    }
+  },
+  "北方": {
+    "pinyin": "běifāng",
+    "level": 3,
+    "meaning": {
+      "vi": "miền Bắc, phương Bắc",
+      "en": "north; northern region"
+    }
+  },
+  "雪": {
+    "pinyin": "xuě",
+    "level": 1,
+    "meaning": {
+      "vi": "tuyết",
+      "en": "snow"
+    }
+  },
+  "医生": {
+    "pinyin": "yīshēng",
+    "level": 1,
+    "meaning": {
+      "vi": "bác sĩ",
+      "en": "doctor"
+    }
+  },
+  "交流": {
+    "pinyin": "jiāoliú",
+    "level": 4,
+    "meaning": {
+      "vi": "giao lưu",
+      "en": "to communicate; exchange"
+    }
+  },
+  "意思": {
+    "pinyin": "yìsi",
+    "level": 2,
+    "meaning": {
+      "vi": "ý nghĩa",
+      "en": "meaning"
+    }
+  },
+  "再见": {
+    "pinyin": "zàijiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "tạm biệt",
+      "en": "goodbye"
+    }
+  },
+  "地图": {
+    "pinyin": "dìtú",
+    "level": 3,
+    "meaning": {
+      "vi": "bản đồ",
+      "en": "map"
+    }
+  },
+  "乱": {
+    "pinyin": "luàn",
+    "level": 4,
+    "meaning": {
+      "vi": "lộn xộn, bừa",
+      "en": "messy; chaotic"
+    }
+  },
+  "日": {
+    "pinyin": "rì",
+    "level": 1,
+    "meaning": {
+      "vi": "ngày",
+      "en": "day; date"
+    }
+  },
+  "声音": {
+    "pinyin": "shēngyīn",
+    "level": 3,
+    "meaning": {
+      "vi": "âm thanh, giọng",
+      "en": "sound; voice"
+    }
+  },
+  "上课": {
+    "pinyin": "shàngkè",
+    "level": 1,
+    "meaning": {
+      "vi": "vào lớp, lên lớp",
+      "en": "attend class"
+    }
+  },
+  "起床": {
+    "pinyin": "qǐchuáng",
+    "level": 1,
+    "meaning": {
+      "vi": "thức dậy",
+      "en": "get up"
+    }
+  },
+  "难看": {
+    "pinyin": "nánkàn",
+    "level": 3,
+    "meaning": {
+      "vi": "xấu",
+      "en": "ugly; unpleasant to look at"
+    }
+  },
+  "听见": {
+    "pinyin": "tīngjiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "nghe thấy",
+      "en": "hear"
+    }
+  },
+  "否则": {
+    "pinyin": "fǒuzé",
+    "level": 4,
+    "meaning": {
+      "vi": "nếu không thì",
+      "en": "otherwise"
+    }
+  },
+  "后悔": {
+    "pinyin": "hòuhuǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "hối hận",
+      "en": "to regret"
+    }
+  },
+  "别的": {
+    "pinyin": "biéde",
+    "level": 3,
+    "meaning": {
+      "vi": "cái khác",
+      "en": "other; another"
+    }
+  },
+  "句": {
+    "pinyin": "jù",
+    "level": 3,
+    "meaning": {
+      "vi": "câu",
+      "en": "sentence; measure word for sentences"
+    }
+  },
+  "该": {
+    "pinyin": "gāi",
+    "level": 3,
+    "meaning": {
+      "vi": "nên, phải; đến lượt",
+      "en": "should; ought to"
+    }
+  },
+  "女孩儿": {
+    "pinyin": "nǚháir",
+    "level": 2,
+    "meaning": {
+      "vi": "cô bé",
+      "en": "girl"
+    }
+  },
+  "对不起": {
+    "pinyin": "duìbuqǐ",
+    "level": 1,
+    "meaning": {
+      "vi": "xin lỗi",
+      "en": "sorry"
+    }
+  },
+  "打扰": {
+    "pinyin": "dǎrǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "làm phiền",
+      "en": "to disturb"
+    }
+  },
+  "没事": {
+    "pinyin": "méishì",
+    "level": 1,
+    "meaning": {
+      "vi": "không sao",
+      "en": "it's okay"
+    }
+  },
+  "头": {
+    "pinyin": "tóu",
+    "level": 2,
+    "meaning": {
+      "vi": "đầu",
+      "en": "head"
+    }
+  },
+  "失去": {
+    "pinyin": "shīqù",
+    "level": 4,
+    "meaning": {
+      "vi": "mất đi",
+      "en": "to lose"
+    }
+  },
+  "最好": {
+    "pinyin": "zuìhǎo",
+    "level": 3,
+    "meaning": {
+      "vi": "tốt nhất là",
+      "en": "had better; best"
+    }
+  },
+  "从小": {
+    "pinyin": "cóngxiǎo",
+    "level": 2,
+    "meaning": {
+      "vi": "từ nhỏ",
+      "en": "since childhood"
+    }
+  },
+  "误会": {
+    "pinyin": "wùhuì",
+    "level": 4,
+    "meaning": {
+      "vi": "hiểu lầm",
+      "en": "misunderstanding; to misunderstand"
+    }
+  },
+  "得到": {
+    "pinyin": "dédào",
+    "level": 3,
+    "meaning": {
+      "vi": "nhận được, đạt được",
+      "en": "to obtain"
+    }
+  },
+  "谈": {
+    "pinyin": "tán",
+    "level": 4,
+    "meaning": {
+      "vi": "nói chuyện, bàn",
+      "en": "to talk; discuss"
+    }
+  },
+  "下课": {
+    "pinyin": "xiàkè",
+    "level": 1,
+    "meaning": {
+      "vi": "tan học",
+      "en": "finish class"
+    }
+  },
+  "偶尔": {
+    "pinyin": "ǒu'ěr",
+    "level": 4,
+    "meaning": {
+      "vi": "thỉnh thoảng",
+      "en": "occasionally"
+    }
+  },
+  "秋天": {
+    "pinyin": "qiūtiān",
+    "level": 3,
+    "meaning": {
+      "vi": "mùa thu",
+      "en": "autumn"
+    }
+  },
+  "分开": {
+    "pinyin": "fēnkāi",
+    "level": 3,
+    "meaning": {
+      "vi": "tách ra, xa nhau",
+      "en": "separate; part"
+    }
+  },
+  "脚": {
+    "pinyin": "jiǎo",
+    "level": 3,
+    "meaning": {
+      "vi": "chân, bàn chân",
+      "en": "foot"
+    }
+  },
+  "敢": {
+    "pinyin": "gǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "dám",
+      "en": "to dare"
+    }
+  },
+  "生气": {
+    "pinyin": "shēngqì",
+    "level": 3,
+    "meaning": {
+      "vi": "tức giận",
+      "en": "angry"
+    }
+  },
+  "之间": {
+    "pinyin": "zhījiān",
+    "level": 4,
+    "meaning": {
+      "vi": "giữa",
+      "en": "between"
+    }
+  },
+  "发生": {
+    "pinyin": "fāshēng",
+    "level": 3,
+    "meaning": {
+      "vi": "xảy ra",
+      "en": "happen; occur"
+    }
+  },
+  "亮": {
+    "pinyin": "liàng",
+    "level": 4,
+    "meaning": {
+      "vi": "sáng",
+      "en": "bright"
+    }
+  },
+  "习惯": {
+    "pinyin": "xíguàn",
+    "level": 3,
+    "meaning": {
+      "vi": "thói quen; quen",
+      "en": "habit; be used to"
+    }
+  },
+  "注意": {
+    "pinyin": "zhùyì",
+    "level": 3,
+    "meaning": {
+      "vi": "chú ý",
+      "en": "pay attention"
+    }
+  },
+  "后": {
+    "pinyin": "hòu",
+    "level": 1,
+    "meaning": {
+      "vi": "sau",
+      "en": "after; behind"
+    }
+  },
+  "对方": {
+    "pinyin": "duìfāng",
+    "level": 4,
+    "meaning": {
+      "vi": "đối phương, bên kia",
+      "en": "the other person"
+    }
+  },
+  "友情": {
+    "pinyin": "yǒuqíng",
+    "level": 4,
+    "meaning": {
+      "vi": "tình bạn",
+      "en": "friendship"
+    }
+  },
+  "理解": {
+    "pinyin": "lǐjiě",
+    "level": 4,
+    "meaning": {
+      "vi": "hiểu, thông cảm",
+      "en": "to understand"
+    }
+  },
+  "面对": {
+    "pinyin": "miànduì",
+    "level": 4,
+    "meaning": {
+      "vi": "đối mặt",
+      "en": "to face"
+    }
+  },
+  "上来": {
+    "pinyin": "shànglai",
+    "level": 2,
+    "meaning": {
+      "vi": "lên (đây)",
+      "en": "come up (toward the speaker)"
+    }
+  },
+  "面条儿": {
+    "pinyin": "miàntiáor",
+    "level": 1,
+    "meaning": {
+      "vi": "mì sợi",
+      "en": "noodles"
+    }
+  },
+  "鸡蛋": {
+    "pinyin": "jīdàn",
+    "level": 1,
+    "meaning": {
+      "vi": "trứng gà",
+      "en": "egg"
+    }
+  },
+  "口": {
+    "pinyin": "kǒu",
+    "level": 1,
+    "meaning": {
+      "vi": "miệng; (lượng từ người)",
+      "en": "mouth; measure word for family members"
+    }
+  },
+  "尽管": {
+    "pinyin": "jǐnguǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "mặc dù",
+      "en": "although"
+    }
+  },
+  "希望": {
+    "pinyin": "xīwàng",
+    "level": 2,
+    "meaning": {
+      "vi": "hy vọng",
+      "en": "hope; wish"
+    }
+  },
+  "其实": {
+    "pinyin": "qíshí",
+    "level": 3,
+    "meaning": {
+      "vi": "thật ra",
+      "en": "actually"
+    }
+  },
+  "那样": {
+    "pinyin": "nàyàng",
+    "level": 2,
+    "meaning": {
+      "vi": "như thế kia",
+      "en": "like that"
+    }
+  },
+  "筷子": {
+    "pinyin": "kuàizi",
+    "level": 3,
+    "meaning": {
+      "vi": "đũa",
+      "en": "chopsticks"
+    }
+  },
+  "奶茶": {
+    "pinyin": "nǎichá",
+    "level": 2,
+    "meaning": {
+      "vi": "trà sữa",
+      "en": "milk tea"
+    }
+  },
+  "直接": {
+    "pinyin": "zhíjiē",
+    "level": 4,
+    "meaning": {
+      "vi": "trực tiếp",
+      "en": "directly"
+    }
+  },
+  "支持": {
+    "pinyin": "zhīchí",
+    "level": 4,
+    "meaning": {
+      "vi": "ủng hộ",
+      "en": "to support"
+    }
+  },
+  "外边": {
+    "pinyin": "wàibian",
+    "level": 1,
+    "meaning": {
+      "vi": "bên ngoài",
+      "en": "outside"
+    }
+  },
+  "十字路口": {
+    "pinyin": "shízì lùkǒu",
+    "level": 4,
+    "meaning": {
+      "vi": "ngã tư",
+      "en": "intersection"
+    }
+  },
+  "需要": {
+    "pinyin": "xūyào",
+    "level": 3,
+    "meaning": {
+      "vi": "cần",
+      "en": "need"
+    }
+  },
+  "花奶奶": {
+    "pinyin": "Huā nǎinai",
+    "level": null,
+    "meaning": {
+      "vi": "bà Hoa (bà bán hoa)",
+      "en": "Grandma Hua (the flower seller)"
+    }
+  },
+  "红绿灯": {
+    "pinyin": "hóng-lǜdēng",
+    "level": 3,
+    "meaning": {
+      "vi": "đèn giao thông",
+      "en": "traffic light"
+    }
+  },
+  "换": {
+    "pinyin": "huàn",
+    "level": 3,
+    "meaning": {
+      "vi": "đổi",
+      "en": "change; exchange"
+    }
+  },
+  "路口": {
+    "pinyin": "lùkǒu",
+    "level": 3,
+    "meaning": {
+      "vi": "giao lộ, đầu đường",
+      "en": "intersection"
+    }
+  },
+  "漂亮": {
+    "pinyin": "piàoliang",
+    "level": 1,
+    "meaning": {
+      "vi": "đẹp",
+      "en": "beautiful"
+    }
+  },
+  "李文": {
+    "pinyin": "Lǐ Wén",
+    "level": null,
+    "meaning": {
+      "vi": "Lý Văn",
+      "en": "Li Wen"
+    }
+  },
+  "国": {
+    "pinyin": "guó",
+    "level": 1,
+    "meaning": {
+      "vi": "nước, quốc gia",
+      "en": "country"
+    }
+  },
+  "这儿": {
+    "pinyin": "zhèr",
+    "level": 1,
+    "meaning": {
+      "vi": "ở đây",
+      "en": "here"
+    }
+  },
+  "博士": {
+    "pinyin": "bóshì",
+    "level": 4,
+    "meaning": {
+      "vi": "tiến sĩ",
+      "en": "doctoral degree; PhD"
+    }
+  },
+  "方向": {
+    "pinyin": "fāngxiàng",
+    "level": 3,
+    "meaning": {
+      "vi": "phương hướng",
+      "en": "direction"
+    }
+  },
+  "健康": {
+    "pinyin": "jiànkāng",
+    "level": 3,
+    "meaning": {
+      "vi": "khỏe mạnh",
+      "en": "healthy"
+    }
+  },
+  "开学": {
+    "pinyin": "kāixué",
+    "level": 2,
+    "meaning": {
+      "vi": "khai giảng, vào học",
+      "en": "start of a school term"
+    }
+  },
+  "医院": {
+    "pinyin": "yīyuàn",
+    "level": 1,
+    "meaning": {
+      "vi": "bệnh viện",
+      "en": "hospital"
+    }
+  },
+  "面前": {
+    "pinyin": "miànqián",
+    "level": 3,
+    "meaning": {
+      "vi": "trước mặt",
+      "en": "in front of"
+    }
+  },
+  "耐心": {
+    "pinyin": "nàixīn",
+    "level": 4,
+    "meaning": {
+      "vi": "kiên nhẫn",
+      "en": "patience; patient"
+    }
+  },
+  "身体": {
+    "pinyin": "shēntǐ",
+    "level": 2,
+    "meaning": {
+      "vi": "cơ thể, sức khỏe",
+      "en": "body; health"
+    }
+  },
+  "年龄": {
+    "pinyin": "niánlíng",
+    "level": 4,
+    "meaning": {
+      "vi": "tuổi tác",
+      "en": "age"
+    }
+  },
+  "忘记": {
+    "pinyin": "wàngjì",
+    "level": 3,
+    "meaning": {
+      "vi": "quên",
+      "en": "forget"
+    }
+  },
+  "常见": {
+    "pinyin": "cháng jiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "thường gặp",
+      "en": "common"
+    }
+  },
+  "卡": {
+    "pinyin": "kǎ",
+    "level": 3,
+    "meaning": {
+      "vi": "thẻ",
+      "en": "card"
+    }
+  },
+  "接": {
+    "pinyin": "jiē",
+    "level": 2,
+    "meaning": {
+      "vi": "đón; nhận",
+      "en": "pick up; receive"
+    }
+  },
+  "妈妈": {
+    "pinyin": "māma",
+    "level": 1,
+    "meaning": {
+      "vi": "mẹ",
+      "en": "mother"
+    }
+  },
+  "晚": {
+    "pinyin": "wǎn",
+    "level": 1,
+    "meaning": {
+      "vi": "muộn",
+      "en": "late"
+    }
+  },
+  "回去": {
+    "pinyin": "huíqu",
+    "level": 2,
+    "meaning": {
+      "vi": "quay về",
+      "en": "go back"
+    }
+  },
+  "礼物": {
+    "pinyin": "lǐwù",
+    "level": 2,
+    "meaning": {
+      "vi": "quà",
+      "en": "gift"
+    }
+  },
+  "不见": {
+    "pinyin": "bújiàn",
+    "level": 3,
+    "meaning": {
+      "vi": "không thấy, mất",
+      "en": "missing; cannot find"
+    }
+  },
+  "记": {
+    "pinyin": "jì",
+    "level": 2,
+    "meaning": {
+      "vi": "ghi nhớ",
+      "en": "remember; note down"
+    }
+  },
+  "暖和": {
+    "pinyin": "nuǎnhuo",
+    "level": 4,
+    "meaning": {
+      "vi": "ấm áp",
+      "en": "warm"
+    }
+  },
+  "前面": {
+    "pinyin": "qiánmiàn",
+    "level": 2,
+    "meaning": {
+      "vi": "phía trước",
+      "en": "in front"
+    }
+  },
+  "当时": {
+    "pinyin": "dāngshí",
+    "level": 4,
+    "meaning": {
+      "vi": "lúc đó",
+      "en": "at that time"
+    }
+  },
+  "世界": {
+    "pinyin": "shìjiè",
+    "level": 3,
+    "meaning": {
+      "vi": "thế giới",
+      "en": "world"
+    }
+  },
+  "感受": {
+    "pinyin": "gǎnshòu",
+    "level": 4,
+    "meaning": {
+      "vi": "cảm nhận",
+      "en": "feeling; to experience"
+    }
+  },
+  "人生": {
+    "pinyin": "rénshēng",
+    "level": 4,
+    "meaning": {
+      "vi": "đời người",
+      "en": "life"
+    }
+  },
+  "水果": {
+    "pinyin": "shuǐguǒ",
+    "level": 1,
+    "meaning": {
+      "vi": "hoa quả",
+      "en": "fruit"
+    }
+  },
+  "沙发": {
+    "pinyin": "shāfā",
+    "level": 3,
+    "meaning": {
+      "vi": "ghế sofa",
+      "en": "sofa"
+    }
+  },
+  "试": {
+    "pinyin": "shì",
+    "level": 3,
+    "meaning": {
+      "vi": "thử",
+      "en": "try"
+    }
+  },
+  "低": {
+    "pinyin": "dī",
+    "level": 4,
+    "meaning": {
+      "vi": "thấp",
+      "en": "low"
+    }
+  },
+  "责任": {
+    "pinyin": "zérèn",
+    "level": 4,
+    "meaning": {
+      "vi": "trách nhiệm",
+      "en": "responsibility"
+    }
+  },
+  "尊重": {
+    "pinyin": "zūnzhòng",
+    "level": 4,
+    "meaning": {
+      "vi": "tôn trọng",
+      "en": "to respect"
+    }
+  },
+  "算": {
+    "pinyin": "suàn",
+    "level": 4,
+    "meaning": {
+      "vi": "tính; coi như",
+      "en": "to count; to consider"
+    }
+  },
+  "放松": {
+    "pinyin": "fàngsōng",
+    "level": 4,
+    "meaning": {
+      "vi": "thư giãn",
+      "en": "to relax"
+    }
+  },
+  "巧克力": {
+    "pinyin": "qiǎokèlì",
+    "level": 4,
+    "meaning": {
+      "vi": "sô-cô-la",
+      "en": "chocolate"
+    }
+  },
+  "分": {
+    "pinyin": "fēn",
+    "level": 1,
+    "meaning": {
+      "vi": "phút",
+      "en": "minute"
+    }
+  },
+  "坏": {
+    "pinyin": "huài",
+    "level": 2,
+    "meaning": {
+      "vi": "hỏng, xấu",
+      "en": "broken; bad"
+    }
+  },
+  "病": {
+    "pinyin": "bìng",
+    "level": 1,
+    "meaning": {
+      "vi": "bệnh",
+      "en": "illness"
+    }
+  },
+  "干": {
+    "pinyin": "gàn",
+    "level": 3,
+    "meaning": {
+      "vi": "làm",
+      "en": "do; work"
+    }
+  },
+  "检查": {
+    "pinyin": "jiǎnchá",
+    "level": 3,
+    "meaning": {
+      "vi": "kiểm tra",
+      "en": "check; inspect"
+    }
+  },
+  "呀": {
+    "pinyin": "yā",
+    "level": 4,
+    "meaning": {
+      "vi": "a, nhỉ (trợ từ)",
+      "en": "ah (particle)"
+    }
+  },
+  "上班": {
+    "pinyin": "shàngbān",
+    "level": 1,
+    "meaning": {
+      "vi": "đi làm",
+      "en": "go to work"
+    }
+  },
+  "比较": {
+    "pinyin": "bǐjiào",
+    "level": 3,
+    "meaning": {
+      "vi": "khá, tương đối; so sánh",
+      "en": "relatively; compare"
+    }
+  },
+  "严重": {
+    "pinyin": "yánzhòng",
+    "level": 4,
+    "meaning": {
+      "vi": "nghiêm trọng",
+      "en": "serious"
+    }
+  },
+  "下去": {
+    "pinyin": "xiàqu",
+    "level": 2,
+    "meaning": {
+      "vi": "xuống (đó)",
+      "en": "to go down; continue"
+    }
+  },
+  "住院": {
+    "pinyin": "zhùyuàn",
+    "level": 3,
+    "meaning": {
+      "vi": "nằm viện",
+      "en": "be hospitalized"
+    }
+  },
+  "来不及": {
+    "pinyin": "láibují",
+    "level": 4,
+    "meaning": {
+      "vi": "không kịp",
+      "en": "too late; not enough time"
+    }
+  },
+  "感谢": {
+    "pinyin": "gǎnxiè",
+    "level": 4,
+    "meaning": {
+      "vi": "cảm ơn",
+      "en": "to thank"
+    }
+  },
+  "照顾": {
+    "pinyin": "zhàogù",
+    "level": 3,
+    "meaning": {
+      "vi": "chăm sóc",
+      "en": "look after"
+    }
+  },
+  "表": {
+    "pinyin": "biǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "đồng hồ đeo tay; bảng",
+      "en": "watch; chart"
+    }
+  },
+  "安排": {
+    "pinyin": "ānpái",
+    "level": 4,
+    "meaning": {
+      "vi": "sắp xếp",
+      "en": "to arrange"
+    }
+  },
+  "收拾": {
+    "pinyin": "shōushi",
+    "level": 4,
+    "meaning": {
+      "vi": "dọn dẹp",
+      "en": "to tidy up"
+    }
+  },
+  "干净": {
+    "pinyin": "gānjìng",
+    "level": 3,
+    "meaning": {
+      "vi": "sạch sẽ",
+      "en": "clean"
+    }
+  },
+  "选": {
+    "pinyin": "xuǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "chọn",
+      "en": "choose"
+    }
+  },
+  "微信": {
+    "pinyin": "Wēixìn",
+    "level": null,
+    "meaning": {
+      "vi": "WeChat",
+      "en": "WeChat"
+    }
+  },
+  "支付宝": {
+    "pinyin": "Zhīfùbǎo",
+    "level": null,
+    "meaning": {
+      "vi": "Alipay",
+      "en": "Alipay"
+    }
+  },
+  "阳光": {
+    "pinyin": "yángguāng",
+    "level": 4,
+    "meaning": {
+      "vi": "ánh nắng",
+      "en": "sunshine"
+    }
+  },
+  "里边": {
+    "pinyin": "lǐbian",
+    "level": 2,
+    "meaning": {
+      "vi": "bên trong",
+      "en": "inside"
+    }
+  },
+  "凉": {
+    "pinyin": "liáng",
+    "level": 4,
+    "meaning": {
+      "vi": "mát, lạnh",
+      "en": "cool"
+    }
+  },
+  "自行车": {
+    "pinyin": "zìxíngchē",
+    "level": 3,
+    "meaning": {
+      "vi": "xe đạp",
+      "en": "bicycle"
+    }
+  },
+  "衣服": {
+    "pinyin": "yīfu",
+    "level": 1,
+    "meaning": {
+      "vi": "quần áo",
+      "en": "clothes"
+    }
+  },
+  "被": {
+    "pinyin": "bèi",
+    "level": 3,
+    "meaning": {
+      "vi": "bị, được (câu bị động)",
+      "en": "passive marker; by"
+    }
+  },
+  "从此": {
+    "pinyin": "cóngcǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "từ đó, từ nay",
+      "en": "from then on"
+    }
+  },
+  "爱情": {
+    "pinyin": "àiqíng",
+    "level": 4,
+    "meaning": {
+      "vi": "tình yêu (đôi lứa)",
+      "en": "romantic love"
+    }
+  },
+  "大概": {
+    "pinyin": "dàgài",
+    "level": 3,
+    "meaning": {
+      "vi": "khoảng, có lẽ",
+      "en": "probably; approximately"
+    }
+  },
+  "厨房": {
+    "pinyin": "chúfáng",
+    "level": 4,
+    "meaning": {
+      "vi": "nhà bếp",
+      "en": "kitchen"
+    }
+  },
+  "电视": {
+    "pinyin": "diànshì",
+    "level": 1,
+    "meaning": {
+      "vi": "ti vi",
+      "en": "television, TV"
+    }
+  },
+  "红烧羊肉": {
+    "pinyin": "Hóngshāo Yángròu",
+    "level": null,
+    "meaning": {
+      "vi": "thịt dê kho",
+      "en": "braised lamb"
+    }
+  },
+  "邻居": {
+    "pinyin": "línjū",
+    "level": 3,
+    "meaning": {
+      "vi": "hàng xóm",
+      "en": "neighbor"
+    }
+  },
+  "至少": {
+    "pinyin": "zhìshǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "ít nhất",
+      "en": "at least"
+    }
+  },
+  "老周": {
+    "pinyin": "Lǎo Zhōu",
+    "level": null,
+    "meaning": {
+      "vi": "ông Chu (chủ hiệu sách)",
+      "en": "Old Zhou (the bookshop owner)"
+    }
+  },
+  "搬": {
+    "pinyin": "bān",
+    "level": 3,
+    "meaning": {
+      "vi": "dọn, khiêng",
+      "en": "move; carry"
+    }
+  },
+  "忘": {
+    "pinyin": "wàng",
+    "level": 2,
+    "meaning": {
+      "vi": "quên",
+      "en": "forget"
+    }
+  },
+  "肉": {
+    "pinyin": "ròu",
+    "level": 2,
+    "meaning": {
+      "vi": "thịt",
+      "en": "meat"
+    }
+  },
+  "月亮": {
+    "pinyin": "yuèliang",
+    "level": 3,
+    "meaning": {
+      "vi": "mặt trăng",
+      "en": "moon"
+    }
+  },
+  "除了": {
+    "pinyin": "chúle",
+    "level": 3,
+    "meaning": {
+      "vi": "ngoài ra, trừ",
+      "en": "except for; besides"
+    }
+  },
+  "经理": {
+    "pinyin": "jīnglǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "giám đốc, quản lý",
+      "en": "manager"
+    }
+  },
+  "经验": {
+    "pinyin": "jīngyàn",
+    "level": 4,
+    "meaning": {
+      "vi": "kinh nghiệm",
+      "en": "experience"
+    }
+  },
+  "多少": {
+    "pinyin": "duōshao",
+    "level": 1,
+    "meaning": {
+      "vi": "bao nhiêu",
+      "en": "how much/many"
+    }
+  },
+  "优点": {
+    "pinyin": "yōudiǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "ưu điểm",
+      "en": "strength; advantage"
+    }
+  },
+  "缺点": {
+    "pinyin": "quēdiǎn",
+    "level": 4,
+    "meaning": {
+      "vi": "khuyết điểm",
+      "en": "weakness; disadvantage"
+    }
+  },
+  "建议": {
+    "pinyin": "jiànyì",
+    "level": 4,
+    "meaning": {
+      "vi": "đề nghị, gợi ý",
+      "en": "to suggest; suggestion"
+    }
+  },
+  "举办": {
+    "pinyin": "jǔbàn",
+    "level": 4,
+    "meaning": {
+      "vi": "tổ chức",
+      "en": "to organize; hold"
+    }
+  },
+  "活动": {
+    "pinyin": "huódòng",
+    "level": 4,
+    "meaning": {
+      "vi": "hoạt động",
+      "en": "activity"
+    }
+  },
+  "比如": {
+    "pinyin": "bǐrú",
+    "level": 3,
+    "meaning": {
+      "vi": "ví dụ như",
+      "en": "for example"
+    }
+  },
+  "读书": {
+    "pinyin": "dúshū",
+    "level": 1,
+    "meaning": {
+      "vi": "đọc sách, đi học",
+      "en": "read; study"
+    }
+  },
+  "吸引": {
+    "pinyin": "xīyǐn",
+    "level": 4,
+    "meaning": {
+      "vi": "thu hút",
+      "en": "to attract"
+    }
+  },
+  "同时": {
+    "pinyin": "tóngshí",
+    "level": 4,
+    "meaning": {
+      "vi": "đồng thời",
+      "en": "at the same time"
+    }
+  },
+  "班": {
+    "pinyin": "bān",
+    "level": 2,
+    "meaning": {
+      "vi": "lớp",
+      "en": "class"
+    }
+  },
+  "保护": {
+    "pinyin": "bǎohù",
+    "level": 4,
+    "meaning": {
+      "vi": "bảo vệ",
+      "en": "to protect"
+    }
+  },
+  "大人": {
+    "pinyin": "dàren",
+    "level": 3,
+    "meaning": {
+      "vi": "người lớn",
+      "en": "adult"
+    }
+  },
+  "参加": {
+    "pinyin": "cānjiā",
+    "level": 3,
+    "meaning": {
+      "vi": "tham gia",
+      "en": "participate in"
+    }
+  },
+  "出院": {
+    "pinyin": "chūyuàn",
+    "level": 3,
+    "meaning": {
+      "vi": "xuất viện",
+      "en": "leave hospital"
+    }
+  },
+  "欢迎": {
+    "pinyin": "huānyíng",
+    "level": 3,
+    "meaning": {
+      "vi": "hoan nghênh, chào đón",
+      "en": "welcome"
+    }
+  },
+  "没关系": {
+    "pinyin": "méi guānxi",
+    "level": 1,
+    "meaning": {
+      "vi": "không sao",
+      "en": "it's okay, no problem"
+    }
+  },
+  "黑黑": {
+    "pinyin": "Hēihēi",
+    "level": null,
+    "meaning": {
+      "vi": "Hắc Hắc (tên chú chim)",
+      "en": "Heihei (a bird's name)"
+    }
+  },
+  "毛巾": {
+    "pinyin": "máojīn",
+    "level": 4,
+    "meaning": {
+      "vi": "khăn mặt",
+      "en": "towel"
+    }
+  },
+  "一半": {
+    "pinyin": "yíbàn",
+    "level": 1,
+    "meaning": {
+      "vi": "một nửa",
+      "en": "half"
+    }
+  },
+  "爸爸": {
+    "pinyin": "bàba",
+    "level": 1,
+    "meaning": {
+      "vi": "bố",
+      "en": "father"
+    }
+  },
+  "越": {
+    "pinyin": "yuè",
+    "level": 3,
+    "meaning": {
+      "vi": "càng",
+      "en": "the more; increasingly"
+    }
+  },
+  "不够": {
+    "pinyin": "búgòu",
+    "level": 4,
+    "meaning": {
+      "vi": "không đủ",
+      "en": "not enough"
+    }
+  },
+  "热闹": {
+    "pinyin": "rènao",
+    "level": 4,
+    "meaning": {
+      "vi": "náo nhiệt",
+      "en": "lively"
+    }
+  },
+  "精彩": {
+    "pinyin": "jīngcǎi",
+    "level": 4,
+    "meaning": {
+      "vi": "đặc sắc, hay",
+      "en": "wonderful; brilliant"
+    }
+  },
+  "共同": {
+    "pinyin": "gòngtóng",
+    "level": 4,
+    "meaning": {
+      "vi": "chung, cùng nhau",
+      "en": "shared; together"
+    }
+  },
+  "变化": {
+    "pinyin": "biànhuà",
+    "level": 3,
+    "meaning": {
+      "vi": "thay đổi, biến đổi",
+      "en": "change; variation"
+    }
+  },
+  "内容": {
+    "pinyin": "nèiróng",
+    "level": 4,
+    "meaning": {
+      "vi": "nội dung",
+      "en": "content"
+    }
+  },
+  "大学生": {
+    "pinyin": "dàxuéshēng",
+    "level": 1,
+    "meaning": {
+      "vi": "sinh viên",
+      "en": "university student"
+    }
+  },
+  "家庭": {
+    "pinyin": "jiātíng",
+    "level": 4,
+    "meaning": {
+      "vi": "gia đình",
+      "en": "family"
+    }
+  },
+  "专门": {
+    "pinyin": "zhuānmén",
+    "level": 4,
+    "meaning": {
+      "vi": "chuyên, riêng",
+      "en": "specially; dedicated"
+    }
+  },
+  "学会": {
+    "pinyin": "xuéhuì",
+    "level": 2,
+    "meaning": {
+      "vi": "học được, biết",
+      "en": "learn how to; master"
+    }
+  },
+  "流行": {
+    "pinyin": "liúxíng",
+    "level": 4,
+    "meaning": {
+      "vi": "thịnh hành",
+      "en": "popular; fashionable"
+    }
+  },
+  "速度": {
+    "pinyin": "sùdù",
+    "level": 4,
+    "meaning": {
+      "vi": "tốc độ",
+      "en": "speed"
+    }
+  },
+  "拒绝": {
+    "pinyin": "jùjué",
+    "level": 4,
+    "meaning": {
+      "vi": "từ chối",
+      "en": "to refuse"
+    }
+  },
+  "它们": {
+    "pinyin": "tāmen",
+    "level": 1,
+    "meaning": {
+      "vi": "chúng nó",
+      "en": "they (animals or objects)"
+    }
+  },
+  "钱先生": {
+    "pinyin": "Qián xiānsheng",
+    "level": null,
+    "meaning": {
+      "vi": "ông Tiền (chủ nhà của hiệu sách)",
+      "en": "Mr Qian (the bookshop's landlord)"
+    }
+  },
+  "半": {
+    "pinyin": "bàn",
+    "level": 1,
+    "meaning": {
+      "vi": "rưỡi, một nửa",
+      "en": "half"
+    }
+  },
+  "咖啡": {
+    "pinyin": "kāfēi",
+    "level": 2,
+    "meaning": {
+      "vi": "cà phê",
+      "en": "coffee"
+    }
+  },
+  "提前": {
+    "pinyin": "tíqián",
+    "level": 4,
+    "meaning": {
+      "vi": "sớm, trước",
+      "en": "in advance"
+    }
+  },
+  "服务": {
+    "pinyin": "fúwù",
+    "level": 3,
+    "meaning": {
+      "vi": "phục vụ",
+      "en": "service; to serve"
+    }
+  },
+  "百": {
+    "pinyin": "bǎi",
+    "level": 1,
+    "meaning": {
+      "vi": "trăm",
+      "en": "hundred"
+    }
+  },
+  "只要": {
+    "pinyin": "zhǐyào",
+    "level": 3,
+    "meaning": {
+      "vi": "chỉ cần",
+      "en": "as long as"
+    }
+  },
+  "基本上": {
+    "pinyin": "jīběnshang",
+    "level": 4,
+    "meaning": {
+      "vi": "về cơ bản",
+      "en": "basically"
+    }
+  },
+  "够": {
+    "pinyin": "gòu",
+    "level": 4,
+    "meaning": {
+      "vi": "đủ",
+      "en": "enough"
+    }
+  },
+  "效果": {
+    "pinyin": "xiàoguǒ",
+    "level": 4,
+    "meaning": {
+      "vi": "hiệu quả",
+      "en": "effect; result"
+    }
+  },
+  "下班": {
+    "pinyin": "xiàbān",
+    "level": 1,
+    "meaning": {
+      "vi": "tan làm",
+      "en": "get off work"
+    }
+  },
+  "按时": {
+    "pinyin": "ànshí",
+    "level": 4,
+    "meaning": {
+      "vi": "đúng giờ",
+      "en": "on time"
+    }
+  },
+  "快要": {
+    "pinyin": "kuàiyào",
+    "level": 2,
+    "meaning": {
+      "vi": "sắp (…rồi)",
+      "en": "about to"
+    }
+  },
+  "城市": {
+    "pinyin": "chéngshì",
+    "level": 3,
+    "meaning": {
+      "vi": "thành phố",
+      "en": "city"
+    }
+  },
+  "达到": {
+    "pinyin": "dádào",
+    "level": 4,
+    "meaning": {
+      "vi": "đạt tới",
+      "en": "to reach; achieve"
+    }
+  },
+  "各": {
+    "pinyin": "gè",
+    "level": 4,
+    "meaning": {
+      "vi": "các, mỗi",
+      "en": "each; various"
+    }
+  },
+  "下雪": {
+    "pinyin": "xià xuě",
+    "level": 2,
+    "meaning": {
+      "vi": "tuyết rơi",
+      "en": "snow (verb)"
+    }
+  },
+  "瘦": {
+    "pinyin": "shòu",
+    "level": 3,
+    "meaning": {
+      "vi": "gầy",
+      "en": "thin"
+    }
+  },
+  "日子": {
+    "pinyin": "rìzi",
+    "level": 4,
+    "meaning": {
+      "vi": "ngày tháng, cuộc sống",
+      "en": "days; life"
+    }
+  },
+  "汉字": {
+    "pinyin": "Hànzì",
+    "level": null,
+    "meaning": {
+      "vi": "chữ Hán",
+      "en": "Chinese character"
+    }
+  },
+  "国际": {
+    "pinyin": "guójì",
+    "level": 4,
+    "meaning": {
+      "vi": "quốc tế",
+      "en": "international"
+    }
+  },
+  "刚刚": {
+    "pinyin": "gānggāng",
+    "level": 3,
+    "meaning": {
+      "vi": "vừa mới",
+      "en": "just now"
+    }
+  },
+  "法语": {
+    "pinyin": "Fǎyǔ",
+    "level": null,
+    "meaning": {
+      "vi": "tiếng Pháp",
+      "en": "French language"
+    }
+  },
+  "英语": {
+    "pinyin": "Yīngyǔ",
+    "level": null,
+    "meaning": {
+      "vi": "tiếng Anh",
+      "en": "English language"
+    }
+  },
+  "眼前": {
+    "pinyin": "yǎnqián",
+    "level": 4,
+    "meaning": {
+      "vi": "trước mắt",
+      "en": "before one's eyes"
+    }
+  },
+  "火车": {
+    "pinyin": "huǒchē",
+    "level": 1,
+    "meaning": {
+      "vi": "tàu hỏa",
+      "en": "train"
+    }
+  },
+  "票": {
+    "pinyin": "piào",
+    "level": 2,
+    "meaning": {
+      "vi": "vé",
+      "en": "ticket"
+    }
+  },
+  "课程": {
+    "pinyin": "kèchéng",
+    "level": 4,
+    "meaning": {
+      "vi": "khóa học, chương trình học",
+      "en": "course; curriculum"
+    }
+  },
+  "结束": {
+    "pinyin": "jiéshù",
+    "level": 3,
+    "meaning": {
+      "vi": "kết thúc",
+      "en": "to finish"
+    }
+  },
+  "留学生": {
+    "pinyin": "liúxuéshēng",
+    "level": 3,
+    "meaning": {
+      "vi": "du học sinh",
+      "en": "international student"
+    }
+  },
+  "寒假": {
+    "pinyin": "hánjià",
+    "level": 4,
+    "meaning": {
+      "vi": "kỳ nghỉ đông",
+      "en": "winter vacation"
+    }
+  },
+  "回国": {
+    "pinyin": "huí guó",
+    "level": 2,
+    "meaning": {
+      "vi": "về nước",
+      "en": "return to one's country"
+    }
+  },
+  "南方": {
+    "pinyin": "nánfāng",
+    "level": 3,
+    "meaning": {
+      "vi": "miền Nam",
+      "en": "south; southern region"
+    }
+  },
+  "出发": {
+    "pinyin": "chūfā",
+    "level": 3,
+    "meaning": {
+      "vi": "xuất phát",
+      "en": "set off; depart"
+    }
+  },
+  "乘坐": {
+    "pinyin": "chéngzuò",
+    "level": 4,
+    "meaning": {
+      "vi": "đi (tàu, xe), ngồi",
+      "en": "to ride; take a vehicle"
+    }
+  },
+  "火车站": {
+    "pinyin": "huǒchēzhàn",
+    "level": 2,
+    "meaning": {
+      "vi": "ga tàu hỏa",
+      "en": "train station"
+    }
+  },
+  "身份证": {
+    "pinyin": "shēnfènzhèng",
+    "level": 4,
+    "meaning": {
+      "vi": "chứng minh thư",
+      "en": "identity card"
+    }
+  },
+  "出去": {
+    "pinyin": "chūqu",
+    "level": 2,
+    "meaning": {
+      "vi": "đi ra ngoài",
+      "en": "go out"
+    }
+  },
+  "分钟": {
+    "pinyin": "fēnzhōng",
+    "level": 1,
+    "meaning": {
+      "vi": "phút (khoảng thời gian)",
+      "en": "minute"
+    }
+  },
+  "美丽": {
+    "pinyin": "měilì",
+    "level": 4,
+    "meaning": {
+      "vi": "xinh đẹp",
+      "en": "beautiful"
+    }
+  },
+  "菜": {
+    "pinyin": "cài",
+    "level": 1,
+    "meaning": {
+      "vi": "món ăn, rau",
+      "en": "dish, food, vegetable"
+    }
+  },
+  "生日": {
+    "pinyin": "shēngrì",
+    "level": 2,
+    "meaning": {
+      "vi": "sinh nhật",
+      "en": "birthday"
+    }
+  },
+  "同乐": {
+    "pinyin": "Tónglè",
+    "level": null,
+    "meaning": {
+      "vi": "Đồng Lạc",
+      "en": "Tongle (given name)"
+    }
+  },
+  "零下": {
+    "pinyin": "líng xià",
+    "level": 4,
+    "meaning": {
+      "vi": "âm (độ)",
+      "en": "below zero"
+    }
+  },
+  "摄氏度": {
+    "pinyin": "shèshìdù",
+    "level": 4,
+    "meaning": {
+      "vi": "độ C",
+      "en": "degrees Celsius"
+    }
+  },
+  "家人": {
+    "pinyin": "jiārén",
+    "level": 1,
+    "meaning": {
+      "vi": "người nhà",
+      "en": "family member"
+    }
+  },
+  "短": {
+    "pinyin": "duǎn",
+    "level": 2,
+    "meaning": {
+      "vi": "ngắn",
+      "en": "short (length)"
+    }
+  },
+  "厚": {
+    "pinyin": "hòu",
+    "level": 4,
+    "meaning": {
+      "vi": "dày",
+      "en": "thick"
+    }
+  },
+  "平时": {
+    "pinyin": "píngshí",
+    "level": 3,
+    "meaning": {
+      "vi": "thường ngày",
+      "en": "ordinarily; usually"
+    }
+  },
+  "胖": {
+    "pinyin": "pàng",
+    "level": 3,
+    "meaning": {
+      "vi": "béo",
+      "en": "fat"
+    }
+  },
+  "走路": {
+    "pinyin": "zǒulù",
+    "level": 2,
+    "meaning": {
+      "vi": "đi bộ",
+      "en": "walk"
+    }
+  },
+  "照相": {
+    "pinyin": "zhàoxiàng",
+    "level": 3,
+    "meaning": {
+      "vi": "chụp ảnh",
+      "en": "take a photo"
+    }
+  },
+  "受不了": {
+    "pinyin": "shòubuliǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "không chịu nổi",
+      "en": "cannot stand; unbearable"
+    }
+  },
+  "后天": {
+    "pinyin": "hòutiān",
+    "level": 3,
+    "meaning": {
+      "vi": "ngày kia",
+      "en": "the day after tomorrow"
+    }
+  },
+  "保证": {
+    "pinyin": "bǎozhèng",
+    "level": 4,
+    "meaning": {
+      "vi": "bảo đảm, cam đoan",
+      "en": "to guarantee"
+    }
+  },
+  "过年": {
+    "pinyin": "guònián",
+    "level": 2,
+    "meaning": {
+      "vi": "ăn Tết",
+      "en": "celebrate the New Year"
+    }
+  },
+  "座位": {
+    "pinyin": "zuòwèi",
+    "level": 4,
+    "meaning": {
+      "vi": "chỗ ngồi",
+      "en": "seat"
+    }
+  },
+  "乘客": {
+    "pinyin": "chéngkè",
+    "level": 4,
+    "meaning": {
+      "vi": "hành khách",
+      "en": "passenger"
+    }
+  },
+  "风景": {
+    "pinyin": "fēngjǐng",
+    "level": 4,
+    "meaning": {
+      "vi": "phong cảnh",
+      "en": "scenery"
+    }
+  },
+  "小朋友": {
+    "pinyin": "xiǎopéngyǒu",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn nhỏ, em bé",
+      "en": "child; little friend"
+    }
+  },
+  "打针": {
+    "pinyin": "dǎzhēn",
+    "level": 4,
+    "meaning": {
+      "vi": "tiêm",
+      "en": "to get an injection"
+    }
+  },
+  "既": {
+    "pinyin": "jì",
+    "level": 4,
+    "meaning": {
+      "vi": "vừa... (vừa)",
+      "en": "both; since"
+    }
+  },
+  "大刘": {
+    "pinyin": "Dà Liú",
+    "level": null,
+    "meaning": {
+      "vi": "Đại Lưu (bạn chú Dương)",
+      "en": "Da Liu (Uncle Yang's friend)"
+    }
+  },
+  "借": {
+    "pinyin": "jiè",
+    "level": 3,
+    "meaning": {
+      "vi": "mượn, cho mượn",
+      "en": "to borrow; lend"
+    }
+  },
+  "刮": {
+    "pinyin": "guā",
+    "level": 3,
+    "meaning": {
+      "vi": "thổi (gió)",
+      "en": "blow (wind)"
+    }
+  },
+  "气温": {
+    "pinyin": "qìwēn",
+    "level": 4,
+    "meaning": {
+      "vi": "nhiệt độ không khí",
+      "en": "air temperature"
+    }
+  },
+  "下降": {
+    "pinyin": "xiàjiàng",
+    "level": 4,
+    "meaning": {
+      "vi": "giảm xuống",
+      "en": "to drop; decline"
+    }
+  },
+  "宾馆": {
+    "pinyin": "bīnguǎn",
+    "level": 2,
+    "meaning": {
+      "vi": "nhà nghỉ, khách sạn",
+      "en": "hotel; guesthouse"
+    }
+  },
+  "鱼": {
+    "pinyin": "yú",
+    "level": 2,
+    "meaning": {
+      "vi": "cá",
+      "en": "fish"
+    }
+  },
+  "羊": {
+    "pinyin": "yáng",
+    "level": 3,
+    "meaning": {
+      "vi": "dê, cừu",
+      "en": "sheep; goat"
+    }
+  },
+  "汤": {
+    "pinyin": "tāng",
+    "level": 4,
+    "meaning": {
+      "vi": "canh, súp",
+      "en": "soup"
+    }
+  },
+  "饱": {
+    "pinyin": "bǎo",
+    "level": 3,
+    "meaning": {
+      "vi": "no",
+      "en": "full (after eating)"
+    }
+  },
+  "游玩": {
+    "pinyin": "yóuwán",
+    "level": 4,
+    "meaning": {
+      "vi": "đi chơi",
+      "en": "to go sightseeing"
+    }
+  },
+  "耳朵": {
+    "pinyin": "ěrduo",
+    "level": 3,
+    "meaning": {
+      "vi": "tai",
+      "en": "ear"
+    }
+  },
+  "景色": {
+    "pinyin": "jǐngsè",
+    "level": 4,
+    "meaning": {
+      "vi": "cảnh sắc",
+      "en": "scenery"
+    }
+  },
+  "郊区": {
+    "pinyin": "jiāoqū",
+    "level": 4,
+    "meaning": {
+      "vi": "ngoại ô",
+      "en": "suburbs"
+    }
+  },
+  "座": {
+    "pinyin": "zuò",
+    "level": 4,
+    "meaning": {
+      "vi": "(lượng từ) tòa, ngọn",
+      "en": "measure word for buildings and mountains"
+    }
+  },
+  "小山": {
+    "pinyin": "Xiǎoshān",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Sơn (Sơn)",
+      "en": "Xiaoshan (nickname)"
+    }
+  },
+  "公里": {
+    "pinyin": "gōnglǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "ki-lô-mét",
+      "en": "kilometre"
+    }
+  },
+  "山": {
+    "pinyin": "shān",
+    "level": 3,
+    "meaning": {
+      "vi": "núi",
+      "en": "mountain"
+    }
+  },
+  "路": {
+    "pinyin": "lù",
+    "level": 2,
+    "meaning": {
+      "vi": "đường",
+      "en": "road; way"
+    }
+  },
+  "看法": {
+    "pinyin": "kànfǎ",
+    "level": 4,
+    "meaning": {
+      "vi": "cách nhìn, ý kiến",
+      "en": "opinion; view"
+    }
+  },
+  "一飞": {
+    "pinyin": "Yīfēi",
+    "level": null,
+    "meaning": {
+      "vi": "Nhất Phi",
+      "en": "Yifei (given name)"
+    }
+  },
+  "刘": {
+    "pinyin": "Liú",
+    "level": null,
+    "meaning": {
+      "vi": "Lưu (họ)",
+      "en": "Liu (surname)"
+    }
+  },
+  "饭店": {
+    "pinyin": "fàndiàn",
+    "level": 1,
+    "meaning": {
+      "vi": "nhà hàng, khách sạn",
+      "en": "restaurant"
+    }
+  },
+  "美好": {
+    "pinyin": "měihǎo",
+    "level": 4,
+    "meaning": {
+      "vi": "tốt đẹp",
+      "en": "beautiful; wonderful"
+    }
+  },
+  "通": {
+    "pinyin": "tōng",
+    "level": 4,
+    "meaning": {
+      "vi": "thông, thông suốt",
+      "en": "to connect; to be open"
+    }
+  },
+  "信号": {
+    "pinyin": "xìnhào",
+    "level": 4,
+    "meaning": {
+      "vi": "tín hiệu, sóng",
+      "en": "signal"
+    }
+  },
+  "醒": {
+    "pinyin": "xǐng",
+    "level": 4,
+    "meaning": {
+      "vi": "tỉnh, thức dậy",
+      "en": "to wake up"
+    }
+  },
+  "辆": {
+    "pinyin": "liàng",
+    "level": 3,
+    "meaning": {
+      "vi": "(lượng từ) chiếc (xe)",
+      "en": "measure word for vehicles"
+    }
+  },
+  "刚才": {
+    "pinyin": "gāngcái",
+    "level": 3,
+    "meaning": {
+      "vi": "vừa nãy",
+      "en": "just now"
+    }
+  },
+  "腿": {
+    "pinyin": "tuǐ",
+    "level": 3,
+    "meaning": {
+      "vi": "chân",
+      "en": "leg"
+    }
+  },
+  "疼": {
+    "pinyin": "téng",
+    "level": 2,
+    "meaning": {
+      "vi": "đau",
+      "en": "hurt; ache"
+    }
+  },
+  "段": {
+    "pinyin": "duàn",
+    "level": 3,
+    "meaning": {
+      "vi": "đoạn",
+      "en": "section; paragraph"
+    }
+  },
+  "机会": {
+    "pinyin": "jīhuì",
+    "level": 3,
+    "meaning": {
+      "vi": "cơ hội",
+      "en": "opportunity"
+    }
+  },
+  "河": {
+    "pinyin": "hé",
+    "level": 3,
+    "meaning": {
+      "vi": "sông",
+      "en": "river"
+    }
+  },
+  "改变": {
+    "pinyin": "gǎibiàn",
+    "level": 4,
+    "meaning": {
+      "vi": "thay đổi",
+      "en": "to change"
+    }
+  },
+  "感情": {
+    "pinyin": "gǎnqíng",
+    "level": 4,
+    "meaning": {
+      "vi": "tình cảm",
+      "en": "feelings; affection"
+    }
+  },
+  "将来": {
+    "pinyin": "jiānglái",
+    "level": 4,
+    "meaning": {
+      "vi": "tương lai",
+      "en": "future"
+    }
+  },
+  "女朋友": {
+    "pinyin": "nǚpéngyou",
+    "level": 1,
+    "meaning": {
+      "vi": "bạn gái",
+      "en": "girlfriend"
+    }
+  },
+  "相比": {
+    "pinyin": "xiāngbǐ",
+    "level": 4,
+    "meaning": {
+      "vi": "so với",
+      "en": "compared with"
+    }
+  },
+  "云": {
+    "pinyin": "Yún",
+    "level": null,
+    "meaning": {
+      "vi": "Vân (chữ trong tên Tiểu Vân)",
+      "en": "Yun (character in Xiaoyun's name)"
+    }
+  },
+  "上次": {
+    "pinyin": "shàng cì",
+    "level": 2,
+    "meaning": {
+      "vi": "lần trước",
+      "en": "last time"
+    }
+  },
+  "考试": {
+    "pinyin": "kǎoshì",
+    "level": 2,
+    "meaning": {
+      "vi": "thi, kỳ thi",
+      "en": "exam; take an exam"
+    }
+  },
+  "你好": {
+    "pinyin": "nǐ hǎo",
+    "level": 1,
+    "meaning": {
+      "vi": "xin chào",
+      "en": "hello"
+    }
+  },
+  "进入": {
+    "pinyin": "jìnrù",
+    "level": 4,
+    "meaning": {
+      "vi": "đi vào",
+      "en": "to enter"
+    }
+  },
+  "早饭": {
+    "pinyin": "zǎofàn",
+    "level": 1,
+    "meaning": {
+      "vi": "bữa sáng",
+      "en": "breakfast"
+    }
+  },
+  "包子": {
+    "pinyin": "bāozi",
+    "level": 1,
+    "meaning": {
+      "vi": "bánh bao",
+      "en": "steamed bun"
+    }
+  },
+  "就要": {
+    "pinyin": "jiùyào",
+    "level": 2,
+    "meaning": {
+      "vi": "sắp (…rồi)",
+      "en": "about to"
+    }
+  },
+  "幸福": {
+    "pinyin": "xìngfú",
+    "level": 4,
+    "meaning": {
+      "vi": "hạnh phúc",
+      "en": "happiness; happy"
+    }
+  },
+  "收": {
+    "pinyin": "shōu",
+    "level": 3,
+    "meaning": {
+      "vi": "nhận, thu",
+      "en": "to receive; collect"
+    }
+  },
+  "新年": {
+    "pinyin": "xīnnián",
+    "level": 2,
+    "meaning": {
+      "vi": "năm mới",
+      "en": "New Year"
+    }
+  },
+  "春节": {
+    "pinyin": "Chūnjié",
+    "level": null,
+    "meaning": {
+      "vi": "Tết Nguyên đán",
+      "en": "Spring Festival; Lunar New Year"
+    }
+  },
+  "节目": {
+    "pinyin": "jiémù",
+    "level": 3,
+    "meaning": {
+      "vi": "tiết mục, chương trình",
+      "en": "program; performance"
+    }
+  },
+  "包": {
+    "pinyin": "bāo",
+    "level": 2,
+    "meaning": {
+      "vi": "túi, cặp",
+      "en": "bag"
+    }
+  },
+  "细心": {
+    "pinyin": "xìxīn",
+    "level": 4,
+    "meaning": {
+      "vi": "cẩn thận, tỉ mỉ",
+      "en": "careful; attentive"
+    }
+  },
+  "表演": {
+    "pinyin": "biǎoyǎn",
+    "level": 3,
+    "meaning": {
+      "vi": "biểu diễn",
+      "en": "perform; performance"
+    }
+  },
+  "唱": {
+    "pinyin": "chàng",
+    "level": 1,
+    "meaning": {
+      "vi": "hát",
+      "en": "sing"
+    }
+  },
+  "歌": {
+    "pinyin": "gē",
+    "level": 1,
+    "meaning": {
+      "vi": "bài hát",
+      "en": "song"
+    }
+  },
+  "方式": {
+    "pinyin": "fāngshì",
+    "level": 4,
+    "meaning": {
+      "vi": "phương thức, cách",
+      "en": "method; way"
+    }
+  },
+  "关心": {
+    "pinyin": "guānxīn",
+    "level": 3,
+    "meaning": {
+      "vi": "quan tâm",
+      "en": "to care about"
+    }
+  },
+  "花园": {
+    "pinyin": "huāyuán",
+    "level": 3,
+    "meaning": {
+      "vi": "vườn hoa",
+      "en": "garden"
+    }
+  },
+  "尤其": {
+    "pinyin": "yóuqí",
+    "level": 4,
+    "meaning": {
+      "vi": "nhất là",
+      "en": "especially"
+    }
+  },
+  "放假": {
+    "pinyin": "fàngjià",
+    "level": 3,
+    "meaning": {
+      "vi": "nghỉ lễ",
+      "en": "have a holiday"
+    }
+  },
+  "夏天": {
+    "pinyin": "xiàtiān",
+    "level": 3,
+    "meaning": {
+      "vi": "mùa hè",
+      "en": "summer"
+    }
+  },
+  "翻译": {
+    "pinyin": "fānyì",
+    "level": 4,
+    "meaning": {
+      "vi": "phiên dịch, dịch",
+      "en": "to translate; translation"
+    }
+  },
+  "飞机": {
+    "pinyin": "fēijī",
+    "level": 1,
+    "meaning": {
+      "vi": "máy bay",
+      "en": "airplane"
+    }
+  },
+  "假期": {
+    "pinyin": "jiàqī",
+    "level": 3,
+    "meaning": {
+      "vi": "kỳ nghỉ",
+      "en": "holiday"
+    }
+  },
+  "中学": {
+    "pinyin": "zhōngxué",
+    "level": 1,
+    "meaning": {
+      "vi": "trung học",
+      "en": "middle school"
+    }
+  },
+  "顺利": {
+    "pinyin": "shùnlì",
+    "level": 4,
+    "meaning": {
+      "vi": "thuận lợi",
+      "en": "smoothly"
+    }
+  },
+  "药": {
+    "pinyin": "yào",
+    "level": 2,
+    "meaning": {
+      "vi": "thuốc",
+      "en": "medicine"
+    }
+  },
+  "改": {
+    "pinyin": "gǎi",
+    "level": 4,
+    "meaning": {
+      "vi": "sửa",
+      "en": "to change; revise"
+    }
+  },
+  "号": {
+    "pinyin": "hào",
+    "level": 1,
+    "meaning": {
+      "vi": "ngày; số",
+      "en": "date (number)"
+    }
+  },
+  "有用": {
+    "pinyin": "yǒuyòng",
+    "level": 3,
+    "meaning": {
+      "vi": "có ích",
+      "en": "useful"
+    }
+  },
+  "行李": {
+    "pinyin": "xíngli",
+    "level": 3,
+    "meaning": {
+      "vi": "hành lý",
+      "en": "luggage"
+    }
+  },
+  "满意": {
+    "pinyin": "mǎnyì",
+    "level": 3,
+    "meaning": {
+      "vi": "hài lòng",
+      "en": "satisfied"
+    }
+  },
+  "直到": {
+    "pinyin": "zhídào",
+    "level": 3,
+    "meaning": {
+      "vi": "cho đến khi",
+      "en": "until"
+    }
+  },
+  "道": {
+    "pinyin": "dào",
+    "level": 4,
+    "meaning": {
+      "vi": "(lượng từ) món, đạo",
+      "en": "measure word for dishes; path"
+    }
+  },
+  "心情": {
+    "pinyin": "xīnqíng",
+    "level": 4,
+    "meaning": {
+      "vi": "tâm trạng",
+      "en": "mood"
+    }
+  },
+  "女儿": {
+    "pinyin": "nǚ'ér",
+    "level": 1,
+    "meaning": {
+      "vi": "con gái",
+      "en": "daughter"
+    }
+  },
+  "小月": {
+    "pinyin": "Xiǎoyuè",
+    "level": null,
+    "meaning": {
+      "vi": "Tiểu Nguyệt",
+      "en": "Xiaoyue (given name)"
+    }
+  },
+  "杯子": {
+    "pinyin": "bēizi",
+    "level": 1,
+    "meaning": {
+      "vi": "cái cốc",
+      "en": "cup, glass"
+    }
+  },
+  "矮": {
+    "pinyin": "ǎi",
+    "level": 3,
+    "meaning": {
+      "vi": "thấp",
+      "en": "short (in height)"
+    }
+  },
+  "机场": {
+    "pinyin": "jīchǎng",
+    "level": 2,
+    "meaning": {
+      "vi": "sân bay",
+      "en": "airport"
+    }
+  }
+}

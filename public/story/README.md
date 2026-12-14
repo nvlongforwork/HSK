@@ -33,7 +33,27 @@ paragraph order, Vietnamese translations, five key words and complete
 vocabulary list. The HSK 1/2/3 labels follow the supplied HTML and are not
 independently verified against the official 2025 syllabus. Five alternate
 readings use a trailing `#` in the internal dictionary key; the reader hides
-that marker in displayed Hanzi and speech. HSK 4–6 await story material.
+that marker in displayed Hanzi and speech.
+
+HSK 4 is divided into HSK 4上 (`/story/4a`) and HSK 4下 (`/story/4b`). HSK 4上
+contains the 50-part series `Bưu kiện từ năm sau · Series 50 tập New HSK
+1–4A.html`, imported with `scripts/import_new_hsk4a_stories.py`. Its 989-word
+dictionary preserves contextual pinyin, Vietnamese meanings and source HSK
+1–4 labels, with English glosses completed from earlier story dictionaries
+and `src/data/hsk4aStoryEnglishGlosses.json`. Episodes retain the original
+paragraph order, Vietnamese translations, key words and complete vocabulary.
+The labels reflect the supplied HTML, not independent verification against
+the official syllabus.
+
+HSK 4下 contains `Cảnh thứ năm mươi · Series 50 tập New HSK 1–4B.html`,
+imported with `scripts/import_new_hsk4b_stories.py`. Its 1,056-word dictionary
+retains the source pinyin and Vietnamese meanings. English glosses are completed
+from earlier stories and `src/data/hsk4bStoryEnglishGlosses.json`. Each episode
+keeps all paragraphs, translations, five key words and the source vocabulary.
+In this source, numeric label `4` means HSK 4A and `5` means HSK 4B; the
+reader displays these as HSK 4上 and HSK 4下, never HSK 5. HSK 5 and HSK 6
+await story material.
+Opening a populated level selects its first story automatically.
 
 Add one UTF-8 JSON file per new story and register it in `index.json`:
 

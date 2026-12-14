@@ -116,8 +116,8 @@ export default function Header() {
         : <Link key="story" to="/story" style={linkStyle}>{language === "vi" ? "Truyện HSK" : "HSK stories"}</Link>
     );
     if (p[1]) crumbs.push(<span key="level-separator" style={sepStyle}>/</span>,
-      p[2] ? <Link key="level" to={`/story/${p[1]}`} style={linkStyle}>HSK {p[1]}</Link>
-        : <span key="level" style={activeStyle}>HSK {p[1]}</span>);
+      p[2] ? <Link key="level" to={`/story/${p[1]}`} style={linkStyle}>HSK {p[1] === "4a" ? "4上" : p[1] === "4b" ? "4下" : p[1]}</Link>
+        : <span key="level" style={activeStyle}>HSK {p[1] === "4a" ? "4上" : p[1] === "4b" ? "4下" : p[1]}</span>);
   }
 
   if (p.length >= 2 && p[0] === "hsk") {

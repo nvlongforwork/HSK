@@ -1,4 +1,21 @@
-const levelPath = /^hsk([1-6])\/([a-z0-9-]+)\.json$/;
+const levelPath = /^hsk([1-3]|4[ab]|[5-6])\/([a-z0-9-]+)\.json$/;
+
+export const storyShelves = ["1", "2", "3", "4a", "4b", "5", "6"];
+
+export function storyShelfFromParam(param) {
+  if (param === "4") return "4a";
+  return storyShelves.includes(param) ? param : "1";
+}
+
+export function storiesForShelf(catalog, shelf) {
+  return catalog.filter((item) => item.level === Number(shelf[0]) && (item.level !== 4 || item.part === shelf[1]));
+}
+
+export function storyVocabularyLevelLabel(level, shelf, prefix = "HSK") {
+  const section = shelf.startsWith("4") && (level === 4 || level === 5)
+    ? `4${level === 4 ? "上" : "下"}` : level;
+  return `${prefix} ${section}`;
+}
 
 export function displayStoryWord(word) {
   return word.replace(/#$/, "");
@@ -12,12 +29,13 @@ export function validateCatalog(value) {
       || typeof item.id !== "string" || !/^[a-z0-9-]+$/.test(item.id)
       || !item.title || typeof item.title !== "string"
       || typeof item.file !== "string" || !levelPath.test(item.file)
-      || !item.file.startsWith(`hsk${item.level}/`)
+      || (item.level === 4 ? !["a", "b"].includes(item.part) : item.part !== undefined)
+      || !item.file.startsWith(`hsk${item.level}${item.part || ""}/`)
       || (item.dictionary !== undefined && (typeof item.dictionary !== "string"
-        || !levelPath.test(item.dictionary) || !item.dictionary.startsWith(`hsk${item.level}/`)))) {
+        || !levelPath.test(item.dictionary) || !item.dictionary.startsWith(`hsk${item.level}${item.part || ""}/`)))) {
       throw new Error("Invalid story entry in index.");
     }
-    const key = `${item.level}/${item.id}`;
+    const key = `${item.level}${item.part || ""}/${item.id}`;
     if (ids.has(key)) throw new Error("Duplicate story in index.");
     ids.add(key);
     return item;

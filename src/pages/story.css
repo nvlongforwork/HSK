@@ -57,7 +57,7 @@
 .story-heading .story-theme-switch { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.3); }
 .story-heading .story-theme-switch button { color: white; }
 .story-heading .story-theme-switch button[aria-pressed="true"] { color: #8b0000; background: white; }
-.story-levels { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 9px; margin-bottom: 20px; }
+.story-levels { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 9px; margin-bottom: 20px; }
 .story-levels a { text-align: center; padding: 12px 8px; border: 1px solid var(--story-border); border-radius: 12px; background: var(--story-surface); color: var(--story-ink); font: 700 calc(17px * var(--story-font-scale))/1.4 Arial, sans-serif; box-shadow: 0 2px 8px rgba(113,29,42,.05); transition: transform .15s, background .15s; }
 .story-levels a:hover { transform: translateY(-2px); border-color: var(--story-accent); }
 .story-levels a.is-current { color: var(--story-accent-ink); background: var(--story-accent-fill); border-color: var(--story-accent-fill); box-shadow: var(--story-shadow); }
@@ -149,9 +149,13 @@
 .story-vocabulary-level.is-level-1 { background: #fbe6e8; color: #8b0000; }
 .story-vocabulary-level.is-level-2 { background: #fff0c7; color: #795400; }
 .story-vocabulary-level.is-level-3 { background: #a91e35; color: #fff; }
+.story-vocabulary-level.is-level-4 { background: #ffdf80; color: #71300b; }
+.story-vocabulary-level.is-level-5 { background: #8b0000; color: #fff; }
 .story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-1 { background: #a52338; color: #fff; }
 .story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-2 { background: #e8ba50; color: #38170c; }
 .story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-3 { background: #fffaf0; color: #8b0000; }
+.story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-4 { background: #ffd168; color: #57220b; }
+.story-page[data-story-theme="dark"] .story-vocabulary-level.is-level-5 { background: #f9e8de; color: #8b0000; }
 .story-vocabulary-sound { position: absolute; right: 10px; top: 12px; }
 .story-vocabulary > p { margin: 12px 0 0; color: var(--story-muted); font-size: calc(14px * var(--story-font-scale)); }
 .story-neighbors { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 20px; border-top: 2px solid var(--story-border); }

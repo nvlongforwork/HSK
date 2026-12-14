@@ -1218,5 +1218,1105 @@
     },
     "file": "hsk3/story-50.json",
     "dictionary": "hsk3/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-01",
+    "title": "第一个快递",
+    "subtitle": {
+      "vi": "Bưu kiện đầu tiên"
+    },
+    "file": "hsk4a/story-01.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-02",
+    "title": "电梯里的老人",
+    "subtitle": {
+      "vi": "Ông lão trong thang máy"
+    },
+    "file": "hsk4a/story-02.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-03",
+    "title": "查不到的快递",
+    "subtitle": {
+      "vi": "Bưu kiện tra không ra"
+    },
+    "file": "hsk4a/story-03.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-04",
+    "title": "第二个快递",
+    "subtitle": {
+      "vi": "Bưu kiện thứ hai"
+    },
+    "file": "hsk4a/story-04.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-05",
+    "title": "我为什么学中文",
+    "subtitle": {
+      "vi": "Vì sao tôi học tiếng Trung"
+    },
+    "file": "hsk4a/story-05.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-06",
+    "title": "送快递的小伙子",
+    "subtitle": {
+      "vi": "Chàng trai giao hàng"
+    },
+    "file": "hsk4a/story-06.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-07",
+    "title": "明天书店",
+    "subtitle": {
+      "vi": "Hiệu sách Ngày Mai"
+    },
+    "file": "hsk4a/story-07.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-08",
+    "title": "楼下的研究生",
+    "subtitle": {
+      "vi": "Anh nghiên cứu sinh tầng dưới"
+    },
+    "file": "hsk4a/story-08.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-09",
+    "title": "王老师家的晚饭",
+    "subtitle": {
+      "vi": "Bữa tối ở nhà cô Vương"
+    },
+    "file": "hsk4a/story-09.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-10",
+    "title": "安妮的快递",
+    "subtitle": {
+      "vi": "Bưu kiện của Annie"
+    },
+    "file": "hsk4a/story-10.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-11",
+    "title": "周爷爷的茶",
+    "subtitle": {
+      "vi": "Chén trà của ông Chu"
+    },
+    "file": "hsk4a/story-11.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-12",
+    "title": "食堂里的午餐",
+    "subtitle": {
+      "vi": "Bữa trưa ở nhà ăn"
+    },
+    "file": "hsk4a/story-12.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-13",
+    "title": "十字路口的花奶奶",
+    "subtitle": {
+      "vi": "Bà Hoa ở ngã tư"
+    },
+    "file": "hsk4a/story-13.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-14",
+    "title": "红帽子",
+    "subtitle": {
+      "vi": "Chiếc mũ đỏ"
+    },
+    "file": "hsk4a/story-14.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-15",
+    "title": "高远说清楚了",
+    "subtitle": {
+      "vi": "Cao Viễn nói rõ mọi chuyện"
+    },
+    "file": "hsk4a/story-15.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-16",
+    "title": "第五个快递",
+    "subtitle": {
+      "vi": "Bưu kiện thứ năm"
+    },
+    "file": "hsk4a/story-16.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-17",
+    "title": "我们的书店",
+    "subtitle": {
+      "vi": "Hiệu sách của chúng tôi"
+    },
+    "file": "hsk4a/story-17.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-18",
+    "title": "送报纸的小伙子",
+    "subtitle": {
+      "vi": "Chàng trai đưa báo"
+    },
+    "file": "hsk4a/story-18.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-19",
+    "title": "高阿姨讲的故事",
+    "subtitle": {
+      "vi": "Câu chuyện cô Cao kể"
+    },
+    "file": "hsk4a/story-19.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-20",
+    "title": "帮书店的计划",
+    "subtitle": {
+      "vi": "Kế hoạch giúp hiệu sách"
+    },
+    "file": "hsk4a/story-20.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-21",
+    "title": "没想到",
+    "subtitle": {
+      "vi": "Không ngờ"
+    },
+    "file": "hsk4a/story-21.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-22",
+    "title": "网上的明天书店",
+    "subtitle": {
+      "vi": "Hiệu sách Ngày Mai trên mạng"
+    },
+    "file": "hsk4a/story-22.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-23",
+    "title": "寄给明年的书",
+    "subtitle": {
+      "vi": "Cuốn sách gửi năm sau"
+    },
+    "file": "hsk4a/story-23.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-24",
+    "title": "四百个明天",
+    "subtitle": {
+      "vi": "Bốn trăm ngày mai"
+    },
+    "file": "hsk4a/story-24.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-25",
+    "title": "一张旧照片",
+    "subtitle": {
+      "vi": "Một tấm ảnh cũ"
+    },
+    "file": "hsk4a/story-25.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-26",
+    "title": "奶奶的书",
+    "subtitle": {
+      "vi": "Cuốn sách của bà"
+    },
+    "file": "hsk4a/story-26.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-27",
+    "title": "两张火车票",
+    "subtitle": {
+      "vi": "Hai tấm vé tàu"
+    },
+    "file": "hsk4a/story-27.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-28",
+    "title": "书店里的晚饭",
+    "subtitle": {
+      "vi": "Bữa tối trong hiệu sách"
+    },
+    "file": "hsk4a/story-28.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-29",
+    "title": "回家的书",
+    "subtitle": {
+      "vi": "Cuốn sách trở về nhà"
+    },
+    "file": "hsk4a/story-29.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-30",
+    "title": "出发以前",
+    "subtitle": {
+      "vi": "Trước lúc lên đường"
+    },
+    "file": "hsk4a/story-30.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-31",
+    "title": "去北方的火车",
+    "subtitle": {
+      "vi": "Chuyến tàu lên phương Bắc"
+    },
+    "file": "hsk4a/story-31.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-32",
+    "title": "零下二十六摄氏度",
+    "subtitle": {
+      "vi": "Âm hai mươi sáu độ C"
+    },
+    "file": "hsk4a/story-32.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-33",
+    "title": "十二月二十日",
+    "subtitle": {
+      "vi": "Ngày hai mươi tháng Mười hai"
+    },
+    "file": "hsk4a/story-33.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-34",
+    "title": "山上的那条路",
+    "subtitle": {
+      "vi": "Con đường trên núi"
+    },
+    "file": "hsk4a/story-34.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-35",
+    "title": "河边的雪",
+    "subtitle": {
+      "vi": "Tuyết bên bờ sông"
+    },
+    "file": "hsk4a/story-35.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-36",
+    "title": "第八个快递",
+    "subtitle": {
+      "vi": "Bưu kiện thứ tám"
+    },
+    "file": "hsk4a/story-36.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-37",
+    "title": "小云的箱子",
+    "subtitle": {
+      "vi": "Chiếc hộp của Tiểu Vân"
+    },
+    "file": "hsk4a/story-37.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-38",
+    "title": "小屋子",
+    "subtitle": {
+      "vi": "Căn phòng nhỏ"
+    },
+    "file": "hsk4a/story-38.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-39",
+    "title": "一年的最后一天",
+    "subtitle": {
+      "vi": "Ngày cuối cùng của năm"
+    },
+    "file": "hsk4a/story-39.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-40",
+    "title": "春节",
+    "subtitle": {
+      "vi": "Tết Nguyên đán"
+    },
+    "file": "hsk4a/story-40.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-41",
+    "title": "四月二十日",
+    "subtitle": {
+      "vi": "Ngày hai mươi tháng Tư"
+    },
+    "file": "hsk4a/story-41.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-42",
+    "title": "读给奶奶听",
+    "subtitle": {
+      "vi": "Đọc cho bà nghe"
+    },
+    "file": "hsk4a/story-42.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-43",
+    "title": "每个人的明天",
+    "subtitle": {
+      "vi": "Ngày mai của mỗi người"
+    },
+    "file": "hsk4a/story-43.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-44",
+    "title": "第一张纸条",
+    "subtitle": {
+      "vi": "Mẩu giấy đầu tiên"
+    },
+    "file": "hsk4a/story-44.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-45",
+    "title": "红帽子回去了",
+    "subtitle": {
+      "vi": "Chiếc mũ đỏ quay về"
+    },
+    "file": "hsk4a/story-45.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-46",
+    "title": "写给高远的一句",
+    "subtitle": {
+      "vi": "Một câu gửi Cao Viễn"
+    },
+    "file": "hsk4a/story-46.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-47",
+    "title": "照片和火车票",
+    "subtitle": {
+      "vi": "Tấm ảnh và vé tàu"
+    },
+    "file": "hsk4a/story-47.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-48",
+    "title": "最后一个快递",
+    "subtitle": {
+      "vi": "Bưu kiện cuối cùng"
+    },
+    "file": "hsk4a/story-48.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-49",
+    "title": "又是十二月二十日",
+    "subtitle": {
+      "vi": "Lại là ngày hai mươi tháng Mười hai"
+    },
+    "file": "hsk4a/story-49.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "a",
+    "id": "story-50",
+    "title": "明天见",
+    "subtitle": {
+      "vi": "Hẹn gặp ngày mai"
+    },
+    "file": "hsk4a/story-50.json",
+    "dictionary": "hsk4a/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-01",
+    "title": "第十五次面试",
+    "subtitle": {
+      "vi": "Lần phỏng vấn thứ mười lăm"
+    },
+    "file": "hsk4b/story-01.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-02",
+    "title": "AI眼镜里的老宋",
+    "subtitle": {
+      "vi": "Lão Tống trong chiếc kính"
+    },
+    "file": "hsk4b/story-02.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-03",
+    "title": "春风剧院",
+    "subtitle": {
+      "vi": "Nhà hát Xuân Phong"
+    },
+    "file": "hsk4b/story-03.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-04",
+    "title": "明眼科技",
+    "subtitle": {
+      "vi": "Công ty Minh Nhãn"
+    },
+    "file": "hsk4b/story-04.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-05",
+    "title": "第一天上班",
+    "subtitle": {
+      "vi": "Ngày đầu đi làm"
+    },
+    "file": "hsk4b/story-05.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-06",
+    "title": "常师傅的理发店",
+    "subtitle": {
+      "vi": "Tiệm cắt tóc của bác Thường"
+    },
+    "file": "hsk4b/story-06.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-07",
+    "title": "公园里的教练",
+    "subtitle": {
+      "vi": "Huấn luyện viên trong công viên"
+    },
+    "file": "hsk4b/story-07.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-08",
+    "title": "宋家的父子",
+    "subtitle": {
+      "vi": "Cha con nhà họ Tống"
+    },
+    "file": "hsk4b/story-08.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-09",
+    "title": "窗户边的宋爷爷",
+    "subtitle": {
+      "vi": "Ông Tống bên cửa sổ"
+    },
+    "file": "hsk4b/story-09.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-10",
+    "title": "苏梅是谁",
+    "subtitle": {
+      "vi": "Tô Mai là ai"
+    },
+    "file": "hsk4b/story-10.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-11",
+    "title": "小禾的礼物",
+    "subtitle": {
+      "vi": "Món quà của Tiểu Hòa"
+    },
+    "file": "hsk4b/story-11.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-12",
+    "title": "没写完的一页",
+    "subtitle": {
+      "vi": "Trang giấy chưa viết xong"
+    },
+    "file": "hsk4b/story-12.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-13",
+    "title": "剧院里的钢琴",
+    "subtitle": {
+      "vi": "Cây đàn piano trong nhà hát"
+    },
+    "file": "hsk4b/story-13.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-14",
+    "title": "计划赶不上变化",
+    "subtitle": {
+      "vi": "Kế hoạch không theo kịp thay đổi"
+    },
+    "file": "hsk4b/story-14.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-15",
+    "title": "招聘演员",
+    "subtitle": {
+      "vi": "Tuyển diễn viên"
+    },
+    "file": "hsk4b/story-15.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-16",
+    "title": "中秋节的月饼",
+    "subtitle": {
+      "vi": "Bánh trung thu đêm Trung thu"
+    },
+    "file": "hsk4b/story-16.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-17",
+    "title": "去杭州的动车",
+    "subtitle": {
+      "vi": "Chuyến tàu cao tốc đi Hàng Châu"
+    },
+    "file": "hsk4b/story-17.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-18",
+    "title": "钢琴老师苏奶奶",
+    "subtitle": {
+      "vi": "Bà Tô dạy đàn"
+    },
+    "file": "hsk4b/story-18.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-19",
+    "title": "一个晚上的等待",
+    "subtitle": {
+      "vi": "Một đêm chờ đợi"
+    },
+    "file": "hsk4b/story-19.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-20",
+    "title": "回北京的路上",
+    "subtitle": {
+      "vi": "Trên đường về Bắc Kinh"
+    },
+    "file": "hsk4b/story-20.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-21",
+    "title": "被关上的回忆",
+    "subtitle": {
+      "vi": "Phần hồi ức bị khóa"
+    },
+    "file": "hsk4b/story-21.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-22",
+    "title": "第一次排练",
+    "subtitle": {
+      "vi": "Buổi tập đầu tiên"
+    },
+    "file": "hsk4b/story-22.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-23",
+    "title": "会回忆的AI眼镜",
+    "subtitle": {
+      "vi": "Chiếc kính AI biết hồi tưởng"
+    },
+    "file": "hsk4b/story-23.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-24",
+    "title": "常师傅的烦恼",
+    "subtitle": {
+      "vi": "Nỗi phiền muộn của bác Thường"
+    },
+    "file": "hsk4b/story-24.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-25",
+    "title": "五十年前的纸条",
+    "subtitle": {
+      "vi": "Mẩu giấy năm mươi năm trước"
+    },
+    "file": "hsk4b/story-25.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-26",
+    "title": "不能打开的纸条",
+    "subtitle": {
+      "vi": "Mẩu giấy không được mở"
+    },
+    "file": "hsk4b/story-26.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-27",
+    "title": "母亲的电话",
+    "subtitle": {
+      "vi": "Cuộc gọi của mẹ"
+    },
+    "file": "hsk4b/story-27.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-28",
+    "title": "宋叔叔的车站",
+    "subtitle": {
+      "vi": "Nhà ga của chú Tống"
+    },
+    "file": "hsk4b/story-28.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-29",
+    "title": "一张一张地卖票",
+    "subtitle": {
+      "vi": "Bán từng tấm vé một"
+    },
+    "file": "hsk4b/story-29.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-30",
+    "title": "大赛报名",
+    "subtitle": {
+      "vi": "Đăng ký cuộc thi"
+    },
+    "file": "hsk4b/story-30.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-31",
+    "title": "宋爷爷不见了",
+    "subtitle": {
+      "vi": "Ông Tống mất tích"
+    },
+    "file": "hsk4b/story-31.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-32",
+    "title": "北京站的晚上",
+    "subtitle": {
+      "vi": "Đêm ở ga Bắc Kinh"
+    },
+    "file": "hsk4b/story-32.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-33",
+    "title": "医院里的一家人",
+    "subtitle": {
+      "vi": "Một gia đình trong bệnh viện"
+    },
+    "file": "hsk4b/story-33.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-34",
+    "title": "第二次去杭州",
+    "subtitle": {
+      "vi": "Lần thứ hai đến Hàng Châu"
+    },
+    "file": "hsk4b/story-34.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-35",
+    "title": "苏奶奶的回答",
+    "subtitle": {
+      "vi": "Câu trả lời của bà Tô"
+    },
+    "file": "hsk4b/story-35.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-36",
+    "title": "小禾的选择",
+    "subtitle": {
+      "vi": "Lựa chọn của Tiểu Hòa"
+    },
+    "file": "hsk4b/story-36.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-37",
+    "title": "第一次比赛",
+    "subtitle": {
+      "vi": "Vòng thi đầu tiên"
+    },
+    "file": "hsk4b/story-37.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-38",
+    "title": "除夕",
+    "subtitle": {
+      "vi": "Đêm Giao thừa"
+    },
+    "file": "hsk4b/story-38.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-39",
+    "title": "最后一个部分",
+    "subtitle": {
+      "vi": "Phần cuối cùng"
+    },
+    "file": "hsk4b/story-39.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-40",
+    "title": "最后的比赛",
+    "subtitle": {
+      "vi": "Trận chung kết"
+    },
+    "file": "hsk4b/story-40.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-41",
+    "title": "五百张票",
+    "subtitle": {
+      "vi": "Năm trăm tấm vé"
+    },
+    "file": "hsk4b/story-41.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-42",
+    "title": "苏奶奶的短信",
+    "subtitle": {
+      "vi": "Tin nhắn của bà Tô"
+    },
+    "file": "hsk4b/story-42.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-43",
+    "title": "最后一次练习",
+    "subtitle": {
+      "vi": "Buổi tập cuối cùng"
+    },
+    "file": "hsk4b/story-43.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-44",
+    "title": "打开的回忆",
+    "subtitle": {
+      "vi": "Hồi ức được mở ra"
+    },
+    "file": "hsk4b/story-44.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-45",
+    "title": "元宵节的早晨",
+    "subtitle": {
+      "vi": "Buổi sáng Tết Nguyên tiêu"
+    },
+    "file": "hsk4b/story-45.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-46",
+    "title": "演出开始了",
+    "subtitle": {
+      "vi": "Buổi diễn bắt đầu"
+    },
+    "file": "hsk4b/story-46.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-47",
+    "title": "第五十场",
+    "subtitle": {
+      "vi": "Cảnh thứ năm mươi"
+    },
+    "file": "hsk4b/story-47.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-48",
+    "title": "台后的见面",
+    "subtitle": {
+      "vi": "Gặp nhau sau sân khấu"
+    },
+    "file": "hsk4b/story-48.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-49",
+    "title": "剧院的明天",
+    "subtitle": {
+      "vi": "Ngày mai của nhà hát"
+    },
+    "file": "hsk4b/story-49.json",
+    "dictionary": "hsk4b/dictionary.json"
+  },
+  {
+    "level": 4,
+    "part": "b",
+    "id": "story-50",
+    "title": "第五十一场",
+    "subtitle": {
+      "vi": "Cảnh thứ năm mươi mốt"
+    },
+    "file": "hsk4b/story-50.json",
+    "dictionary": "hsk4b/dictionary.json"
   }
 ]
