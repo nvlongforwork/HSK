@@ -15,13 +15,13 @@ async function fetchStoryJson(path, signal) {
   return response.json();
 }
 
-function StoryWord({ token, showPinyin, showMeaning, language }) {
+function StoryWord({ token, showPinyin, showMeaning, isKey, language }) {
   const [open, setOpen] = useState(false);
   if (typeof token === "string") return <span className="story-punctuation">{token}</span>;
   const meaning = token.meaning[language] || token.meaning.en;
   return (
     <span className="story-word-wrap">
-      <button type="button" className={open ? "story-word is-open" : "story-word"} lang="zh-CN"
+      <button type="button" className={`story-word${isKey ? " is-key" : ""}${open ? " is-open" : ""}`} lang="zh-CN"
         aria-label={`${token.text}, ${token.pinyin}, ${meaning}`}
         aria-expanded={open} onClick={() => setOpen((value) => !value)} onBlur={() => setOpen(false)}>
         <span className="story-hanzi">{token.text}</span>
@@ -84,7 +84,7 @@ function StoryWordlist({ words, narration, language }) {
   );
 }
 
-function StoryReader({ story, title, subtitle, language }) {
+function StoryReader({ story, title, subtitle, number, level, previous, next, language }) {
   const [size, setSize] = useState(32);
   const [showPinyin, setShowPinyin] = useState(false);
   const [showMeaning, setShowMeaning] = useState(false);
@@ -96,6 +96,7 @@ function StoryReader({ story, title, subtitle, language }) {
   const narration = useStoryNarration(story.paragraphs);
   const vi = language === "vi";
   const isFullscreen = fullscreenMode !== "off";
+  const keyWords = new Set(story.wordlist.map((word) => word.text));
 
   useEffect(() => {
     const reader = readerRef.current;
@@ -160,7 +161,7 @@ function StoryReader({ story, title, subtitle, language }) {
     <article ref={readerRef} className={fullscreenMode === "fallback" ? "story-reader story-reader--fullscreen" : "story-reader"}>
       <div className="story-reader-topbar">
         <div>
-          <h2>{title}</h2>
+          <h2>{number}. {title}</h2>
           {subtitle && <p className="story-subtitle">{subtitle}</p>}
         </div>
         <button ref={fullscreenButtonRef} type="button" className="story-fullscreen-button"
@@ -196,18 +197,28 @@ function StoryReader({ story, title, subtitle, language }) {
         {narration.status === "error" && <span role="alert">{vi ? "Không thể phát giọng đọc trên thiết bị này." : "Speech playback failed on this device."}</span>}
       </div>
 
+      <StoryWordlist words={story.wordlist} narration={narration} language={language} />
       <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
       <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
         {story.paragraphs.map((paragraph, pIndex) => (
           <div key={pIndex} className="story-paragraph-block">
             <p className={narration.index === pIndex ? "story-paragraph is-speaking" : "story-paragraph"}>
-              {paragraph.map((token, index) => <StoryWord key={index} token={token} showPinyin={showPinyin} showMeaning={showMeaning} language={language} />)}
+              {paragraph.map((token, index) => <StoryWord key={index} token={token} showPinyin={showPinyin} showMeaning={showMeaning} isKey={typeof token !== "string" && keyWords.has(token.text)} language={language} />)}
             </p>
             {showTranslation && story.translations.vi?.[pIndex] && <p className="story-paragraph-translation" lang="vi">{story.translations.vi[pIndex]}</p>}
           </div>
         ))}
       </div>
-      <StoryWordlist words={story.wordlist} narration={narration} language={language} />
+      <nav className="story-neighbors" aria-label={vi ? "Chuyển truyện" : "Story navigation"}>
+        {previous && <Link to={`/story/${level}/${previous.id}`} rel="prev">
+          <span>{vi ? "← Truyện trước" : "← Previous story"}</span>
+          <strong>{number - 1}. {previous.title}</strong>
+        </Link>}
+        {next && <Link to={`/story/${level}/${next.id}`} rel="next">
+          <span>{vi ? "Truyện tiếp →" : "Next story →"}</span>
+          <strong>{number + 1}. {next.title}</strong>
+        </Link>}
+      </nav>
     </article>
   );
 }
@@ -230,7 +241,14 @@ export default function Story() {
     return () => controller.abort();
   }, []);
 
-  const entry = catalog?.find((item) => item.level === currentLevel && item.id === storyId);
+  const levelStories = catalog?.filter((item) => item.level === currentLevel) || [];
+  const storyIndex = levelStories.findIndex((item) => item.id === storyId);
+  const entry = levelStories[storyIndex];
+  const previous = storyIndex > 0 ? levelStories[storyIndex - 1] : null;
+  const next = storyIndex >= 0 ? levelStories[storyIndex + 1] : null;
+  useEffect(() => {
+    if (storyId) window.scrollTo(0, 0);
+  }, [storyId]);
   useEffect(() => {
     if (!entry) return;
     const controller = new AbortController();
@@ -255,15 +273,15 @@ export default function Story() {
         : catalog === null ? <p className="story-empty" role="status">{vi ? "Đang tải truyện…" : "Loading stories…"}</p>
         : <div className="story-layout">
           <aside className="story-list" aria-label={vi ? `Truyện HSK ${currentLevel}` : `HSK ${currentLevel} stories`}>
-            <h2>HSK {currentLevel} <small>· {catalog.filter((item) => item.level === currentLevel).length} {vi ? "truyện" : "stories"}</small></h2>
-            {catalog.filter((item) => item.level === currentLevel).map((item) => <Link key={item.id} to={`/story/${currentLevel}/${item.id}`} className={storyId === item.id ? "is-selected" : ""}>{item.title}<span aria-hidden="true">›</span></Link>)}
-            {!catalog.some((item) => item.level === currentLevel) && <p>{vi ? "Chưa có truyện ở cấp độ này. Truyện sẽ xuất hiện tại đây khi được thêm vào." : "No stories in this level yet. New stories will appear here when added."}</p>}
+            <h2>HSK {currentLevel} <small>· {levelStories.length} {vi ? "truyện" : "stories"}</small></h2>
+            {levelStories.map((item, index) => <Link key={item.id} to={`/story/${currentLevel}/${item.id}`} className={storyId === item.id ? "is-selected" : ""}><span className="story-list-number">{index + 1}.</span><span className="story-list-title">{item.title}</span><span aria-hidden="true">›</span></Link>)}
+            {!levelStories.length && <p>{vi ? "Chưa có truyện ở cấp độ này. Truyện sẽ xuất hiện tại đây khi được thêm vào." : "No stories in this level yet. New stories will appear here when added."}</p>}
           </aside>
           <section className="story-content" aria-label={vi ? "Nội dung truyện" : "Story content"}>
             {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
               : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
               : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} language={language} />
+              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} />
               : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
           </section>
         </div>}
