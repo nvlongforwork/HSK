@@ -103,11 +103,13 @@ def convert(source):
         raise ValueError("Expected exactly 20 stories")
     existing_file = ROOT / "src/data/hsk1WorksheetMeanings.js"
     existing = json.loads(existing_file.read_text(encoding="utf-8").split("export default ", 1)[1].strip().rstrip(";"))
+    official_level_one = set(json.loads((ROOT / "src/data/newHsk2025Level1Words.json").read_text(encoding="utf-8")))
     missing = sorted(set(data["d"]) - (set(existing) | set(ENGLISH_EXTRA)))
     if missing:
         raise ValueError(f"Missing English meanings: {missing}")
     dictionary = {
-        word: {"pinyin": reading, "meaning": {"vi": vietnamese,
+        word: {"pinyin": reading, "level": 1 if word in official_level_one else None,
+               "meaning": {"vi": vietnamese,
                 "en": existing.get(word, {}).get("en") or ENGLISH_EXTRA[word]}}
         for word, (reading, vietnamese) in data["d"].items()
     }

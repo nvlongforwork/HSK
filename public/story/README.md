@@ -5,7 +5,12 @@ converted from the user-supplied `20 truyện ngắn New HSK 1.html` with
 `scripts/import_new_hsk1_stories.py`. Its original paragraph order, Vietnamese
 translations, contextual pinyin and curated key-word lists are preserved.
 The 312 source words are annotated in `hsk1/dictionary.json` with source
-Vietnamese meanings and English glosses. HSK 2–6 await story material.
+Vietnamese meanings and English glosses. Their `level` is matched to the
+[official New HSK syllabus published November 2025](https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf):
+`1` for an exact match in the 300 HSK 1 headwords, otherwise `null` until a
+verified level can be assigned. The HSK 1 headwords are kept in
+`src/data/newHsk2025Level1Words.json`; two key words (`前边`, `杯`) are not exact
+HSK 1 headwords and are marked unclassified. HSK 2–6 await story material.
 
 Add one UTF-8 JSON file per new story and register it in `index.json`:
 

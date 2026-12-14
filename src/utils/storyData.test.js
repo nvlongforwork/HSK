@@ -24,8 +24,13 @@ test("the supplied 20 HSK 1 stories have complete annotations, translations and 
   const read = (path) => JSON.parse(readFileSync(new URL(`../../public/story/${path}`, import.meta.url), "utf8"));
   const catalog = validateCatalog(read("index.json"));
   const dictionary = read("hsk1/dictionary.json");
+  const officialLevelOne = new Set(JSON.parse(readFileSync(new URL("../data/newHsk2025Level1Words.json", import.meta.url), "utf8")));
   assert.equal(catalog.length, 20);
   assert.equal(Object.keys(dictionary).length, 312);
+  assert.equal(officialLevelOne.size, 300);
+  assert.ok(Object.entries(dictionary).every(([word, data]) => data.level === (officialLevelOne.has(word) ? 1 : null)));
+  const allKeyWords = new Set(catalog.flatMap((entry) => read(entry.file).wordlist));
+  assert.deepEqual([...allKeyWords].filter((word) => dictionary[word].level === null).sort(), ["前边", "杯"]);
   for (const entry of catalog) {
     assert.equal(entry.level, 1);
     const story = validateStory(read(entry.file), read(entry.dictionary));

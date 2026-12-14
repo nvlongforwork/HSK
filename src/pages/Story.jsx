@@ -8,6 +8,17 @@ import useStoryNarration from "../story/useStoryNarration";
 import "./story.css";
 
 const base = `${import.meta.env.BASE_URL}story/`;
+const syllabusUrl = "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf";
+
+function StoryThemeSwitch({ theme, onChange, language }) {
+  const vi = language === "vi";
+  return (
+    <div className="story-theme-switch" role="group" aria-label={vi ? "Chọn nền đọc" : "Reading background"}>
+      <button type="button" aria-pressed={theme === "light"} onClick={() => onChange("light")}>☀ {vi ? "Sáng" : "Light"}</button>
+      <button type="button" aria-pressed={theme === "dark"} onClick={() => onChange("dark")}>☾ {vi ? "Tối" : "Dark"}</button>
+    </div>
+  );
+}
 
 async function fetchStoryJson(path, signal) {
   const response = await fetch(`${base}${path}`, { signal });
@@ -36,7 +47,7 @@ function StoryWord({ token, showPinyin, showMeaning, isKey, language }) {
   );
 }
 
-function StoryWordlist({ words, narration, language }) {
+function StoryWordlist({ words, narration, language, storyLevel }) {
   const voice = useMandarinVoice(words.length > 0);
   const [playingWord, setPlayingWord] = useState("");
   const playbackId = useRef(0);
@@ -72,19 +83,21 @@ function StoryWordlist({ words, narration, language }) {
       <div className="story-wordlist-grid">
         {words.map((word) => <button key={word.text} type="button" onClick={() => playWord(word)}
           disabled={!voice} className="story-wordlist-card"
-          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}`}>
+          aria-label={`${vi ? "Nghe" : "Listen to"} ${word.text}, ${word.pinyin}, ${word.meaning[language]}, ${word.level ? `New HSK ${word.level}` : (vi ? "chưa phân cấp" : "unclassified")}`}>
           <span className="story-wordlist-character" lang="zh-CN">{word.text}</span>
           <span className="story-wordlist-pinyin" lang="zh-Latn">{word.pinyin}</span>
           <span className="story-wordlist-meaning" lang={language}>{word.meaning[language]}</span>
+          <span className={`story-wordlist-level${word.level ? "" : " is-unclassified"}`}>{word.level ? `New HSK ${word.level}` : (vi ? "Chưa phân cấp" : "Unclassified")}</span>
           <span className="story-wordlist-sound" aria-hidden="true"><SpeakerIcon size="30px" playing={playingWord === word.text} /></span>
         </button>)}
       </div>
+      {storyLevel === 1 && <p className="story-syllabus-note">{vi ? "Cấp độ đối chiếu theo " : "Levels checked against the "}<a href={syllabusUrl} target="_blank" rel="noopener noreferrer">{vi ? "đề cương New HSK 2025" : "official New HSK 2025 syllabus"}</a>. {vi ? "Từ không khớp mục từ trong danh sách được ghi Chưa phân cấp." : "Words without an exact headword match are marked Unclassified."}</p>}
       {!voice && <p role="status">{vi ? "Thiết bị chưa có giọng tiếng Trung; hãy bật giọng đọc tiếng Trung để nghe từ." : "Enable a Mandarin voice on your device to listen to words."}</p>}
     </section>
   );
 }
 
-function StoryReader({ story, title, subtitle, number, level, previous, next, language }) {
+function StoryReader({ story, title, subtitle, number, level, previous, next, language, theme, onThemeChange }) {
   const [size, setSize] = useState(32);
   const [showPinyin, setShowPinyin] = useState(false);
   const [showMeaning, setShowMeaning] = useState(false);
@@ -171,6 +184,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
         </button>
       </div>
       <div className="story-toolbar" aria-label={vi ? "Công cụ đọc" : "Reading controls"}>
+        <StoryThemeSwitch theme={theme} onChange={onThemeChange} language={language} />
         <div className="story-control-group">
           <span>{vi ? "Cỡ chữ" : "Text size"}</span>
           <button type="button" onClick={() => setSize((n) => Math.max(22, n - 4))} disabled={size === 22} aria-label={vi ? "Giảm cỡ chữ" : "Decrease text size"}>A−</button>
@@ -197,7 +211,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
         {narration.status === "error" && <span role="alert">{vi ? "Không thể phát giọng đọc trên thiết bị này." : "Speech playback failed on this device."}</span>}
       </div>
 
-      <StoryWordlist words={story.wordlist} narration={narration} language={language} />
+      <StoryWordlist words={story.wordlist} narration={narration} language={language} storyLevel={level} />
       <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
       <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
         {story.paragraphs.map((paragraph, pIndex) => (
@@ -232,6 +246,14 @@ export default function Story() {
   const [catalogError, setCatalogError] = useState(false);
   const [story, setStory] = useState(null);
   const [storyError, setStoryError] = useState(null);
+  const [theme, setTheme] = useState(() => {
+    try { return window.localStorage.getItem("hsk-story-theme") === "dark" ? "dark" : "light"; }
+    catch { return "light"; }
+  });
+  const changeTheme = (nextTheme) => {
+    setTheme(nextTheme);
+    try { window.localStorage.setItem("hsk-story-theme", nextTheme); } catch { /* local storage may be unavailable */ }
+  };
 
   useEffect(() => {
     const controller = new AbortController();
@@ -260,11 +282,14 @@ export default function Story() {
   }, [entry]);
 
   return (
-    <main className="story-page">
+    <main className="story-page" data-story-theme={theme}>
       <header className="story-heading">
-        <span className="story-eyebrow">阅读 · READING</span>
-        <h1>{vi ? "Thư viện truyện HSK" : "HSK story library"}</h1>
-        <p>{vi ? "Chọn cấp độ, đọc truyện và luyện nghe tiếng Trung." : "Choose a level, read a story and practise listening in Mandarin."}</p>
+        <div>
+          <span className="story-eyebrow">阅读 · READING</span>
+          <h1>{vi ? "Thư viện truyện HSK" : "HSK story library"}</h1>
+          <p>{vi ? "Chọn cấp độ, đọc truyện và luyện nghe tiếng Trung." : "Choose a level, read a story and practise listening in Mandarin."}</p>
+        </div>
+        <StoryThemeSwitch theme={theme} onChange={changeTheme} language={language} />
       </header>
       <nav className="story-levels" aria-label={vi ? "Cấp độ truyện" : "Story levels"}>
         {Array.from({ length: 6 }, (_, n) => <Link key={n} to={`/story/${n + 1}`} className={currentLevel === n + 1 ? "is-current" : ""} aria-current={currentLevel === n + 1 ? "page" : undefined}>HSK {n + 1}</Link>)}
@@ -281,7 +306,7 @@ export default function Story() {
             {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
               : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
               : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} />
+              : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} theme={theme} onThemeChange={changeTheme} />
               : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
           </section>
         </div>}
