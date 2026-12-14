@@ -132,8 +132,7 @@ function StoryVocabulary({ words, audio, language }) {
   );
 }
 
-function StoryReader({ story, title, subtitle, number, level, previous, next, language, theme, onThemeChange }) {
-  const [size, setSize] = useState(32);
+function StoryReader({ story, title, subtitle, number, level, previous, next, language, theme, onThemeChange, zoom, onZoomChange }) {
   const [showPinyin, setShowPinyin] = useState(false);
   const [showMeaning, setShowMeaning] = useState(false);
   const [showTranslation, setShowTranslation] = useState(false);
@@ -222,10 +221,10 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
       <div className="story-toolbar" aria-label={vi ? "Công cụ đọc" : "Reading controls"}>
         <StoryThemeSwitch theme={theme} onChange={onThemeChange} language={language} />
         <div className="story-control-group">
-          <span>{vi ? "Cỡ chữ" : "Text size"}</span>
-          <button type="button" onClick={() => setSize((n) => Math.max(22, n - 4))} disabled={size === 22} aria-label={vi ? "Giảm cỡ chữ" : "Decrease text size"}>A−</button>
-          <span aria-live="polite">{size}px</span>
-          <button type="button" onClick={() => setSize((n) => Math.min(52, n + 4))} disabled={size === 52} aria-label={vi ? "Tăng cỡ chữ" : "Increase text size"}>A+</button>
+          <span>{vi ? "Cỡ chữ toàn trang" : "Page text size"}</span>
+          <button type="button" onClick={() => onZoomChange(-10)} disabled={zoom <= 70} aria-label={vi ? "Thu nhỏ chữ trên toàn trang đọc" : "Decrease text size across the story page"}>A−</button>
+          <span aria-live="polite">{zoom}%</span>
+          <button type="button" onClick={() => onZoomChange(10)} disabled={zoom >= 160} aria-label={vi ? "Phóng to chữ trên toàn trang đọc" : "Increase text size across the story page"}>A+</button>
         </div>
         <label className="story-check"><input type="checkbox" checked={showPinyin} onChange={(event) => setShowPinyin(event.target.checked)} />{vi ? "Hiện tất cả pinyin" : "Show all pinyin"}</label>
         <label className="story-check"><input type="checkbox" checked={showMeaning} onChange={(event) => setShowMeaning(event.target.checked)} />{vi ? "Hiện tất cả nghĩa" : "Show all meanings"}</label>
@@ -249,7 +248,7 @@ function StoryReader({ story, title, subtitle, number, level, previous, next, la
 
       <StoryWordlist words={story.wordlist} audio={wordAudio} language={language} storyLevel={level} />
       <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
-      <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
+      <div className="story-text">
         {story.paragraphs.map((paragraph, pIndex) => (
           <div key={pIndex} className="story-paragraph-block">
             <p className={narration.index === pIndex ? "story-paragraph is-speaking" : "story-paragraph"}>
@@ -293,6 +292,17 @@ export default function Story() {
     setTheme(nextTheme);
     try { window.localStorage.setItem("hsk-story-theme", nextTheme); } catch { /* local storage may be unavailable */ }
   };
+  const [zoom, setZoom] = useState(() => {
+    try {
+      const saved = Number(window.localStorage.getItem("hsk-story-zoom"));
+      return Number.isInteger(saved) && saved >= 70 && saved <= 160 ? saved : 100;
+    } catch { return 100; }
+  });
+  const changeZoom = (delta) => {
+    const next = Math.max(70, Math.min(160, zoom + delta));
+    setZoom(next);
+    try { window.localStorage.setItem("hsk-story-zoom", String(next)); } catch { /* local storage may be unavailable */ }
+  };
 
   useEffect(() => {
     const controller = new AbortController();
@@ -331,7 +341,7 @@ export default function Story() {
   }, [entry]);
 
   return (
-    <main className="story-page" data-story-theme={theme}>
+    <main className="story-page" data-story-theme={theme} style={{ "--story-font-scale": zoom / 100 }}>
       <header className="story-heading">
         <div>
           <span className="story-eyebrow">阅读 · READING</span>
@@ -363,7 +373,7 @@ export default function Story() {
               {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
                 : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
                 : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
-                : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} theme={theme} onThemeChange={changeTheme} />
+                : entry && story ? <StoryReader key={`${entry.level}/${entry.id}`} story={story.content} title={entry.title} subtitle={entry.subtitle?.[language]} number={storyIndex + 1} level={currentLevel} previous={previous} next={next} language={language} theme={theme} onThemeChange={changeTheme} zoom={zoom} onZoomChange={changeZoom} />
                 : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
             </section>
           </div>
