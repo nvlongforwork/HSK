@@ -58,6 +58,14 @@ export default function Home() {
         </div>
       </section>
       <section className="home-tools" aria-label={language === "vi" ? "Công cụ cho giáo viên" : "Teacher tools"}>
+        <Link to="/story" className="home-tool-card">
+          <span className="home-tool-icon" aria-hidden="true">书</span>
+          <span className="home-tool-copy">
+            <strong>{language === "vi" ? "Đọc truyện HSK" : "HSK stories"}</strong>
+            <span>{language === "vi" ? "Đọc, xem pinyin và nghe tiếng Trung theo cấp độ" : "Read, reveal pinyin and listen by level"}</span>
+          </span>
+          <span className="home-tool-arrow" aria-hidden="true">➜</span>
+        </Link>
         <Link to="/writing-worksheet" className="home-tool-card">
           <span className="home-tool-icon" aria-hidden="true">✎</span>
           <span className="home-tool-copy">

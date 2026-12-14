@@ -24,7 +24,7 @@
 .home-card-bottom { padding: clamp(10px, 1.4vh, 18px) 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .home-card-description { min-width: 0; font-size: clamp(20px, 1.5vw, 22px); line-height: 1.4; color: var(--ink-medium); overflow-wrap: anywhere; }
 .home-card-arrow { flex-shrink: 0; font-size: 24px; color: var(--level-color); }
-.home-tools { margin-top: 24px; }
+.home-tools { margin-top: 24px; display: grid; gap: 12px; }
 .home-tool-card { display: flex; align-items: center; gap: 16px; max-width: 700px; margin: 0 auto; padding: 16px 20px; border: 1px solid #ead7ba; border-radius: 15px; background: #fffdf9; box-shadow: var(--shadow-sm); transition: transform .2s, box-shadow .2s; }
 .home-tool-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
 .home-tool-card:focus-visible { outline: 3px solid var(--gold-primary); outline-offset: 3px; }

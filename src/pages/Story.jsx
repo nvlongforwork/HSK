@@ -1,0 +1,136 @@
+import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { useLanguage } from "../i18n/useLanguage";
+import { validateCatalog, validateStory } from "../story/storyData";
+import useStoryNarration from "../story/useStoryNarration";
+import "./story.css";
+
+const base = `${import.meta.env.BASE_URL}story/`;
+
+function StoryWord({ token, showPinyin, showMeaning, language }) {
+  const [open, setOpen] = useState(false);
+  if (typeof token === "string") return <span className="story-punctuation">{token}</span>;
+  const meaning = token.meaning[language] || token.meaning.en;
+  return (
+    <span className="story-word-wrap">
+      <button type="button" className={open ? "story-word is-open" : "story-word"} lang="zh-CN"
+        aria-label={`${token.text}, ${token.pinyin}, ${meaning}`}
+        aria-expanded={open} onClick={() => setOpen((value) => !value)} onBlur={() => setOpen(false)}>
+        <span className="story-hanzi">{token.text}</span>
+        {showPinyin && <span className="story-annotation" lang="zh-Latn">{token.pinyin}</span>}
+        {showMeaning && <span className="story-annotation story-meaning" lang={language}>{meaning}</span>}
+        <span className="story-tooltip" role="tooltip">
+          <span lang="zh-Latn">{token.pinyin}</span>
+          <span lang={language}>{meaning}</span>
+        </span>
+      </button>
+    </span>
+  );
+}
+
+function StoryReader({ story, language }) {
+  const [size, setSize] = useState(32);
+  const [showPinyin, setShowPinyin] = useState(false);
+  const [showMeaning, setShowMeaning] = useState(false);
+  const narration = useStoryNarration(story.paragraphs);
+  const vi = language === "vi";
+
+  return (
+    <article className="story-reader">
+      <div className="story-toolbar" aria-label={vi ? "Công cụ đọc" : "Reading controls"}>
+        <div className="story-control-group">
+          <span>{vi ? "Cỡ chữ" : "Text size"}</span>
+          <button type="button" onClick={() => setSize((n) => Math.max(22, n - 4))} disabled={size === 22} aria-label={vi ? "Giảm cỡ chữ" : "Decrease text size"}>A−</button>
+          <span aria-live="polite">{size}px</span>
+          <button type="button" onClick={() => setSize((n) => Math.min(52, n + 4))} disabled={size === 52} aria-label={vi ? "Tăng cỡ chữ" : "Increase text size"}>A+</button>
+        </div>
+        <label className="story-check"><input type="checkbox" checked={showPinyin} onChange={(event) => setShowPinyin(event.target.checked)} />{vi ? "Hiện tất cả pinyin" : "Show all pinyin"}</label>
+        <label className="story-check"><input type="checkbox" checked={showMeaning} onChange={(event) => setShowMeaning(event.target.checked)} />{vi ? "Hiện tất cả nghĩa" : "Show all meanings"}</label>
+      </div>
+
+      <div className="story-player" aria-label={vi ? "Nghe truyện" : "Listen to story"}>
+        <strong>♫ {vi ? "Nghe truyện" : "Listen to the story"}</strong>
+        <button type="button" onClick={narration.toggle} disabled={!narration.available}>
+          {narration.status === "playing" ? (vi ? "Tạm dừng" : "Pause") : narration.status === "paused" ? (vi ? "Tiếp tục" : "Resume") : (vi ? "Phát từ đầu" : "Play from start")}
+        </button>
+        <button type="button" onClick={narration.stop} disabled={!narration.available || !["playing", "paused"].includes(narration.status)}>{vi ? "Dừng" : "Stop"}</button>
+        <label>{vi ? "Tốc độ" : "Speed"}
+          <select value={narration.rate} onChange={(event) => narration.changeRate(Number(event.target.value))}>
+            <option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1">1×</option><option value="1.2">1.2×</option>
+          </select>
+        </label>
+        {!narration.available && <span role="status">{vi ? "Trình duyệt này chưa có giọng đọc tiếng Trung. Hãy bật giọng tiếng Trung trong cài đặt thiết bị." : "No Mandarin voice found. Enable a Chinese voice in your device settings."}</span>}
+        {narration.status === "error" && <span role="alert">{vi ? "Không thể phát giọng đọc trên thiết bị này." : "Speech playback failed on this device."}</span>}
+      </div>
+
+      <p className="story-hint">{vi ? "Di chuột hoặc chạm vào từ để xem pinyin và nghĩa. Dùng Tab để tra từ bằng bàn phím." : "Hover or tap a word for pinyin and its meaning. Use Tab to explore with a keyboard."}</p>
+      <div className="story-text" style={{ "--story-font-size": `${size}px` }}>
+        {story.paragraphs.map((paragraph, pIndex) => (
+          <p key={pIndex} className={narration.index === pIndex ? "story-paragraph is-speaking" : "story-paragraph"}>
+            {paragraph.map((token, index) => <StoryWord key={index} token={token} showPinyin={showPinyin} showMeaning={showMeaning} language={language} />)}
+          </p>
+        ))}
+      </div>
+    </article>
+  );
+}
+
+export default function Story() {
+  const { level, storyId } = useParams();
+  const { language } = useLanguage();
+  const vi = language === "vi";
+  const currentLevel = /^[1-6]$/.test(level || "") ? Number(level) : 1;
+  const [catalog, setCatalog] = useState(null);
+  const [catalogError, setCatalogError] = useState(false);
+  const [story, setStory] = useState(null);
+  const [storyError, setStoryError] = useState(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`${base}index.json`, { signal: controller.signal })
+      .then((response) => { if (!response.ok) throw new Error("Story index unavailable"); return response.json(); })
+      .then((data) => { setCatalog(validateCatalog(data)); setCatalogError(false); })
+      .catch((error) => { if (error.name !== "AbortError") setCatalogError(true); });
+    return () => controller.abort();
+  }, []);
+
+  const entry = catalog?.find((item) => item.level === currentLevel && item.id === storyId);
+  useEffect(() => {
+    if (!entry) return;
+    const controller = new AbortController();
+    fetch(`${base}${entry.file}`, { signal: controller.signal })
+      .then((response) => { if (!response.ok) throw new Error("Story unavailable"); return response.json(); })
+      .then((data) => { setStory({ key: `${entry.level}/${entry.id}`, content: validateStory(data) }); setStoryError(null); })
+      .catch((error) => { if (error.name !== "AbortError") setStoryError(`${entry.level}/${entry.id}`); });
+    return () => controller.abort();
+  }, [entry]);
+
+  return (
+    <main className="story-page">
+      <header className="story-heading">
+        <span className="story-eyebrow">阅读 · READING</span>
+        <h1>{vi ? "Thư viện truyện HSK" : "HSK story library"}</h1>
+        <p>{vi ? "Chọn cấp độ, đọc truyện và luyện nghe tiếng Trung." : "Choose a level, read a story and practise listening in Mandarin."}</p>
+      </header>
+      <nav className="story-levels" aria-label={vi ? "Cấp độ truyện" : "Story levels"}>
+        {Array.from({ length: 6 }, (_, n) => <Link key={n} to={`/story/${n + 1}`} className={currentLevel === n + 1 ? "is-current" : ""} aria-current={currentLevel === n + 1 ? "page" : undefined}>HSK {n + 1}</Link>)}
+      </nav>
+      {catalogError ? <p className="story-empty" role="alert">{vi ? "Chưa tải được danh mục truyện. Hãy thử tải lại trang." : "Could not load stories. Please reload the page."}</p>
+        : catalog === null ? <p className="story-empty" role="status">{vi ? "Đang tải truyện…" : "Loading stories…"}</p>
+        : <div className="story-layout">
+          <aside className="story-list" aria-label={vi ? `Truyện HSK ${currentLevel}` : `HSK ${currentLevel} stories`}>
+            <h2>HSK {currentLevel} <small>· {catalog.filter((item) => item.level === currentLevel).length} {vi ? "truyện" : "stories"}</small></h2>
+            {catalog.filter((item) => item.level === currentLevel).map((item) => <Link key={item.id} to={`/story/${currentLevel}/${item.id}`} className={storyId === item.id ? "is-selected" : ""}>{item.title}<span aria-hidden="true">›</span></Link>)}
+            {!catalog.some((item) => item.level === currentLevel) && <p>{vi ? "Chưa có truyện ở cấp độ này. Truyện sẽ xuất hiện tại đây khi được thêm vào." : "No stories in this level yet. New stories will appear here when added."}</p>}
+          </aside>
+          <section className="story-content" aria-label={vi ? "Nội dung truyện" : "Story content"}>
+            {storyId && !entry ? <p className="story-empty">{vi ? "Không tìm thấy truyện này." : "Story not found."}</p>
+              : entry && storyError === `${entry.level}/${entry.id}` ? <p className="story-empty" role="alert">{vi ? "Không tải được truyện này. Hãy thử tải lại trang." : "Could not load this story. Please reload the page."}</p>
+              : entry && story?.key !== `${entry.level}/${entry.id}` ? <p className="story-empty" role="status">{vi ? "Đang tải nội dung…" : "Loading story…"}</p>
+              : entry && story ? <><h2>{entry.title}</h2><StoryReader key={`${entry.level}/${entry.id}`} story={story.content} language={language} /></>
+              : <div className="story-empty"><span aria-hidden="true">书</span><p>{vi ? "Chọn một truyện để bắt đầu đọc." : "Select a story to begin reading."}</p></div>}
+          </section>
+        </div>}
+    </main>
+  );
+}
