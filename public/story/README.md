@@ -10,7 +10,17 @@ Vietnamese meanings and English glosses. Their `level` is matched to the
 `1` for an exact match in the 300 HSK 1 headwords, otherwise `null` until a
 verified level can be assigned. The HSK 1 headwords are kept in
 `src/data/newHsk2025Level1Words.json`; two key words (`前边`, `杯`) are not exact
-HSK 1 headwords and are marked unclassified. HSK 2–6 await story material.
+HSK 1 headwords and are marked unclassified.
+
+HSK 2 contains 50 stories imported from the user-supplied
+`50 truyện ngắn New HSK 1–2.html` with `scripts/import_new_hsk2_stories.py`.
+All paragraph tokens, contextual readings, Vietnamese paragraph translations,
+and the source's twelve curated key words per story are preserved. Its shared
+dictionary has 573 words, with English glosses from the existing app vocabulary
+and `src/data/hsk2StoryEnglishGlosses.json`. HSK 1/2 levels in this set follow
+the supplied HTML vocabulary labels; proper names and places labelled 0 are
+shown as unclassified. They are not independently verified against the 2025
+official syllabus. HSK 3–6 await story material.
 
 Add one UTF-8 JSON file per new story and register it in `index.json`:
 

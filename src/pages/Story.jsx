@@ -92,6 +92,7 @@ function StoryWordlist({ words, narration, language, storyLevel }) {
         </button>)}
       </div>
       {storyLevel === 1 && <p className="story-syllabus-note">{vi ? "Cấp độ đối chiếu theo " : "Levels checked against the "}<a href={syllabusUrl} target="_blank" rel="noopener noreferrer">{vi ? "đề cương New HSK 2025" : "official New HSK 2025 syllabus"}</a>. {vi ? "Từ không khớp mục từ trong danh sách được ghi Chưa phân cấp." : "Words without an exact headword match are marked Unclassified."}</p>}
+      {storyLevel === 2 && <p className="story-syllabus-note">{vi ? "Nhãn HSK 1/2 theo danh sách từ của tài liệu truyện được cung cấp. Tên riêng ghi Chưa phân cấp." : "HSK 1/2 labels follow the vocabulary list in the supplied stories. Names are marked Unclassified."}</p>}
       {!voice && <p role="status">{vi ? "Thiết bị chưa có giọng tiếng Trung; hãy bật giọng đọc tiếng Trung để nghe từ." : "Enable a Mandarin voice on your device to listen to words."}</p>}
     </section>
   );

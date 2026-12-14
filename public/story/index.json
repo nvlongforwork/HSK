@@ -218,5 +218,505 @@
     },
     "file": "hsk1/story-20.json",
     "dictionary": "hsk1/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-01",
+    "title": "她请我们吃了北京烤鸭",
+    "subtitle": {
+      "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh"
+    },
+    "file": "hsk2/story-01.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-02",
+    "title": "还是打车去北大吧",
+    "subtitle": {
+      "vi": "Hay là đi taxi đến Bắc Đại đi"
+    },
+    "file": "hsk2/story-02.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-03",
+    "title": "我想去西安旅游",
+    "subtitle": {
+      "vi": "Tôi muốn đi du lịch Tây An"
+    },
+    "file": "hsk2/story-03.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-04",
+    "title": "你穿红色的很好看",
+    "subtitle": {
+      "vi": "Em mặc màu đỏ rất đẹp"
+    },
+    "file": "hsk2/story-04.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-05",
+    "title": "第一次去中国朋友家",
+    "subtitle": {
+      "vi": "Lần đầu đến nhà bạn Trung Quốc"
+    },
+    "file": "hsk2/story-05.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-06",
+    "title": "小雪，生日快乐！",
+    "subtitle": {
+      "vi": "Tiểu Tuyết, chúc mừng sinh nhật!"
+    },
+    "file": "hsk2/story-06.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-07",
+    "title": "他篮球打得很好",
+    "subtitle": {
+      "vi": "Cậu ấy chơi bóng rổ rất giỏi"
+    },
+    "file": "hsk2/story-07.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-08",
+    "title": "虽然你忘了，但是我记得",
+    "subtitle": {
+      "vi": "Tuy em quên, nhưng anh nhớ"
+    },
+    "file": "hsk2/story-08.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-09",
+    "title": "我去买杯奶茶",
+    "subtitle": {
+      "vi": "Mình đi mua cốc trà sữa"
+    },
+    "file": "hsk2/story-09.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-10",
+    "title": "就要考试了",
+    "subtitle": {
+      "vi": "Sắp thi rồi"
+    },
+    "file": "hsk2/story-10.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-11",
+    "title": "我最喜欢吃中国菜",
+    "subtitle": {
+      "vi": "Mình thích món Trung Quốc nhất"
+    },
+    "file": "hsk2/story-11.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-12",
+    "title": "这里比北京冷多了",
+    "subtitle": {
+      "vi": "Ở đây lạnh hơn Bắc Kinh nhiều"
+    },
+    "file": "hsk2/story-12.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-13",
+    "title": "我们爱上中文课",
+    "subtitle": {
+      "vi": "Chúng mình mê giờ học tiếng Trung"
+    },
+    "file": "hsk2/story-13.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-14",
+    "title": "一个人过年多没意思啊",
+    "subtitle": {
+      "vi": "Ăn Tết một mình chán lắm"
+    },
+    "file": "hsk2/story-14.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-15",
+    "title": "姐姐给我介绍了一个朋友",
+    "subtitle": {
+      "vi": "Chị gái giới thiệu cho tôi một người bạn"
+    },
+    "file": "hsk2/story-15.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-16",
+    "title": "小山坐错了地铁",
+    "subtitle": {
+      "vi": "Tiểu Sơn đi nhầm tàu điện ngầm"
+    },
+    "file": "hsk2/story-16.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-17",
+    "title": "我头疼，不太舒服",
+    "subtitle": {
+      "vi": "Con đau đầu, không khỏe lắm"
+    },
+    "file": "hsk2/story-17.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-18",
+    "title": "我们去看房子",
+    "subtitle": {
+      "vi": "Chúng mình đi xem nhà"
+    },
+    "file": "hsk2/story-18.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-19",
+    "title": "小狗大大不见了",
+    "subtitle": {
+      "vi": "Chú chó Đại Đại biến mất"
+    },
+    "file": "hsk2/story-19.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-20",
+    "title": "爷爷爱上了跑步",
+    "subtitle": {
+      "vi": "Ông nội mê chạy bộ"
+    },
+    "file": "hsk2/story-20.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-21",
+    "title": "安妮学游泳",
+    "subtitle": {
+      "vi": "Annie học bơi"
+    },
+    "file": "hsk2/story-21.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-22",
+    "title": "小明想踢足球",
+    "subtitle": {
+      "vi": "Tiểu Minh muốn đá bóng"
+    },
+    "file": "hsk2/story-22.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-23",
+    "title": "我的手表在哪儿？",
+    "subtitle": {
+      "vi": "Đồng hồ của mình đâu rồi?"
+    },
+    "file": "hsk2/story-23.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-24",
+    "title": "公交车上的好人",
+    "subtitle": {
+      "vi": "Người tốt trên xe buýt"
+    },
+    "file": "hsk2/story-24.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-25",
+    "title": "王老师教楼下的小孩儿",
+    "subtitle": {
+      "vi": "Cô Vương dạy bọn trẻ dưới lầu"
+    },
+    "file": "hsk2/story-25.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-26",
+    "title": "杨同乐坐飞机去看她",
+    "subtitle": {
+      "vi": "Dương Đồng Lạc bay đi thăm cô ấy"
+    },
+    "file": "hsk2/story-26.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-27",
+    "title": "白家月做法国菜",
+    "subtitle": {
+      "vi": "Bạch Gia Nguyệt nấu món Pháp"
+    },
+    "file": "hsk2/story-27.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-28",
+    "title": "新来的同学",
+    "subtitle": {
+      "vi": "Bạn học mới đến"
+    },
+    "file": "hsk2/story-28.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-29",
+    "title": "小雪拿错了书包",
+    "subtitle": {
+      "vi": "Tiểu Tuyết cầm nhầm cặp"
+    },
+    "file": "hsk2/story-29.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-30",
+    "title": "医生刘明的一天",
+    "subtitle": {
+      "vi": "Một ngày của bác sĩ Lưu Minh"
+    },
+    "file": "hsk2/story-30.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-31",
+    "title": "坐火车去上海",
+    "subtitle": {
+      "vi": "Đi tàu hỏa đến Thượng Hải"
+    },
+    "file": "hsk2/story-31.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-32",
+    "title": "小明和小鸟",
+    "subtitle": {
+      "vi": "Tiểu Minh và chú chim nhỏ"
+    },
+    "file": "hsk2/story-32.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-33",
+    "title": "早上起床晚了",
+    "subtitle": {
+      "vi": "Sáng ngủ dậy muộn"
+    },
+    "file": "hsk2/story-33.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-34",
+    "title": "王老师生病了",
+    "subtitle": {
+      "vi": "Cô Vương bị ốm"
+    },
+    "file": "hsk2/story-34.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-35",
+    "title": "小明第一次自己买东西",
+    "subtitle": {
+      "vi": "Lần đầu Tiểu Minh tự đi mua đồ"
+    },
+    "file": "hsk2/story-35.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-36",
+    "title": "我们去颐和园",
+    "subtitle": {
+      "vi": "Chúng mình đi Di Hòa Viên"
+    },
+    "file": "hsk2/story-36.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-37",
+    "title": "爷爷奶奶来北京",
+    "subtitle": {
+      "vi": "Ông bà đến Bắc Kinh"
+    },
+    "file": "hsk2/story-37.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-38",
+    "title": "北京下雪了",
+    "subtitle": {
+      "vi": "Bắc Kinh có tuyết rồi"
+    },
+    "file": "hsk2/story-38.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-39",
+    "title": "打错了电话",
+    "subtitle": {
+      "vi": "Gọi nhầm số"
+    },
+    "file": "hsk2/story-39.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-40",
+    "title": "还是别看电影了",
+    "subtitle": {
+      "vi": "Thôi đừng xem phim nữa"
+    },
+    "file": "hsk2/story-40.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-41",
+    "title": "马丁学包饺子",
+    "subtitle": {
+      "vi": "Martin học gói sủi cảo"
+    },
+    "file": "hsk2/story-41.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-42",
+    "title": "小雪没考好",
+    "subtitle": {
+      "vi": "Tiểu Tuyết thi không tốt"
+    },
+    "file": "hsk2/story-42.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-43",
+    "title": "越南朋友来北京",
+    "subtitle": {
+      "vi": "Bạn Việt Nam đến Bắc Kinh"
+    },
+    "file": "hsk2/story-43.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-44",
+    "title": "送给妈妈的蛋糕",
+    "subtitle": {
+      "vi": "Chiếc bánh tặng mẹ"
+    },
+    "file": "hsk2/story-44.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-45",
+    "title": "奶奶学用手机",
+    "subtitle": {
+      "vi": "Bà học dùng điện thoại"
+    },
+    "file": "hsk2/story-45.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-46",
+    "title": "下雨天的好朋友",
+    "subtitle": {
+      "vi": "Người bạn ngày mưa"
+    },
+    "file": "hsk2/story-46.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-47",
+    "title": "安妮的妈妈来北京",
+    "subtitle": {
+      "vi": "Mẹ Annie đến Bắc Kinh"
+    },
+    "file": "hsk2/story-47.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-48",
+    "title": "王一飞回国了",
+    "subtitle": {
+      "vi": "Vương Nhất Phi về nước rồi"
+    },
+    "file": "hsk2/story-48.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-49",
+    "title": "家月要回国了",
+    "subtitle": {
+      "vi": "Gia Nguyệt sắp về nước"
+    },
+    "file": "hsk2/story-49.json",
+    "dictionary": "hsk2/dictionary.json"
+  },
+  {
+    "level": 2,
+    "id": "story-50",
+    "title": "我们爱上了中文",
+    "subtitle": {
+      "vi": "Chúng mình đã yêu tiếng Trung"
+    },
+    "file": "hsk2/story-50.json",
+    "dictionary": "hsk2/dictionary.json"
   }
 ]

@@ -23,21 +23,43 @@ test("annotated words require both meanings and keep punctuation in speech", () 
 test("the supplied 20 HSK 1 stories have complete annotations, translations and key-word lists", () => {
   const read = (path) => JSON.parse(readFileSync(new URL(`../../public/story/${path}`, import.meta.url), "utf8"));
   const catalog = validateCatalog(read("index.json"));
+  const entries = catalog.filter((entry) => entry.level === 1);
   const dictionary = read("hsk1/dictionary.json");
   const officialLevelOne = new Set(JSON.parse(readFileSync(new URL("../data/newHsk2025Level1Words.json", import.meta.url), "utf8")));
-  assert.equal(catalog.length, 20);
+  assert.equal(entries.length, 20);
   assert.equal(Object.keys(dictionary).length, 312);
   assert.equal(officialLevelOne.size, 300);
   assert.ok(Object.entries(dictionary).every(([word, data]) => data.level === (officialLevelOne.has(word) ? 1 : null)));
-  const allKeyWords = new Set(catalog.flatMap((entry) => read(entry.file).wordlist));
+  const allKeyWords = new Set(entries.flatMap((entry) => read(entry.file).wordlist));
   assert.deepEqual([...allKeyWords].filter((word) => dictionary[word].level === null).sort(), ["前边", "杯"]);
-  for (const entry of catalog) {
+  for (const entry of entries) {
     assert.equal(entry.level, 1);
     const story = validateStory(read(entry.file), read(entry.dictionary));
     assert.ok(story.paragraphs.length >= 9, entry.title);
     assert.ok(story.wordlist.length >= 10, entry.title);
     assert.equal(story.translations.vi.length, story.paragraphs.length);
     assert.ok(story.paragraphs.every((paragraph) => storySpeechText(paragraph).length > 0));
+    assert.ok(story.paragraphs.every((paragraph) => paragraph.every((token) => typeof token !== "string" || !/\p{Script=Han}/u.test(token))));
+  }
+});
+
+test("the supplied 50 HSK 2 stories keep ordered paragraphs, translations and curated key words", () => {
+  const read = (path) => JSON.parse(readFileSync(new URL(`../../public/story/${path}`, import.meta.url), "utf8"));
+  const catalog = validateCatalog(read("index.json"));
+  const entries = catalog.filter((entry) => entry.level === 2);
+  const dictionary = read("hsk2/dictionary.json");
+  assert.equal(catalog.length, 70);
+  assert.equal(entries.length, 50);
+  assert.equal(Object.keys(dictionary).length, 573);
+  assert.ok(Object.values(dictionary).every((word) => [1, 2, null].includes(word.level)
+    && word.pinyin && word.meaning.vi && word.meaning.en));
+  for (const [index, entry] of entries.entries()) {
+    assert.equal(entry.id, `story-${String(index + 1).padStart(2, "0")}`);
+    assert.equal(entry.dictionary, "hsk2/dictionary.json");
+    const story = validateStory(read(entry.file), dictionary);
+    assert.equal(story.wordlist.length, 12, entry.id);
+    assert.equal(story.translations.vi.length, story.paragraphs.length, entry.id);
+    assert.ok(story.paragraphs.length > 0 && story.paragraphs.every((paragraph) => storySpeechText(paragraph).length > 0));
     assert.ok(story.paragraphs.every((paragraph) => paragraph.every((token) => typeof token !== "string" || !/\p{Script=Han}/u.test(token))));
   }
 });
