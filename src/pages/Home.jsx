@@ -2,7 +2,6 @@ import { useLanguage } from "../i18n/useLanguage";
 import hskLevels from "../data/hskLevels";
 import BounceCard from "../components/BounceCard";
 import PinyinText from "../components/PinyinText";
-import { Link } from "react-router-dom";
 import "./home.css";
 
 const cardPatternStyle = {
@@ -58,14 +57,42 @@ export default function Home() {
         </div>
       </section>
       <section className="home-tools" aria-label={language === "vi" ? "Công cụ cho giáo viên" : "Teacher tools"}>
-        <Link to="/writing-worksheet" className="home-tool-card">
-          <span className="home-tool-icon" aria-hidden="true">✎</span>
-          <span className="home-tool-copy">
-            <strong>{language === "vi" ? "Tạo writing worksheet" : "Create a writing worksheet"}</strong>
-            <span>{language === "vi" ? "Nhập chữ Hán · Tải phiếu luyện viết PDF khổ A4" : "Enter Chinese characters · Download an A4 practice PDF"}</span>
-          </span>
-          <span className="home-tool-arrow" aria-hidden="true">➜</span>
-        </Link>
+        <BounceCard to="/story" delay={6}
+          style={{ background: "var(--white)", borderRadius: "var(--radius-md)",
+            "--level-color": "#A43A57", overflow: "hidden", boxShadow: "var(--shadow-md)",
+            border: "1px solid rgba(212, 160, 23, 0.15)" }}>
+          <div className="home-card-top">
+            <div style={cardPatternStyle} aria-hidden="true" />
+            <span className="home-card-number" aria-hidden="true">书</span>
+            <h3 className="home-card-title"><PinyinText>故事阅读</PinyinText></h3>
+            <p className="home-card-subtitle">{language === "vi" ? "Đọc truyện HSK" : "HSK Stories"}</p>
+          </div>
+          <div className="home-card-bottom">
+            <div className="home-card-description">
+              <p><PinyinText>阅读与听故事</PinyinText></p>
+              <p>{language === "vi" ? "Đọc · Tra từ · Luyện nghe" : "Read · Explore words · Listen"}</p>
+            </div>
+            <span className="home-card-arrow" aria-hidden="true">➜</span>
+          </div>
+        </BounceCard>
+        <BounceCard to="/writing-worksheet" delay={7}
+          style={{ background: "var(--white)", borderRadius: "var(--radius-md)",
+            "--level-color": "#2D6680", overflow: "hidden", boxShadow: "var(--shadow-md)",
+            border: "1px solid rgba(212, 160, 23, 0.15)" }}>
+          <div className="home-card-top">
+            <div style={cardPatternStyle} aria-hidden="true" />
+            <span className="home-card-number" aria-hidden="true">✎</span>
+            <h3 className="home-card-title"><PinyinText>汉字练习</PinyinText></h3>
+            <p className="home-card-subtitle">Writing Worksheet</p>
+          </div>
+          <div className="home-card-bottom">
+            <div className="home-card-description">
+              <p><PinyinText>练习写汉字</PinyinText></p>
+              <p>{language === "vi" ? "Tạo phiếu luyện viết A4" : "Create A4 writing sheets"}</p>
+            </div>
+            <span className="home-card-arrow" aria-hidden="true">➜</span>
+          </div>
+        </BounceCard>
       </section>
     </main>
   );

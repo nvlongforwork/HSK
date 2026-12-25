@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import HskLevel from "./pages/HskLevel";
 import Lesson from "./pages/Lesson";
 import WritingWorksheet from "./pages/WritingWorksheet";
+import Story from "./pages/Story";
 
 function App() {
   return (
@@ -13,6 +14,9 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/writing-worksheet" element={<WritingWorksheet />} />
+        <Route path="/story" element={<Story />} />
+        <Route path="/story/:level" element={<Story />} />
+        <Route path="/story/:level/:storyId" element={<Story />} />
         <Route path="/hsk/:level" element={<HskLevel />} />
         <Route path="/hsk/:level/:lessonSlug" element={<Lesson />} />
       </Routes>
