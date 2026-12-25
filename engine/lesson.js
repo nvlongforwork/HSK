@@ -66,6 +66,9 @@
     noVoiceShort: { en: "No Chinese voice on this device for this phrase.", vi: "Thiết bị chưa có giọng tiếng Trung để đọc cụm này." },
     voiceOk: { en: "Chinese voice ready.", vi: "Đã có giọng tiếng Trung." },
     close: { en: "Close", vi: "Đóng" },
+    moves: { en: "Moves", vi: "Số lượt" }, round: { en: "Round", vi: "Lượt" },
+    replay: { en: "Replay", vi: "Xem lại" }, nextStroke: { en: "Next stroke", vi: "Nét tiếp" }, strokesWord: { en: "strokes", vi: "nét" },
+    quickCheck: { en: "Quick check", vi: "Kiểm tra nhanh" }, showAnswer: { en: "Show answer", vi: "Xem đáp án" },
   };
 
   /* ---------- State ---------- */
@@ -109,6 +112,15 @@
   const img = (key, cls = "pic", alt = "") => h("img", { class: cls, src: ASSETS[key] || key, alt, draggable: "false" });
   const shuffle = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const word = (key) => L.words.find((w) => w.id === key || w.zh === key);
+  // A tappable card that may contain its own buttons (a <button> cannot nest buttons).
+  function pressable(el, fn) {
+    el.setAttribute("role", "button");
+    el.tabIndex = 0;
+    el.addEventListener("click", fn);
+    el.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target === el) { e.preventDefault(); fn(e); } });
+    return el;
+  }
+  const canSay = (item) => Boolean(item && (item.audio || item.tts || item.zh));
 
   function applyLang() {
     document.documentElement.dataset.uiLang = state.lang;
@@ -445,9 +457,9 @@
     const grid = h("div", { class: `cards${list.length === 5 ? " cols-5" : ""}` });
     const cards = list.map((w) => {
       const pics = w.imgs ? h("div", { class: "word-pics" }, img(w.imgs[0]), h("span", {}, "→"), img(w.imgs[1])) : img(w.img);
-      const card = h("button", { type: "button", class: "card word" }, h("span", { class: "num" }, String(w.n)), pics,
+      const card = h("div", { class: "card word" }, h("span", { class: "num" }, String(w.n)), pics,
         h("div", { class: "word-line" }, h("div", { class: "word-text" }, zh(w.zh), py(w.pinyin)), speakBtn(w)), t(w.meaning, "tr"));
-      card.addEventListener("click", () => { unlockAudio(); say(w, card); if (grid.classList.contains("flip-mode")) card.classList.add("revealed"); });
+      pressable(card, () => { unlockAudio(); say(w, card); if (grid.classList.contains("flip-mode")) card.classList.add("revealed"); });
       return card;
     });
     grid.append(...cards);
@@ -532,7 +544,7 @@
         q.audio || q.tts ? speakBtn({ audio: q.audio, zh: q.tts }, { big: true }) : null,
         q.image ? img(q.image, "pic", "") : null,
         h("div", { class: "grow" }, q.promptZh ? h("div", {}, zh(q.promptZh, "zh prompt-zh"), q.promptPinyin ? h("div", {}, py(q.promptPinyin)) : null) : null, q.prompt ? t(q.prompt, "prompt") : null));
-      if (q.image) Object.assign(head.querySelector("img").style, { width: "12rem", maxHeight: "8rem" });
+      if (q.image) Object.assign(head.querySelector("img").style, q.bigImage ? { width: "22rem", maxHeight: "13rem" } : { width: "12rem", maxHeight: "8rem" });
       const context = q.context ? h("div", { class: "context" }, q.context.map((c) => h("div", { class: "context-line" }, h("span", { class: "who", lang: "zh-CN" }, c.who), c.zh === "___" ? h("span", { class: "blank" }, "?") : h("span", {}, zh(c.zh), " ", py(c.pinyin))))) : null;
       box.replaceChildren(...[context, head, opts, explain,
         h("div", { class: "quiz-foot" }, h("div", { class: "dots" }, a.questions.map((_, i) => h("span", { class: i < index ? "ok" : i === index ? "on" : "" }))), nextBtn)].filter(Boolean));
@@ -656,15 +668,16 @@
     let active = null;
     let matched = 0;
     const makeSide = (side) => shuffle(a.pairs.map((p, i) => [p[side], i])).map(([item, i]) => {
-      const b = h("button", { type: "button", class: "option" }, speakBtn(item), h("div", { class: "texts" }, zh(item.zh), py(item.pinyin)));
+      const b = h("div", { class: `option${item.img ? " has-img" : ""}` }, item.img ? img(item.img, "match-img") : null, canSay(item) ? speakBtn(item) : null,
+        h("div", { class: "texts" }, item.zh ? zh(item.zh) : null, py(item.pinyin), item.en ? t(item, "tr") : null));
       b.dataset.pair = i; b.dataset.side = side;
-      b.addEventListener("click", () => {
+      pressable(b, () => {
         if (b.classList.contains("correct")) return;
         unlockAudio();
         if (!active || active.dataset.side === side) {
           active?.classList.remove("active");
           active = b; b.classList.add("active");
-          say(item, b.querySelector(".speak"));
+          if (canSay(item)) say(item, b.querySelector(".speak"));
           return;
         }
         if (active.dataset.pair === b.dataset.pair) {
@@ -673,7 +686,7 @@
           matched++;
           markCorrect(first, { quiet: true }); markCorrect(b, { quiet: matched === a.pairs.length });
           const p = a.pairs[Number(b.dataset.pair)];
-          sayAll([p.left, p.right]);
+          sayAll([p.left, p.right].filter(canSay));
           if (matched === a.pairs.length) setTimeout(() => { sfx("win"); toast(UI.allDone, "ok"); }, 300);
         } else { markWrong(b); active.classList.remove("active"); }
         active = null;
@@ -742,38 +755,236 @@
     return box;
   };
 
-  R.shadow = (a) => {
+  // Record-and-compare control: the learner's own voice next to the model.
+  function recorder() {
     const canRecord = "MediaRecorder" in window && navigator.mediaDevices?.getUserMedia;
-    const rows = a.lines.map((ln) => {
-      let rec = null, url = null;
-      const mine = h("button", { type: "button", class: "btn small ghost", html: ICON.play, style: { display: "none" } }, t(UI.myVoice));
-      mine.addEventListener("click", () => { if (url) { const au = new Audio(url); au.volume = state.settings.volume; au.play(); } });
-      const recBtn = h("button", { type: "button", class: "btn small rec", html: ICON.mic }, t(UI.record));
-      recBtn.addEventListener("click", async () => {
-        if (!canRecord) return toast(UI.noMic, "info");
-        if (rec && rec.state === "recording") { rec.stop(); return; }
-        try {
-          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-          const chunks = [];
-          rec = new MediaRecorder(stream);
-          rec.ondataavailable = (e) => chunks.push(e.data);
-          rec.onstop = () => {
-            stream.getTracks().forEach((tr) => tr.stop());
-            if (url) URL.revokeObjectURL(url);
-            url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType }));
-            recBtn.classList.remove("on"); recBtn.replaceChildren(h("span", { html: ICON.mic, style: { display: "inline-flex" } }), t(UI.record));
-            mine.style.display = "";
-          };
-          rec.start();
-          recBtn.classList.add("on"); recBtn.replaceChildren(h("span", { html: ICON.mic, style: { display: "inline-flex" } }), t(UI.stopRec));
-          setTimeout(() => rec?.state === "recording" && rec.stop(), 8000);
-        } catch { toast(UI.noMic, "info"); }
-      });
-      return h("div", { class: "card shadow-line" }, speakBtn(ln, { big: true }), h("div", { class: "texts" }, py(ln.pinyin), h("div", {}, zh(ln.zh)), t(ln, "tr")), h("div", { class: "rec-tools" }, recBtn, mine));
+    let rec = null, url = null;
+    const mine = h("button", { type: "button", class: "btn small ghost", html: ICON.play, style: { display: "none" } }, t(UI.myVoice));
+    mine.addEventListener("click", () => { if (url) { const au = new Audio(url); au.volume = state.settings.volume; au.play(); } });
+    const recBtn = h("button", { type: "button", class: "btn small rec", html: ICON.mic }, t(UI.record));
+    const label = (key) => recBtn.replaceChildren(h("span", { html: ICON.mic, style: { display: "inline-flex" } }), t(UI[key]));
+    recBtn.addEventListener("click", async () => {
+      if (!canRecord) return toast(UI.noMic, "info");
+      if (rec && rec.state === "recording") { rec.stop(); return; }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const chunks = [];
+        rec = new MediaRecorder(stream);
+        rec.ondataavailable = (e) => chunks.push(e.data);
+        rec.onstop = () => {
+          stream.getTracks().forEach((tr) => tr.stop());
+          if (url) URL.revokeObjectURL(url);
+          url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType }));
+          recBtn.classList.remove("on"); label("record");
+          mine.style.display = "";
+        };
+        rec.start();
+        recBtn.classList.add("on"); label("stopRec");
+        setTimeout(() => rec?.state === "recording" && rec.stop(), 8000);
+      } catch { toast(UI.noMic, "info"); }
     });
+    return h("span", { class: "rec-tools" }, recBtn, mine);
+  }
+
+  R.shadow = (a) => {
+    const rows = a.lines.map((ln) => h("div", { class: "card shadow-line" }, speakBtn(ln, { big: true }), h("div", { class: "texts" }, py(ln.pinyin), h("div", {}, zh(ln.zh)), t(ln, "tr")), recorder()));
     const all = h("button", { type: "button", class: "btn", html: ICON.play }, t(UI.playAll));
     all.addEventListener("click", () => { unlockAudio(); sayAll(a.playAll || a.lines); });
     return h("div", { class: "body" }, h("div", { class: "chip-row" }, all, a.note ? h("div", { class: "note grow" }, t(a.note)) : null), h("div", { class: "shadow-lines" }, rows));
+  };
+
+  // HSK-style judgement: a picture (and/or recording or sentence) with ✓ / ✗ answers.
+  R.truefalse = (a) => R.quiz({
+    ...a,
+    questions: a.items.map((it) => ({
+      ...it,
+      promptZh: it.zh, promptPinyin: it.pinyin,
+      prompt: it.prompt || a.ask,
+      bigImage: true,
+      shuffle: false,
+      options: [{ zh: "✓ 对", pinyin: "duì", en: "True", vi: "Đúng" }, { zh: "✗ 错", pinyin: "cuò", en: "False", vi: "Sai" }],
+      answer: it.answer ? 0 : 1,
+    })),
+  });
+
+  R.memory = (a) => {
+    const cards = shuffle(a.pairs.flatMap((p, i) => [{ ...p.a, pair: i }, { ...p.b, pair: i }]));
+    let open = [], found = 0, moves = 0, busy = false;
+    const counter = h("span", { class: "memory-moves" });
+    const draw = () => counter.replaceChildren(t(UI.moves), `: ${moves}`);
+    const grid = h("div", { class: `memory cols-${cards.length >= 12 ? 6 : cards.length > 8 ? 5 : 4}` }, cards.map((c) => {
+      const face = h("div", { class: "memory-face" }, c.img ? img(c.img, "pic") : null, c.zh ? zh(c.zh) : null, c.pinyin && !c.img ? py(c.pinyin) : null, c.en ? t(c, "tr") : null);
+      const el = h("div", { class: "memory-card", "data-pair": String(c.pair) }, h("div", { class: "memory-back" }, "?"), face);
+      pressable(el, () => {
+        unlockAudio();
+        if (busy || el.classList.contains("open")) return;
+        el.classList.add("open");
+        if (canSay(c) && c.zh) say(c);
+        open.push([el, c]);
+        if (open.length < 2) return;
+        moves++; draw();
+        const [[e1, c1], [e2, c2]] = open;
+        open = [];
+        if (c1.pair === c2.pair) {
+          found++;
+          markCorrect(e1, { quiet: true }); markCorrect(e2, { quiet: found === a.pairs.length });
+          if (found === a.pairs.length) setTimeout(() => { burst(grid, true); sfx("win"); }, 300);
+        } else {
+          busy = true;
+          setTimeout(() => { markWrong(e2); e1.classList.remove("open"); e2.classList.remove("open"); busy = false; }, 800);
+        }
+      });
+      return el;
+    }));
+    const again = h("button", { type: "button", class: "chip", html: ICON.reset }, t(UI.again));
+    again.addEventListener("click", () => { const fresh = R.memory(a); grid.closest(".body").replaceWith(fresh); });
+    draw();
+    return h("div", { class: "body" }, h("div", { class: "chip-row" }, counter, again), grid);
+  };
+
+  // Several sentences share one word bank, like HSK 1 reading part 4.
+  R.wordbank = (a) => {
+    let current = 0, score = 0;
+    const done = new Set(), firstTry = new Set(a.items.map((_, i) => i));
+    const rows = a.items.map((it, i) => {
+      const blank = h("span", { class: "blank wb-blank" }, "?");
+      const row = h("div", { class: "wb-row" }, h("span", { class: "wb-n" }, String(i + 1)), h("div", { class: "grow" },
+        h("div", { class: "wb-sentence", lang: "zh-CN" }, it.before || "", blank, it.after || ""), t(it, "tr")), canSay(it) ? speakBtn({ ...it, zh: it.tts || (it.before || "") + it.answer + (it.after || "") }) : null);
+      pressable(row, () => { if (!done.has(i)) { current = i; focus(); } });
+      row._blank = blank;
+      return row;
+    });
+    const focus = () => rows.forEach((r, i) => r.classList.toggle("active", i === current));
+    const result = h("div", { class: "explain", style: { display: "none" } });
+    const bank = h("div", { class: "wb-bank" }, a.bank.map((w, k) => {
+      const chip = h("button", { type: "button", class: "token wb-word" }, h("small", {}, String.fromCharCode(65 + k)), w.zh, w.pinyin ? h("span", { class: "pinyin" }, w.pinyin) : null);
+      chip.addEventListener("click", () => {
+        unlockAudio();
+        if (done.has(current)) return;
+        const it = a.items[current], row = rows[current];
+        if (w.zh === it.answer) {
+          done.add(current);
+          if (firstTry.has(current)) score++;
+          row._blank.textContent = it.answer;
+          markCorrect(row);
+          say({ ...it, zh: it.tts || (it.before || "") + it.answer + (it.after || "") });
+          const next = a.items.findIndex((_, i) => !done.has(i));
+          if (next >= 0) { current = next; focus(); }
+          else { result.replaceChildren(t(UI.score), `: ${score} / ${a.items.length}`); result.style.display = ""; setTimeout(() => { burst(bank, true); sfx("win"); }, 400); rows.forEach((r) => r.classList.remove("active")); }
+        } else { firstTry.delete(current); markWrong(row); }
+      });
+      return chip;
+    }));
+    focus();
+    return h("div", { class: "body" }, bank, h("div", { class: "wb-rows" }, rows), result);
+  };
+
+  // A grid of pictures; the recording names one, the learner taps it. Repeats for several rounds.
+  R.listenGrid = (a) => {
+    const list = a.words.map((k) => (typeof k === "string" ? word(k) : k));
+    const rounds = a.rounds || list.length;
+    let order = [], round = 0, score = 0, target = null, tried = false;
+    const status = h("div", { class: "lg-status" });
+    const tiles = list.map((w) => {
+      const tile = h("div", { class: "card lg-tile" }, img(w.img, "pic"), a.showWords ? zh(w.zh) : null);
+      pressable(tile, () => {
+        if (!target) return;
+        if (w === target) {
+          if (!tried) score++;
+          markCorrect(tile, { quiet: true });
+          setTimeout(() => { tile.classList.remove("correct"); tile.querySelector(".tick")?.remove(); }, 900);
+          toast({ zh: target.zh, en: `${target.pinyin} — ${target.meaning.en}`, vi: `${target.pinyin} — ${target.meaning.vi}` }, "ok");
+          setTimeout(next, 1000);
+        } else { tried = true; markWrong(tile); }
+      });
+      return tile;
+    });
+    const playBtn = h("button", { type: "button", class: "btn", html: ICON.speaker }, t(UI.listen));
+    playBtn.addEventListener("click", () => { unlockAudio(); if (!target) next(); else say(target, playBtn); });
+    function drawStatus() { status.replaceChildren(t(UI.round), ` ${Math.min(round, rounds)} / ${rounds} · `, t(UI.score), ` ${score}`); }
+    function next() {
+      if (round >= rounds) { target = null; drawStatus(); status.append(" · ", t(UI.allDone)); burst(status, true); sfx("win"); round = 0; score = 0; return; }
+      if (!order.length) order = shuffle(list);
+      target = order.pop(); tried = false; round++; drawStatus(); say(target, playBtn);
+    }
+    drawStatus();
+    return h("div", { class: "body" }, h("div", { class: "chip-row lg-head" }, playBtn, status), h("div", { class: `lg-grid cols-${list.length > 8 ? 5 : 4}` }, tiles));
+  };
+
+  R.strokes = (a) => {
+    let active = 0, step = 0, timer = 0;
+    const svgNS = "http://www.w3.org/2000/svg";
+    const box = document.createElementNS(svgNS, "svg");
+    box.setAttribute("viewBox", "0 0 1024 1024");
+    box.setAttribute("class", "stroke-box");
+    const info = h("div", { class: "stroke-info" });
+    const stepBtn = h("button", { type: "button", class: "btn small ghost" });
+    const replay = h("button", { type: "button", class: "btn small", html: ICON.reset }, t(UI.replay));
+    function strokesOf(c) { try { return JSON.parse(ASSETS[`strokes/${c}`] || "[]"); } catch { return []; } }
+    function draw() {
+      const ch = a.chars[active], paths = strokesOf(ch.char);
+      box.replaceChildren(...[[0, 512, 1024, 512], [512, 0, 512, 1024], [0, 0, 1024, 1024], [1024, 0, 0, 1024]].map(([x1, y1, x2, y2]) => { const l = document.createElementNS(svgNS, "line"); Object.entries({ x1, y1, x2, y2, class: "stroke-grid" }).forEach(([k, v]) => l.setAttribute(k, v)); return l; }));
+      const g = document.createElementNS(svgNS, "g");
+      g.setAttribute("transform", "scale(1,-1) translate(0,-900)");
+      paths.forEach((d, i) => { const p = document.createElementNS(svgNS, "path"); p.setAttribute("d", d); p.setAttribute("class", i < step - 1 || step >= paths.length ? "done" : i === step - 1 ? "now" : "todo"); g.append(p); });
+      box.append(g);
+      stepBtn.replaceChildren(t(UI.nextStroke), ` ${Math.min(step, paths.length)} / ${paths.length}`);
+      stepBtn.disabled = step >= paths.length;
+      info.replaceChildren(...[h("div", { class: "stroke-char" }, zh(ch.char), py(ch.pinyin), speakBtn({ zh: ch.char, audio: ch.audio })), t(ch.meaning, "tr"), h("div", { class: "pinyin" }, `${paths.length} `, t(UI.strokesWord)), ch.words ? h("div", {}, zh(ch.words.join("、"), "")) : null, ch.note ? h("div", { class: "note" }, t(ch.note)) : null].filter(Boolean));
+      tiles.forEach((tl, i) => tl.classList.toggle("on", i === active));
+    }
+    function play() { clearInterval(timer); step = 0; draw(); timer = setInterval(() => { step++; draw(); if (step >= strokesOf(a.chars[active].char).length) clearInterval(timer); }, 650); }
+    stepBtn.addEventListener("click", () => { clearInterval(timer); step++; draw(); });
+    replay.addEventListener("click", play);
+    const tiles = a.chars.map((ch, i) => { const b = h("button", { type: "button", class: "tile stroke-tile" }, zh(ch.char, "")); b.addEventListener("click", () => { active = i; play(); }); return b; });
+    langListeners.push(draw);
+    setTimeout(play, 300);
+    return h("div", { class: "strokes" }, h("div", { class: "stroke-tiles" }, tiles), h("div", { class: "stroke-main" }, h("div", { class: "card stroke-stage" }, box, h("div", { class: "chip-row center" }, replay, stepBtn)), h("div", { class: "card" }, info)));
+  };
+
+  // Tap-to-hear grid for number, time, date or money charts.
+  R.table = (a) => {
+    const grid = h("div", { class: "tbl", style: { gridTemplateColumns: `repeat(${a.columns || 4}, minmax(0, 1fr))` } }, a.cells.map((c) => {
+      const cell = h("div", { class: `card tbl-cell${c.head ? " head" : ""}` }, c.sub ? h("small", {}, c.sub) : null, c.zh ? zh(c.zh) : null, py(c.pinyin), c.en ? t(c, "tr") : null);
+      if (canSay(c) && !c.head) pressable(cell, () => { unlockAudio(); say(c, cell); });
+      return cell;
+    }));
+    const pyChip = h("button", { type: "button", class: "chip on" }, t(UI.pinyin));
+    pyChip.addEventListener("click", () => pyChip.classList.toggle("on", !grid.classList.toggle("no-pinyin")));
+    return h("div", { class: "body" }, h("div", { class: "chip-row" }, pyChip, a.note ? h("div", { class: "note grow" }, t(a.note)) : null), grid);
+  };
+
+  // Grammar card: structure boxes, explanation and examples on the left, quick check on the right.
+  R.grammar = (a) => {
+    const parts = h("div", { class: "g-pattern" }, a.pattern.map((p) => h("span", { class: `g-part${p.key ? " key" : ""}` }, p.zh ? zh(p.zh, "") : null, p.en ? t(p, "g-label") : null)));
+    const examples = h("div", { class: "g-examples" }, a.examples.map((ex) => {
+      const row = h("div", { class: "sound-row g-example" }, canSay(ex) ? speakBtn(ex) : null, h("div", { class: "grow" }, py(ex.pinyin), h("div", {}, zh(ex.zh)), ex.en ? t(ex, "tr") : null));
+      return row;
+    }));
+    const left = h("div", { class: "card g-left" }, parts, a.explain ? h("p", { class: "g-explain" }, t(a.explain)) : null, examples, a.note ? h("div", { class: "note" }, t(a.note)) : null);
+    if (!a.checks?.length) return h("div", { class: "g-wrap single" }, left);
+    const right = h("div", { class: "card g-right" }, h("div", { class: "g-check-title" }, t(UI.quickCheck)), R.quiz({ questions: a.checks }));
+    return h("div", { class: "g-wrap" }, left, right);
+  };
+
+  // Speaking from a picture: say the sentence, reveal the model, record and compare.
+  R.speak = (a) => {
+    let index = 0;
+    const box = h("div", { class: "body" });
+    function drawItem() {
+      const it = a.items[index];
+      const answer = h("div", { class: "speak-answer", style: { visibility: "hidden" } }, py(it.answer.pinyin), h("div", {}, zh(it.answer.zh)), t(it.answer, "tr"));
+      const show = h("button", { type: "button", class: "btn" }, t(UI.showAnswer));
+      show.addEventListener("click", () => { unlockAudio(); answer.style.visibility = "visible"; burst(answer); sfx("ok"); say(it.answer); });
+      const nextBtn = h("button", { type: "button", class: "btn ghost" }, t(index < a.items.length - 1 ? UI.nextQ : UI.again));
+      nextBtn.addEventListener("click", () => { index = (index + 1) % a.items.length; drawItem(); });
+      box.replaceChildren(h("div", { class: "speak-wrap" }, img(it.image, "pic speak-pic"),
+        h("div", { class: "card speak-side" }, t(it.prompt || a.ask, "prompt"), it.frame ? h("div", { class: "speak-frame", lang: "zh-CN" }, it.frame) : null, answer,
+          h("div", { class: "chip-row" }, show, recorder(), nextBtn),
+          h("div", { class: "dots" }, a.items.map((_, i) => h("span", { class: i === index ? "on" : i < index ? "ok" : "" }))))));
+    }
+    drawItem();
+    return box;
   };
 
   /* ---------- Slides ---------- */

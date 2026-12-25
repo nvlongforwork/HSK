@@ -69,7 +69,7 @@ window.LESSON = {
       },
     },
     {
-      part: "A", minutes: 3, type: "builder",
+      part: "A", minutes: 2, type: "builder",
       title: { zh: "拼音是什么？", en: "Build a syllable", vi: "Ghép một âm tiết" },
       kind: { en: "New knowledge", vi: "Kiến thức mới" },
       instruction: { en: "A syllable = initial + final + tone. Listen, then choose the three parts.", vi: "Một âm tiết = thanh mẫu + vận mẫu + thanh điệu. Nghe rồi chọn ba phần." },
@@ -88,7 +88,7 @@ window.LESSON = {
       },
     },
     {
-      part: "A", minutes: 4, type: "tones",
+      part: "A", minutes: 3, type: "tones",
       title: { zh: "四个声调", en: "The four tones", vi: "Bốn thanh điệu" },
       kind: { en: "New knowledge + game", vi: "Kiến thức mới + trò chơi" },
       instruction: { en: "Tap a card to hear the tone. Then press “Listen & find”.", vi: "Chạm vào thẻ để nghe thanh điệu. Sau đó bấm “Nghe và tìm”." },
@@ -195,7 +195,7 @@ window.LESSON = {
 
     /* ---------------- Part B: Words & dialogues (22 min) ---------------- */
     {
-      part: "B", minutes: 4, type: "flashcards",
+      part: "B", minutes: 3, type: "flashcards",
       title: { zh: "生词（一）", en: "New words 1", vi: "Từ mới (1)" },
       kind: { en: "Picture vocabulary", vi: "Từ vựng qua tranh" },
       instruction: { en: "Tap a word or picture to hear it. Then try “Test me”.", vi: "Chạm vào từ hoặc tranh để nghe. Sau đó thử “Đố vui”." },
@@ -209,7 +209,7 @@ window.LESSON = {
       },
     },
     {
-      part: "B", minutes: 3, type: "flashcards",
+      part: "B", minutes: 2, type: "flashcards",
       title: { zh: "生词（二）", en: "New words 2", vi: "Từ mới (2)" },
       kind: { en: "Picture vocabulary", vi: "Từ vựng qua tranh" },
       instruction: { en: "Tap a word or picture to hear it. Say it after the recording.", vi: "Chạm vào từ hoặc tranh để nghe. Nói theo bản ghi." },
@@ -222,27 +222,21 @@ window.LESSON = {
       },
     },
     {
-      part: "B", minutes: 3, type: "quiz",
-      title: { zh: "听词找图", en: "Listen and find the picture", vi: "Nghe và tìm tranh" },
-      kind: { en: "Picture quiz", vi: "Đố tranh" },
-      instruction: { en: "Listen and tap the matching picture.", vi: "Nghe và chạm vào bức tranh phù hợp." },
-      questions: [
-        { audio: "w-xiexie", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/xiexie.svg" }, { img: "img/laoshi.svg" }, { img: "img/zaijian.svg" }], answer: 0, explain: { en: "谢谢 xièxie — thank you.", vi: "谢谢 xièxie — cảm ơn." } },
-        { audio: "w-laoshi", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/laoshi.svg" }, { img: "img/hao.svg" }, { img: "img/nimen.svg" }], answer: 0, explain: { en: "老师 lǎoshī — teacher.", vi: "老师 lǎoshī — giáo viên." } },
-        { audio: "w-zaijian", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/zaijian.svg" }, { img: "img/nin.svg" }, { img: "img/xuesheng.svg" }], answer: 0, explain: { en: "再见 zàijiàn — goodbye.", vi: "再见 zàijiàn — tạm biệt." } },
-        { audio: "w-nin", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/nin.svg" }, { img: "img/tongxue.svg" }, { img: "img/hao.svg" }], answer: 0, explain: { en: "您 nín — you (polite), for older people.", vi: "您 nín — cách gọi kính trọng, dùng với người lớn tuổi." } },
-        { audio: "w-dajia", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/dajia.svg" }, { img: "img/laoshi.svg" }, { img: "img/zaijian.svg" }], answer: 0, explain: { en: "大家 dàjiā — everybody.", vi: "大家 dàjiā — mọi người." } },
-        { audio: "w-hao", autoplay: true, prompt: { en: "Which picture?", vi: "Tranh nào?" }, options: [{ img: "img/hao.svg" }, { img: "img/xuesheng.svg" }, { img: "img/nin.svg" }], answer: 0, explain: { en: "好 hǎo — good, fine.", vi: "好 hǎo — tốt, khỏe." } },
-      ],
+      part: "B", minutes: 3, type: "listenGrid",
+      title: { zh: "听一听，找一找", en: "Listen and tap", vi: "Nghe và chạm" },
+      kind: { en: "Listening game", vi: "Trò chơi nghe" },
+      instruction: { en: "Press Listen, then tap the picture you hear. 8 rounds.", vi: "Bấm Nghe rồi chạm vào bức tranh bạn nghe thấy. 8 lượt." },
+      words: ["nihao", "dajia", "hao", "laoshi", "nin", "xiexie", "zaijian", "tongxue"],
+      rounds: 8,
       guide: {
         goal: "Nghe hiểu từ mới, liên kết âm với hình ảnh.",
-        steps: ["Âm thanh tự phát; học sinh lên bảng chạm tranh, hoặc giơ ngón tay 1–2–3 theo vị trí tranh.", "Sau khi đúng, cả lớp đọc lại từ."],
-        say: [{ zh: "哪个？", pinyin: "Nǎge?", vi: "Cái nào?" }],
-        answers: "谢谢 → tranh cảm ơn (nhận quà); 老师 → cô giáo; 再见 → vẫy tay chào; 您 → chào ông cụ; 大家 → nhóm bạn; 好 → giơ ngón cái.",
+        steps: ["Bấm “Nghe”: máy đọc một từ (bản ghi của sách).", "Học sinh lên bảng chạm đúng tranh; sai thì thử lại (không được tính điểm lượt đó).", "Chia đội thi đua, mỗi đội 4 lượt."],
+        say: [{ zh: "听一听，是哪个？", pinyin: "Tīng yi tīng, shì nǎge?", vi: "Nghe xem, là tranh nào?" }],
+        answers: "Mỗi lượt máy đọc một trong 8 từ: 你好, 大家, 好, 老师, 您, 谢谢, 再见, 同学; chạm vào tranh tương ứng.",
       },
     },
     {
-      part: "B", minutes: 3, type: "dialogue",
+      part: "B", minutes: 2, type: "dialogue",
       title: { zh: "课文1", en: "Text 1", vi: "Bài khóa 1" },
       kind: { en: "Observe & listen", vi: "Quan sát và nghe" },
       instruction: { en: "Look at the picture. Who is talking? Tap each line to listen.", vi: "Nhìn tranh. Ai đang nói? Chạm vào từng câu để nghe." },
@@ -307,7 +301,7 @@ window.LESSON = {
       },
     },
     {
-      part: "B", minutes: 3, type: "dialogue",
+      part: "B", minutes: 2, type: "dialogue",
       title: { zh: "课文3", en: "Text 3", vi: "Bài khóa 3" },
       kind: { en: "Observe & listen", vi: "Quan sát và nghe" },
       instruction: { en: "Listen. How do they say thank you and goodbye?", vi: "Nghe. Họ cảm ơn và tạm biệt thế nào?" },
@@ -327,9 +321,30 @@ window.LESSON = {
       },
     },
 
+    {
+      part: "B", minutes: 3, type: "memory",
+      title: { zh: "翻翻乐", en: "Memory game", vi: "Trò chơi lật thẻ" },
+      kind: { en: "Mini game", vi: "Trò chơi nhỏ" },
+      instruction: { en: "Flip two cards. Find each word and its picture.", vi: "Lật hai thẻ. Tìm từ và bức tranh đi cùng nhau." },
+      pairs: [
+        { a: { zh: "你好", audio: "w-nihao" }, b: { img: "img/nihao.svg" } },
+        { a: { zh: "老师", audio: "w-laoshi" }, b: { img: "img/laoshi.svg" } },
+        { a: { zh: "谢谢", audio: "w-xiexie" }, b: { img: "img/xiexie.svg" } },
+        { a: { zh: "再见", audio: "w-zaijian" }, b: { img: "img/zaijian.svg" } },
+        { a: { zh: "您", audio: "w-nin" }, b: { img: "img/nin.svg" } },
+        { a: { zh: "大家", audio: "w-dajia" }, b: { img: "img/dajia.svg" } },
+      ],
+      guide: {
+        goal: "Ôn nghĩa và mặt chữ của từ mới qua trò chơi trí nhớ.",
+        steps: ["Học sinh lần lượt lên lật 2 thẻ; thẻ chữ sẽ đọc to từ đó.", "Đúng cặp thì thẻ giữ nguyên; sai thì úp lại.", "Đội nào tìm được nhiều cặp hơn thắng. Bấm “Làm lại” để xáo thẻ mới."],
+        say: [{ zh: "这是什么？", pinyin: "Zhè shì shénme?", vi: "Đây là gì?" }],
+        answers: "你好 – hai bạn chào nhau · 老师 – cô giáo · 谢谢 – nhận quà · 再见 – vẫy tay chào · 您 – chào ông cụ · 大家 – nhóm bạn.",
+      },
+    },
+
     /* ---------------- Part C: Practice (19 min) ---------------- */
     {
-      part: "C", minutes: 3, type: "pattern",
+      part: "C", minutes: 2, type: "pattern",
       title: { zh: "怎么打招呼？", en: "How do we greet?", vi: "Chào hỏi thế nào?" },
       kind: { en: "Worked examples", vi: "Ví dụ mẫu" },
       instruction: { en: "Tap a person to build the greeting. Then play the replies.", vi: "Chạm vào một người để ghép câu chào. Sau đó nghe các câu đáp." },
@@ -359,6 +374,26 @@ window.LESSON = {
       },
     },
     {
+      part: "C", minutes: 3, type: "truefalse",
+      title: { zh: "听力判断", en: "Listen: true or false?", vi: "Nghe: đúng hay sai?" },
+      kind: { en: "HSK listening", vi: "Nghe kiểu HSK" },
+      instruction: { en: "Listen. Does the picture match what you hear?", vi: "Nghe. Bức tranh có đúng với điều bạn nghe không?" },
+      items: [
+        { audio: "w-laoshi", autoplay: true, image: "img/laoshi.svg", answer: true, explain: { en: "老师 lǎoshī — teacher. ✓", vi: "老师 lǎoshī — giáo viên. ✓" } },
+        { audio: "w-xiexie", autoplay: true, image: "img/zaijian.svg", answer: false, explain: { en: "You heard 谢谢 (thank you); the picture shows 再见 (goodbye).", vi: "Bạn nghe 谢谢 (cảm ơn); tranh là 再见 (tạm biệt)." } },
+        { audio: "w-dajia", autoplay: true, image: "img/dajia.svg", answer: true, explain: { en: "大家 dàjiā — everybody. ✓", vi: "大家 dàjiā — mọi người. ✓" } },
+        { audio: "w-nin", autoplay: true, image: "img/nimen.svg", answer: false, explain: { en: "You heard 您 (polite you, one person); the picture shows 你们 (a group).", vi: "Bạn nghe 您 (kính trọng, một người); tranh là 你们 (một nhóm)." } },
+        { audio: "w-zaijian", autoplay: true, image: "img/zaijian.svg", answer: true, explain: { en: "再见 zàijiàn — goodbye. ✓", vi: "再见 zàijiàn — tạm biệt. ✓" } },
+        { audio: "w-xuesheng", autoplay: true, image: "img/hao.svg", answer: false, explain: { en: "You heard 学生 (student); the picture shows 好 (good).", vi: "Bạn nghe 学生 (học sinh); tranh là 好 (tốt)." } },
+      ],
+      guide: {
+        goal: "Làm quen dạng bài Nghe – phần 1 của đề HSK 1: nghe từ, nhìn tranh, chọn đúng/sai.",
+        steps: ["Âm thanh tự phát khi câu hỏi hiện; cho nghe 2 lần như khi thi.", "Cả lớp giơ tay ✓ hoặc ✗ rồi mới bấm chọn.", "Sau mỗi câu, đọc lại từ đúng."],
+        say: [{ zh: "对不对？", pinyin: "Duì bu duì?", vi: "Đúng không?" }],
+        answers: "1 ✓ (老师) · 2 ✗ (谢谢 ≠ tranh 再见) · 3 ✓ (大家) · 4 ✗ (您 ≠ tranh 你们) · 5 ✓ (再见) · 6 ✗ (学生 ≠ tranh 好).",
+      },
+    },
+    {
       part: "C", minutes: 3, type: "quiz",
       title: { zh: "完成对话", en: "Complete the dialogue", vi: "Hoàn thành hội thoại" },
       kind: { en: "Guided practice", vi: "Luyện tập có hướng dẫn" },
@@ -379,7 +414,7 @@ window.LESSON = {
       },
     },
     {
-      part: "C", minutes: 3, type: "match",
+      part: "C", minutes: 2, type: "match",
       title: { zh: "说和答", en: "Say and reply", vi: "Nói và đáp" },
       kind: { en: "Mini game", vi: "Trò chơi nhỏ" },
       instruction: { en: "Tap a sentence on the left, then its reply on the right.", vi: "Chạm vào một câu bên trái, rồi chạm vào câu đáp bên phải." },
@@ -397,7 +432,27 @@ window.LESSON = {
       },
     },
     {
-      part: "C", minutes: 3, type: "order",
+      part: "C", minutes: 3, type: "wordbank",
+      title: { zh: "选词填空", en: "Choose the word", vi: "Chọn từ điền vào chỗ trống" },
+      kind: { en: "HSK reading", vi: "Đọc kiểu HSK" },
+      instruction: { en: "Tap a sentence, then tap the word that fills the gap.", vi: "Chạm vào một câu, rồi chạm vào từ phù hợp để điền." },
+      bank: [{ zh: "您", pinyin: "nín" }, { zh: "们", pinyin: "men" }, { zh: "不客气", pinyin: "bú kèqi" }, { zh: "大家", pinyin: "dàjiā" }, { zh: "再见", pinyin: "zàijiàn" }],
+      items: [
+        { before: "老师，", answer: "您", after: "好！", en: "Hello, teacher! (polite)", vi: "Em chào cô ạ!", audio: "t2-2" },
+        { before: "同学", answer: "们", after: "，再见！", en: "Goodbye, class!", vi: "Tạm biệt các em!", audio: "t3-3" },
+        { before: "谢谢！——", answer: "不客气", after: "！", en: "Thank you! — You're welcome!", vi: "Cảm ơn! — Không có gì!", audio: "t3-2" },
+        { before: "", answer: "大家", after: "好！", en: "Hello, everyone!", vi: "Chào mọi người!", audio: "t2-1" },
+        { before: "老师，", answer: "再见", after: "！", en: "Goodbye, teacher!", vi: "Em chào tạm biệt cô ạ!", audio: "t3-4" },
+      ],
+      guide: {
+        goal: "Làm quen dạng bài Đọc – phần 4 của đề HSK 1: chọn từ trong khung điền vào câu.",
+        steps: ["Câu đang chọn có viền màu; chạm vào từ A–E để điền.", "Đúng thì máy đọc cả câu; sai thì thử lại (câu đó không được tính điểm).", "Có thể cho học sinh làm cá nhân trên máy tính bảng."],
+        say: [{ zh: "选哪个？", pinyin: "Xuǎn nǎge?", vi: "Chọn từ nào?" }],
+        answers: "1 您 · 2 们 · 3 不客气 · 4 大家 · 5 再见.",
+      },
+    },
+    {
+      part: "C", minutes: 2, type: "order",
       title: { zh: "组句", en: "Build the sentence", vi: "Sắp xếp câu" },
       kind: { en: "Independent practice", vi: "Luyện tập độc lập" },
       instruction: { en: "Tap the words in the right order.", vi: "Chạm vào các từ theo đúng thứ tự." },
@@ -417,7 +472,30 @@ window.LESSON = {
       },
     },
     {
-      part: "C", minutes: 3, type: "shadow",
+      part: "C", minutes: 2, type: "strokes",
+      title: { zh: "认汉字", en: "Characters and strokes", vi: "Nhận diện chữ Hán" },
+      kind: { en: "Characters", vi: "Chữ Hán" },
+      instruction: { en: "Tap a character and watch its strokes. Trace it in the air.", vi: "Chạm vào một chữ và xem thứ tự nét. Viết theo trên không." },
+      chars: [
+        { char: "你", pinyin: "nǐ", meaning: { en: "you", vi: "bạn" }, words: ["你好", "你们"], note: { en: "亻 means person.", vi: "Bộ 亻 nghĩa là người." } },
+        { char: "好", pinyin: "hǎo", meaning: { en: "good", vi: "tốt" }, words: ["你好"], note: { en: "女 (woman) + 子 (child).", vi: "女 (nữ) + 子 (con)." } },
+        { char: "您", pinyin: "nín", meaning: { en: "you (polite)", vi: "“bạn” kính trọng" }, words: ["您好"], note: { en: "你 + 心 (heart).", vi: "你 + 心 (trái tim)." } },
+        { char: "们", pinyin: "men", meaning: { en: "plural for people", vi: "số nhiều chỉ người" }, words: ["你们", "同学们"] },
+        { char: "老", pinyin: "lǎo", meaning: { en: "old", vi: "già" }, words: ["老师"] },
+        { char: "师", pinyin: "shī", meaning: { en: "teacher", vi: "thầy" }, words: ["老师"] },
+        { char: "谢", pinyin: "xiè", meaning: { en: "to thank", vi: "cảm ơn" }, words: ["谢谢"], note: { en: "讠 means speech.", vi: "Bộ 讠 nghĩa là lời nói." } },
+        { char: "再", pinyin: "zài", meaning: { en: "again", vi: "lại" }, words: ["再见"] },
+        { char: "见", pinyin: "jiàn", meaning: { en: "to see", vi: "gặp, thấy" }, words: ["再见"] },
+      ],
+      guide: {
+        goal: "Nhận diện mặt chữ và thứ tự nét của các chữ chính trong bài (đề HSK 1 không thi viết).",
+        steps: ["Chạm từng chữ; máy vẽ lần lượt từng nét.", "Cả lớp giơ ngón tay viết theo trên không, đếm số nét.", "Dùng nút “Nét tiếp” để dừng ở từng nét khi giảng."],
+        say: [{ zh: "跟我写。", pinyin: "Gēn wǒ xiě.", vi: "Viết theo cô." }],
+        answers: "Số nét: 你 7 · 好 6 · 您 11 · 们 5 · 老 6 · 师 6 · 谢 12 · 再 6 · 见 4.",
+      },
+    },
+    {
+      part: "C", minutes: 2, type: "shadow",
       title: { zh: "跟读绕口令", en: "Shadow the tongue twister", vi: "Đọc theo câu nói nhịu" },
       kind: { en: "Speaking", vi: "Luyện nói" },
       instruction: { en: "Listen, repeat, then record yourself and compare.", vi: "Nghe, đọc lại, rồi ghi âm giọng mình để so sánh." },
@@ -436,7 +514,7 @@ window.LESSON = {
       },
     },
     {
-      part: "C", minutes: 4, type: "quiz",
+      part: "C", minutes: 3, type: "quiz",
       title: { zh: "出门条", en: "Exit ticket", vi: "Phiếu kết thúc bài" },
       kind: { en: "Exit ticket", vi: "Kiểm tra cuối bài" },
       instruction: { en: "Answer on your own. Then tick what you can do.", vi: "Tự trả lời. Sau đó đánh dấu những gì bạn làm được." },
@@ -472,8 +550,8 @@ window.LESSON = {
     materials: [
       "Máy chiếu hoặc màn hình cảm ứng, loa ngoài; mở file bằng Chrome hoặc Edge (không cần Internet).",
       "Kiểm tra Audio Settings trước giờ học: âm lượng, âm báo, giọng tiếng Trung của máy.",
-      "Tùy chọn: micro (cho hoạt động ghi âm 19), máy tính bảng cho học sinh tự làm hoạt động 18 và 20.",
-      "Thẻ tên học sinh (hội thoại bằng tên thật ở hoạt động 11–14); bộ thẻ A/B/C cho cả lớp trả lời trắc nghiệm.",
+      "Tùy chọn: micro (cho hoạt động ghi âm 23), máy tính bảng cho học sinh tự làm hoạt động 20, 21 và 24.",
+      "Thẻ tên học sinh (hội thoại bằng tên thật ở hoạt động 11, 12 và 14); bộ thẻ A/B/C cho cả lớp trả lời trắc nghiệm.",
     ],
     notes: [
       "Hội thoại, từ mới, thanh điệu và câu nói nhịu phát bản ghi gốc của sách (track 1-1 đến 1-7), dùng được offline trên mọi máy.",

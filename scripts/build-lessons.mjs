@@ -48,9 +48,22 @@ export function checkReferences(lesson, assets) {
   return [...new Set(missing)];
 }
 
+// Stroke-order data for characters used by "strokes" activities, so they animate offline.
+export function strokeAssets(lesson) {
+  const out = {};
+  for (const a of lesson.activities.filter((x) => x.type === "strokes")) {
+    for (const { char } of a.chars) {
+      const file = join(root, "node_modules", "hanzi-writer-data", `${char}.json`);
+      if (!existsSync(file)) throw new Error(`${lesson.id}: no stroke data for ${char}`);
+      out[`strokes/${char}`] = JSON.stringify(JSON.parse(readFileSync(file, "utf8")).strokes);
+    }
+  }
+  return out;
+}
+
 function buildLesson(id) {
   const lesson = loadLesson(id);
-  const assets = collectAssets(id);
+  const assets = { ...collectAssets(id), ...strokeAssets(lesson) };
   const missing = checkReferences(lesson, assets);
   if (missing.length) throw new Error(`${id}: missing assets: ${missing.join(", ")}`);
   const safe = (text) => text.replace(/<\/script/gi, "<\\/script");

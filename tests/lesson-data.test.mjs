@@ -1,67 +1,62 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
-import { COURSE, checkReferences, collectAssets, loadLesson } from "../scripts/build-lessons.mjs";
+import { COURSE, checkReferences, collectAssets, loadLesson, strokeAssets } from "../scripts/build-lessons.mjs";
 
-const lessons = COURSE.filter(({ id, ready }) => ready && existsSync(new URL(`../lessons/${id}/lesson.js`, import.meta.url))).map(({ id }) => [id, loadLesson(id)]);
+const lessons = COURSE.filter(({ id }) => existsSync(new URL(`../lessons/${id}/lesson.js`, import.meta.url))).map(({ id }) => [id, loadLesson(id)]);
 const norm = (s) => s.replace(/[，。！？、,.!?\s]/g, "");
+const bi = (o) => Boolean(o?.en && o?.vi);
+const KNOWN = new Set(["intro", "people", "builder", "tones", "lab", "reveal", "flashcards", "dialogue", "quiz", "truefalse", "memory", "wordbank", "listenGrid", "strokes", "table", "grammar", "speak", "sort", "pattern", "match", "order", "shadow"]);
+
+test("at least one lesson is built", () => assert.ok(lessons.length >= 1));
 
 for (const [id, L] of lessons) {
-  test(`${id}: 20 activities lasting 60 minutes in total`, () => {
-    assert.equal(L.activities.length, 20);
+  const of = (type) => L.activities.filter((a) => a.type === type);
+  const wordIds = new Set(L.words.map((w) => w.id));
+  const choiceOk = (q, where) => {
+    assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, `${where}: answer index`);
+    assert.ok(q.promptZh || bi(q.prompt) || q.context, `${where}: prompt`);
+  };
+
+  test(`${id}: 60 minutes, 18–26 activities, known types`, () => {
     assert.equal(L.activities.reduce((sum, a) => sum + a.minutes, 0), 60);
+    assert.ok(L.activities.length >= 18 && L.activities.length <= 26, `${L.activities.length} activities`);
+    for (const a of L.activities) assert.ok(KNOWN.has(a.type), `unknown type ${a.type}`);
+    for (const p of new Set(L.activities.map((a) => a.part))) assert.ok(bi(L.parts[p]) && L.parts[p].zh, `part ${p}`);
   });
 
-  test(`${id}: every picture and recording the lesson names exists`, () => {
-    assert.deepEqual(checkReferences(L, collectAssets(id)), []);
+  test(`${id}: every picture, recording and stroke file exists`, () => {
+    assert.deepEqual(checkReferences(L, { ...collectAssets(id), ...strokeAssets(L) }), []);
   });
 
-  test(`${id}: every activity has EN and VI text and a teacher guide`, () => {
+  test(`${id}: EN and VI text and a teacher guide for every activity`, () => {
+    assert.ok(L.title.zh && L.title.pinyin && bi(L.title));
     for (const [i, a] of L.activities.entries()) {
-      for (const key of ["title", "kind", "instruction"]) assert.ok(a[key]?.en && a[key]?.vi, `activity ${i + 1} ${key}`);
+      for (const key of ["title", "kind", "instruction"]) assert.ok(bi(a[key]), `activity ${i + 1} ${key}`);
       assert.ok(a.title.zh, `activity ${i + 1} Chinese title`);
       assert.ok(a.guide?.goal && a.guide?.steps?.length && a.guide?.answers, `activity ${i + 1} guide`);
     }
+    for (const w of L.words) assert.ok(w.zh && w.pinyin && bi(w.meaning) && w.audio && (w.img || w.imgs), `word ${w.zh}`);
   });
 
-  test(`${id}: quiz answers point at a real option`, () => {
-    for (const a of L.activities.filter((x) => x.type === "quiz")) {
-      for (const q of a.questions) {
-        assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, a.title.en);
-        assert.ok(q.prompt?.en && q.prompt?.vi || q.promptZh, `${a.title.en}: prompt`);
-      }
+  test(`${id}: every exercise has a valid answer`, () => {
+    for (const a of of("quiz")) a.questions.forEach((q, i) => choiceOk(q, `${a.title.en} q${i + 1}`));
+    for (const a of of("grammar")) (a.checks || []).forEach((q, i) => choiceOk(q, `${a.title.en} check ${i + 1}`));
+    for (const a of of("truefalse")) a.items.forEach((it, i) => { assert.equal(typeof it.answer, "boolean", `${a.title.en} ${i + 1}`); assert.ok(it.image || it.zh || it.audio); });
+    for (const a of of("builder")) for (const it of a.items) for (const part of ["initial", "final", "tone"]) assert.ok(it.choices[part].includes(it[part]), `${it.zh} ${part}`);
+    for (const a of of("order")) for (const it of a.items) {
+      const letters = norm(it.tokens.join("")).split("").sort().join("");
+      for (const ans of it.answers) assert.equal(norm(ans).split("").sort().join(""), letters, ans);
     }
+    for (const a of of("wordbank")) for (const it of a.items) assert.ok(a.bank.some((w) => w.zh === it.answer), `bank lacks ${it.answer}`);
+    for (const a of of("sort")) { const bins = new Set(a.bins.map((b) => b.id)); for (const c of a.cards) assert.ok(bins.has(c.bin), c.id); }
+    for (const a of of("lab")) { assert.ok(a.conclude.answer < a.conclude.options.length); assert.ok(a.predict.expected < a.predict.options.length); }
+    for (const a of of("memory")) assert.ok(a.pairs.length >= 3 && a.pairs.length <= 8);
+    for (const a of of("match")) assert.ok(a.pairs.length >= 2);
+    for (const a of of("speak")) for (const it of a.items) assert.ok(it.image && it.answer?.zh, a.title.en);
   });
 
-  test(`${id}: builder answers are among their choices`, () => {
-    for (const a of L.activities.filter((x) => x.type === "builder")) {
-      for (const it of a.items) for (const part of ["initial", "final", "tone"]) assert.ok(it.choices[part].includes(it[part]), `${it.zh} ${part}`);
-    }
-  });
-
-  test(`${id}: sentence-building tokens spell every accepted answer`, () => {
-    for (const a of L.activities.filter((x) => x.type === "order")) {
-      for (const it of a.items) {
-        const letters = norm(it.tokens.join("")).split("").sort().join("");
-        for (const ans of it.answers) assert.equal(norm(ans).split("").sort().join(""), letters, ans);
-      }
-    }
-  });
-
-  test(`${id}: sorting cards go to existing boxes and the lab has a correct conclusion`, () => {
-    for (const a of L.activities.filter((x) => x.type === "sort")) {
-      const bins = new Set(a.bins.map((b) => b.id));
-      for (const c of a.cards) assert.ok(bins.has(c.bin), c.id);
-    }
-    for (const a of L.activities.filter((x) => x.type === "lab")) {
-      assert.ok(a.conclude.answer < a.conclude.options.length);
-      assert.ok(a.predict.expected < a.predict.options.length);
-    }
-  });
-
-  test(`${id}: flashcards only use defined words, each with meaning in EN and VI`, () => {
-    const ids = new Set(L.words.map((w) => w.id));
-    for (const a of L.activities.filter((x) => x.type === "flashcards")) for (const w of a.words) assert.ok(ids.has(w), w);
-    for (const w of L.words) assert.ok(w.meaning.en && w.meaning.vi && w.pinyin && w.audio, w.zh);
+  test(`${id}: word lists only name defined words`, () => {
+    for (const a of [...of("flashcards"), ...of("listenGrid")]) for (const w of a.words) if (typeof w === "string") assert.ok(wordIds.has(w), `${a.title.en}: ${w}`);
   });
 }
