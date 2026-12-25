@@ -1,19 +1,12 @@
 // Illustrations for HSK 1 Lesson 1. Run: node scripts/art/hsk1-01.mjs
 import { writeFileSync, mkdirSync } from "node:fs";
-import { svg, place, person, portrait, outdoor, classroom, office, plain, sparkle, heart, note, waveLines, arrow, desk, openBook, glow } from "./kit.mjs";
+import { wangyifei, xiaoyu, elder, boy, boy2, girl, girl2, girl3 } from "./cast.mjs";
+import { svg, place, portrait, outdoor, classroom, office, plain, sparkle, heart, note, waveLines, arrow, desk, openBook, glow } from "./kit.mjs";
 
 const out = new URL("../../lessons/hsk1-01/img/", import.meta.url).pathname;
 mkdirSync(out, { recursive: true });
 
-const teacher = (o = {}) => person({ kind: "adult", hair: "long", hairColor: "#2E1F18", shirt: "#F28C8C", skirt: "#3D4B7A", shoes: "#3D4B7A", ...o });
-const elder = (o = {}) => person({ kind: "adult", hair: "elder", glasses: true, beard: true, brows: "#E6E6E6", shirt: "#8E6FBF", pants: "#4A4752", ...o });
-const xiaoyu = (o = {}) => person({ kind: "adult", hair: "xiaoyu", hairColor: "#5A3828", shirt: "#FFFFFF", collar: "#DCEBFF", text: "HSK", pants: "#2D3142", shoes: "#2D3142", ...o });
-const boy = (o = {}) => person({ hair: "short", shirt: "#2FA4E7", pants: "#3D4B7A", ...o });
-const boy2 = (o = {}) => person({ hair: "short", hairColor: "#5A3B2A", shirt: "#F2781F", pants: "#4A5568", ...o });
-const girl = (o = {}) => person({ hair: "pigtails", shirt: "#FF8FB1", skirt: "#7C5CFF", ...o });
-const girl2 = (o = {}) => person({ hair: "bun", shirt: "#FFC53D", skirt: "#E5484D", ...o });
-const girl3 = (o = {}) => person({ hair: "bob", shirt: "#22A565", skirt: "#3D4B7A", ...o });
-
+const teacher = wangyifei;
 const scenes = {
   nihao: svg(outdoor() +
     place(145, 222, 1, girl({ right: "wave", left: "down", eyes: "happy", mouth: "open" })) +

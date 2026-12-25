@@ -79,8 +79,10 @@ function buildLesson(id) {
 if (import.meta.url === `file://${process.argv[1]}`) {
   const out = join(root, "public", "lessons");
   mkdirSync(out, { recursive: true });
+  // `node scripts/build-lessons.mjs hsk1-04` builds that lesson even before it is marked ready.
+  const only = process.argv.slice(2);
   for (const { id, file, ready } of COURSE) {
-    if (!ready) continue;
+    if (only.length ? !only.includes(id) : !ready) continue;
     const html = buildLesson(id);
     writeFileSync(join(out, file), html);
     console.log(`Built public/lessons/${file} (${(html.length / 1024 / 1024).toFixed(1)} MB)`);
