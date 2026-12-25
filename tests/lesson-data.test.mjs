@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
-import { COURSE, checkReferences, collectAssets, loadLesson } from "../scripts/build.mjs";
+import { COURSE, checkReferences, collectAssets, loadLesson } from "../scripts/build-lessons.mjs";
 
-const lessons = COURSE.filter(({ id }) => existsSync(new URL(`../lessons/${id}/lesson.js`, import.meta.url))).map(({ id }) => [id, loadLesson(id)]);
+const lessons = COURSE.filter(({ id, ready }) => ready && existsSync(new URL(`../lessons/${id}/lesson.js`, import.meta.url))).map(({ id }) => [id, loadLesson(id)]);
 const norm = (s) => s.replace(/[，。！？、,.!?\s]/g, "");
 
 for (const [id, L] of lessons) {

@@ -1,0 +1,75 @@
+// Builds each ready lesson into one self-contained HTML file (CSS, JS, images and audio inlined)
+// in public/lessons/, so the app can embed it and learners can download it for offline use.
+import { mkdirSync, readFileSync, readdirSync, existsSync, writeFileSync } from "node:fs";
+import { join, extname } from "node:path";
+import vm from "node:vm";
+import hsk1Lessons from "../src/data/hsk1.js";
+
+const root = new URL("..", import.meta.url).pathname;
+const read = (path) => readFileSync(join(root, path), "utf8");
+const MIME = { ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".mp3": "audio/mpeg" };
+
+export const COURSE = hsk1Lessons.map((l) => ({ id: l.file.replace(/\.html$/, ""), file: l.file, ready: Boolean(l.ready) }));
+
+export function loadLesson(id) {
+  const sandbox = { window: {} };
+  vm.runInNewContext(read(`lessons/${id}/lesson.js`), sandbox);
+  return sandbox.window.LESSON;
+}
+
+export function collectAssets(id) {
+  const assets = {};
+  for (const folder of ["img", "audio"]) {
+    const dir = join(root, "lessons", id, folder);
+    if (!existsSync(dir)) continue;
+    for (const file of readdirSync(dir)) {
+      const type = MIME[extname(file)];
+      if (!type) continue;
+      assets[`${folder}/${file}`] = `data:${type};base64,${readFileSync(join(dir, file)).toString("base64")}`;
+    }
+  }
+  return assets;
+}
+
+// Fails the build when the lesson names a clip or picture that is not in its folders.
+export function checkReferences(lesson, assets) {
+  const missing = [];
+  const walk = (value) => {
+    if (Array.isArray(value)) return value.forEach(walk);
+    if (!value || typeof value !== "object") return;
+    for (const [key, v] of Object.entries(value)) {
+      if (key === "audio" && typeof v === "string" && !assets[`audio/${v}.mp3`]) missing.push(`audio/${v}.mp3`);
+      if (["img", "image", "avatar"].includes(key) && typeof v === "string" && !assets[v]) missing.push(v);
+      if (key === "imgs") v.forEach((p) => { if (!assets[p]) missing.push(p); });
+      walk(v);
+    }
+  };
+  walk(lesson);
+  return [...new Set(missing)];
+}
+
+function buildLesson(id) {
+  const lesson = loadLesson(id);
+  const assets = collectAssets(id);
+  const missing = checkReferences(lesson, assets);
+  if (missing.length) throw new Error(`${id}: missing assets: ${missing.join(", ")}`);
+  const safe = (text) => text.replace(/<\/script/gi, "<\\/script");
+  return read("engine/template.html")
+    .replace("{{TITLE}}", `${lesson.level} · ${lesson.title.zh}`)
+    .replace("{{LEVEL}}", lesson.level)
+    .replace("{{CSS}}", () => read("engine/lesson.css"))
+    .replace("{{ASSETS}}", () => JSON.stringify(assets))
+    .replace("{{DATA}}", () => safe(read(`lessons/${id}/lesson.js`)))
+    .replace("{{ENGINE}}", () => safe(read("engine/lesson.js")));
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const out = join(root, "public", "lessons");
+  mkdirSync(out, { recursive: true });
+  for (const { id, file, ready } of COURSE) {
+    if (!ready) continue;
+    const html = buildLesson(id);
+    writeFileSync(join(out, file), html);
+    console.log(`Built public/lessons/${file} (${(html.length / 1024 / 1024).toFixed(1)} MB)`);
+  }
+}

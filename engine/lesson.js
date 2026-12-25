@@ -70,7 +70,7 @@
 
   /* ---------- State ---------- */
   const state = {
-    lang: store.get("lang", "en") === "vi" ? "vi" : "en",
+    lang: (new URLSearchParams(location.search).get("lang") || store.get("lang", "en")) === "vi" ? "vi" : "en",
     index: 0,
     built: new Map(),
     timers: L.activities.map((a) => ({ total: a.minutes * 60, left: a.minutes * 60, running: false, userPaused: false, done: false })),
@@ -960,6 +960,12 @@
     });
     document.addEventListener("pointerdown", unlockAudio, { once: true });
   }
+
+  // When embedded in the HSK app, the app's EN/VI switch drives the lesson without reloading it.
+  window.addEventListener("message", (event) => {
+    const lang = event.data?.type === "hsk-lang" ? event.data.lang : null;
+    if ((lang === "en" || lang === "vi") && lang !== state.lang) { state.lang = lang; applyLang(); langListeners.forEach((fn) => fn()); }
+  });
 
   setupChrome();
   applyLang();
