@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f2ff"/><stop offset="1" stop-color="#b9e3ff"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b3a29"/><stop offset="1" stop-color="#3e271b"/></linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="80" fill="url(#bg)"/>
+  <path d="M30 150 Q34 112 80 108 Q126 112 130 150 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="80" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#c41e3a">HSK</text>
+  <path d="M40 78 Q38 30 80 28 Q122 30 120 78 L122 118 Q112 104 108 86 L52 86 Q48 104 38 118 Z" fill="url(#hair)"/>
+  <ellipse cx="80" cy="76" rx="30" ry="33" fill="#ffe2cc"/>
+  <path d="M50 66 Q60 40 84 44 Q104 46 112 66 Q96 54 76 56 Q60 58 50 66 Z" fill="url(#hair)"/>
+  <ellipse cx="68" cy="78" rx="5" ry="6.5" fill="#2d1b12"/>
+  <ellipse cx="92" cy="78" rx="5" ry="6.5" fill="#2d1b12"/>
+  <circle cx="70" cy="76" r="1.8" fill="#fff"/><circle cx="94" cy="76" r="1.8" fill="#fff"/>
+  <ellipse cx="60" cy="90" rx="6" ry="3.5" fill="#ffb3b3" opacity=".7"/>
+  <ellipse cx="100" cy="90" rx="6" ry="3.5" fill="#ffb3b3" opacity=".7"/>
+  <path d="M72 94 Q80 101 88 94" fill="none" stroke="#b4533a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 74 Q44 46 80 44 Q116 46 116 74" fill="none" stroke="#3b82f6" stroke-width="4"/>
+  <rect x="38" y="68" width="10" height="18" rx="5" fill="#3b82f6"/>
+  <rect x="112" y="68" width="10" height="18" rx="5" fill="#3b82f6"/>
+  <path d="M114 86 Q112 100 96 102" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="95" cy="102" r="3.5" fill="#3b82f6"/>
+  <g transform="translate(118 26)"><rect width="34" height="22" rx="11" fill="#c41e3a"/><text x="17" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#fff">AI</text></g>
+</svg>
