@@ -11,6 +11,7 @@ import Hsk1IllustratedVocabulary from "../components/Hsk1IllustratedVocabulary";
 import useMarkdown from "../hooks/useMarkdown";
 import { getContentUrl, getAudioBaseUrl } from "../utils/mediaUrl";
 import PronunciationPractice from "../components/PronunciationPractice";
+import TextbookSection from "../components/textbook/TextbookSection";
 
 const pageStyle = {
   width: "100%",
@@ -185,7 +186,7 @@ export default function Section() {
   const lesson = levelNum === 1 ? hsk1Lessons.find((l) => l.id === lessonNum) : null;
   const section = lessonSections.find((s) => s.id === sectionId);
 
-  const mdFile = sectionFileMap[sectionId];
+  const mdFile = lesson?.textbook ? null : sectionFileMap[sectionId];
   const contentUrl = mdFile ? getContentUrl(levelNum, lessonNum, mdFile) : null;
   const { content, loading } = useMarkdown(contentUrl);
 
@@ -197,6 +198,18 @@ export default function Section() {
             <PinyinText>未找到</PinyinText>{t(" Not Found")}</h2>
           <p style={{ fontSize: "var(--fs-body)", color: "var(--ink-light)" }}>
             <PinyinText>该页面不存在</PinyinText>{t(" This page does not exist")}</p>
+        </div>
+      </main>
+    );
+  }
+
+  if (lesson.textbook) {
+    return (
+      <main style={pageStyle}>
+        <TextbookSection level={levelNum} lessonNum={lessonNum} view={sectionId} />
+        <div style={{ textAlign: "center" }}>
+          <Link to={`/hsk/${levelNum}/${lessonSlug}`} style={backLinkStyle}>
+            <PinyinText>返回课程</PinyinText>{t(" Back to Lesson")}</Link>
         </div>
       </main>
     );

@@ -1,6 +1,6 @@
-// Chinese lesson titles follow the textbook contents supplied by the user.
+// Lessons marked `textbook` follow 新HSK教程 1 and load content/hsk1/lesson-N/lesson.json.
 const hsk1Lessons = [
-  { id: 1, titleZh: "第一课", titleEn: "Lesson 1", topicZh: "你好！", topicEn: "Hello!" },
+  { id: 1, titleZh: "第一课", titleEn: "Lesson 1", topicZh: "AI小语，你好！", topicEn: "Hello, AI Xiaoyu!", textbook: true },
   { id: 2, titleZh: "第二课", titleEn: "Lesson 2", topicZh: "谢谢你！", topicEn: "Thank You!" },
   { id: 3, titleZh: "第三课", titleEn: "Lesson 3", topicZh: "你叫什么名字？", topicEn: "What's Your Name?" },
   { id: 4, titleZh: "第四课", titleEn: "Lesson 4", topicZh: "她是我的汉语老师。", topicEn: "She Is My Chinese Teacher." },

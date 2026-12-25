@@ -5,6 +5,7 @@ import hsk1Lessons from "../data/hsk1";
 import { lessonSections } from "../data/hsk1";
 import BounceCard from "../components/BounceCard";
 import PinyinText from "../components/PinyinText";
+import TextbookSection from "../components/textbook/TextbookSection";
 
 const pageStyle = {
   width: "100%",
@@ -136,6 +137,7 @@ export default function Lesson() {
 
   return (
     <main style={pageStyle}>
+      {lesson.textbook && <TextbookSection level={levelNum} lessonNum={lessonNum} view="intro" />}
       <div style={decorDividerStyle}>
         <div style={decorLineStyle} />
         <span style={decorCharStyle}>

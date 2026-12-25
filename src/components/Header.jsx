@@ -80,7 +80,10 @@ const decorBarStyle = {
 
 const sectionNames = {
   vocabulary: { zh: "词汇", en: "Vocabulary" },
+  dialogue: { zh: "会话", en: "Dialogue" },
   grammar: { zh: "语法", en: "Grammar" },
+  pronunciation: { zh: "拼音", en: "Pronunciation" },
+  writing: { zh: "汉字", en: "Writing" },
   exercises: { zh: "练习", en: "Exercises" },
 };
 

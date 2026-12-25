@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import { getWorksheetPinyin, loadStrokeData, MAX_CHARACTERS, MAX_CHARACTERS_PER_PAGE, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
@@ -33,7 +33,8 @@ const labels = {
 export default function WritingWorksheet() {
   const { language } = useLanguage();
   const copy = labels[language];
-  const [input, setInput] = useState("");
+  const [searchParams] = useSearchParams();
+  const [input, setInput] = useState(() => searchParams.get("text") || "");
   const [sentenceMode, setSentenceMode] = useState(false);
   const [title, setTitle] = useState("");
   const [preview, setPreview] = useState([]);

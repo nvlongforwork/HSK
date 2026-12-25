@@ -67,6 +67,7 @@ const vi = {
   "What's Your Name?": "Bạn tên là gì?",
   "Thank You!": "Cảm ơn bạn!",
   "Hello!": "Xin chào!",
+  "Hello, AI Xiaoyu!": "Chào AI Tiểu Ngữ!",
   "Home": "Trang chủ",
   "Vocabulary": "Từ vựng",
   "Dialogue": "Hội thoại",
