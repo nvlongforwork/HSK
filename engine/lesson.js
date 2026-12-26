@@ -667,7 +667,7 @@
     let active = null;
     let matched = 0;
     const makeSide = (side) => shuffle(a.pairs.map((p, i) => [p[side], i])).map(([item, i]) => {
-      const b = h("div", { class: `option${item.img ? " has-img" : ""}` }, item.img ? img(item.img, "match-img") : null, canSay(item) ? speakBtn(item) : null,
+      const b = h("div", { class: `option${item.img ? (item.zh || item.en ? " has-img" : " img-only") : ""}` }, item.img ? img(item.img, "match-img") : null, canSay(item) ? speakBtn(item) : null,
         h("div", { class: "texts" }, item.zh ? zh(item.zh) : null, py(item.pinyin), item.en ? t(item, "tr") : null));
       b.dataset.pair = i; b.dataset.side = side;
       pressable(b, () => {
