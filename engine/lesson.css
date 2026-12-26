@@ -83,7 +83,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; border: .12rem solid transparent; }
 .soft { background: color-mix(in srgb, var(--part) 9%, white); border-radius: var(--radius); padding: .8rem 1rem; }
 .note { background: var(--sun-soft); border-left: .35rem solid var(--sun); border-radius: .6rem; padding: .6rem .9rem; font-size: 1.05rem; color: var(--ink-2); line-height: 1.45; }
-.pic { width: 100%; border-radius: .9rem; object-fit: cover; display: block; background: #f5efe6; }
+.pic { width: 100%; border-radius: .9rem; object-fit: contain; display: block; background: #fbf4e6; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border: 0; border-radius: .9rem; padding: .7rem 1.2rem; min-height: 3rem; font-weight: 800; font-size: 1rem; background: var(--part); color: #fff; box-shadow: 0 .25rem 0 color-mix(in srgb, var(--part) 70%, black); transition: transform .1s; }
 .btn:active { transform: translateY(.15rem); box-shadow: none; }
 .btn.ghost { background: #fff; color: var(--ink); border: .15rem solid var(--line); box-shadow: none; }
@@ -105,7 +105,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 /* Hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.2rem; align-items: center; flex: 1; }
 .hero-pic { position: relative; }
-.hero-pic img { width: 100%; max-height: 60vh; object-fit: cover; border-radius: 1.4rem; box-shadow: var(--shadow); }
+.hero-pic img { width: 100%; max-height: 60vh; object-fit: contain; background: #fbf4e6; border-radius: 1.4rem; box-shadow: var(--shadow); }
 .hero-bubble { position: absolute; left: 1rem; top: 1rem; display: flex; align-items: center; gap: .6rem; background: #fff; border-radius: 1.2rem; padding: .6rem 1rem; box-shadow: var(--shadow); border: 0; text-align: left; }
 .hero-bubble .zh { font-size: 2rem; font-weight: 800; }
 .hero-side { display: flex; flex-direction: column; gap: .8rem; }
@@ -172,7 +172,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .option .zh { font-size: 2rem; font-weight: 800; line-height: 1.2; }
 .option .pinyin { font-size: 1.05rem; }
 .option .tr { font-size: 1rem; font-weight: 700; color: var(--ink); }
-.option img { width: 100%; max-height: 8rem; object-fit: cover; border-radius: .7rem; }
+.option img { width: auto; max-width: 100%; height: auto; max-height: 9.5rem; aspect-ratio: auto; object-fit: contain; background: none; border-radius: .7rem; }
 .option.left-align { align-items: flex-start; text-align: left; }
 .correct { border-color: var(--mint) !important; background: var(--mint-soft) !important; box-shadow: 0 .25rem 0 #9bd9b8 !important; }
 .wrong { border-color: var(--orange) !important; background: var(--orange-soft) !important; }
@@ -197,7 +197,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; flex: 1; align-content: center; }
 .cards.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .word { display: flex; flex-direction: column; gap: .2rem; padding: .45rem; border: .2rem solid transparent; text-align: left; position: relative; }
-.word .pic { aspect-ratio: 3 / 1; height: auto; }
+.word .pic { aspect-ratio: 5 / 3; max-height: 9rem; height: auto; }
 .cards.cols-5 .word .pic { aspect-ratio: 4 / 3; }
 .word .pic.photo, .lg-tile .pic.photo { aspect-ratio: 16 / 9; object-fit: contain; background: #fbf4e6; }
 .word-text { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
@@ -250,7 +250,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .bin-items { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
 .pool { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; min-height: 7rem; padding: .5rem; border-radius: 1rem; background: color-mix(in srgb, var(--part) 6%, white); }
 .sort-card { width: 9rem; display: flex; flex-direction: column; gap: .25rem; align-items: center; padding: .4rem; border-radius: .9rem; border: .2rem solid var(--line); background: #fff; touch-action: none; user-select: none; position: relative; box-shadow: 0 .2rem 0 var(--line); }
-.sort-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: .6rem; pointer-events: none; }
+.sort-card img { width: 100%; aspect-ratio: 5/3; object-fit: contain; background: #fbf4e6; border-radius: .6rem; pointer-events: none; }
 .sort-card span { font-weight: 800; font-size: 0.95rem; text-align: center; line-height: 1.2; }
 .sort-card.picked { border-color: var(--sky); transform: scale(1.04); }
 .sort-card.dragging { position: fixed; z-index: 50; pointer-events: none; transform: scale(1.06) rotate(-2deg); box-shadow: var(--shadow); }
@@ -307,7 +307,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .memory-back, .memory-face { position: absolute; inset: 0; border-radius: 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; backface-visibility: hidden; transition: transform .35s; box-shadow: var(--shadow); }
 .memory-back { background: repeating-linear-gradient(45deg, var(--part), var(--part) .6rem, color-mix(in srgb, var(--part) 80%, white) .6rem, color-mix(in srgb, var(--part) 80%, white) 1.2rem); color: #fff; font-size: 2.4rem; font-weight: 900; }
 .memory-face { background: #fff; transform: rotateY(180deg); padding: .4rem; border: .2rem solid var(--line); overflow: hidden; }
-.memory-face .pic { height: 100%; width: 100%; object-fit: cover; position: absolute; inset: 0; border-radius: .8rem; }
+.memory-face .pic { height: 100%; width: 100%; object-fit: contain; position: absolute; inset: 0; border-radius: .8rem; }
 .memory-face .zh { font-size: 1.8rem; font-weight: 800; position: relative; }
 .memory-card.open .memory-back { transform: rotateY(180deg); } .memory-card.open .memory-face { transform: rotateY(360deg); }
 .memory-card.correct .memory-face { border-color: var(--mint); }
@@ -333,7 +333,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .lg-grid { display: grid; gap: .7rem; flex: 1; align-content: center; }
 .lg-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lg-grid.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .lg-tile { position: relative; padding: .35rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: .2rem; }
-.lg-tile .pic { aspect-ratio: 2 / 1; }
+.lg-tile .pic { aspect-ratio: 5 / 3; max-height: 8rem; }
 .lg-tile .zh { font-size: 1.4rem; font-weight: 800; }
 
 /* Stroke order */
@@ -387,7 +387,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .speak-answer { background: var(--mint-soft); border-radius: .9rem; padding: .6rem .9rem; }
 .speak-answer .zh { font-size: 1.8rem; font-weight: 800; }
 .match .option.has-img { padding: .35rem .6rem; }
-.match-img { width: 7rem; height: 3.8rem; object-fit: cover; border-radius: .6rem; flex-shrink: 0; }
+.match-img { width: 7rem; height: 4.2rem; object-fit: contain; background: #fbf4e6; border-radius: .6rem; flex-shrink: 0; }
 .match .option.img-only { padding: .3rem; justify-content: center; }
 .match .option.img-only .match-img { width: 100%; height: 6rem; object-fit: contain; background: var(--paper); }
 .match .option .tr { font-size: 1.05rem; color: var(--ink-2); }
