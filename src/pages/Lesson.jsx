@@ -41,10 +41,10 @@ export default function Lesson() {
   return (
     <main className="lesson-page">
       <div className="lesson-bar">
-        <Link className="lesson-action ghost" to="/hsk/1">← {text.back}</Link>
+        <Link className="lesson-action ghost" to="/hsk/1" aria-label={text.back}>← <span className="lesson-label">{text.back}</span></Link>
         <h1><span lang="zh-CN">{lesson.titleZh} · {lesson.topicZh}</span></h1>
-        <button type="button" className="lesson-action ghost" onClick={() => frame.current?.requestFullscreen?.()}>⛶ {text.full}</button>
-        <a className="lesson-action" href={src} download={lesson.file}>⬇ {text.download}</a>
+        <button type="button" className="lesson-action ghost" onClick={() => frame.current?.requestFullscreen?.()} aria-label={text.full}>⛶ <span className="lesson-label">{text.full}</span></button>
+        <a className="lesson-action" href={src} download={lesson.file} aria-label={text.download}>⬇ <span className="lesson-label">{text.download}</span></a>
       </div>
       <iframe
         ref={frame}

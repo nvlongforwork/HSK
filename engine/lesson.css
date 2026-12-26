@@ -499,4 +499,22 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
   .memory.cols-4, .memory.cols-5, .memory.cols-6, .lg-grid.cols-4, .lg-grid.cols-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .stroke-main, .g-wrap, .speak-wrap, .sum { grid-template-columns: minmax(0, 1fr); }
   .tbl { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .chip-row > .note.grow { flex: 1 1 100%; }
+  .row { flex-direction: column; }
+  .btn.small { min-width: 2.75rem; min-height: 2.75rem; }
+}
+@media (max-width: 380px) {
+  .topbar { gap: .35rem .3rem; padding: .45rem .5rem; }
+  .tools { gap: .25rem; }
+  .tool-btn { padding: .3rem .4rem; min-height: 2.4rem; }
+  .lang-btn span { padding: .25rem .35rem; }
+  .zoom { gap: .1rem; }
+  .zoom-btn { width: 2.1rem; height: 2.1rem; }
+  #zoomLabel { min-width: 2.3rem; font-size: .75rem; }
+  .word-text { min-width: 0; }
+  .word .zh { font-size: 1.45rem; }
+  .word-line .speak { flex-shrink: 0; }
+  .shadow-line { flex-wrap: wrap; gap: .6rem; }
+  .shadow-line .texts { flex: 1 1 calc(100% - 4.5rem); min-width: 0; }
+  .tool-btn { padding: .3rem .3rem; }
 }
