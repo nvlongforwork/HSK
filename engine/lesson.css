@@ -518,3 +518,24 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
   .shadow-line .texts { flex: 1 1 calc(100% - 4.5rem); min-width: 0; }
   .tool-btn { padding: .3rem .3rem; }
 }
+/* Laptop and desktop screens: tighter vertical rhythm so more slides fit without scrolling */
+@media (min-width: 901px) {
+  .slide { padding: .7rem 1.5rem .9rem; gap: .6rem; }
+  .body { gap: .7rem; }
+  .cards { gap: .45rem; }
+  .word { padding: .35rem .45rem; gap: .1rem; }
+  .cards:has(> .word:nth-child(5)) .word .pic { max-height: 5.1rem; }
+  .word .zh { font-size: 1.5rem; }
+  .match-col { gap: .5rem; }
+  .match .option { min-height: 3.4rem; padding: .35rem .7rem; }
+  .match .option .zh { font-size: 1.6rem; }
+  .match .option.img-only .match-img { height: 4.6rem; }
+  .g-wrap { gap: .8rem; }
+  .chat { gap: .4rem; }
+  .bubble { padding: .2rem .8rem; }
+  .bubble .zh { font-size: 1.5rem; }
+  .bubble .pinyin, .bubble .tr { font-size: .9rem; }
+  .line img.avatar { width: 2.6rem; height: 2.6rem; }
+  .navbar { padding: .4rem 1rem; }
+  .nav-btn { min-height: 2.8rem; padding: .45rem 1.1rem; }
+}
