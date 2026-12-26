@@ -67,7 +67,7 @@
     close: { en: "Close", vi: "Đóng" },
     moves: { en: "Moves", vi: "Số lượt" }, round: { en: "Round", vi: "Lượt" },
     replay: { en: "Replay", vi: "Xem lại" }, nextStroke: { en: "Next stroke", vi: "Nét tiếp" }, strokesWord: { en: "strokes", vi: "nét" },
-    quickCheck: { en: "Quick check", vi: "Kiểm tra nhanh" }, showAnswer: { en: "Show answer", vi: "Xem đáp án" },
+    quickCheck: { en: "Quick check", vi: "Kiểm tra nhanh" }, patterns: { en: "Key sentence patterns", vi: "Mẫu câu trọng tâm" }, hideMeaning: { en: "Test me: hide meanings", vi: "Tự kiểm tra: ẩn nghĩa" }, showAnswer: { en: "Show answer", vi: "Xem đáp án" },
   };
 
   /* ---------- State ---------- */
@@ -986,6 +986,27 @@
     return box;
   };
 
+  // Lesson summary: words grouped by topic and the key sentence patterns, all tap-to-hear.
+  R.summary = (a) => {
+    const groups = h("div", { class: "sum-groups" }, a.sections.map((sec) => h("div", { class: "card sum-group" },
+      h("div", { class: "sum-title" }, sec.title.zh ? zh(sec.title.zh, "") : null, " ", t(sec.title)),
+      h("div", { class: "sum-items" }, sec.items.map((it) => {
+        const chip = h("div", { class: "sum-item" }, zh(it.zh), py(it.pinyin), it.en ? t(it, "tr") : null);
+        if (canSay(it)) pressable(chip, () => { unlockAudio(); say(it, chip); });
+        return chip;
+      })))));
+    const patterns = a.patterns?.length ? h("div", { class: "card sum-patterns" }, h("div", { class: "sum-title" }, zh("句型", ""), " ", t(UI.patterns)),
+      a.patterns.map((p) => {
+        const row = h("div", { class: "sum-pattern" }, h("div", { class: "sum-formula", lang: "zh-CN" }, p.zh), p.en ? t(p, "tr") : null,
+          p.example ? h("div", { class: "sum-example" }, canSay(p.example) ? speakBtn(p.example) : null, h("div", {}, py(p.example.pinyin), h("div", {}, zh(p.example.zh)), t(p.example, "tr"))) : null);
+        return row;
+      })) : null;
+    const hide = h("button", { type: "button", class: "chip" }, t(UI.hideMeaning));
+    const wrap = h("div", { class: `sum${patterns ? "" : " single"}` }, groups, patterns);
+    hide.addEventListener("click", () => hide.classList.toggle("on", wrap.classList.toggle("sum-test")));
+    return h("div", { class: "body" }, h("div", { class: "chip-row" }, hide, a.note ? h("div", { class: "note grow" }, t(a.note)) : null), wrap);
+  };
+
   /* ---------- Slides ---------- */
   const langListeners = [];
   const PART_NAMES = L.parts;
@@ -1015,7 +1036,7 @@
     slide.classList.add("active");
     $("#stage").scrollTop = 0;
     const a = L.activities[i];
-    document.body.classList.remove("part-A", "part-B", "part-C");
+    document.body.classList.remove("part-A", "part-B", "part-C", "part-D", "part-E");
     document.body.classList.add(`part-${a.part}`);
     renderChrome();
     store.set(`index-${L.id}`, i);

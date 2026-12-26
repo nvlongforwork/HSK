@@ -61,9 +61,31 @@ export function strokeAssets(lesson) {
   return out;
 }
 
+// Review questions may reuse an earlier lesson's files: "hsk1-02/img/x.svg" or audio "hsk1-02/w-word".
+export function crossAssets(lesson) {
+  const out = {};
+  const other = /^(hsk1-\d\d)\/(.+)$/;
+  const add = (key, file) => {
+    if (!existsSync(file)) return;
+    out[key] = `data:${MIME[extname(file)]};base64,${readFileSync(file).toString("base64")}`;
+  };
+  const walk = (value) => {
+    if (Array.isArray(value)) return value.forEach(walk);
+    if (!value || typeof value !== "object") return;
+    for (const [key, v] of Object.entries(value)) {
+      const m = typeof v === "string" && v.match(other);
+      if (m && key === "audio") add(`audio/${v}.mp3`, join(root, "lessons", m[1], "audio", `${m[2]}.mp3`));
+      if (m && ["img", "image", "avatar"].includes(key)) add(v, join(root, "lessons", m[1], m[2]));
+      walk(v);
+    }
+  };
+  walk(lesson);
+  return out;
+}
+
 function buildLesson(id) {
   const lesson = loadLesson(id);
-  const assets = { ...collectAssets(id), ...strokeAssets(lesson) };
+  const assets = { ...collectAssets(id), ...strokeAssets(lesson), ...crossAssets(lesson) };
   const missing = checkReferences(lesson, assets);
   if (missing.length) throw new Error(`${id}: missing assets: ${missing.join(", ")}`);
   const safe = (text) => text.replace(/<\/script/gi, "<\\/script");
