@@ -590,7 +590,7 @@ window.LESSON = {
       "Bảng chữ số 0–9, số điện thoại trong bài tập và vài câu ví dụ (我哥哥不想休息、她怎么去超市…) đọc bằng giọng tiếng Trung của máy; nếu máy chưa có giọng zh-CN, app sẽ báo và không đọc bằng giọng khác.",
       "Bài khóa 3 có 6 câu nên được chia thành hai phần (hoạt động 13 và 14) để vừa một màn hình.",
       "Sau bài này sách có bảng 学习小结 cho Bài 4–6 (trang 43–44); giáo viên có thể dùng để ôn tập.",
-      "Đồng hồ tự chạy khi mở hoạt động và tạm dừng khi chuyển; đổi EN/VI không mất đáp án hay thời gian.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
     ],
   },
 };

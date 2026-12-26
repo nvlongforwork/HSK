@@ -576,7 +576,7 @@ window.LESSON = {
       "Hội thoại và từ mới phát bản ghi gốc của sách (track 4-1 đến 4-6). Bài nghe trước Bài khóa 2 và 3 phát cả đoạn hội thoại.",
       "Các số, câu ví dụ và câu hỏi không có bản ghi riêng đọc bằng giọng tiếng Trung (zh-CN) của máy; nếu máy chưa có giọng này, ứng dụng sẽ báo và giáo viên đọc mẫu.",
       "Phần “小语的彩蛋” của sách là video “年龄的问法 – How to Ask about Age” (không có trong file); nội dung chính (几岁/多大) đã có ở hoạt động 16–17.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; phím ← → để chuyển hoạt động; nút EN/VI không làm mất đáp án.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
       "Ghi âm chỉ lưu tạm trong trình duyệt và mất khi tải lại trang.",
     ],
   },

@@ -556,9 +556,9 @@ window.LESSON = {
     notes: [
       "Hội thoại, từ mới, thanh điệu và câu nói nhịu phát bản ghi gốc của sách (track 1-1 đến 1-7), dùng được offline trên mọi máy.",
       "Một số cụm không có bản ghi riêng (小语, 学生们, 大, 您好, 老师好, 同学们好) đọc bằng giọng tiếng Trung (zh-CN) của máy; nếu máy chưa có giọng này, ứng dụng sẽ báo và không đọc bằng giọng ngôn ngữ khác.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; bấm ⏸ để dừng, ↻ để đặt lại. Hết giờ chỉ có chuông nhẹ, không tự chuyển trang.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
       "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; bấm vào thanh tiến độ để nhảy nhanh.",
-      "Nút EN/VI đổi ngôn ngữ hướng dẫn mà không mất đáp án, câu hỏi đang làm hay thời gian còn lại. Từ vựng tiếng Trung và audio luôn giữ nguyên.",
+      "Nút EN/VI đổi ngôn ngữ hướng dẫn mà không mất đáp án hay câu hỏi đang làm. Từ vựng tiếng Trung và audio luôn giữ nguyên.",
       "An toàn: bài không có thí nghiệm dùng vật dụng; “Thí nghiệm thanh điệu” chỉ dùng loa. Ghi âm chỉ lưu tạm trong trình duyệt và mất khi tải lại trang.",
     ],
   },

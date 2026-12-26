@@ -580,7 +580,7 @@ window.LESSON = {
       "Các giờ trong bảng, ví dụ ngữ pháp mới, phần khởi động và câu bài tập không có bản ghi riêng nên đọc bằng giọng tiếng Trung (zh-CN) của máy.",
       "Phần “小语的彩蛋” của sách (video 学汉字 – Học chữ Hán) không có trong file PDF; hoạt động 25 (thứ tự nét) thay thế phần này.",
       "Bài khóa 3 có 6 câu nên được chia thành hai màn hình (hoạt động 16–17).",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; phím ← → để chuyển hoạt động; nút EN/VI không làm mất tiến độ.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
     ],
   },
 };

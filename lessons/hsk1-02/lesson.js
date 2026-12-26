@@ -529,7 +529,7 @@ window.LESSON = {
       "Hội thoại, từ mới và câu nói nhịu phát bản ghi gốc của sách (track 2-1 đến 2-7), dùng được offline trên mọi máy.",
       "Tên riêng (陈天中, 白家月, 李文) và một số câu ví dụ không có bản ghi riêng nên đọc bằng giọng tiếng Trung (zh-CN) của máy; nếu máy chưa có giọng này, ứng dụng sẽ báo và không đọc bằng giọng ngôn ngữ khác.",
       "Phần “小语的彩蛋” của sách (Tên tiếng Trung của các nước trên thế giới) là video, không có trong file; giáo viên có thể giới thiệu thêm nếu có thời gian.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; nút EN/VI không làm mất đáp án hay thời gian còn lại.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
       "Ghi âm chỉ lưu tạm trong trình duyệt và mất khi tải lại trang.",
     ],
   },

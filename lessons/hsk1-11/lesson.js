@@ -544,7 +544,7 @@ window.LESSON = {
       "Một số câu ví dụ, câu bài tập và đáp án mẫu không có bản ghi riêng nên đọc bằng giọng tiếng Trung (zh-CN) của máy; nếu máy chưa có giọng này, ứng dụng sẽ báo và không đọc bằng giọng ngôn ngữ khác.",
       "Bài khóa 3 có 6 câu nên được chia làm hai phần (hoạt động 15 và 16) để vừa màn hình máy chiếu.",
       "Hoạt động lớp học của sách (双人活动): hai bạn hỏi nhau có làm việc gì không — xem hướng dẫn ở hoạt động 22.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; nút EN/VI đổi ngôn ngữ mà không mất đáp án hay thời gian.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
     ],
   },
 };

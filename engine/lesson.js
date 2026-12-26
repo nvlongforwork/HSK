@@ -33,8 +33,7 @@
     full: { en: "Full screen", vi: "Toàn màn hình" },
     activity: { en: "Activity", vi: "Hoạt động" }, of: { en: "of", vi: "/" },
     minutes: { en: "min", vi: "phút" },
-    timerStart: { en: "Start timer", vi: "Chạy đồng hồ" }, timerPause: { en: "Pause timer", vi: "Tạm dừng" }, timerReset: { en: "Reset timer", vi: "Đặt lại" },
-    timeUp: { en: "Time's up!", vi: "Hết giờ!" },
+    smaller: { en: "Smaller text", vi: "Chữ nhỏ hơn" }, bigger: { en: "Bigger text", vi: "Chữ lớn hơn" }, textSize: { en: "Text size", vi: "Cỡ chữ" },
     praise: [
       { zh: "太棒了！", en: "Great job!", vi: "Giỏi lắm!" }, { zh: "很好！", en: "Well done!", vi: "Làm tốt lắm!" },
       { zh: "真棒！", en: "Excellent!", vi: "Xuất sắc!" }, { zh: "太好了！", en: "Fantastic!", vi: "Tuyệt vời!" },
@@ -76,7 +75,7 @@
     lang: (new URLSearchParams(location.search).get("lang") || store.get("lang", "en")) === "vi" ? "vi" : "en",
     index: 0,
     built: new Map(),
-    timers: L.activities.map((a) => ({ total: a.minutes * 60, left: a.minutes * 60, running: false, userPaused: false, done: false })),
+    zoom: Number(store.get("zoom", 1)) || 1,
     settings: Object.assign({ volume: 0.9, sfx: true, slow: false, voice: "" }, store.get("settings", {})),
   };
 
@@ -98,7 +97,7 @@
     return el;
   }
   const pick = (obj) => (obj && typeof obj === "object" ? obj[state.lang] ?? obj.en ?? "" : obj ?? "");
-  // Text that follows the EN/VI switch without re-rendering, so answers and timers survive.
+  // Text that follows the EN/VI switch without re-rendering, so answers and progress survive.
   function t(obj, cls) {
     if (obj == null) return null;
     if (typeof obj === "string") return h("span", { class: cls }, obj);
@@ -544,7 +543,7 @@
         q.audio || q.tts ? speakBtn({ audio: q.audio, zh: q.tts }, { big: true }) : null,
         q.image ? img(q.image, "pic", "") : null,
         h("div", { class: "grow" }, q.promptZh ? h("div", {}, zh(q.promptZh, "zh prompt-zh"), q.promptPinyin ? h("div", {}, py(q.promptPinyin)) : null) : null, q.prompt ? t(q.prompt, "prompt") : null));
-      if (q.image) Object.assign(head.querySelector("img").style, q.bigImage ? { width: "22rem", maxHeight: "13rem" } : { width: "12rem", maxHeight: "8rem" });
+      if (q.image) Object.assign(head.querySelector("img").style, q.bigImage ? { width: "19rem", maxHeight: "10.5rem" } : { width: "12rem", maxHeight: "8rem" });
       const context = q.context ? h("div", { class: "context" }, q.context.map((c) => h("div", { class: "context-line" }, h("span", { class: "who", lang: "zh-CN" }, c.who), c.zh === "___" ? h("span", { class: "blank" }, "?") : h("span", {}, zh(c.zh), " ", py(c.pinyin))))) : null;
       box.replaceChildren(...[context, head, opts, explain,
         h("div", { class: "quiz-foot" }, h("div", { class: "dots" }, a.questions.map((_, i) => h("span", { class: i < index ? "ok" : i === index ? "on" : "" }))), nextBtn)].filter(Boolean));
@@ -1010,7 +1009,6 @@
     if (i < 0 || i >= L.activities.length) return;
     stopAudio();
     const prev = state.built.get(state.index);
-    pauseTimer(state.index, false);
     prev?.classList.remove("active");
     state.index = i;
     const slide = buildSlide(i);
@@ -1019,8 +1017,6 @@
     const a = L.activities[i];
     document.body.classList.remove("part-A", "part-B", "part-C");
     document.body.classList.add(`part-${a.part}`);
-    const tm = state.timers[i];
-    if (!tm.userPaused && tm.left > 0) tm.running = true;
     renderChrome();
     store.set(`index-${L.id}`, i);
     if (location.hash !== `#${i + 1}`) history.replaceState(null, "", `#${i + 1}`);
@@ -1033,37 +1029,27 @@
     $("#partLabel").replaceChildren(h("span", { class: `part-tag part-${a.part}` }, a.part), " ", zh(part.zh, ""), " · ", t(part));
     $("#progressLabel").replaceChildren(t(UI.activity), ` ${state.index + 1} / ${n}`);
     [...$("#progress").children].forEach((b, k) => { b.classList.toggle("done", k < state.index); b.classList.toggle("current", k === state.index); });
-    $("#navNumber").replaceChildren(t(UI.activity), ` ${state.index + 1} / ${n} · ${a.minutes} `, t(UI.minutes));
+    $("#navNumber").replaceChildren(t(UI.activity), ` ${state.index + 1} / ${n}`);
     $("#navTitle").replaceChildren(zh(a.title.zh, ""), " · ", t(a.title));
     $("#prevBtn").disabled = state.index === 0;
     $("#nextBtn").disabled = state.index === n - 1;
-    renderTimer();
   }
 
-  /* ---------- Timer ---------- */
-  function renderTimer() {
-    const tm = state.timers[state.index];
-    const m = Math.floor(tm.left / 60), s = tm.left % 60;
-    $("#timerText").textContent = `${m}:${String(s).padStart(2, "0")}`;
-    const ring = $("#timerRing");
-    const c = 2 * Math.PI * 19;
-    ring.style.strokeDasharray = `${c}`;
-    ring.style.strokeDashoffset = `${c * (1 - tm.left / tm.total)}`;
-    const timer = $("#timer");
-    timer.classList.toggle("warn", tm.left > 0 && tm.left <= 30);
-    timer.classList.toggle("over", tm.left === 0);
-    const btn = $("#timerToggle");
-    btn.innerHTML = tm.running ? ICON.pause : ICON.play;
-    labelAria(btn, tm.running ? UI.timerPause : UI.timerStart);
+  /* ---------- Text size ---------- */
+  const ZOOMS = [0.85, 1, 1.15, 1.3, 1.45, 1.6];
+  function applyZoom() {
+    document.documentElement.style.setProperty("--zoom", String(state.zoom));
+    $("#zoomLabel").textContent = `${Math.round(state.zoom * 100)}%`;
+    $("#zoomOut").disabled = state.zoom <= ZOOMS[0];
+    $("#zoomIn").disabled = state.zoom >= ZOOMS[ZOOMS.length - 1];
   }
-  function pauseTimer(i, byUser) { const tm = state.timers[i]; if (!tm) return; tm.running = false; if (byUser) tm.userPaused = true; }
-  setInterval(() => {
-    const tm = state.timers[state.index];
-    if (!tm.running || document.hidden) return;
-    tm.left = Math.max(0, tm.left - 1);
-    if (tm.left === 0) { tm.running = false; tm.done = true; sfx("time"); toast(UI.timeUp, "info"); }
-    renderTimer();
-  }, 1000);
+  function stepZoom(dir) {
+    const i = ZOOMS.findIndex((z) => Math.abs(z - state.zoom) < 0.01);
+    const next = ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, (i < 0 ? 1 : i) + dir))];
+    state.zoom = next;
+    store.set("zoom", next);
+    applyZoom();
+  }
 
   /* ---------- Dialogs ---------- */
   function renderAudioDialog() {
@@ -1155,17 +1141,17 @@
     document.addEventListener("fullscreenchange", fullIcon);
     $("#langBtn").addEventListener("click", () => { state.lang = state.lang === "en" ? "vi" : "en"; store.set("lang", state.lang); applyLang(); langListeners.forEach((fn) => fn()); });
     labelAria($("#langBtn"), { en: "Switch language: English / Vietnamese", vi: "Đổi ngôn ngữ: Tiếng Anh / Tiếng Việt" });
-    $("#timerToggle").addEventListener("click", () => {
-      const tm = state.timers[state.index];
-      if (tm.running) pauseTimer(state.index, true);
-      else if (tm.left > 0) { tm.running = true; tm.userPaused = false; }
-      renderTimer();
-    });
-    const reset = $("#timerReset"); reset.innerHTML = ICON.reset; labelAria(reset, UI.timerReset);
-    reset.addEventListener("click", () => { const tm = state.timers[state.index]; tm.left = tm.total; tm.done = false; tm.running = !tm.userPaused; renderTimer(); });
+    const zoomOut = $("#zoomOut"), zoomIn = $("#zoomIn");
+    zoomOut.textContent = "A−"; zoomIn.textContent = "A+";
+    labelAria(zoomOut, UI.smaller); labelAria(zoomIn, UI.bigger);
+    zoomOut.addEventListener("click", () => stepZoom(-1));
+    zoomIn.addEventListener("click", () => stepZoom(1));
+    applyZoom();
     document.addEventListener("keydown", (e) => {
       if (document.querySelector("dialog[open]")) return;
       if (e.target.closest?.("input, select, textarea")) return;
+      if ((e.ctrlKey || e.metaKey) && (e.key === "+" || e.key === "=")) { e.preventDefault(); stepZoom(1); return; }
+      if ((e.ctrlKey || e.metaKey) && e.key === "-") { e.preventDefault(); stepZoom(-1); return; }
       if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); go(state.index + 1); }
       else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(state.index - 1); }
     });

@@ -612,7 +612,7 @@ window.LESSON = {
       "Các câu ví dụ ngữ pháp, bảng 第, nhãn 时间/地点 và câu trong bài tập không có bản ghi riêng nên đọc bằng giọng tiếng Trung (zh-CN) của máy.",
       "Bài 9 không có phần 小语的彩蛋. Cuối bài có 学习小结 cho Bài 7–9: dùng phiếu tự đánh giá ở hoạt động cuối để học sinh tự kiểm tra.",
       "Bài khóa 3 dài 6 câu nên được chia thành hai phần để vừa màn hình.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động; phím ← → để chuyển; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
     ],
   },
 };

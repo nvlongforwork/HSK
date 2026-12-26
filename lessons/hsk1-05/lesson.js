@@ -592,7 +592,7 @@ window.LESSON = {
       "Hội thoại, từ mới và bài nghe dùng bản ghi gốc của sách (track 5-1 đến 5-6). Tên tháng, các thứ, ví dụ ngày tháng và một số câu mẫu đọc bằng giọng tiếng Trung (zh-CN) của máy.",
       "Hoạt động lớp của sách (课堂活动 – 小组游戏): một học sinh cầm thẻ từ, hỏi cả nhóm 你们会做饭吗？你们会做这个菜吗？; các bạn tranh nhau trả lời 我会。/ 我不会做。; ai trả lời ít nhất làm người hỏi ở lượt sau. Có thể chơi sau hoạt động 13.",
       "Phần 小语的彩蛋 của sách là video “中国美食——饺子 Chinese Food — Jiaozi” (không có trong file); có thể giới thiệu thêm về sủi cảo khi học từ 饺子.",
-      "Đồng hồ tự chạy khi mở mỗi hoạt động và tạm dừng khi chuyển; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
+      "Phím ← → (hoặc nút Quay lại / Tiếp theo) để chuyển hoạt động; nút A− / A+ trên thanh công cụ chỉnh cỡ chữ cho cả lớp nhìn rõ; nút EN/VI đổi ngôn ngữ mà không mất đáp án.",
       "Lưu ý người Việt: 星期一 là thứ Hai, … 星期六 là thứ Bảy; thứ tự ngày tháng ngược với tiếng Việt.",
     ],
   },
