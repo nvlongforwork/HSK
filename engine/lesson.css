@@ -392,9 +392,9 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .match .option .tr { font-size: 1.05rem; color: var(--ink-2); }
 
 /* Lesson summary */
-.sum { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.sum { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
 .sum.single { grid-template-columns: minmax(0, 1fr); }
-.sum-groups { display: grid; gap: .7rem; }
+.sum-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .7rem; align-items: start; }
 .sum-title { font-weight: 800; color: var(--part); margin-bottom: .4rem; }
 .sum-items { display: flex; flex-wrap: wrap; gap: .45rem; }
 .sum-item { display: flex; flex-direction: column; align-items: center; background: var(--paper); border: .15rem solid var(--line); border-radius: .8rem; padding: .3rem .7rem; cursor: pointer; line-height: 1.2; }
@@ -403,7 +403,8 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .sum-item .tr { font-size: .9rem; color: var(--ink-2); font-weight: 600; }
 .sum-item.is-playing { border-color: var(--sun); background: var(--sun-soft); }
 .sum-test .sum-item .tr, .sum-test .sum-item .pinyin { visibility: hidden; }
-.sum-patterns { display: grid; gap: .6rem; }
+.sum-patterns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: .6rem .9rem; }
+.sum-patterns > .sum-title { grid-column: 1 / -1; margin-bottom: 0; }
 .sum-pattern { border-left: .3rem solid var(--sun); padding-left: .7rem; display: grid; gap: .2rem; }
 .sum-formula { font-size: 1.35rem; font-weight: 800; }
 .sum-pattern > .tr { font-size: .95rem; color: var(--ink-2); }
