@@ -580,7 +580,7 @@ window.LESSON = {
       },
     },
     {
-      part: "D", minutes: 2, type: "match",
+      part: "D", minutes: 2, type: "match", reading: true,
       title: { zh: "阅读 第三部分", en: "Say and reply", vi: "Nói và đáp" },
       kind: { en: "HSK Reading 3", vi: "Đọc HSK – phần 3" },
       instruction: { en: "Tap a sentence on the left, then its reply on the right.", vi: "Chạm vào một câu bên trái, rồi chạm vào câu đáp bên phải." },

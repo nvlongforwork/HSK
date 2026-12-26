@@ -1137,7 +1137,7 @@ window.LESSON = {
     {
       part: "D",
       minutes: 2,
-      type: "match",
+      type: "match", reading: true,
       title: { zh: "句子和图片", en: "Sentences and pictures", vi: "Câu và tranh" },
       kind: { en: "HSK Reading 2", vi: "Đọc HSK – phần 2" },
       instruction: { en: "Tap a sentence, then the picture that matches it.", vi: "Chạm vào một câu, rồi chạm vào bức tranh phù hợp." },
@@ -1158,7 +1158,7 @@ window.LESSON = {
     {
       part: "D",
       minutes: 2,
-      type: "match",
+      type: "match", reading: true,
       title: { zh: "问和答", en: "Questions and answers", vi: "Hỏi và đáp" },
       kind: { en: "HSK Reading 3", vi: "Đọc HSK – phần 3" },
       instruction: { en: "Tap a question on the left, then its answer on the right.", vi: "Chạm vào một câu hỏi bên trái, rồi chạm vào câu trả lời bên phải." },

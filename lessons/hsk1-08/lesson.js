@@ -3348,7 +3348,8 @@ window.LESSON = {
           }
         ],
         "answers": "它在桌子下呢 → mèo dưới bàn · 桌子上有一只小猫 → mèo trên bàn · 医生非常忙 → hai bác sĩ bận rộn · 我们在书店前见吧 → hiệu sách · 你能去买菜吗 → quầy rau quả."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",
@@ -3432,7 +3433,8 @@ window.LESSON = {
           }
         ],
         "answers": "小猫在哪儿？→ 它在桌子下呢。 · 我们在哪儿见呢？→ 在学校书店前见吧。 · 小胡，还没吃饭呢？→ 没吃呢。 · 你家有两个医生？→ 对。"
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",
