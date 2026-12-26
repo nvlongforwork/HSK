@@ -2,6 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import hsk1Lessons from "../data/hsk1";
+import hsk2Lessons from "../data/hsk2";
+
+const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons };
 import PinyinText from "../components/PinyinText";
 import "./lesson.css";
 
@@ -18,7 +21,7 @@ export default function Lesson() {
   const [initialLanguage] = useState(language);
   const text = copy[language] || copy.en;
   const lessonNum = Number(lessonSlug?.match(/^lesson-(\d+)$/)?.[1]);
-  const lesson = level === "1" ? hsk1Lessons.find((item) => item.id === lessonNum) : null;
+  const lesson = LESSONS_BY_LEVEL[level]?.find((item) => item.id === lessonNum) ?? null;
   const src = lesson?.ready ? `${import.meta.env.BASE_URL}lessons/${lesson.file}` : null;
 
   // The lesson keeps its own state, so language changes are sent to it instead of reloading it.
@@ -41,7 +44,7 @@ export default function Lesson() {
   return (
     <main className="lesson-page">
       <div className="lesson-bar">
-        <Link className="lesson-action ghost" to="/hsk/1" aria-label={text.back}>← <span className="lesson-label">{text.back}</span></Link>
+        <Link className="lesson-action ghost" to={`/hsk/${level}`} aria-label={text.back}>← <span className="lesson-label">{text.back}</span></Link>
         <h1><span lang="zh-CN">{lesson.titleZh} · {lesson.topicZh}</span></h1>
         <button type="button" className="lesson-action ghost" onClick={() => frame.current?.requestFullscreen?.()} aria-label={text.full}>⛶ <span className="lesson-label">{text.full}</span></button>
         <a className="lesson-action" href={src} download={lesson.file} aria-label={text.download}>⬇ <span className="lesson-label">{text.download}</span></a>

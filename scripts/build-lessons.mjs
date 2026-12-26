@@ -4,12 +4,13 @@ import { mkdirSync, readFileSync, readdirSync, existsSync, writeFileSync } from 
 import { join, extname } from "node:path";
 import vm from "node:vm";
 import hsk1Lessons from "../src/data/hsk1.js";
+import hsk2Lessons from "../src/data/hsk2.js";
 
 const root = new URL("..", import.meta.url).pathname;
 const read = (path) => readFileSync(join(root, path), "utf8");
 const MIME = { ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".mp3": "audio/mpeg" };
 
-export const COURSE = hsk1Lessons.map((l) => ({ id: l.file.replace(/\.html$/, ""), file: l.file, ready: Boolean(l.ready) }));
+export const COURSE = [...hsk1Lessons, ...hsk2Lessons].map((l) => ({ id: l.file.replace(/\.html$/, ""), file: l.file, ready: Boolean(l.ready) }));
 
 export function loadLesson(id) {
   const sandbox = { window: {} };
@@ -61,10 +62,11 @@ export function strokeAssets(lesson) {
   return out;
 }
 
-// Review questions may reuse an earlier lesson's files: "hsk1-02/img/x.svg" or audio "hsk1-02/w-word".
+// Review questions may reuse an earlier lesson's files: "hsk1-02/img/x.svg" or audio "hsk1-02/w-word"
+// (HSK 2 lessons may also reuse HSK 1 files).
 export function crossAssets(lesson) {
   const out = {};
-  const other = /^(hsk1-\d\d)\/(.+)$/;
+  const other = /^(hsk\d-\d\d)\/(.+)$/;
   const add = (key, file) => {
     if (!existsSync(file)) return;
     out[key] = `data:${MIME[extname(file)]};base64,${readFileSync(file).toString("base64")}`;
@@ -89,6 +91,7 @@ const PHOTO_BASE = "https://raw.githubusercontent.com/nvlongforwork/hsk-media/ma
 const PHOTOS = new Map(JSON.parse(read("src/data/hsk1VocabularyPictures.json")).map((w) => [w.hanzi, PHOTO_BASE + w.image]));
 export function photoAssets(lesson) {
   const out = {};
+  if (!String(lesson.id || "").startsWith("hsk1-")) return out;
   for (const w of lesson.words || []) if (PHOTOS.has(w.zh)) out[`photo:${w.zh}`] = PHOTOS.get(w.zh);
   return out;
 }

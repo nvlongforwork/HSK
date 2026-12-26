@@ -2,6 +2,9 @@ import { useLanguage } from "../i18n/useLanguage";
 import { useParams } from "react-router-dom";
 import hskLevels from "../data/hskLevels";
 import hsk1Lessons from "../data/hsk1";
+import hsk2Lessons from "../data/hsk2";
+
+const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons };
 import BounceCard from "../components/BounceCard";
 import PinyinText from "../components/PinyinText";
 
@@ -146,7 +149,8 @@ export default function HskLevel() {
     );
   }
 
-  if (levelNum !== 1) {
+  const lessons = LESSONS_BY_LEVEL[levelNum];
+  if (!lessons) {
     return (
       <main style={pageStyle}>
         <div style={comingSoonStyle}>
@@ -170,10 +174,10 @@ export default function HskLevel() {
       </div>
 
       <div className="lessons-grid">
-        {hsk1Lessons.map((lesson, index) => (
+        {lessons.map((lesson, index) => (
           <BounceCard
             key={lesson.id}
-            to={`/hsk/1/lesson-${lesson.id}`}
+            to={`/hsk/${levelNum}/lesson-${lesson.id}`}
             style={lesson.ready ? cardStyle : { ...cardStyle, opacity: 0.6 }}
             delay={index}
           >

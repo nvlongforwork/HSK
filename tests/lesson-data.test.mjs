@@ -72,7 +72,10 @@ for (const [id, L] of lessons) {
       const last = L.activities.slice(-review.length);
       assert.ok(last.every((a) => a.review), "review comes last");
       const refs = JSON.stringify(review);
-      assert.ok(new RegExp(`hsk1-0?${n - 1}/`.replace("0?", n - 1 < 10 ? "0" : "")).test(refs), "review uses the previous lesson");
+      const level = id.slice(0, 4);
+      assert.ok(new RegExp(`${level}-${String(n - 1).padStart(2, "0")}/`).test(refs), "review uses the previous lesson");
+    } else if (!id.startsWith("hsk1-")) {
+      assert.ok(review.length >= 1 && /hsk\d-\d\d\//.test(JSON.stringify(review)), "first lesson of a level reviews the level before");
     }
   });
 
