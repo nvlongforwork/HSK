@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">{{LEVEL}}</span>
+      <div class="brand-text"><b id="lessonTitle" lang="zh-CN"></b><small id="lessonSub"></small></div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-meta"><span id="partLabel"></span><span id="progressLabel"></span></div>
+      <div class="progress" id="progress"></div>
+    </div>
+    <div class="zoom" role="group" id="zoomGroup">
+      <button type="button" class="zoom-btn" id="zoomOut"></button>
+      <span id="zoomLabel">100%</span>
+      <button type="button" class="zoom-btn" id="zoomIn"></button>
+    </div>
+    <div class="tools">
+      <button type="button" class="tool-btn" id="audioBtn"></button>
+      <button type="button" class="tool-btn lang-btn" id="langBtn"><span data-lang="en">EN</span><span data-lang="vi">VI</span></button>
+      <button type="button" class="tool-btn" id="guideBtn"></button>
+      <button type="button" class="tool-btn" id="fullBtn"></button>
+    </div>
+  </header>
+  <main id="stage" tabindex="-1"></main>
+  <footer class="navbar">
+    <button type="button" class="nav-btn" id="prevBtn"></button>
+    <div class="nav-center"><span id="navNumber"></span><b id="navTitle"></b></div>
+    <button type="button" class="nav-btn primary" id="nextBtn"></button>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="fx" aria-hidden="true"></div>
+<dialog id="audioDialog" class="sheet"></dialog>
+<dialog id="guideDialog" class="sheet wide"></dialog>
+<script>window.ASSETS = {{ASSETS}};</script>
+<script>{{DATA}}</script>
+<script>{{ENGINE}}</script>
+</body>
+</html>

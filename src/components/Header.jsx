@@ -2,7 +2,6 @@ import { useLanguage } from "../i18n/useLanguage";
 import { Link, useLocation } from "react-router-dom";
 import PinyinText from "./PinyinText";
 import LanguageSwitch from "./LanguageSwitch";
-import { CLOZE_START_LESSON } from "../data/hsk1Cloze";
 
 const headerStyle = {
   background: "linear-gradient(135deg, #8B0000 0%, #C41E3A 50%, #8B0000 100%)",
@@ -78,20 +77,6 @@ const decorBarStyle = {
   background: "linear-gradient(90deg, #F5D77B, #D4A017, #F5D77B, #D4A017, #F5D77B)",
 };
 
-const sectionNames = {
-  vocabulary: { zh: "词汇", en: "Vocabulary" },
-  grammar: { zh: "语法", en: "Grammar" },
-  exercises: { zh: "练习", en: "Exercises" },
-};
-
-const exerciseNames = {
-  "hsk-reading": { zh: "阅读练习", en: "HSK Reading Practice" },
-  "multiple-choice": { zh: "完形填空", en: "Cloze Reading" },
-  "read-and-fill": { zh: "汉字填空", en: "Extra Writing Practice" },
-  "flashcards": { zh: "闪卡", en: "Flashcards" },
-  "listen-and-fill": { zh: "听力填空", en: "Listen & Fill" },
-};
-
 export default function Header() {
   const { t, language } = useLanguage();
   const location = useLocation();
@@ -139,39 +124,7 @@ export default function Header() {
       const m = lessonSlug.match(/lesson-(\d+)/);
       if (m) {
         const num = m[1];
-        if (p.length === 3) {
-          crumbs.push(<span key="le" style={activeStyle}><PinyinText>第{num}课</PinyinText>{t(" L")}{num}</span>);
-        } else {
-          crumbs.push(
-            <Link key="le" to={`/hsk/${level}/${lessonSlug}`} style={linkStyle}><PinyinText>第{num}课</PinyinText></Link>,
-            <span key="s2" style={sepStyle}>/</span>
-          );
-
-          const sectionId = p[3];
-          const sec = sectionNames[sectionId];
-
-          if (p.length === 4) {
-            crumbs.push(
-              <span key="se" style={activeStyle}>
-                {sec ? <><PinyinText>{sec.zh}</PinyinText> {t(sec.en)}</> : sectionId}
-              </span>
-            );
-          } else if (sectionId === "exercises" && p[4]) {
-            crumbs.push(
-              <Link key="se" to={`/hsk/${level}/${lessonSlug}/exercises`} style={linkStyle}>
-                <PinyinText>练习</PinyinText>
-              </Link>,
-              <span key="s3" style={sepStyle}>/</span>
-            );
-            const ex = p[4] === "multiple-choice" && Number(num) < CLOZE_START_LESSON
-              ? { zh: "单句选择", en: "Sentence Choice" } : exerciseNames[p[4]];
-            crumbs.push(
-              <span key="ex" style={activeStyle}>
-                {ex ? <><PinyinText>{ex.zh}</PinyinText> {t(ex.en)}</> : p[4]}
-              </span>
-            );
-          }
-        }
+        crumbs.push(<span key="le" style={activeStyle}><PinyinText>第{num}课</PinyinText>{t(" L")}{num}</span>);
       }
     }
   }

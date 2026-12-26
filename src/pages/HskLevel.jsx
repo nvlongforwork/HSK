@@ -128,7 +128,7 @@ const comingSoonDescStyle = {
 };
 
 export default function HskLevel() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { level } = useParams();
   const levelNum = parseInt(level);
   const levelData = hskLevels.find((l) => l.id === levelNum);
@@ -174,7 +174,7 @@ export default function HskLevel() {
           <BounceCard
             key={lesson.id}
             to={`/hsk/1/lesson-${lesson.id}`}
-            style={cardStyle}
+            style={lesson.ready ? cardStyle : { ...cardStyle, opacity: 0.6 }}
             delay={index}
           >
             <div style={cardInnerStyle}>
@@ -186,7 +186,8 @@ export default function HskLevel() {
                 <div style={lessonTopicStyle}>
                   <PinyinText>{lesson.topicZh}</PinyinText>
                 </div>
-                <div style={lessonTopicStyle}>{t(lesson.topicEn)}</div>
+                <div style={lessonTopicStyle}>{language === "vi" ? lesson.topicVi : lesson.topicEn}</div>
+                {!lesson.ready && <div style={{ ...lessonTopicStyle, fontSize: "15px", fontWeight: 700 }}>{language === "vi" ? "Sắp ra mắt" : "Coming soon"}</div>}
               </div>
             </div>
           </BounceCard>

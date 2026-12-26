@@ -1,9 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
-import { getOverflowNoteEntries, getWorksheetLayout, getWorksheetPinyin, loadStrokeData, paginateWritingWords, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
-import { analyzeCharacters, loadHanziDictionary, paginateAnalysisEntries } from "../utils/hanziAnalysis";
-import { getWorksheetCharacterReadings, getWorksheetMeaning } from "../utils/worksheetMeanings";
+import { getWorksheetLayout, getWorksheetPinyin, loadStrokeData, paginateWritingWords, parseWritingWords, renderWorksheetPages } from "../utils/writingWorksheet";
+import { getWorksheetMeaning } from "../utils/worksheetMeanings";
 import brushFontUrl from "@expo-google-fonts/ma-shan-zheng/400Regular/MaShanZheng_400Regular.ttf?url";
 import pinyinFontUrl from "../assets/fonts/Cohaerentia-Regular.ttf?url";
 import fallbackPinyinFontUrl from "@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf?url";
@@ -51,7 +50,8 @@ const labels = {
 export default function WritingWorksheet() {
   const { language } = useLanguage();
   const copy = labels[language];
-  const [input, setInput] = useState("");
+  const [searchParams] = useSearchParams();
+  const [input, setInput] = useState(() => searchParams.get("text") || "");
   const [sentenceMode, setSentenceMode] = useState(false);
   const [gridRows, setGridRows] = useState(2);
   const [title, setTitle] = useState("");
@@ -60,15 +60,8 @@ export default function WritingWorksheet() {
   const [preparing, setPreparing] = useState(false);
   const [exporting, setExporting] = useState(false);
   const [error, setError] = useState("");
-  const [showRadical, setShowRadical] = useState(false);
-  const [showStory, setShowStory] = useState(false);
   const [showMeanings, setShowMeanings] = useState(true);
   const [meaningOverrides, setMeaningOverrides] = useState({});
-  const [notePlacement, setNotePlacement] = useState("separate");
-  const [noteLanguage, setNoteLanguage] = useState(language);
-  const [analysis, setAnalysis] = useState([]);
-  const [analysisLoading, setAnalysisLoading] = useState(false);
-  const [analysisError, setAnalysisError] = useState("");
   const parsed = useMemo(() => parseWritingWords(input, { sentenceMode }), [input, sentenceMode]);
   const pageCapacity = getWorksheetLayout({ gridRows }).maxCharactersPerPage;
   const writingPages = useMemo(() => parsed.valid ? paginateWritingWords(parsed.entries, { layout: getWorksheetLayout({ gridRows }) }) : [], [parsed, gridRows]);
@@ -77,31 +70,7 @@ export default function WritingWorksheet() {
     const word = typeof entry === "string" ? entry : entry.text;
     return [word, { en: meaningOverrides[word]?.en || "", vi: meaningOverrides[word]?.vi || "" }];
   })), [meaningEntries, meaningOverrides]);
-  const hasNotes = showRadical || showStory;
-  const notePages = useMemo(() => parsed.valid && hasNotes && !analysisLoading && !analysisError
-    ? paginateAnalysisEntries(notePlacement === "separate" ? analysis : getOverflowNoteEntries(parsed.entries, analysis, getWorksheetLayout({ gridRows })))
-    : [], [parsed, hasNotes, notePlacement, analysisLoading, analysisError, analysis, gridRows]);
-  const totalPages = writingPages.length + notePages.length;
-  const visibleNotePages = notePages.slice(0, Math.max(0, visiblePageCount - writingPages.length));
-
-  useEffect(() => {
-    if (!parsed.valid || !hasNotes) return;
-    let active = true;
-    const timer = window.setTimeout(async () => {
-      setAnalysis([]);
-      setAnalysisLoading(true);
-      setAnalysisError("");
-      try {
-        const dictionary = await loadHanziDictionary();
-        if (active) setAnalysis(analyzeCharacters([...parsed.words.join("")], dictionary, noteLanguage, { readings: getWorksheetCharacterReadings(parsed.entries) }));
-      } catch {
-        if (active) { setAnalysis([]); setAnalysisError(copy.analysisError); }
-      } finally {
-        if (active) setAnalysisLoading(false);
-      }
-    }, 0);
-    return () => { active = false; window.clearTimeout(timer); };
-  }, [parsed, hasNotes, noteLanguage, copy.analysisError]);
+  const totalPages = writingPages.length;
 
   useEffect(() => {
     if (!parsed.valid) return;
@@ -119,7 +88,7 @@ export default function WritingWorksheet() {
           document.fonts.load('16px "Worksheet Fallback"', visibleWords.map((word) => `${meanings[word]?.en || ""} ${meanings[word]?.vi || ""}`).join(" ")),
         ]);
         if (active) {
-          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, language: noteLanguage, gridRows, pageLimit: visiblePageCount });
+          const pages = renderWorksheetPages(parsed.entries, strokeData, { dpi: 144, title, meanings, showMeanings, language, gridRows, pageLimit: visiblePageCount });
           setPreview(pages.map((canvas) => canvas.toDataURL("image/png")));
         }
       } catch {
@@ -129,7 +98,7 @@ export default function WritingWorksheet() {
       }
     }, 350);
     return () => { active = false; window.clearTimeout(timer); };
-  }, [parsed, writingPages, visiblePageCount, title, meanings, showMeanings, analysis, showRadical, showStory, notePlacement, noteLanguage, gridRows, copy.error]);
+  }, [parsed, writingPages, visiblePageCount, title, meanings, showMeanings, language, gridRows, copy.error]);
 
   async function downloadPdf() {
     if (!parsed.valid || exporting) return;
@@ -143,9 +112,7 @@ export default function WritingWorksheet() {
         document.fonts.load('16px "Worksheet Pinyin"', `${parsed.entries.map((entry) => typeof entry === "string" ? getWorksheetPinyin(entry) : entry.pinyin).join(" ")} Name Date Score`),
       ]);
       const { createWritingWorksheetPdf } = await import("../utils/writingWorksheetPdf");
-      const notes = hasNotes
-        ? analyzeCharacters([...chars], await loadHanziDictionary(), noteLanguage, { readings: getWorksheetCharacterReadings(parsed.entries) }) : [];
-      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, meanings, showMeanings, analysis: notes, showRadical, showStory, notePlacement, language: noteLanguage, gridRows });
+      const pdf = await createWritingWorksheetPdf(parsed.entries, strokeData, { title, fontUrl: brushFontUrl, pinyinFontUrl, fallbackPinyinFontUrl, meanings, showMeanings, language, gridRows });
       const file = new Blob([pdf], { type: "application/pdf" });
       const url = URL.createObjectURL(file);
       const link = document.createElement("a");
@@ -207,21 +174,6 @@ export default function WritingWorksheet() {
               </div>;
             })}
           </details>}
-          <div className="worksheet-analysis-options" role="group" aria-label={copy.analysisHint}>
-            <button type="button" className={showRadical ? "is-selected" : ""} aria-pressed={showRadical} onClick={() => setShowRadical((selected) => !selected)}>⌕ {copy.radical}</button>
-            <button type="button" className={showStory ? "is-selected" : ""} aria-pressed={showStory} onClick={() => setShowStory((selected) => !selected)}>✦ {copy.story}</button>
-            <p>{copy.analysisHint}</p>
-          </div>
-          {hasNotes && <div className="worksheet-note-settings">
-            <fieldset><legend>{copy.notePlacement}</legend>
-              <label><input type="radio" name="note-placement" checked={notePlacement === "separate"} onChange={() => setNotePlacement("separate")} />{copy.separate}</label>
-              <label><input type="radio" name="note-placement" checked={notePlacement === "inline"} onChange={() => setNotePlacement("inline")} />{copy.inline}</label>
-            </fieldset>
-            <fieldset><legend>{copy.noteLanguage}</legend>
-              <label><input type="radio" name="note-language" checked={noteLanguage === "en"} onChange={() => setNoteLanguage("en")} />{copy.english}</label>
-              <label><input type="radio" name="note-language" checked={noteLanguage === "vi"} onChange={() => setNoteLanguage("vi")} />{copy.vietnamese}</label>
-            </fieldset>
-          </div>}
           <label htmlFor="worksheet-title">{copy.paperTitle}</label>
           <input id="worksheet-title" type="text" maxLength="40" value={title} placeholder={copy.paperPlaceholder}
             onChange={(event) => setTitle(event.target.value)} />
@@ -244,26 +196,10 @@ export default function WritingWorksheet() {
           {!parsed.valid ? <div className="worksheet-empty"><span aria-hidden="true">田</span>{copy.empty}</div> :
             <div className="worksheet-preview-pages">
               {preview.map((url, index) => <img key={index} src={url} alt={`${copy.preview} ${index + 1}`} />)}
-              {visibleNotePages.map((entries, pageIndex) => <section className="worksheet-note-page" key={pageIndex} aria-label={`${copy.preview} ${writingPages.length + pageIndex + 1}`}>
-                <h3>{noteLanguage === "vi" ? "Tìm hiểu cấu tạo chữ Hán" : "Character notes"}</h3>
-                <div className="worksheet-note-page-content">
-                  {entries.map((entry) => <article key={entry.char} className="worksheet-note-card">
-                    <div className="worksheet-note-head"><strong lang="zh">{entry.char}</strong><span>{entry.pinyin}</span></div>
-                    {showRadical && <p><b>{copy.radicalLabel}:</b> {entry.radical || copy.missingRadical}{entry.radicalPinyin && ` (${entry.radicalPinyin})`}{entry.radicalMeaning && ` · ${entry.radicalMeaning}`}{entry.parts.length > 0 && <> <b>{copy.parts}:</b> {entry.parts.join(" + ")}</>}</p>}
-                    {showStory && <p><b>{copy.formation}:</b> {entry.story}</p>}
-                  </article>)}
-                </div>
-                <p className="worksheet-note-page-source">Make Me a Hanzi · github.com/skishore/makemeahanzi · LGPL-3.0+ · {pageIndex + 1}</p>
-              </section>)}
             </div>}
           {parsed.valid && totalPages > visiblePageCount && <button className="worksheet-show-more" type="button" onClick={() => setVisiblePageCount((count) => count + PREVIEW_BATCH)}>
             {copy.showMore} · {copy.visiblePages(Math.min(visiblePageCount, totalPages), totalPages)}
           </button>}
-          {parsed.valid && (showRadical || showStory) && <div className="worksheet-note-status" aria-live="polite">
-            {analysisLoading && <p role="status">{copy.analysisLoading}</p>}
-            {analysisError && <p className="worksheet-error" role="alert">{analysisError}</p>}
-            {!analysisLoading && !analysisError && analysis.length > 0 && <p className="worksheet-note-source">{copy.source} <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi ↗</a></p>}
-          </div>}
         </section>
       </div>
     </main>

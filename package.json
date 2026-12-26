@@ -4,11 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node scripts/build-lessons.mjs && vite",
+    "build": "node scripts/build-lessons.mjs && vite build",
     "lint": "oxlint",
-    "test": "node --test src/utils/*.test.js",
-    "preview": "vite preview"
+    "test": "node --test src/utils/*.test.js tests/*.test.mjs",
+    "preview": "vite preview",
+    "lessons": "node scripts/build-lessons.mjs",
+    "audio": "node scripts/cut-audio.mjs"
   },
   "dependencies": {
     "@expo-google-fonts/ma-shan-zheng": "^0.4.3",

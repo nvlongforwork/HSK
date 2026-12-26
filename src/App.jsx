@@ -4,8 +4,6 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import HskLevel from "./pages/HskLevel";
 import Lesson from "./pages/Lesson";
-import Section from "./pages/Section";
-import ExerciseType from "./pages/ExerciseType";
 import WritingWorksheet from "./pages/WritingWorksheet";
 import Story from "./pages/Story";
 
@@ -21,8 +19,6 @@ function App() {
         <Route path="/story/:level/:storyId" element={<Story />} />
         <Route path="/hsk/:level" element={<HskLevel />} />
         <Route path="/hsk/:level/:lessonSlug" element={<Lesson />} />
-        <Route path="/hsk/:level/:lessonSlug/:sectionId" element={<Section />} />
-        <Route path="/hsk/:level/:lessonSlug/exercises/:exerciseId" element={<ExerciseType />} />
       </Routes>
       <Footer />
     </>

@@ -1,10 +1,5 @@
-import content from "./vi-content.js";
-import fixes from "./vi-hsk1-fixes.js";
-
 // Display translations only: source text, answer keys, Hanzi and pinyin stay intact.
 const vi = {
-  ...content,
-  ...fixes,
   "Practice Words - Neutral Tone:": "Từ luyện đọc thanh nhẹ:",
   "Practice Words - Suffix -们:": "Từ luyện đọc với hậu tố -们:",
   "Practice Words - Suffix -子:": "Từ luyện đọc với hậu tố -子:",
@@ -67,6 +62,7 @@ const vi = {
   "What's Your Name?": "Bạn tên là gì?",
   "Thank You!": "Cảm ơn bạn!",
   "Hello!": "Xin chào!",
+  "Hello, AI Xiaoyu!": "Chào AI Tiểu Ngữ!",
   "Home": "Trang chủ",
   "Vocabulary": "Từ vựng",
   "Dialogue": "Hội thoại",
