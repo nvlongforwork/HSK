@@ -83,9 +83,19 @@ export function crossAssets(lesson) {
   return out;
 }
 
+// Word pictures for the 300 New HSK 1 words live in the HSK-MEDIA repo; the engine shows them
+// on vocabulary cards and falls back to the lesson's own drawing when offline.
+const PHOTO_BASE = "https://raw.githubusercontent.com/nvlongforwork/hsk-media/main/images/hsk1/vocabulary/";
+const PHOTOS = new Map(JSON.parse(read("src/data/hsk1VocabularyPictures.json")).map((w) => [w.hanzi, PHOTO_BASE + w.image]));
+export function photoAssets(lesson) {
+  const out = {};
+  for (const w of lesson.words || []) if (PHOTOS.has(w.zh)) out[`photo:${w.zh}`] = PHOTOS.get(w.zh);
+  return out;
+}
+
 function buildLesson(id) {
   const lesson = loadLesson(id);
-  const assets = { ...collectAssets(id), ...strokeAssets(lesson), ...crossAssets(lesson) };
+  const assets = { ...collectAssets(id), ...strokeAssets(lesson), ...crossAssets(lesson), ...photoAssets(lesson) };
   const missing = checkReferences(lesson, assets);
   if (missing.length) throw new Error(`${id}: missing assets: ${missing.join(", ")}`);
   const safe = (text) => text.replace(/<\/script/gi, "<\\/script");

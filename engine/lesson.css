@@ -199,6 +199,7 @@ html[data-ui-lang="en"] .lang-btn [data-lang="en"], html[data-ui-lang="vi"] .lan
 .word { display: flex; flex-direction: column; gap: .2rem; padding: .45rem; border: .2rem solid transparent; text-align: left; position: relative; }
 .word .pic { aspect-ratio: 3 / 1; height: auto; }
 .cards.cols-5 .word .pic { aspect-ratio: 4 / 3; }
+.word .pic.photo, .lg-tile .pic.photo { aspect-ratio: 16 / 9; object-fit: contain; background: #fbf4e6; }
 .word-text { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
 .word-pics { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .2rem; }
 .word-pics span { font-weight: 900; color: var(--ink-3); }

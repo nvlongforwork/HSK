@@ -109,6 +109,14 @@
   const zh = (text, cls = "zh") => h("span", { class: cls, lang: "zh-CN" }, text);
   const py = (text) => (text ? h("span", { class: "pinyin" }, text) : null);
   const img = (key, cls = "pic", alt = "") => h("img", { class: cls, src: ASSETS[key] || key, alt, draggable: "false" });
+  // Vocabulary picture from HSK-MEDIA when one exists; the lesson's own drawing if it cannot load.
+  const wordPic = (w, cls = "pic") => {
+    const photo = ASSETS[`photo:${w.zh}`];
+    if (!photo) return img(w.img, cls);
+    const el = h("img", { class: `${cls} photo`, src: photo, alt: "", draggable: "false", loading: "lazy" });
+    el.addEventListener("error", () => { el.classList.remove("photo"); el.src = ASSETS[w.img] || w.img; }, { once: true });
+    return el;
+  };
   const shuffle = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const word = (key) => L.words.find((w) => w.id === key || w.zh === key);
   // A tappable card that may contain its own buttons (a <button> cannot nest buttons).
@@ -455,7 +463,7 @@
     const list = a.words.map(word);
     const grid = h("div", { class: `cards${list.length === 5 ? " cols-5" : ""}` });
     const cards = list.map((w) => {
-      const pics = w.imgs ? h("div", { class: "word-pics" }, img(w.imgs[0]), h("span", {}, "→"), img(w.imgs[1])) : img(w.img);
+      const pics = w.imgs ? h("div", { class: "word-pics" }, img(w.imgs[0]), h("span", {}, "→"), img(w.imgs[1])) : wordPic(w);
       const card = h("div", { class: "card word" }, h("span", { class: "num" }, String(w.n)), pics,
         h("div", { class: "word-line" }, h("div", { class: "word-text" }, zh(w.zh), py(w.pinyin)), speakBtn(w)), t(w.meaning, "tr"));
       pressable(card, () => { unlockAudio(); say(w, card); if (grid.classList.contains("flip-mode")) card.classList.add("revealed"); });
@@ -885,7 +893,7 @@
     let order = [], round = 0, score = 0, target = null, tried = false;
     const status = h("div", { class: "lg-status" });
     const tiles = list.map((w) => {
-      const tile = h("div", { class: "card lg-tile" }, img(w.img, "pic"), a.showWords ? zh(w.zh) : null);
+      const tile = h("div", { class: "card lg-tile" }, wordPic(w), a.showWords ? zh(w.zh) : null);
       pressable(tile, () => {
         if (!target) return;
         if (w === target) {

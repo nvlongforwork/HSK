@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "image": "001-ai.jpg"
+  },
+  {
+    "id": 2,
+    "hanzi": "八",
+    "pinyin": "bā",
+    "image": "002-ba.jpg"
+  },
+  {
+    "id": 3,
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "image": "003-baba.jpg"
+  },
+  {
+    "id": 4,
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "image": "004-ba.jpg"
+  },
+  {
+    "id": 5,
+    "hanzi": "白天",
+    "pinyin": "báitiān",
+    "image": "005-baitian.jpg"
+  },
+  {
+    "id": 6,
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "image": "006-bai.jpg"
+  },
+  {
+    "id": 7,
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "image": "007-ban.jpg"
+  },
+  {
+    "id": 8,
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "image": "008-baozi.jpg"
+  },
+  {
+    "id": 9,
+    "hanzi": "杯子",
+    "pinyin": "bēizi",
+    "image": "009-beizi.jpg"
+  },
+  {
+    "id": 10,
+    "hanzi": "本",
+    "pinyin": "běn",
+    "image": "010-ben.jpg"
+  },
+  {
+    "id": 11,
+    "hanzi": "边",
+    "pinyin": "biān",
+    "image": "011-bian.jpg"
+  },
+  {
+    "id": 12,
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "image": "012-bing.jpg"
+  },
+  {
+    "id": 13,
+    "hanzi": "不",
+    "pinyin": "bù",
+    "image": "013-bu.jpg"
+  },
+  {
+    "id": 14,
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "image": "014-bu-keqi.jpg"
+  },
+  {
+    "id": 15,
+    "hanzi": "不要",
+    "pinyin": "búyào",
+    "image": "015-buyao.jpg"
+  },
+  {
+    "id": 16,
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "image": "016-cai.jpg"
+  },
+  {
+    "id": 17,
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "image": "017-cha.jpg"
+  },
+  {
+    "id": 18,
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "image": "018-chang.jpg"
+  },
+  {
+    "id": 19,
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "image": "019-chaoshi.jpg"
+  },
+  {
+    "id": 20,
+    "hanzi": "车",
+    "pinyin": "chē",
+    "image": "020-che.jpg"
+  },
+  {
+    "id": 21,
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "image": "021-chi.jpg"
+  },
+  {
+    "id": 22,
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "image": "022-chuzuche.jpg"
+  },
+  {
+    "id": 23,
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "image": "023-chuan.jpg"
+  },
+  {
+    "id": 24,
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "image": "024-da-dianhua.jpg"
+  },
+  {
+    "id": 25,
+    "hanzi": "大",
+    "pinyin": "dà",
+    "image": "025-da.jpg"
+  },
+  {
+    "id": 26,
+    "hanzi": "大家",
+    "pinyin": "dàjiā",
+    "image": "026-dajia.jpg"
+  },
+  {
+    "id": 27,
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "image": "027-daxue.jpg"
+  },
+  {
+    "id": 28,
+    "hanzi": "大学生",
+    "pinyin": "dàxuéshēng",
+    "image": "028-daxuesheng.jpg"
+  },
+  {
+    "id": 29,
+    "hanzi": "到",
+    "pinyin": "dào",
+    "image": "029-dao.jpg"
+  },
+  {
+    "id": 30,
+    "hanzi": "的",
+    "pinyin": "de",
+    "image": "030-de.jpg"
+  },
+  {
+    "id": 31,
+    "hanzi": "第",
+    "pinyin": "dì",
+    "image": "031-di.jpg"
+  },
+  {
+    "id": 32,
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "image": "032-didi.jpg"
+  },
+  {
+    "id": 33,
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "image": "033-dian.jpg"
+  },
+  {
+    "id": 34,
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "image": "034-dian.jpg"
+  },
+  {
+    "id": 35,
+    "hanzi": "电话",
+    "pinyin": "diànhuà",
+    "image": "035-dianhua.jpg"
+  },
+  {
+    "id": 36,
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "image": "036-diannao.jpg"
+  },
+  {
+    "id": 37,
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "image": "037-dianshi.jpg"
+  },
+  {
+    "id": 38,
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "image": "038-dianying.jpg"
+  },
+  {
+    "id": 39,
+    "hanzi": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "image": "039-dianyingyuan.jpg"
+  },
+  {
+    "id": 40,
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "image": "040-dongxi.jpg"
+  },
+  {
+    "id": 41,
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "image": "041-dou.jpg"
+  },
+  {
+    "id": 42,
+    "hanzi": "读",
+    "pinyin": "dú",
+    "image": "042-du.jpg"
+  },
+  {
+    "id": 43,
+    "hanzi": "读书",
+    "pinyin": "dúshū",
+    "image": "043-dushu.jpg"
+  },
+  {
+    "id": 44,
+    "hanzi": "对",
+    "pinyin": "duì",
+    "image": "044-dui.jpg"
+  },
+  {
+    "id": 45,
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "image": "045-duibuqi.jpg"
+  },
+  {
+    "id": 46,
+    "hanzi": "多",
+    "pinyin": "duō",
+    "image": "046-duo.jpg"
+  },
+  {
+    "id": 47,
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "image": "047-duoshao.jpg"
+  },
+  {
+    "id": 48,
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "image": "048-erzi.jpg"
+  },
+  {
+    "id": 49,
+    "hanzi": "二",
+    "pinyin": "èr",
+    "image": "049-er.jpg"
+  },
+  {
+    "id": 50,
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "image": "050-fan.jpg"
+  },
+  {
+    "id": 51,
+    "hanzi": "饭店",
+    "pinyin": "fàndiàn",
+    "image": "051-fandian.jpg"
+  },
+  {
+    "id": 52,
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "image": "052-fangjian.jpg"
+  },
+  {
+    "id": 53,
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "image": "053-feichang.jpg"
+  },
+  {
+    "id": 54,
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "image": "054-feiji.jpg"
+  },
+  {
+    "id": 55,
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "image": "055-fen.jpg"
+  },
+  {
+    "id": 56,
+    "hanzi": "分钟",
+    "pinyin": "fēnzhōng",
+    "image": "056-fenzhong.jpg"
+  },
+  {
+    "id": 57,
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "image": "057-gaoxing.jpg"
+  },
+  {
+    "id": 58,
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "image": "058-ge.jpg"
+  },
+  {
+    "id": 59,
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "image": "059-gege.jpg"
+  },
+  {
+    "id": 60,
+    "hanzi": "个",
+    "pinyin": "gè",
+    "image": "060-ge.jpg"
+  },
+  {
+    "id": 61,
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "image": "061-gei.jpg"
+  },
+  {
+    "id": 62,
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "image": "062-gongsi.jpg"
+  },
+  {
+    "id": 63,
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "image": "063-gongzuo.jpg"
+  },
+  {
+    "id": 64,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "image": "064-gou.jpg"
+  },
+  {
+    "id": 65,
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "image": "065-gui.jpg"
+  },
+  {
+    "id": 66,
+    "hanzi": "国",
+    "pinyin": "guó",
+    "image": "066-guo.jpg"
+  },
+  {
+    "id": 67,
+    "hanzi": "还",
+    "pinyin": "hái",
+    "image": "067-hai.jpg"
+  },
+  {
+    "id": 68,
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "image": "068-haizi.jpg"
+  },
+  {
+    "id": 69,
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "image": "069-hanyu.jpg"
+  },
+  {
+    "id": 70,
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "image": "070-hanzi.jpg"
+  },
+  {
+    "id": 71,
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "image": "071-hao.jpg"
+  },
+  {
+    "id": 72,
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "image": "072-haochi.jpg"
+  },
+  {
+    "id": 73,
+    "hanzi": "好看",
+    "pinyin": "hǎokàn",
+    "image": "073-haokan.jpg"
+  },
+  {
+    "id": 74,
+    "hanzi": "好听",
+    "pinyin": "hǎotīng",
+    "image": "074-haoting.jpg"
+  },
+  {
+    "id": 75,
+    "hanzi": "好玩儿",
+    "pinyin": "hǎowánr",
+    "image": "075-haowanr.jpg"
+  },
+  {
+    "id": 76,
+    "hanzi": "号",
+    "pinyin": "hào",
+    "image": "076-hao.jpg"
+  },
+  {
+    "id": 77,
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "image": "077-he.jpg"
+  },
+  {
+    "id": 78,
+    "hanzi": "和",
+    "pinyin": "hé",
+    "image": "078-he.jpg"
+  },
+  {
+    "id": 79,
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "image": "079-hen.jpg"
+  },
+  {
+    "id": 80,
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "image": "080-hou.jpg"
+  },
+  {
+    "id": 81,
+    "hanzi": "回",
+    "pinyin": "huí",
+    "image": "081-hui.jpg"
+  },
+  {
+    "id": 82,
+    "hanzi": "会",
+    "pinyin": "huì",
+    "image": "082-hui.jpg"
+  },
+  {
+    "id": 83,
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "image": "083-huoche.jpg"
+  },
+  {
+    "id": 84,
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "image": "084-jidan.jpg"
+  },
+  {
+    "id": 85,
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "image": "085-ji.jpg"
+  },
+  {
+    "id": 86,
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "image": "086-jia.jpg"
+  },
+  {
+    "id": 87,
+    "hanzi": "家人",
+    "pinyin": "jiārén",
+    "image": "087-jiaren.jpg"
+  },
+  {
+    "id": 88,
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "image": "088-jian.jpg"
+  },
+  {
+    "id": 89,
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "image": "089-jian.jpg"
+  },
+  {
+    "id": 90,
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "image": "090-jiaozi.jpg"
+  },
+  {
+    "id": 91,
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "image": "091-jiao.jpg"
+  },
+  {
+    "id": 92,
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "image": "092-jiejie.jpg"
+  },
+  {
+    "id": 93,
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "image": "093-jinnian.jpg"
+  },
+  {
+    "id": 94,
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "image": "094-jintian.jpg"
+  },
+  {
+    "id": 95,
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "image": "095-jiu.jpg"
+  },
+  {
+    "id": 96,
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "image": "096-juede.jpg"
+  },
+  {
+    "id": 97,
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "image": "097-kai.jpg"
+  },
+  {
+    "id": 98,
+    "hanzi": "开车",
+    "pinyin": "kāichē",
+    "image": "098-kaiche.jpg"
+  },
+  {
+    "id": 99,
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "image": "099-kan.jpg"
+  },
+  {
+    "id": 100,
+    "hanzi": "看病",
+    "pinyin": "kànbìng",
+    "image": "100-kanbing.jpg"
+  },
+  {
+    "id": 101,
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "image": "101-kanjian.jpg"
+  },
+  {
+    "id": 102,
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "image": "102-keyi.jpg"
+  },
+  {
+    "id": 103,
+    "hanzi": "课",
+    "pinyin": "kè",
+    "image": "103-ke.jpg"
+  },
+  {
+    "id": 104,
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "image": "104-kou.jpg"
+  },
+  {
+    "id": 105,
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "image": "105-kuai.jpg"
+  },
+  {
+    "id": 106,
+    "hanzi": "来",
+    "pinyin": "lái",
+    "image": "106-lai.jpg"
+  },
+  {
+    "id": 107,
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "image": "107-laoshi.jpg"
+  },
+  {
+    "id": 108,
+    "hanzi": "了",
+    "pinyin": "le",
+    "image": "108-le.jpg"
+  },
+  {
+    "id": 109,
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "image": "109-leng.jpg"
+  },
+  {
+    "id": 110,
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "image": "110-li.jpg"
+  },
+  {
+    "id": 111,
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "image": "111-liang.jpg"
+  },
+  {
+    "id": 112,
+    "hanzi": "零",
+    "pinyin": "líng",
+    "image": "112-ling.jpg"
+  },
+  {
+    "id": 113,
+    "hanzi": "六",
+    "pinyin": "liù",
+    "image": "113-liu.jpg"
+  },
+  {
+    "id": 114,
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "image": "114-mama.jpg"
+  },
+  {
+    "id": 115,
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "image": "115-ma.jpg"
+  },
+  {
+    "id": 116,
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "image": "116-mai.jpg"
+  },
+  {
+    "id": 117,
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "image": "117-mai.jpg"
+  },
+  {
+    "id": 118,
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "image": "118-mang.jpg"
+  },
+  {
+    "id": 119,
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "image": "119-mao.jpg"
+  },
+  {
+    "id": 120,
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "image": "120-mei-guanxi.jpg"
+  },
+  {
+    "id": 121,
+    "hanzi": "没事",
+    "pinyin": "méishì",
+    "image": "121-meishi.jpg"
+  },
+  {
+    "id": 122,
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "image": "122-meiyou.jpg"
+  },
+  {
+    "id": 123,
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "image": "123-meimei.jpg"
+  },
+  {
+    "id": 124,
+    "hanzi": "们",
+    "pinyin": "men",
+    "image": "124-men.jpg"
+  },
+  {
+    "id": 125,
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "image": "125-mifan.jpg"
+  },
+  {
+    "id": 126,
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "image": "126-mianbao.jpg"
+  },
+  {
+    "id": 127,
+    "hanzi": "面条儿",
+    "pinyin": "miàntiáor",
+    "image": "127-miantiaor.jpg"
+  },
+  {
+    "id": 128,
+    "hanzi": "明年",
+    "pinyin": "míngnián",
+    "image": "128-mingnian.jpg"
+  },
+  {
+    "id": 129,
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "image": "129-mingtian.jpg"
+  },
+  {
+    "id": 130,
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "image": "130-mingzi.jpg"
+  },
+  {
+    "id": 131,
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "image": "131-na.jpg"
+  },
+  {
+    "id": 132,
+    "hanzi": "哪个",
+    "pinyin": "nǎge",
+    "image": "132-nage.jpg"
+  },
+  {
+    "id": 133,
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "image": "133-nali.jpg"
+  },
+  {
+    "id": 134,
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "image": "134-nar.jpg"
+  },
+  {
+    "id": 135,
+    "hanzi": "哪些",
+    "pinyin": "nǎxiē",
+    "image": "135-naxie.jpg"
+  },
+  {
+    "id": 136,
+    "hanzi": "那",
+    "pinyin": "nà",
+    "image": "136-na.jpg"
+  },
+  {
+    "id": 137,
+    "hanzi": "那边",
+    "pinyin": "nàbiān",
+    "image": "137-nabian.jpg"
+  },
+  {
+    "id": 138,
+    "hanzi": "那个",
+    "pinyin": "nàge",
+    "image": "138-nage.jpg"
+  },
+  {
+    "id": 139,
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "image": "139-nali.jpg"
+  },
+  {
+    "id": 140,
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "image": "140-nar.jpg"
+  },
+  {
+    "id": 141,
+    "hanzi": "那些",
+    "pinyin": "nàxiē",
+    "image": "141-naxie.jpg"
+  },
+  {
+    "id": 142,
+    "hanzi": "男",
+    "pinyin": "nán",
+    "image": "142-nan.jpg"
+  },
+  {
+    "id": 143,
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "image": "143-nanpengyou.jpg"
+  },
+  {
+    "id": 144,
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "image": "144-ne.jpg"
+  },
+  {
+    "id": 145,
+    "hanzi": "能",
+    "pinyin": "néng",
+    "image": "145-neng.jpg"
+  },
+  {
+    "id": 146,
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "image": "146-ni.jpg"
+  },
+  {
+    "id": 147,
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "image": "147-ni-hao.jpg"
+  },
+  {
+    "id": 148,
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "image": "148-nimen.jpg"
+  },
+  {
+    "id": 149,
+    "hanzi": "年",
+    "pinyin": "nián",
+    "image": "149-nian.jpg"
+  },
+  {
+    "id": 150,
+    "hanzi": "您",
+    "pinyin": "nín",
+    "image": "150-nin.jpg"
+  },
+  {
+    "id": 151,
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "image": "151-niunai.jpg"
+  },
+  {
+    "id": 152,
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "image": "152-nu.jpg"
+  },
+  {
+    "id": 153,
+    "hanzi": "女儿",
+    "pinyin": "nǚ’ér",
+    "image": "153-nu-er.jpg"
+  },
+  {
+    "id": 154,
+    "hanzi": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "image": "154-nupengyou.jpg"
+  },
+  {
+    "id": 155,
+    "hanzi": "女士",
+    "pinyin": "nǚshì",
+    "image": "155-nushi.jpg"
+  },
+  {
+    "id": 156,
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "image": "156-pengyou.jpg"
+  },
+  {
+    "id": 157,
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "image": "157-pianyi.jpg"
+  },
+  {
+    "id": 158,
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "image": "158-piaoliang.jpg"
+  },
+  {
+    "id": 159,
+    "hanzi": "苹果",
+    "pinyin": "píngguǒ",
+    "image": "159-pingguo.jpg"
+  },
+  {
+    "id": 160,
+    "hanzi": "七",
+    "pinyin": "qī",
+    "image": "160-qi.jpg"
+  },
+  {
+    "id": 161,
+    "hanzi": "起床",
+    "pinyin": "qǐchuáng",
+    "image": "161-qichuang.jpg"
+  },
+  {
+    "id": 162,
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "image": "162-qian.jpg"
+  },
+  {
+    "id": 163,
+    "hanzi": "前",
+    "pinyin": "qián",
+    "image": "163-qian.jpg"
+  },
+  {
+    "id": 164,
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "image": "164-qian.jpg"
+  },
+  {
+    "id": 165,
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "image": "165-qing.jpg"
+  },
+  {
+    "id": 166,
+    "hanzi": "请问",
+    "pinyin": "qǐngwèn",
+    "image": "166-qingwen.jpg"
+  },
+  {
+    "id": 167,
+    "hanzi": "去",
+    "pinyin": "qù",
+    "image": "167-qu.jpg"
+  },
+  {
+    "id": 168,
+    "hanzi": "去年",
+    "pinyin": "qùnián",
+    "image": "168-qunian.jpg"
+  },
+  {
+    "id": 169,
+    "hanzi": "热",
+    "pinyin": "rè",
+    "image": "169-re.jpg"
+  },
+  {
+    "id": 170,
+    "hanzi": "人",
+    "pinyin": "rén",
+    "image": "170-ren.jpg"
+  },
+  {
+    "id": 171,
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "image": "171-renshi.jpg"
+  },
+  {
+    "id": 172,
+    "hanzi": "日",
+    "pinyin": "rì",
+    "image": "172-ri.jpg"
+  },
+  {
+    "id": 173,
+    "hanzi": "三",
+    "pinyin": "sān",
+    "image": "173-san.jpg"
+  },
+  {
+    "id": 174,
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "image": "174-shangdian.jpg"
+  },
+  {
+    "id": 175,
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "image": "175-shang.jpg"
+  },
+  {
+    "id": 176,
+    "hanzi": "上班",
+    "pinyin": "shàngbān",
+    "image": "176-shangban.jpg"
+  },
+  {
+    "id": 177,
+    "hanzi": "上课",
+    "pinyin": "shàngkè",
+    "image": "177-shangke.jpg"
+  },
+  {
+    "id": 178,
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "image": "178-shangwu.jpg"
+  },
+  {
+    "id": 179,
+    "hanzi": "上学",
+    "pinyin": "shàngxué",
+    "image": "179-shangxue.jpg"
+  },
+  {
+    "id": 180,
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "image": "180-shao.jpg"
+  },
+  {
+    "id": 181,
+    "hanzi": "谁",
+    "pinyin": "shéi/shuí",
+    "image": "181-shei-shui.jpg"
+  },
+  {
+    "id": 182,
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "image": "182-shenme.jpg"
+  },
+  {
+    "id": 183,
+    "hanzi": "生病",
+    "pinyin": "shēngbìng",
+    "image": "183-shengbing.jpg"
+  },
+  {
+    "id": 184,
+    "hanzi": "十",
+    "pinyin": "shí",
+    "image": "184-shi.jpg"
+  },
+  {
+    "id": 185,
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "image": "185-shihou.jpg"
+  },
+  {
+    "id": 186,
+    "hanzi": "时间",
+    "pinyin": "shíjiān",
+    "image": "186-shijian.jpg"
+  },
+  {
+    "id": 187,
+    "hanzi": "事",
+    "pinyin": "shì",
+    "image": "187-shi.jpg"
+  },
+  {
+    "id": 188,
+    "hanzi": "是",
+    "pinyin": "shì",
+    "image": "188-shi.jpg"
+  },
+  {
+    "id": 189,
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "image": "189-shouji.jpg"
+  },
+  {
+    "id": 190,
+    "hanzi": "书",
+    "pinyin": "shū",
+    "image": "190-shu.jpg"
+  },
+  {
+    "id": 191,
+    "hanzi": "书店",
+    "pinyin": "shūdiàn",
+    "image": "191-shudian.jpg"
+  },
+  {
+    "id": 192,
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "image": "192-shui.jpg"
+  },
+  {
+    "id": 193,
+    "hanzi": "水果",
+    "pinyin": "shuǐguǒ",
+    "image": "193-shuiguo.jpg"
+  },
+  {
+    "id": 194,
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "image": "194-shui.jpg"
+  },
+  {
+    "id": 195,
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "image": "195-shuijiao.jpg"
+  },
+  {
+    "id": 196,
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "image": "196-shuo.jpg"
+  },
+  {
+    "id": 197,
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "image": "197-shuohua.jpg"
+  },
+  {
+    "id": 198,
+    "hanzi": "四",
+    "pinyin": "sì",
+    "image": "198-si.jpg"
+  },
+  {
+    "id": 199,
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "image": "199-sui.jpg"
+  },
+  {
+    "id": 200,
+    "hanzi": "他",
+    "pinyin": "tā",
+    "image": "200-ta.jpg"
+  },
+  {
+    "id": 201,
+    "hanzi": "它",
+    "pinyin": "tā",
+    "image": "201-ta.jpg"
+  },
+  {
+    "id": 202,
+    "hanzi": "她",
+    "pinyin": "tā",
+    "image": "202-ta.jpg"
+  },
+  {
+    "id": 203,
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "image": "203-tamen.jpg"
+  },
+  {
+    "id": 204,
+    "hanzi": "它们",
+    "pinyin": "tāmen",
+    "image": "204-tamen.jpg"
+  },
+  {
+    "id": 205,
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "image": "205-tamen.jpg"
+  },
+  {
+    "id": 206,
+    "hanzi": "太",
+    "pinyin": "tài",
+    "image": "206-tai.jpg"
+  },
+  {
+    "id": 207,
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "image": "207-tian.jpg"
+  },
+  {
+    "id": 208,
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "image": "208-tianqi.jpg"
+  },
+  {
+    "id": 209,
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "image": "209-ting.jpg"
+  },
+  {
+    "id": 210,
+    "hanzi": "听见",
+    "pinyin": "tīngjiàn",
+    "image": "210-tingjian.jpg"
+  },
+  {
+    "id": 211,
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "image": "211-tongxue.jpg"
+  },
+  {
+    "id": 212,
+    "hanzi": "外",
+    "pinyin": "wài",
+    "image": "212-wai.jpg"
+  },
+  {
+    "id": 213,
+    "hanzi": "外边",
+    "pinyin": "wàibian",
+    "image": "213-waibian.jpg"
+  },
+  {
+    "id": 214,
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "image": "214-wan.jpg"
+  },
+  {
+    "id": 215,
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "image": "215-wan.jpg"
+  },
+  {
+    "id": 216,
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "image": "216-wanfan.jpg"
+  },
+  {
+    "id": 217,
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "image": "217-wanshang.jpg"
+  },
+  {
+    "id": 218,
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "image": "218-wei.jpg"
+  },
+  {
+    "id": 219,
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "image": "219-wen.jpg"
+  },
+  {
+    "id": 220,
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "image": "220-wenti.jpg"
+  },
+  {
+    "id": 221,
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "image": "221-wo.jpg"
+  },
+  {
+    "id": 222,
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "image": "222-women.jpg"
+  },
+  {
+    "id": 223,
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "image": "223-wu.jpg"
+  },
+  {
+    "id": 224,
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "image": "224-wufan.jpg"
+  },
+  {
+    "id": 225,
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "image": "225-xihuan.jpg"
+  },
+  {
+    "id": 226,
+    "hanzi": "下",
+    "pinyin": "xià",
+    "image": "226-xia.jpg"
+  },
+  {
+    "id": 227,
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "image": "227-xia-yu.jpg"
+  },
+  {
+    "id": 228,
+    "hanzi": "下班",
+    "pinyin": "xiàbān",
+    "image": "228-xiaban.jpg"
+  },
+  {
+    "id": 229,
+    "hanzi": "下课",
+    "pinyin": "xiàkè",
+    "image": "229-xiake.jpg"
+  },
+  {
+    "id": 230,
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "image": "230-xiawu.jpg"
+  },
+  {
+    "id": 231,
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "image": "231-xiansheng.jpg"
+  },
+  {
+    "id": 232,
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "image": "232-xianzai.jpg"
+  },
+  {
+    "id": 233,
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "image": "233-xiang.jpg"
+  },
+  {
+    "id": 234,
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "image": "234-xiao.jpg"
+  },
+  {
+    "id": 235,
+    "hanzi": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "image": "235-xiaopengyou.jpg"
+  },
+  {
+    "id": 236,
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "image": "236-xiaoshi.jpg"
+  },
+  {
+    "id": 237,
+    "hanzi": "小学",
+    "pinyin": "xiǎoxué",
+    "image": "237-xiaoxue.jpg"
+  },
+  {
+    "id": 238,
+    "hanzi": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "image": "238-xiaoxuesheng.jpg"
+  },
+  {
+    "id": 239,
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "image": "239-xie.jpg"
+  },
+  {
+    "id": 240,
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "image": "240-xie.jpg"
+  },
+  {
+    "id": 241,
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "image": "241-xiexie.jpg"
+  },
+  {
+    "id": 242,
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "image": "242-xin.jpg"
+  },
+  {
+    "id": 243,
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "image": "243-xingqi.jpg"
+  },
+  {
+    "id": 244,
+    "hanzi": "星期日",
+    "pinyin": "xīngqīrì",
+    "image": "244-xingqiri.jpg"
+  },
+  {
+    "id": 245,
+    "hanzi": "星期天",
+    "pinyin": "xīngqītiān",
+    "image": "245-xingqitian.jpg"
+  },
+  {
+    "id": 246,
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "image": "246-xiuxi.jpg"
+  },
+  {
+    "id": 247,
+    "hanzi": "学",
+    "pinyin": "xué",
+    "image": "247-xue.jpg"
+  },
+  {
+    "id": 248,
+    "hanzi": "学生",
+    "pinyin": "xuéshēng",
+    "image": "248-xuesheng.jpg"
+  },
+  {
+    "id": 249,
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "image": "249-xuexi.jpg"
+  },
+  {
+    "id": 250,
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "image": "250-xuexiao.jpg"
+  },
+  {
+    "id": 251,
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "image": "251-xue.jpg"
+  },
+  {
+    "id": 252,
+    "hanzi": "要",
+    "pinyin": "yào",
+    "image": "252-yao.jpg"
+  },
+  {
+    "id": 253,
+    "hanzi": "也",
+    "pinyin": "yě",
+    "image": "253-ye.jpg"
+  },
+  {
+    "id": 254,
+    "hanzi": "一",
+    "pinyin": "yī",
+    "image": "254-yi.jpg"
+  },
+  {
+    "id": 255,
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "image": "255-yifu.jpg"
+  },
+  {
+    "id": 256,
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "image": "256-yisheng.jpg"
+  },
+  {
+    "id": 257,
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "image": "257-yiyuan.jpg"
+  },
+  {
+    "id": 258,
+    "hanzi": "一半",
+    "pinyin": "yíbàn",
+    "image": "258-yiban.jpg"
+  },
+  {
+    "id": 259,
+    "hanzi": "一下",
+    "pinyin": "yíxià",
+    "image": "259-yixia.jpg"
+  },
+  {
+    "id": 260,
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "image": "260-yizi.jpg"
+  },
+  {
+    "id": 261,
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "image": "261-yidianr.jpg"
+  },
+  {
+    "id": 262,
+    "hanzi": "一些",
+    "pinyin": "yìxiē",
+    "image": "262-yixie.jpg"
+  },
+  {
+    "id": 263,
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "image": "263-you.jpg"
+  },
+  {
+    "id": 264,
+    "hanzi": "有的",
+    "pinyin": "yǒude",
+    "image": "264-youde.jpg"
+  },
+  {
+    "id": 265,
+    "hanzi": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "image": "265-youdianr.jpg"
+  },
+  {
+    "id": 266,
+    "hanzi": "有些",
+    "pinyin": "yǒuxiē",
+    "image": "266-youxie.jpg"
+  },
+  {
+    "id": 267,
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "image": "267-yu.jpg"
+  },
+  {
+    "id": 268,
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "image": "268-yuan.jpg"
+  },
+  {
+    "id": 269,
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "image": "269-yue.jpg"
+  },
+  {
+    "id": 270,
+    "hanzi": "再",
+    "pinyin": "zài",
+    "image": "270-zai.jpg"
+  },
+  {
+    "id": 271,
+    "hanzi": "在",
+    "pinyin": "zài",
+    "image": "271-zai.jpg"
+  },
+  {
+    "id": 272,
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "image": "272-zaijian.jpg"
+  },
+  {
+    "id": 273,
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "image": "273-zao.jpg"
+  },
+  {
+    "id": 274,
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "image": "274-zaofan.jpg"
+  },
+  {
+    "id": 275,
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "image": "275-zaoshang.jpg"
+  },
+  {
+    "id": 276,
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "image": "276-zenme.jpg"
+  },
+  {
+    "id": 277,
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "image": "277-zenmeyang.jpg"
+  },
+  {
+    "id": 278,
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "image": "278-zhao.jpg"
+  },
+  {
+    "id": 279,
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "image": "279-zhe.jpg"
+  },
+  {
+    "id": 280,
+    "hanzi": "这边",
+    "pinyin": "zhèbiān",
+    "image": "280-zhebian.jpg"
+  },
+  {
+    "id": 281,
+    "hanzi": "这个",
+    "pinyin": "zhège",
+    "image": "281-zhege.jpg"
+  },
+  {
+    "id": 282,
+    "hanzi": "这里",
+    "pinyin": "zhèlǐ",
+    "image": "282-zheli.jpg"
+  },
+  {
+    "id": 283,
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "image": "283-zher.jpg"
+  },
+  {
+    "id": 284,
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "image": "284-zhexie.jpg"
+  },
+  {
+    "id": 285,
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "image": "285-zhen.jpg"
+  },
+  {
+    "id": 286,
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "image": "286-zhengzai.jpg"
+  },
+  {
+    "id": 287,
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "image": "287-zhi.jpg"
+  },
+  {
+    "id": 288,
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "image": "288-zhidao.jpg"
+  },
+  {
+    "id": 289,
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "image": "289-zhongguo.jpg"
+  },
+  {
+    "id": 290,
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "image": "290-zhongwen.jpg"
+  },
+  {
+    "id": 291,
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "image": "291-zhongwu.jpg"
+  },
+  {
+    "id": 292,
+    "hanzi": "中学",
+    "pinyin": "zhōngxué",
+    "image": "292-zhongxue.jpg"
+  },
+  {
+    "id": 293,
+    "hanzi": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "image": "293-zhongxuesheng.jpg"
+  },
+  {
+    "id": 294,
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "image": "294-zhu.jpg"
+  },
+  {
+    "id": 295,
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "image": "295-zhuozi.jpg"
+  },
+  {
+    "id": 296,
+    "hanzi": "字",
+    "pinyin": "zì",
+    "image": "296-zi.jpg"
+  },
+  {
+    "id": 297,
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "image": "297-zuotian.jpg"
+  },
+  {
+    "id": 298,
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "image": "298-zuo.jpg"
+  },
+  {
+    "id": 299,
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "image": "299-zuo.jpg"
+  },
+  {
+    "id": 300,
+    "hanzi": "做饭",
+    "pinyin": "zuò fàn",
+    "image": "300-zuo-fan.jpg"
+  }
+]
