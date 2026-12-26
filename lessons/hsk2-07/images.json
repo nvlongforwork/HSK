@@ -1,0 +1,202 @@
+[
+  {
+    "file": "hero-sports.svg",
+    "ratio": "5:3",
+    "subject_vi": "Ảnh bìa Bài 7: Trần Thiên Trung với quả bóng rổ trên sân trường",
+    "draw_vi": "Sân bóng rổ ngoài trời của trường đại học, buổi chiều nắng. 陈天中 (nam Thái, tóc đen ngắn, áo xanh) mặc đồ thể thao, đang dập bóng rổ, mỉm cười tự tin; phía sau là cột rổ. 安妮 (nữ Canada, tóc nâu dài) đứng ở mép sân, tay cầm chai nước, vẫy tay cổ vũ.",
+    "must_vi": "Thấy rõ quả bóng rổ và cột rổ. Không có chữ trong tranh.",
+    "used_vi": "HĐ 1 Anh ấy chơi bóng rổ rất giỏi"
+  },
+  {
+    "file": "w-paobu.svg",
+    "ratio": "5:3",
+    "subject_vi": "跑步 – chạy bộ",
+    "draw_vi": "Một người đàn ông trẻ mặc áo ba lỗ, quần short, giày thể thao đang chạy bộ trên con đường ven núi/công viên buổi sáng; dáng chạy đều (không phải chạy nước rút).",
+    "must_vi": "Chỉ có một người chạy bộ, không có bóng. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: môn thể thao nào?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu, chọn tranh; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "w-lanqiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "篮球 – bóng rổ",
+    "draw_vi": "Một quả bóng rổ màu cam đặt trên sàn sân bóng rổ trong nhà, phía sau mờ là vạch sân và cột rổ.",
+    "must_vi": "Nhân vật chính là quả bóng rổ (để phân biệt với 打 – người đang chơi). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Lật thẻ: từ mới Bài khóa 1; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu, chọn tranh; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "w-youyong.svg",
+    "ratio": "5:3",
+    "subject_vi": "游泳 – bơi lội",
+    "draw_vi": "Một người đang bơi sải trong bể bơi có làn phao, nước xanh, bọt nước bắn lên; đội mũ bơi, đeo kính bơi.",
+    "must_vi": "Rõ là đang bơi trong bể. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: môn thể thao nào?; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu, chọn tranh; HĐ 33 Đọc: từ và tranh; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "w-zuqiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "足球 – bóng đá",
+    "draw_vi": "Một quả bóng đá trắng đen nằm trên sân cỏ xanh, cạnh vạch vôi trắng.",
+    "must_vi": "Nhân vật chính là quả bóng đá (không có người đá — 踢 là tranh riêng). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 29 Nghe: đúng hay sai?; HĐ 31 Nghe câu, chọn tranh; HĐ 33 Đọc: từ và tranh; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "w-cong.svg",
+    "ratio": "5:3",
+    "subject_vi": "从 – từ (nơi nào đó đến)",
+    "draw_vi": "Bản đồ đơn giản: một chiếc máy bay bay theo đường nét đứt có mũi tên, xuất phát TỪ một thành phố có cổng Thiên An Môn nhỏ (Bắc Kinh, bên trái) về một ngôi trường (bên phải). Điểm xuất phát được khoanh tròn nổi bật.",
+    "must_vi": "Nhấn mạnh điểm XUẤT PHÁT (khoanh tròn/màu đậm ở đầu mũi tên). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Lật thẻ: từ mới Bài khóa 1; HĐ 30 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-wang.svg",
+    "ratio": "5:3",
+    "subject_vi": "往 – về phía, hướng về",
+    "draw_vi": "Một học sinh đeo cặp đứng ở cửa lớp, tay chỉ ra phía ngoài; một mũi tên lớn màu cam chỉ hướng ra ngoài cửa (về phía sân trường).",
+    "must_vi": "Mũi tên chỉ HƯỚNG thật rõ. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Lật thẻ: từ mới Bài khóa 1; HĐ 30 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-pao.svg",
+    "ratio": "5:3",
+    "subject_vi": "跑 – chạy",
+    "draw_vi": "陈天中 (nam Thái, tóc đen ngắn, áo xanh) đeo ba lô đang chạy nhanh ra khỏi cửa lớp học, có vệt chuyển động phía sau.",
+    "must_vi": "Phải khác tranh 跑步 (chạy bộ thể thao): đây là chạy vội đi đâu đó, mặc quần áo thường, đeo cặp. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Lật thẻ: từ mới Bài khóa 1; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-da.svg",
+    "ratio": "5:3",
+    "subject_vi": "打（篮球） – chơi bóng rổ (dùng tay)",
+    "draw_vi": "Ba sinh viên đang chơi bóng rổ trên sân: một người nhảy lên ném bóng vào rổ, hai người kia giơ tay chặn.",
+    "must_vi": "Thấy rõ động tác dùng TAY với quả bóng rổ. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Lật thẻ: từ mới Bài khóa 1; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe và chọn tranh; HĐ 33 Đọc: từ và tranh"
+  },
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: trong lớp học, An Ni và Thiên Trung nói chuyện khi vừa tan học",
+    "draw_vi": "Lớp học lúc tan học, các bạn đang ra về. 陈天中 (nam Thái, tóc đen ngắn, áo xanh) đã đeo ba lô, ôm quả bóng rổ, đứng gần cửa, quay lại nói chuyện. 安妮 (nữ Canada, tóc nâu dài) đứng cạnh bàn học, đang hỏi, vẻ tò mò. Đồng hồ trên tường.",
+    "must_vi": "Có quả bóng rổ trong tay Thiên Trung. Bảng đen để trống, không có chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1"
+  },
+  {
+    "file": "w-yundong.svg",
+    "ratio": "5:3",
+    "subject_vi": "运动 – thể thao, vận động",
+    "draw_vi": "Một công viên buổi sáng với nhiều người tập thể thao khác nhau: một người chạy, hai người đánh cầu lông, một người tập thể dục giãn cơ, một cụ già tập thái cực quyền.",
+    "must_vi": "Nhiều môn khác nhau trong một tranh (nghĩa chung là “thể thao”). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-ti.svg",
+    "ratio": "5:3",
+    "subject_vi": "踢 – đá (bóng)",
+    "draw_vi": "Cận cảnh chân một cầu thủ mặc tất trắng, giày đá bóng màu cam đang đá vào quả bóng trên sân cỏ; bóng đang bay đi.",
+    "must_vi": "Thấy rõ động tác ĐÁ bằng chân. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Kiểm tra từ: môn thể thao nào?; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu, chọn tranh; HĐ 33 Đọc: từ và tranh"
+  },
+  {
+    "file": "w-qiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "球 – quả bóng (nói chung)",
+    "draw_vi": "Một rổ đựng nhiều loại bóng: bóng rổ, bóng đá, bóng chuyền, bóng tennis, bóng bàn — trong phòng dụng cụ thể thao.",
+    "must_vi": "Nhiều loại bóng khác nhau (nghĩa chung “quả bóng”). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-de.svg",
+    "ratio": "5:3",
+    "subject_vi": "得 – trợ từ bổ ngữ trạng thái (跑得很快)",
+    "draw_vi": "Hai bạn chạy thi trên đường chạy: một bạn chạy rất nhanh, vượt xa, có vệt gió phía sau; bạn kia chạy chậm phía sau, thở hổn hển. Gợi ý ý nghĩa “chạy thế nào: nhanh / không nhanh”.",
+    "must_vi": "Phải thấy rõ sự khác nhau nhanh – chậm. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: An Ni và Thiên Trung vừa đi vừa nói chuyện trong sân trường",
+    "draw_vi": "Con đường rợp cây trong khuôn viên trường. 安妮 (nữ Canada, tóc nâu dài) và 陈天中 (nam Thái, tóc đen ngắn, áo xanh) đi cạnh nhau, vừa đi vừa nói chuyện vui vẻ. Phía xa là sân bóng đá có vài người đang đá bóng.",
+    "must_vi": "Có sân bóng đá ở hậu cảnh. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2"
+  },
+  {
+    "file": "w-you.svg",
+    "ratio": "5:3",
+    "subject_vi": "游 – bơi",
+    "draw_vi": "Một chú cá nhỏ và một bạn nhỏ đeo phao tay cùng bơi trong hồ nước trong xanh.",
+    "must_vi": "Khác tranh 游泳 (bể bơi có làn): đây là động tác bơi đơn giản, vui. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: Thiên Trung hỏi An Ni chơi thể thao thế nào",
+    "draw_vi": "Sân trường, gần đường chạy và bể bơi ngoài trời. 陈天中 (nam Thái, tóc đen ngắn, áo xanh) cầm bóng rổ, đang hỏi. 安妮 (nữ Canada, tóc nâu dài) xua tay khi nhìn về phía đường chạy (không thích chạy bộ), nhưng mỉm cười chỉ về phía bể bơi.",
+    "must_vi": "Thấy cả đường chạy và bể bơi. Không có chữ.",
+    "used_vi": "HĐ 22 Bài khóa 3"
+  },
+  {
+    "file": "w-aihao.svg",
+    "ratio": "5:3",
+    "subject_vi": "爱好 – sở thích",
+    "draw_vi": "Một bạn trẻ ngồi giữa, xung quanh có các bong bóng suy nghĩ chứa những sở thích: quả bóng rổ, cây đàn ghi-ta, quyển sách, bảng vẽ, tai nghe nhạc; bạn ấy mỉm cười, mắt hình trái tim.",
+    "must_vi": "Bong bóng suy nghĩ chỉ có hình, không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới; HĐ 30 Nghe và chọn tranh; HĐ 33 Đọc: từ và tranh"
+  },
+  {
+    "file": "w-kaishi.svg",
+    "ratio": "5:3",
+    "subject_vi": "开始 – bắt đầu",
+    "draw_vi": "Vạch xuất phát của cuộc chạy: trọng tài giơ cờ/súng hiệu, các vận động viên vừa lao ra khỏi vạch xuất phát.",
+    "must_vi": "Nhấn mạnh khoảnh khắc BẮT ĐẦU (vạch xuất phát). Không có chữ, không có số.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới; HĐ 29 Nghe: đúng hay sai?"
+  },
+  {
+    "file": "scene-t4.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Thiên Trung viết nhật ký trong phòng",
+    "draw_vi": "Phòng ký túc xá buổi tối. 陈天中 (nam Thái, tóc đen ngắn, áo xanh) ngồi bên bàn viết vào quyển nhật ký. Trên tường có ảnh cậu bé đang tập thể thao cùng bố; góc phòng có quả bóng rổ, quả bóng đá và kính bơi.",
+    "must_vi": "Trang nhật ký không có chữ đọc được (chỉ vẽ nét gạch). Có bóng rổ, bóng đá, kính bơi.",
+    "used_vi": "HĐ 27 Bài khóa 4: Nhật ký của Trần Thiên Trung; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "speak-paint.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô gái thích vẽ tranh, vẽ rất đẹp",
+    "draw_vi": "Một cô gái tóc dài đeo tạp dề, đứng trong phòng vẽ, tươi cười giơ lên một bức tranh bình hoa nhiều màu rất đẹp; phía sau có giá vẽ và nhiều bức tranh khác.",
+    "must_vi": "Bức tranh cô ấy cầm phải thật đẹp (để nói “画得很好看”). Không có chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu và khảo sát nhóm"
+  },
+  {
+    "file": "speak-swim.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô bé hễ có thời gian là đi bơi",
+    "draw_vi": "Một cô bé khoảng 10 tuổi đeo kính bơi, ôm phao bơi màu hồng, cười tươi trong bể bơi.",
+    "must_vi": "Rõ là đang bơi vui vẻ. Không có chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu và khảo sát nhóm"
+  },
+  {
+    "file": "speak-sing.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: sở thích là hát",
+    "draw_vi": "Một nhóm người lớn tuổi trong phòng khách: một bà cụ tóc bạc đứng giữa đang hát say sưa, một ông chơi đàn tỳ bà, mấy người khác ngồi vỗ tay hát theo.",
+    "must_vi": "Người đang hát ở giữa phải nổi bật. Không có chữ, không có nốt nhạc kèm chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu và khảo sát nhóm"
+  },
+  {
+    "file": "speak-point.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: từ đây đi thẳng về phía trước, đằng kia đẹp hơn",
+    "draw_vi": "Trên đồi cỏ có núi xa xa: một cô gái đeo ba lô, kính râm cài trên đầu, đứng quay lưng một nửa, giơ tay chỉ thẳng về phía trước xa, nơi có cảnh núi đồi đẹp hơn.",
+    "must_vi": "Tay chỉ HƯỚNG về phía trước thật rõ. Không có chữ, không có biển chỉ đường.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu và khảo sát nhóm"
+  },
+  {
+    "file": "scene-survey.svg",
+    "ratio": "5:3",
+    "subject_vi": "Hoạt động lớp: nhóm ba người khảo sát sở thích thể thao",
+    "draw_vi": "Trong lớp học, ba sinh viên ngồi quanh một bàn: 安妮 (nữ Canada, tóc nâu dài) cầm bút và tờ bảng khảo sát đang hỏi; 陈天中 (nam Thái, tóc đen ngắn, áo xanh) giả động tác ném bóng rổ khi trả lời; 白家月 (nữ Pháp, tóc vàng xoăn, áo tím) đang chờ đến lượt.",
+    "must_vi": "Tờ bảng khảo sát chỉ có ô kẻ, không có chữ đọc được.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu và khảo sát nhóm"
+  }
+]

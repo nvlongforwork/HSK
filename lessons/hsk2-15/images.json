@@ -1,0 +1,162 @@
+[
+ {
+  "file": "hero-trip.svg",
+  "ratio": "5:3",
+  "subject_vi": "Ảnh bìa: Bạch Gia Nguyệt muốn đi Trung Quốc thêm lần nữa",
+  "draw_vi": "Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) đứng ở sảnh sân bay hiện đại, kéo vali, tay kia cầm hộ chiếu và vé máy bay, mắt nhìn qua cửa kính lớn thấy máy bay đang cất cánh. Trên đầu cô là bong bóng suy nghĩ có hình Thành Bắc Kinh / cổng Di Hòa Viên mái ngói vàng, một con vịt quay và một cốc trà sữa. Không khí vui, nắng chiều.",
+  "must_vi": "Bong bóng suy nghĩ phải có cảnh Bắc Kinh (vịt quay, trà sữa, kiến trúc cổ). Không có chữ trong tranh (không viết tên thành phố).",
+  "used_vi": "HĐ 1 Tôi muốn đi Trung Quốc thêm lần nữa; HĐ 39 Nhìn tranh nói câu và kể chuyện du lịch"
+ },
+ {
+  "file": "w-niao.svg",
+  "ratio": "5:3",
+  "subject_vi": "鸟 – con chim",
+  "draw_vi": "Hai chú chim nhỏ nhiều màu (xanh lá, cam) đậu trên một cành cây, nền lá xanh mờ.",
+  "must_vi": "Chim phải rõ ràng, đậu trên cành (không bay). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Khởi động và Bài khóa 1 · Từ mới; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-lu.svg",
+  "ratio": "5:3",
+  "subject_vi": "路 – con đường",
+  "draw_vi": "Một con đường nhựa thẳng chạy xa đến chân trời, vạch kẻ trắng ở giữa, hai bên là đồng cỏ và núi xa, trời xanh có nắng. Không có xe, không có người.",
+  "must_vi": "Con đường là chủ thể chính, nhìn rõ ngay. Không chữ, không biển báo có chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Khởi động và Bài khóa 1 · Từ mới; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 21 Nghe và chạm: từ của bài này; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-chumen.svg",
+  "ratio": "5:3",
+  "subject_vi": "出门 – ra khỏi nhà",
+  "draw_vi": "Cửa nhà đang mở; một người mẹ (đeo túi xách) và một bé trai đeo cặp đang bước ra khỏi nhà, người mẹ tay còn cầm tay nắm cửa. Bên ngoài là hành lang/ánh nắng.",
+  "must_vi": "Thấy rõ hành động bước RA khỏi cửa nhà (không phải bước vào). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Khởi động và Bài khóa 1 · Từ mới; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 21 Nghe và chạm: từ của bài này; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-xingming.svg",
+  "ratio": "5:3",
+  "subject_vi": "姓名 – họ tên (ô ghi họ tên trên bài thi)",
+  "draw_vi": "Cận cảnh tờ giấy bài thi trên bàn; ở góc trên có ô trống để ghi họ tên, một bàn tay cầm bút đang viết vào ô đó (nét chữ nguệch ngoạc, không đọc được).",
+  "must_vi": "Không có chữ đọc được (chỉ là các nét gạch); thấy rõ là đang ghi vào ô đầu tờ bài thi.",
+  "used_vi": "HĐ 5 Khởi động và Bài khóa 1 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "scene-t1-exam.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 1: Lớp học đang thi",
+  "draw_vi": "Phòng học: Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) đứng bên bàn học sinh, mỉm cười; Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) và Trần Thiên Trung (nam Thái, tóc đen ngắn, áo xanh) ngồi ở bàn, trước mặt mỗi người là tờ bài thi; Gia Nguyệt đang giơ tờ bài thi lên như vừa làm xong. Trên tường có bảng đen trống và đồng hồ.",
+  "must_vi": "Có tờ bài thi trên bàn; cô giáo đứng, hai học sinh ngồi. Bảng đen để trống, không chữ.",
+  "used_vi": "HĐ 7 Bài khóa 1; HĐ 8 Đọc và trả lời: Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-chuguo.svg",
+  "ratio": "5:3",
+  "subject_vi": "出国 – ra nước ngoài",
+  "draw_vi": "Một cô gái kéo vali, cầm hộ chiếu, đi qua cửa xuất cảnh ở sân bay; phía trước là quả địa cầu nhỏ/hình máy bay bay qua các nước.",
+  "must_vi": "Có hộ chiếu và vali để thấy ý “đi nước ngoài”. Không chữ (bìa hộ chiếu không viết chữ).",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 21 Nghe và chạm: từ của bài này; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-menpiao.svg",
+  "ratio": "5:3",
+  "subject_vi": "门票 – vé vào cửa",
+  "draw_vi": "Cận cảnh bàn tay cầm một tấm vé vào cửa khu tham quan (có hình mái ngói cổ kiểu Trung Quốc in trên vé), phía sau mờ mờ là cổng khu di tích.",
+  "must_vi": "Vé có hình cổng/di tích, KHÔNG phải vé máy bay (không có hình máy bay). Không chữ, không số đọc được.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 21 Nghe và chạm: từ của bài này; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-gaozhong.svg",
+  "ratio": "5:3",
+  "subject_vi": "高中 – trường cấp ba",
+  "draw_vi": "Một lớp học sinh cấp ba (khoảng 16–17 tuổi) mặc đồng phục xanh đậm ngồi học, trước cổng là toà nhà trường học lớn.",
+  "must_vi": "Học sinh trông lớn (tuổi cấp ba), không phải trẻ nhỏ hay sinh viên. Không chữ trên biển trường.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 21 Nghe và chạm: từ của bài này; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-yiheyuan.svg",
+  "ratio": "5:3",
+  "subject_vi": "颐和园 – Di Hòa Viên",
+  "draw_vi": "Phong cảnh Di Hòa Viên ở Bắc Kinh: Lầu Phật Hương (tháp nhiều tầng mái vàng) trên núi Vạn Thọ, phía trước là hồ Côn Minh, cây liễu xanh, trời trong.",
+  "must_vi": "Phải nhận ra là kiến trúc hoàng gia Trung Quốc bên hồ. Không chữ.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ về du lịch; HĐ 16 Bài khóa 2 (phần 2); HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "scene-t2-cafe.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 2: Lý Văn và Gia Nguyệt nói chuyện ở quán cà phê",
+  "draw_vi": "Trong quán cà phê: Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) và Lý Văn (nam, tóc đen, áo xanh nhạt) ngồi đối diện ở bàn tròn, có hai cốc cà phê. Gia Nguyệt đưa điện thoại cho Lý Văn xem màn hình có hình tấm vé vào cửa Di Hòa Viên (hình mái ngói). Cả hai cười vui.",
+  "must_vi": "Màn hình điện thoại có hình vé/cổng di tích (không chữ). Hai nhân vật đúng ngoại hình.",
+  "used_vi": "HĐ 15 Bài khóa 2 (phần 1); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-jipiao.svg",
+  "ratio": "5:3",
+  "subject_vi": "机票 – vé máy bay",
+  "draw_vi": "Cận cảnh một tấm vé máy bay (thẻ lên máy bay) màu trắng–xanh có biểu tượng máy bay, đặt trên hộ chiếu.",
+  "must_vi": "Có biểu tượng máy bay để phân biệt với vé vào cửa. Không chữ, không số đọc được.",
+  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Nghe và chạm: từ của bài này; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-fei.svg",
+  "ratio": "5:3",
+  "subject_vi": "飞 – bay",
+  "draw_vi": "Bầu trời xanh: một chiếc máy bay đang bay lên cao và một đàn chim nhỏ bay cùng hướng.",
+  "must_vi": "Thấy rõ hành động bay trên trời. Không chữ.",
+  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Nghe và chạm: từ của bài này; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "scene-t3-airport.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 3: Hồi tháng Sáu, Gia Nguyệt tiễn Lý Văn ra sân bay",
+  "draw_vi": "Ở sân bay (sảnh khởi hành, có bảng giờ bay không chữ): Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) vẫy tay tạm biệt Lý Văn (nam, tóc đen, áo cam) đang kéo vali đi về cửa an ninh, tay cầm vé máy bay. Ngoài cửa kính có máy bay. Có thể có hoa/cây xanh mùa hè.",
+  "must_vi": "Đây là cảnh tiễn ở sân bay: Gia Nguyệt đứng lại vẫy tay, Lý Văn là người đi. Không chữ.",
+  "used_vi": "HĐ 23 Bài khóa 3; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-haoxiang.svg",
+  "ratio": "5:3",
+  "subject_vi": "好像 – giống như",
+  "draw_vi": "Hai người bạn (Lý Văn và Bạch Gia Nguyệt) dang hai tay như đôi cánh, đứng trên đồi lộng gió, bên cạnh là hình bóng hai chú chim đang bay với cùng tư thế – ý “chúng tôi giống như hai chú chim”.",
+  "must_vi": "Phải thấy sự so sánh người ↔ chim (tư thế giống nhau). Không chữ.",
+  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới"
+ },
+ {
+  "file": "scene-t4-diary.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 4: Lý Văn viết nhật ký, nhớ nhà, sắp về ăn Tết",
+  "draw_vi": "Buổi tối trong phòng ký túc xá: Lý Văn (nam, tóc đen, áo cam) ngồi bàn viết nhật ký dưới ánh đèn bàn. Trên bàn có tờ lịch (khoanh tròn một ô, không chữ) và vé máy bay. Bong bóng suy nghĩ: hai chú chim nhỏ bay qua bầu trời về phía thành phố Bắc Kinh có đèn lồng đỏ ngày Tết.",
+  "must_vi": "Có đèn lồng đỏ (Tết), hai chú chim bay cùng nhau, vé máy bay trên bàn. Không chữ đọc được trên nhật ký/lịch.",
+  "used_vi": "HĐ 29 Bài khóa 4; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "sp-football.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 4: các bạn nhỏ đá bóng",
+  "draw_vi": "Sân cỏ xanh: năm sáu bạn nhỏ mặc áo trắng đang đá bóng, quả bóng ở giữa, khung thành phía sau. Góc tranh có tờ lịch tuần nhỏ với 2 ô vẽ biểu tượng quả bóng.",
+  "must_vi": "Lịch tuần có đúng 2 biểu tượng quả bóng (gợi ý “每个星期踢两次”). Không chữ.",
+  "used_vi": "HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và kể chuyện du lịch"
+ },
+ {
+  "file": "sp-fly-france.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 1: tiếp viên hàng không bay nhiều lần",
+  "draw_vi": "Trong khoang máy bay: một nữ tiếp viên hàng không (tóc vàng búi gọn, đồng phục xanh) đang rót đồ uống cho một hành khách lớn tuổi đeo kính ngồi cạnh cửa sổ máy bay. Ở góc tranh có một tờ lịch tuần nhỏ với 3 ô có biểu tượng máy bay và biểu tượng tháp Eiffel.",
+  "must_vi": "Lịch tuần phải có đúng 3 biểu tượng máy bay (gợi ý “一个星期飞三次”) và tháp Eiffel (Pháp). Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và kể chuyện du lịch"
+ },
+ {
+  "file": "sp-classmates.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 2: lớp học cấp ba đông học sinh",
+  "draw_vi": "Một lớp học cấp ba rất đông: nhiều hàng học sinh mặc đồng phục xanh đậm ngồi ngay ngắn, cười tươi, nhìn lên bảng.",
+  "must_vi": "Phải thấy rất nhiều học sinh (gợi ý lớp đông, khoảng 50 người). Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và kể chuyện du lịch"
+ },
+ {
+  "file": "sp-airport-road.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 3: con đường đến sân bay",
+  "draw_vi": "Con đường rộng dẫn vào nhà ga sân bay hiện đại lúc hoàng hôn; vài chiếc taxi vàng trên đường, một máy bay đang bay trên trời phía xa.",
+  "must_vi": "Phải thấy rõ cả con đường và sân bay/nhà ga. Không chữ, không biển báo có chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và kể chuyện du lịch"
+ }
+]

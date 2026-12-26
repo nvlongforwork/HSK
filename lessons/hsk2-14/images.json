@@ -1,0 +1,210 @@
+[
+ {
+  "file": "hero-guonian.svg",
+  "ratio": "5:3",
+  "subject_vi": "Ảnh bìa Bài 14: bạn trai sang thăm dịp Tết",
+  "draw_vi": "Trước cửa một tòa chung cư ở nước ngoài, mùa đông. Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) tươi cười đứng giữa, giới thiệu Dương Đồng Lạc (nam ~30, tóc ngắn, áo sơ mi xanh) (kéo một vali nhỏ, tay cầm túi đen) với Lý Văn (nam, tóc đen, áo cam/xanh) đang bắt tay Đồng Lạc. Trên cửa tòa nhà treo đôi đèn lồng đỏ và chữ 福 dán ngược (trang trí Tết).",
+  "must_vi": "Ba người đứng trước cửa tòa nhà; có đèn lồng đỏ ngày Tết. Không có chữ nào khác trong tranh ngoài chữ 福 trang trí.",
+  "used_vi": "HĐ 1 Đón Tết một mình thật chán"
+ },
+ {
+  "file": "w-tiaowu.svg",
+  "ratio": "5:3",
+  "subject_vi": "跳舞 – nhảy, múa",
+  "draw_vi": "Một cô gái mặc váy múa đang múa ba lê trên sân khấu, tay giơ cao, một chân nhón; ánh đèn sân khấu.",
+  "must_vi": "Rõ hành động MÚA. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-yanjing.svg",
+  "ratio": "5:3",
+  "subject_vi": "眼睛 – mắt",
+  "draw_vi": "Cận cảnh một đôi mắt to, tròn, sáng của một em bé, lông mi dài.",
+  "must_vi": "Tập trung vào đôi mắt TO (dùng cho câu 眼睛大大的). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-nvhair.svg",
+  "ratio": "5:3",
+  "subject_vi": "女孩儿 – bé gái",
+  "draw_vi": "Một bé gái khoảng 7 tuổi, tóc dài buộc nơ, đeo cặp sách, quàng khăn đỏ, cười tươi nhìn thẳng.",
+  "must_vi": "Chỉ một bé gái. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Nghe và chạm: từ Bài khóa 1–3"
+ },
+ {
+  "file": "w-bao.svg",
+  "ratio": "5:3",
+  "subject_vi": "包 – chiếc túi",
+  "draw_vi": "Một chiếc túi xách da màu ĐEN (kiểu túi công sở có quai), đặt trên nền sáng.",
+  "must_vi": "Túi phải màu đen (bài nghe: 一个黑色的包). Chỉ một chiếc túi, không người. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 21 Nghe và chạm: từ Bài khóa 1–3; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "ex-car.svg",
+  "ratio": "5:3",
+  "subject_vi": "Khởi động 2 ①: trong xe có mấy người",
+  "draw_vi": "Nhìn qua kính trước một chiếc ô tô: bốn người bạn trẻ (2 nam, 2 nữ) ngồi trong xe, cười vui, chuẩn bị đi chơi.",
+  "must_vi": "Đúng 4 người, tất cả đang NGỒI trong xe. Không chữ, không biển số có chữ.",
+  "used_vi": "HĐ 4 Khởi động 2: trong tranh có gì?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "ex-hand.svg",
+  "ratio": "5:3",
+  "subject_vi": "Khởi động 2 ②: trong tay cầm máy tính",
+  "draw_vi": "Một nam sinh đeo ba lô, áo len xám, một tay cầm chiếc máy tính xách tay đang mở, tay kia chỉ vào máy, cười.",
+  "must_vi": "Thứ cầm trong tay là MÁY TÍNH XÁCH TAY (không phải sách, không phải túi). Không chữ trên màn hình.",
+  "used_vi": "HĐ 4 Khởi động 2: trong tranh có gì?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "ex-notebook.svg",
+  "ratio": "5:3",
+  "subject_vi": "Khởi động 2 ③: trong vở viết nhiều chữ Hán",
+  "draw_vi": "Cận cảnh tay một học sinh đang cầm bút viết vào cuốn vở ô vuông tập viết chữ Hán; trang vở đã kín các chữ Hán nhỏ.",
+  "must_vi": "Trang vở có RẤT NHIỀU chữ Hán (chữ nhỏ, không cần đọc được). Không có hình vẽ ngôi nhà.",
+  "used_vi": "HĐ 4 Khởi động 2: trong tranh có gì?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "ex-door.svg",
+  "ratio": "5:3",
+  "subject_vi": "Khởi động 2 ④: ngoài cửa có một người đứng",
+  "draw_vi": "Cửa chính một ngôi nhà có bậc thềm; một người đàn ông mặc áo sơ mi trắng ĐỨNG ngoài cửa, tựa vào khung cửa.",
+  "must_vi": "Đúng 1 người, đứng NGOÀI cửa. Không chữ.",
+  "used_vi": "HĐ 4 Khởi động 2: trong tranh có gì?; HĐ 35 Đọc: đúng hay sai?; HĐ 42 Phiếu kết thúc bài"
+ },
+ {
+  "file": "w-zhan.svg",
+  "ratio": "5:3",
+  "subject_vi": "站 – đứng",
+  "draw_vi": "Một người đàn ông đứng thẳng, hai tay buông xuôi, trên vỉa hè trước cửa tòa nhà; bên cạnh là chiếc ghế trống để thấy rõ anh ấy đang đứng, không ngồi.",
+  "must_vi": "Thấy rõ tư thế ĐỨNG. Không chữ.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: 站 và 包; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "scene-t1-louxia.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 1: Lý Văn thấy có người đứng dưới nhà cô Vương",
+  "draw_vi": "Chiều tối, Lý Văn (nam, tóc đen, áo cam/xanh) và Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) đi bộ trên đường về, Lý Văn giơ tay chỉ về phía cửa tòa nhà nơi Nhất Phi ở. Ở cửa tòa nhà, Dương Đồng Lạc (nam ~30, tóc ngắn, áo sơ mi xanh) mặc QUẦN ĐEN, áo khoác tối màu, tay CẦM MỘT CHIẾC TÚI ĐEN, đứng chờ.",
+  "must_vi": "Người đứng chờ: quần đen + túi đen trong tay. Nhất Phi chưa nhận ra (mặt tò mò). Không chữ.",
+  "used_vi": "HĐ 8 Bài khóa 1; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-guonian.svg",
+  "ratio": "5:3",
+  "subject_vi": "过年 – ăn Tết (Tết Nguyên đán)",
+  "draw_vi": "Một gia đình Trung Quốc quây quần quanh bàn ăn đêm giao thừa, có bánh chẻo (饺子), đèn lồng đỏ, câu đối đỏ dán cửa, pháo hoa ngoài cửa sổ.",
+  "must_vi": "Nhận ra ngay không khí Tết (màu đỏ, đèn lồng, bánh chẻo). Không viết chữ trên câu đối (để trống hoặc hoa văn).",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 21 Nghe và chạm: từ Bài khóa 1–3; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-meiyisi.svg",
+  "ratio": "5:3",
+  "subject_vi": "没意思 – chán",
+  "draw_vi": "Một cô gái ngồi một mình trên ghế sofa, chống cằm, mặt chán nản, thở dài; ti vi tắt, căn phòng vắng; một đám mây nhỏ “…” trên đầu.",
+  "must_vi": "Biểu cảm CHÁN rõ ràng. Không chữ.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-wei.svg",
+  "ratio": "5:3",
+  "subject_vi": "位 – vị (lượng từ lịch sự chỉ người)",
+  "draw_vi": "Ở cửa nhà hàng, cô phục vụ cúi chào lịch sự, giơ tay mời hai vị khách (một ông, một bà mặc đẹp) vào; cô giơ hai ngón tay như hỏi “mấy vị”.",
+  "must_vi": "Thể hiện sự lịch sự, tôn trọng với khách. Bong bóng lời thoại (nếu có) để trống. Không chữ.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-qianmian.svg",
+  "ratio": "5:3",
+  "subject_vi": "前面 – phía trước",
+  "draw_vi": "Hai người đứng nhìn từ phía sau lưng; một người giơ tay chỉ về một tòa nhà ở PHÍA TRƯỚC mặt, cách một con đường; mũi tên mờ hướng về phía trước.",
+  "must_vi": "Rõ ý “phía trước” (người chỉ tay về tòa nhà trước mặt). Không chữ.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ Bài khóa 1–2; HĐ 21 Nghe và chạm: từ Bài khóa 1–3; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "scene-t2-meet.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 2: Nhất Phi giới thiệu Lý Văn và Đồng Lạc",
+  "draw_vi": "Dưới tòa nhà, Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) đứng giữa, một tay chỉ về Lý Văn (nam, tóc đen, áo cam/xanh), giới thiệu với Dương Đồng Lạc (nam ~30, tóc ngắn, áo sơ mi xanh) (bên cạnh có vali nhỏ, túi đen). Lý Văn và Đồng Lạc bắt tay, cười. Phía sau xa có một tòa nhà khác (nhà Lý Văn ở phía trước).",
+  "must_vi": "Ba người; cảnh giới thiệu, bắt tay. Không chữ.",
+  "used_vi": "HĐ 15 Bài khóa 2 (phần 1); HĐ 16 Bài khóa 2 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "sp-play.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bốn em nhỏ chạy chơi trên bãi cỏ rất vui",
+  "draw_vi": "Bốn em nhỏ (2 trai, 2 gái, ~6 tuổi, áo nhiều màu) nắm tay nhau chạy trên bãi cỏ xanh trong công viên, cười to, cây xanh phía sau.",
+  "must_vi": "Biểu cảm RẤT VUI. Không chữ. (Dùng cho câu 跟好朋友一起玩，他多高兴啊 và 孩子们多高兴啊.)",
+  "used_vi": "HĐ 19 Luyện tập: …biết bao!; HĐ 39 Nhìn tranh nói câu và đóng vai"
+ },
+ {
+  "file": "ex-watch.svg",
+  "ratio": "5:3",
+  "subject_vi": "Chiếc đồng hồ đeo tay rất đắt",
+  "draw_vi": "Trong tủ kính cửa hàng, một chiếc đồng hồ đeo tay vàng óng lấp lánh; bên cạnh là tấm thẻ giá có hình nhiều số 0 (không cần chữ); một cô gái tròn mắt ngạc nhiên che miệng.",
+  "must_vi": "Thể hiện rõ ý RẤT ĐẮT (nhiều số 0, biểu cảm ngạc nhiên). Không viết chữ Hán.",
+  "used_vi": "HĐ 19 Luyện tập: …biết bao!"
+ },
+ {
+  "file": "w-fangzi.svg",
+  "ratio": "5:3",
+  "subject_vi": "房子 – căn nhà",
+  "draw_vi": "Một căn nhà hai tầng rộng rãi, đẹp, mái ngói, có sân cỏ và hàng rào trắng, trời xanh.",
+  "must_vi": "Chỉ có căn nhà, KHÔNG có người (tránh trùng tranh 看图说话 số 4). Không chữ.",
+  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Nghe và chạm: từ Bài khóa 1–3; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-xiaohair.svg",
+  "ratio": "5:3",
+  "subject_vi": "小孩儿 – trẻ con",
+  "draw_vi": "Ba đứa trẻ nhỏ (khoảng 4–6 tuổi, có cả trai và gái) đang chơi xếp hình trên sàn nhà, cười vui.",
+  "must_vi": "Phải có cả bé trai và bé gái để khác với tranh 女孩儿. Không chữ.",
+  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Nghe và chạm: từ Bài khóa 1–3; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "scene-t3-home.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 3: Nhất Phi và Đồng Lạc trò chuyện trong phòng khách",
+  "draw_vi": "Phòng khách rộng, sáng, đẹp trong nhà Nhất Phi (sofa, cửa sổ lớn). Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) và Dương Đồng Lạc (nam ~30, tóc ngắn, áo sơ mi xanh) đứng trò chuyện. Ở cửa ra vào, một bé gái hàng xóm (~8 tuổi, tóc buộc) vừa chạy lên, cười vẫy tay.",
+  "must_vi": "Có bé gái chạy lên ở cửa (dùng cho câu 她经常跑上来找我玩). Không chữ.",
+  "used_vi": "HĐ 23 Bài khóa 3; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-xing.svg",
+  "ratio": "5:3",
+  "subject_vi": "姓 – họ (là)",
+  "draw_vi": "Hai người lớn gặp nhau lần đầu, bắt tay; một người đưa danh thiếp; bong bóng lời thoại chỉ có dấu hỏi “?” như đang hỏi “您贵姓？”.",
+  "must_vi": "Không viết họ tên hay chữ Hán trong tranh và trên danh thiếp (để trống/kẻ vạch).",
+  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới"
+ },
+ {
+  "file": "scene-t4-diary.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 4: Nhất Phi viết nhật ký",
+  "draw_vi": "Buổi tối, Vương Nhất Phi (nữ ~30, tóc đen dài, áo sơ mi hồng) ngồi bên bàn học trong phòng, đèn bàn sáng, đang viết vào cuốn nhật ký bìa hồng, mỉm cười hạnh phúc. Trên bàn có khung ảnh nhỏ chụp Dương Đồng Lạc (nam ~30, tóc ngắn, áo sơ mi xanh) đang hát cầm micro.",
+  "must_vi": "Thấy rõ đang VIẾT NHẬT KÝ. Không chữ đọc được trên trang nhật ký.",
+  "used_vi": "HĐ 29 Bài khóa 4; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "sp-sing.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu ①: cô bé đứng dậy hát trước lớp",
+  "draw_vi": "Trong lớp học, một cô bé mặc váy đỏ ĐỨNG trước bảng đen hát (miệng mở, nốt nhạc bay); các bạn ngồi bên dưới (nhìn từ phía sau lưng một bạn tóc dài) lắng nghe.",
+  "must_vi": "Cô bé đang ĐỨNG hát; các bạn khác NGỒI. Không chữ trên bảng.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
+ },
+ {
+  "file": "sp-draw.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu ③: trong vở có vẽ một căn nhà",
+  "draw_vi": "Trong thư viện, một cậu bé áo sọc xanh trắng ngồi bên bàn tròn, đang vẽ vào cuốn vở mở; trên trang vở là hình VẼ MỘT CĂN NHÀ đơn giản (mái tam giác, cửa sổ). Các bạn khác đọc sách phía sau.",
+  "must_vi": "Trên trang vở thấy rõ hình một căn nhà. Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
+ },
+ {
+  "file": "sp-house.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu ④ và đóng vai: trước căn nhà có mấy người đứng",
+  "draw_vi": "Một căn nhà lớn hai tầng, có sân cỏ phía trước; một gia đình 4 người (bố, mẹ, hai con) ĐỨNG trên lối đi ngay TRƯỚC căn nhà, cười.",
+  "must_vi": "Mọi người đứng ở PHÍA TRƯỚC căn nhà. Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "file": "hero-birthday.svg",
+  "ratio": "5:3",
+  "subject_vi": "Trang bìa: cả nhà mừng sinh nhật Tiểu Tuyết",
+  "draw_vi": "Phòng khách nhà họ Lưu buổi tối, đèn ấm. Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) đội mũ sinh nhật giấy màu hồng, ngồi giữa bàn tròn, trước mặt là bánh gato lớn có nến đang cháy. Hai bên: Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) vỗ tay, Lưu Tiểu Minh (bé trai 6 tuổi) cười toe, Lưu Minh (nam ~40 tuổi, đeo kính) vỗ tay. Trên bàn có thêm vài đĩa thức ăn.",
+  "must_vi": "Tiểu Tuyết ở giữa, đội mũ sinh nhật; bánh có nến. Không có chữ (không viết “Happy Birthday” hay tên).",
+  "used_vi": "HĐ 1 Tiểu Tuyết, chúc mừng sinh nhật!"
+ },
+ {
+  "file": "w-yu.svg",
+  "ratio": "5:3",
+  "subject_vi": "鱼 – con cá",
+  "draw_vi": "Một con cá màu xanh xám đang bơi trong nước xanh, nhìn ngang, rõ vây và đuôi. Nền nước biển đơn giản.",
+  "must_vi": "Chỉ một con cá, cá còn sống (không phải món ăn) để khác với tranh 肉. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-huabi.svg",
+  "ratio": "5:3",
+  "subject_vi": "画笔 – bút màu",
+  "draw_vi": "Một hàng bút màu (bút sáp/bút dạ) nhiều màu xếp đứng cạnh nhau: đỏ, cam, vàng, xanh lá, xanh dương, tím… đầu bút hướng lên.",
+  "must_vi": "Chỉ có bút, không có người vẽ (để khác tranh 画). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-chuang.svg",
+  "ratio": "5:3",
+  "subject_vi": "床 – chiếc giường",
+  "draw_vi": "Một chiếc giường đôi gọn gàng trong phòng ngủ sáng sủa: chăn trắng, hai cái gối, đầu giường gỗ, cây xanh nhỏ bên cạnh.",
+  "must_vi": "Giường TRỐNG, không có người, không có con vật (dùng cho câu đọc “床上有一只猫” → sai). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 26 Bài khóa 4 · Từ mới; HĐ 27 Kiểm tra từ: từ và tranh; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-kuaile.svg",
+  "ratio": "5:3",
+  "subject_vi": "快乐 – vui vẻ",
+  "draw_vi": "Ba bạn nhỏ (khác màu da, tóc) chụm đầu vào nhau, cười rạng rỡ, nhìn thẳng ra ngoài.",
+  "must_vi": "Cảm xúc vui sướng rõ ràng; không có bánh hay quà (để khác tranh 生日). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Kiểm tra từ: nhìn tranh chọn từ; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-hua.svg",
+  "ratio": "5:3",
+  "subject_vi": "画 / 画画 – vẽ tranh",
+  "draw_vi": "Một bé gái tóc buộc ngồi bên bàn, cầm bút màu vẽ lên tờ giấy lớn (vẽ một ngôi nhà, mặt trời); bên cạnh có lọ màu.",
+  "must_vi": "Đang trong động tác vẽ. Không có chữ trên giấy.",
+  "used_vi": "HĐ 4 Khởi động: cụm từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 27 Kiểm tra từ: từ và tranh; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-guo.svg",
+  "ratio": "5:3",
+  "subject_vi": "过 (过生日) – đón sinh nhật",
+  "draw_vi": "Một nhóm bạn trẻ đội mũ/vương miện giấy, cầm quà và bóng bay, đứng cười trong phòng trang trí dây cờ — không khí đang đón sinh nhật.",
+  "must_vi": "Phải thấy đây là buổi đón sinh nhật/lễ (mũ giấy, bóng bay). Không có bánh nến ở giữa (để khác 生日, 蛋糕). Không chữ.",
+  "used_vi": "HĐ 4 Khởi động: cụm từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-shufu.svg",
+  "ratio": "5:3",
+  "subject_vi": "舒服 – dễ chịu, thoải mái",
+  "draw_vi": "Một người đàn ông nằm ngả trên ghế bành êm trong phòng khách nhiều nắng, hai tay gối sau đầu, mắt nhắm, mặt thư thái.",
+  "must_vi": "Không phải giường (để khác 床). Không chữ.",
+  "used_vi": "HĐ 4 Khởi động: cụm từ và tranh; HĐ 26 Bài khóa 4 · Từ mới; HĐ 27 Kiểm tra từ: từ và tranh; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-dakai.svg",
+  "ratio": "5:3",
+  "subject_vi": "打开 (打开礼物) – mở quà",
+  "draw_vi": "Một cô gái tóc đen dài trong bếp đang mở nắp một hộp quà màu vàng thắt nơ, mặt vui mừng.",
+  "must_vi": "Nắp hộp đang mở dở. Không chữ.",
+  "used_vi": "HĐ 4 Khởi động: cụm từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Kiểm tra từ: nhìn tranh chọn từ; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-shengri.svg",
+  "ratio": "5:3",
+  "subject_vi": "生日 – sinh nhật",
+  "draw_vi": "Một chiếc bánh nhỏ có cây nến hình số trên đĩa, bên cạnh là mũ sinh nhật giấy, dây cờ trang trí và một hộp quà nhỏ.",
+  "must_vi": "Phải có nến số + mũ sinh nhật (để khác tranh 蛋糕 chỉ có bánh). KHÔNG viết chữ “生日” hay “Happy Birthday”.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-wang.svg",
+  "ratio": "5:3",
+  "subject_vi": "忘 – quên",
+  "draw_vi": "Một người đàn ông đứng trước cửa nhà đã đóng, một tay vỗ trán, mặt ngơ ngác; chùm chìa khóa nằm trên bàn bên trong (nhìn qua cửa sổ).",
+  "must_vi": "Cử chỉ vỗ trán “quên mất rồi”. Không chữ.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 13 Kiểm tra từ: nhìn tranh chọn từ; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-dangao.svg",
+  "ratio": "5:3",
+  "subject_vi": "蛋糕 – bánh gato",
+  "draw_vi": "Một chiếc bánh gato tròn hai tầng phủ kem trắng, trang trí dâu đỏ, đặt trên đĩa.",
+  "must_vi": "Chỉ có bánh, không nến, không mũ (để khác tranh 生日). Không chữ.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 13 Kiểm tra từ: nhìn tranh chọn từ; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "scene-t1.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 1: bố mẹ bàn quà sinh nhật cho con",
+  "draw_vi": "Buổi tối ở phòng khách. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) và Lưu Minh (nam ~40 tuổi, đeo kính) ngồi trên sofa nói chuyện; Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) đang giơ tay như gợi ý. Qua cửa phòng mở phía sau thấy Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) ngồi bàn chăm chú vẽ tranh.",
+  "must_vi": "Bố mẹ ở phía trước nói chuyện, con gái ở phía sau đang vẽ (không nghe thấy). Không chữ.",
+  "used_vi": "HĐ 8 Bài khóa 1; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "scene-t2.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 2: Tiểu Tuyết mở quà là hộp bút màu",
+  "draw_vi": "Phòng khách. Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) cầm hộp quà vừa mở, bên trong là hộp bút màu, mặt rất vui. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ), Lưu Minh (nam ~40 tuổi, đeo kính) đứng cạnh cười; Lưu Tiểu Minh (bé trai 6 tuổi) ghé nhìn. Dưới sàn có một con chó đen và một con mèo trắng.",
+  "must_vi": "Thấy rõ bút màu trong hộp; chó ĐEN, mèo TRẮNG. Không chữ.",
+  "used_vi": "HĐ 15 Bài khóa 2; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-chang.svg",
+  "ratio": "5:3",
+  "subject_vi": "长 – dài",
+  "draw_vi": "Hai sợi dây/ruy băng đặt song song trên nền trắng: một sợi rất DÀI kéo gần hết chiều ngang tranh, một sợi rất ngắn; một bàn tay chỉ vào sợi dài.",
+  "must_vi": "So sánh dài – ngắn rõ ràng; không dùng mì (để khác tranh mì sợi). Không chữ, không thước có số.",
+  "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-rou.svg",
+  "ratio": "5:3",
+  "subject_vi": "肉 – thịt",
+  "draw_vi": "Một đĩa thịt kho/thịt xào màu nâu bóng đặt trên bàn, có đôi đũa bên cạnh.",
+  "must_vi": "Chỉ có thịt, không có cá (để khác tranh 鱼). Không chữ.",
+  "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ Bài khóa 3; HĐ 27 Kiểm tra từ: từ và tranh; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-de.svg",
+  "ratio": "5:3",
+  "subject_vi": "地 – trợ từ (高高兴兴地玩)",
+  "draw_vi": "Hai bạn nhỏ nắm tay nhau chạy nhảy vui vẻ trên bãi cỏ công viên, miệng cười to, tóc bay — minh họa cụm 高高兴兴地玩 (vui vẻ chơi đùa).",
+  "must_vi": "Nhấn vào CÁCH chơi: rất vui vẻ. Không chữ.",
+  "used_vi": "HĐ 19 Bài khóa 3 · Từ mới"
+ },
+ {
+  "file": "scene-t3.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 3: bàn tiệc sinh nhật",
+  "draw_vi": "Bàn ăn tròn ở nhà: ở giữa là bát mì sợi dài và bánh gato lớn, xung quanh có đĩa cá, đĩa thịt và vài món khác. Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) đội mũ sinh nhật chắp tay vui mừng; Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ), Lưu Minh (nam ~40 tuổi, đeo kính) và Lưu Tiểu Minh (bé trai 6 tuổi) ngồi quanh bàn vỗ tay.",
+  "must_vi": "Phải thấy rõ: mì sợi dài, bánh gato, cá, thịt. Không chữ.",
+  "used_vi": "HĐ 22 Bài khóa 3; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "scene-t4.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 4: Vương Nhất Tuyết viết nhật ký",
+  "draw_vi": "Đêm muộn, trong phòng ngủ, Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi bàn viết vào cuốn sổ nhật ký dưới ánh đèn bàn, mỉm cười mệt mà vui. Trên bàn có tấm ảnh gia đình bốn người đang cười (ảnh chụp ở rạp phim hoặc bên bánh sinh nhật).",
+  "must_vi": "Không viết chữ đọc được trong sổ. Không chữ khác.",
+  "used_vi": "HĐ 29 Bài khóa 4"
+ },
+ {
+  "file": "scene-movie.svg",
+  "ratio": "5:3",
+  "subject_vi": "Cả nhà đi xem phim",
+  "draw_vi": "Trong rạp chiếu phim tối, màn hình sáng. Gia đình bốn người ngồi cạnh nhau: Lưu Minh (nam ~40 tuổi, đeo kính), Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) ôm hộp bỏng ngô, Lưu Tiểu Minh (bé trai 6 tuổi), Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ); mọi người nhìn lên màn hình, vẻ thích thú.",
+  "must_vi": "Cả bốn người, đang ở rạp phim. Không chữ trên màn hình.",
+  "used_vi": "HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "sp-desk.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói: bàn làm việc có máy tính, cốc, sách",
+  "draw_vi": "Một chiếc bàn trắng gần cửa sổ: máy tính xách tay đang mở, một cốc cà phê, một quyển sổ/sách mở và cây bút, một lọ hoa nhỏ, chậu cây nhỏ.",
+  "must_vi": "Phải có: máy tính, cốc, sách (+ vài đồ nhỏ khác) — đáp án 电脑、杯子、书什么的. Không có người. Không chữ.",
+  "used_vi": "HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu"
+ },
+ {
+  "file": "sp-relax.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói: tan làm về nhà nghỉ ngơi thoải mái",
+  "draw_vi": "Buổi tối, một người đàn ông trẻ mặc áo len ngồi ngả trên sofa cạnh lò sưởi, đeo tai nghe, mắt nhắm, mặt thư thái; bên cạnh có chồng sách nhỏ và cốc nước.",
+  "must_vi": "Là đàn ông (câu: 他舒舒服服地在家休息). Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu"
+ },
+ {
+  "file": "sp-noodles.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói: mì sợi dài (mì trường thọ)",
+  "draw_vi": "Cận cảnh những sợi mì tươi rất dài vắt qua một cây cán bột, rủ xuống chiếc đĩa xám; bên cạnh có vài bông lúa mì.",
+  "must_vi": "Sợi mì phải thật DÀI (đáp án 长长的). Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu"
+ },
+ {
+  "file": "scene-sleep.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bọn trẻ đi ngủ sớm",
+  "draw_vi": "Phòng ngủ trẻ em buổi tối, đèn ngủ nhỏ. Lưu Tiểu Tuyết (bé gái 13 tuổi, tóc buộc) và Lưu Tiểu Minh (bé trai 6 tuổi) nằm ngủ ngon trên giường (hai giường cạnh nhau hoặc chung một giường), đắp chăn, mặt mỉm cười. Ngoài cửa sổ là trời tối có trăng.",
+  "must_vi": "Hai đứa trẻ đang NGỦ trên giường. Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "ex-early.svg",
+  "ratio": "5:3",
+  "subject_vi": "Thầy giáo đến lớp từ sớm",
+  "draw_vi": "Một lớp học còn trống, chỉ có bàn ghế; ngoài cửa sổ trời vừa sáng. Thầy giáo trung niên cầm cặp sách bước vào cửa lớp. Đồng hồ trên tường chỉ 7 giờ.",
+  "must_vi": "Lớp học TRỐNG (chưa có học sinh), đồng hồ 7:00 — để thể hiện 早早地到了教室. Không chữ.",
+  "used_vi": "HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "sp-party.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói: mọi người mừng sinh nhật một chàng trai",
+  "draw_vi": "Một chàng trai tóc xoăn ngồi trước bánh sinh nhật có nến, cười; xung quanh 3–4 người bạn đứng chụm lại vỗ tay, hát, mặt rất vui.",
+  "must_vi": "Mọi người vui vẻ; chàng trai là người được mừng sinh nhật. Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu"
+ },
+ {
+  "file": "sp-roleplay.svg",
+  "ratio": "5:3",
+  "subject_vi": "Đóng vai: ba bạn mừng sinh nhật",
+  "draw_vi": "Ba học sinh trong lớp học: một bạn nam (được mừng sinh nhật) đội mũ giấy, hai bạn khác — một bạn đưa hộp quà, một bạn cầm bánh nhỏ có nến — đang nói chúc mừng.",
+  "must_vi": "Ba người; bong bóng lời thoại (nếu có) để TRỐNG. Không chữ.",
+  "used_vi": "HĐ 39 Nhìn tranh nói câu"
+ }
+]

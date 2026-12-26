@@ -1,0 +1,154 @@
+[
+ {
+  "file": "hero-call.svg",
+  "ratio": "5:3",
+  "subject_vi": "Ảnh bìa / Bài khóa 1: hai người gọi điện, Bắc Kinh nắng – nước ngoài có tuyết",
+  "draw_vi": "Tranh chia đôi theo đường chéo. Bên trái: Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi trên sofa trong căn hộ ở Bắc Kinh, áp điện thoại vào tai, mỉm cười; qua cửa sổ phía sau thấy trời xanh, nắng, các tòa nhà Bắc Kinh, cô ấy mặc thêm áo khoác mỏng (trời nắng nhưng hơi lạnh). Bên phải: Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) trong phòng ký túc xá ở nước ngoài, cầm điện thoại, quấn khăn len; qua cửa sổ thấy tuyết đang rơi dày, cây phủ trắng.",
+  "must_vi": "Bên Bắc Kinh: trời NẮNG (có mặt trời), không tuyết. Bên Gia Nguyệt: tuyết ĐANG rơi. Hai người đều đang nghe điện thoại. Không có chữ trong tranh.",
+  "used_vi": "HĐ 1 Ở đây lạnh hơn Bắc Kinh nhiều; HĐ 8 Bài khóa 1; HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu và đóng vai gọi điện"
+ },
+ {
+  "file": "w-ditie.svg",
+  "ratio": "5:3",
+  "subject_vi": "地铁 – tàu điện ngầm",
+  "draw_vi": "Sân ga tàu điện ngầm sạch sẽ, một đoàn tàu điện ngầm màu trắng – xanh đang dừng, cửa mở; vài hành khách bước lên. Có vạch vàng an toàn trên sân ga.",
+  "must_vi": "Nhìn rõ là tàu điện ngầm trong ga dưới đất (không phải tàu hỏa ngoài trời). Không có chữ/biển tên ga.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 6 Từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-qing.svg",
+  "ratio": "5:3",
+  "subject_vi": "晴 – trời nắng",
+  "draw_vi": "Bầu trời xanh trong, mặt trời to sáng chói, vài đám mây trắng nhỏ, phía dưới là ngọn cây xanh.",
+  "must_vi": "Phải có mặt trời và trời xanh, không mây đen, không mưa/tuyết. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-yin.svg",
+  "ratio": "5:3",
+  "subject_vi": "阴 – trời âm u, nhiều mây",
+  "draw_vi": "Thành phố bên bờ sông dưới bầu trời phủ kín mây xám dày, không thấy mặt trời, ánh sáng tối mờ.",
+  "must_vi": "Không có mặt trời, không mưa, không tuyết — chỉ mây xám kín trời (để phân biệt với 晴 và 下雪). Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 42 Phiếu kết thúc bài"
+ },
+ {
+  "file": "w-lou.svg",
+  "ratio": "5:3",
+  "subject_vi": "楼 – tòa nhà",
+  "draw_vi": "Vài tòa nhà cao tầng (chung cư/văn phòng) nhiều cửa sổ, nhìn từ dưới lên, trời chiều.",
+  "must_vi": "Chỉ có các tòa nhà, không có tàu/xe nổi bật. Không chữ.",
+  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "scene-t3-run.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 3: Lý Văn và Bạch Gia Nguyệt chạy bộ",
+  "draw_vi": "Lý Văn (nam, tóc đen, áo cam/xanh) và Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) mặc đồ thể thao đang chạy bộ cạnh nhau trên con đường trong công viên/khuôn viên trường, hai bên có cây xanh, trời nắng đẹp. Lý Văn chạy chậm lại, quay sang cười với Gia Nguyệt.",
+  "must_vi": "Hai người đang chạy bộ cùng nhau, trời nắng. Không có chữ.",
+  "used_vi": "HĐ 4 Khởi động 2: khảo sát nhỏ; HĐ 23 Bài khóa 3; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "w-shiqing.svg",
+  "ratio": "5:3",
+  "subject_vi": "事情 – việc, chuyện",
+  "draw_vi": "Một nhân viên văn phòng ngồi ở bàn làm việc chất đầy giấy tờ, điện thoại đang reo, nhiều tờ giấy nhớ dán quanh màn hình máy tính; người đó gãi đầu, bận rộn.",
+  "must_vi": "Thể hiện ý “nhiều việc phải làm”. Giấy nhớ chỉ có nét gạch, KHÔNG viết chữ.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-zheng.svg",
+  "ratio": "5:3",
+  "subject_vi": "正 – đang (ngay lúc này): tuyết đang rơi",
+  "draw_vi": "Một cô gái đứng trong phòng ấm nhìn ra cửa sổ; bên ngoài tuyết ĐANG rơi dày (bông tuyết đang bay trong không khí), trên bàn có đồng hồ.",
+  "must_vi": "Bông tuyết phải đang rơi giữa không trung (hành động đang diễn ra), không chỉ là tuyết phủ trên mặt đất. Không chữ.",
+  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-waimian.svg",
+  "ratio": "5:3",
+  "subject_vi": "外面 – bên ngoài",
+  "draw_vi": "Một cánh cửa nhà đang mở; trong nhà là phòng khách, một bạn nhỏ đứng ở ngưỡng cửa chỉ tay ra bên ngoài — ngoài cửa là sân, cây và con đường.",
+  "must_vi": "Phân biệt rõ trong nhà và bên ngoài; mũi tay chỉ ra ngoài. Không chữ.",
+  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1–2; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "scene-t2-snow.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 2: Vương Nhất Tuyết gọi điện cho Vương Nhất Phi, bên chỗ Nhất Phi có tuyết",
+  "draw_vi": "Tranh chia đôi. Bên trái: Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ở phòng khách nhà mình tại Bắc Kinh, cầm điện thoại, vẻ lo lắng dặn dò. Bên phải: Vương Nhất Phi (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) ở căn hộ nước ngoài, cầm điện thoại, sau lưng là laptop đang mở (dạy online); ngoài cửa sổ trời âm u, tuyết phủ trắng, ngoài sân có hai người tuyết nhỏ quàng khăn xanh và đỏ.",
+  "must_vi": "Chỗ Vương Nhất Phi có tuyết (tuyết phủ trên mặt đất, có người tuyết). Không có chữ trong tranh, màn hình laptop không có chữ.",
+  "used_vi": "HĐ 15 Bài khóa 2 (phần 1); HĐ 16 Bài khóa 2 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-congxiao.svg",
+  "ratio": "5:3",
+  "subject_vi": "从小 – từ nhỏ: bé chạy bộ cùng bố",
+  "draw_vi": "Một cậu bé khoảng 5–6 tuổi mặc đồ thể thao chạy bộ cạnh người bố trên đường công viên buổi sáng; cả hai cười vui.",
+  "must_vi": "Phải thấy rõ là trẻ nhỏ chạy cùng bố (gợi ý “từ nhỏ đã chạy bộ”). Không chữ.",
+  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Trò chơi lật thẻ: thời tiết và thành phố; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 36 Câu và tranh"
+ },
+ {
+  "file": "w-zhan.svg",
+  "ratio": "5:3",
+  "subject_vi": "站 – bến, ga, trạm",
+  "draw_vi": "Lối vào một ga tàu điện ngầm/trạm xe buýt: mái che, biển hiệu hình chữ M hoặc biểu tượng xe buýt (chỉ biểu tượng, không chữ), vài người đứng chờ.",
+  "must_vi": "Nhấn vào “nơi dừng/ga”, khác với tranh 地铁 (đoàn tàu). Biển hiệu chỉ có biểu tượng, KHÔNG có chữ.",
+  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "w-xiaoshihou.svg",
+  "ratio": "5:3",
+  "subject_vi": "小时候 – hồi nhỏ",
+  "draw_vi": "Một người lớn ngồi xem album ảnh; trang album mở ra là các ảnh của chính người đó khi còn bé (em bé, cậu bé đi học), người lớn mỉm cười hoài niệm.",
+  "must_vi": "Phải thấy rõ ảnh hồi bé của cùng một người. Không chữ.",
+  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+ },
+ {
+  "file": "w-hao.svg",
+  "ratio": "5:3",
+  "subject_vi": "好 – rất, thật (là): “好高啊！”",
+  "draw_vi": "Hai bạn nhỏ ngước nhìn một người đàn ông rất cao đứng bên cạnh, miệng há to vẻ ngạc nhiên thán phục.",
+  "must_vi": "Biểu cảm ngạc nhiên “cao quá!”. Không có bong bóng chữ.",
+  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
+ },
+ {
+  "file": "scene-t4-diary.svg",
+  "ratio": "5:3",
+  "subject_vi": "Bài khóa 4: Bạch Gia Nguyệt viết nhật ký",
+  "draw_vi": "Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi ở bàn học trong phòng buổi tối, đèn bàn sáng, đang viết vào cuốn nhật ký, mỉm cười. Phía trên đầu có một “bong bóng suy nghĩ” vẽ lại cảnh cô ấy và Lý Văn chạy bộ dưới trời nắng.",
+  "must_vi": "Trang nhật ký chỉ có nét gạch, KHÔNG viết chữ. Bong bóng suy nghĩ có cảnh chạy bộ trời nắng.",
+  "used_vi": "HĐ 29 Bài khóa 4; HĐ 33 Nghe câu: tranh nào?"
+ },
+ {
+  "file": "ex-singer.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 4: cô gái hát rất hay",
+  "draw_vi": "Một cô gái cầm micro hát trên sân khấu nhỏ, một tay giơ cao, cười tươi; khán giả phía dưới vỗ tay.",
+  "must_vi": "Thể hiện “hát hay” (khán giả vỗ tay, thích thú). Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai gọi điện"
+ },
+ {
+  "file": "ex-kids-run.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 3: em trai chạy nhanh hơn chị gái",
+  "draw_vi": "Trên bãi cỏ công viên, một cậu bé (em trai, ~6 tuổi, áo xanh) chạy phía trước, một cô bé (chị gái, ~8 tuổi, váy xanh nhạt) chạy theo phía sau cách khá xa.",
+  "must_vi": "Em trai PHẢI ở phía trước, chị gái ở phía sau (đáp án: 弟弟跑得比姐姐快). Chị gái lớn hơn em trai một chút. Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai gọi điện; HĐ 42 Phiếu kết thúc bài"
+ },
+ {
+  "file": "ex-brothers.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 1: hai anh em hồi nhỏ",
+  "draw_vi": "Ảnh cũ: hai anh em trai đứng nắm tay trên đường làng mùa thu — anh (~10 tuổi, áo len đen) cao hơn hẳn em (~6 tuổi, áo đỏ).",
+  "must_vi": "Người anh cao hơn em trai NHIỀU. Có thể vẽ khung như một tấm ảnh cũ (gợi ý “hồi nhỏ”). Không chữ.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu và đóng vai gọi điện"
+ },
+ {
+  "file": "ex-weather.svg",
+  "ratio": "5:3",
+  "subject_vi": "Nhìn tranh nói câu 2: dự báo thời tiết hôm nay – ngày mai",
+  "draw_vi": "Hai ô dự báo thời tiết màu xanh dương đặt cạnh nhau. Ô trái (hôm nay): biểu tượng mây có mưa và chút nắng, nhiệt độ 19°C. Ô phải (ngày mai): biểu tượng mặt trời, 26°C. Bên dưới mỗi ô ghi “今天” và “明天”.",
+  "must_vi": "BẮT BUỘC có số 19°C (trái) và 26°C (phải) và hai chữ 今天 / 明天 dưới ô — đây là dữ kiện của bài tập. Ngày mai nóng hơn.",
+  "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu và đóng vai gọi điện"
+ }
+]
