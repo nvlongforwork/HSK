@@ -51,6 +51,7 @@
     record: { en: "Record", vi: "Ghi âm" }, stopRec: { en: "Stop", vi: "Dừng" }, myVoice: { en: "My voice", vi: "Giọng của tôi" },
     noMic: { en: "Recording is not available on this device or the microphone was blocked.", vi: "Thiết bị không ghi âm được hoặc micro đang bị chặn." },
     allDone: { en: "All done!", vi: "Hoàn thành!" },
+    listenThenAnswer: { en: "Listen to the recording, then answer all the questions below.", vi: "Nghe đoạn ghi âm rồi trả lời tất cả các câu hỏi bên dưới." },
     predictDone: { en: "Prediction saved. Now listen.", vi: "Đã lưu dự đoán. Giờ hãy nghe." },
     predictRight: { en: "Your prediction was right!", vi: "Dự đoán của bạn đúng rồi!" },
     predictWrong: { en: "Scientists change their minds when they observe. Well done!", vi: "Quan sát giúp ta sửa dự đoán. Làm tốt lắm!" },
@@ -522,7 +523,53 @@
       chat);
   };
 
+  // Several questions about one shared recording (e.g. "Listen first"): show them all at once.
+  function quizAllAtOnce(a) {
+    const q0 = a.questions[0];
+    const box = h("div", { class: "body" });
+    function draw() {
+      let answered = 0, score = 0;
+      const player = speakBtn({ audio: q0.audio, zh: q0.tts }, { big: true });
+      const result = h("div", { class: "qa-result" });
+      const rows = a.questions.map((q, qi) => {
+        let firstTry = true, done = false;
+        const options = (q.shuffle === false ? q.options.map((o, i) => [o, i]) : shuffle(q.options.map((o, i) => [o, i])));
+        const explain = h("div", { class: "explain", style: { display: "none" } }, q.explain ? t(q.explain) : null);
+        const opts = h("div", { class: "options qa-options" }, options.map(([o, i]) => {
+          const b = h("button", { type: "button", class: "option" }, ...optionContent(o, { showPinyin: q.showPinyin !== false }));
+          b.addEventListener("click", () => {
+            if (done) return;
+            if (i === q.answer) {
+              done = true; answered++; if (firstTry) score++;
+              markCorrect(b); row.classList.add("done");
+              explain.style.display = q.explain ? "" : "none";
+              if (answered === a.questions.length) finish(score);
+            } else { firstTry = false; markWrong(b); }
+          });
+          return b;
+        }));
+        const row = h("div", { class: "card qa-row" },
+          h("div", { class: "qa-q" }, h("span", { class: "qa-num" }, String(qi + 1)),
+            h("div", {}, q.promptZh ? h("div", {}, zh(q.promptZh, "zh qa-zh"), q.promptPinyin ? h("div", {}, py(q.promptPinyin)) : null) : null, q.prompt ? t(q.prompt, "qa-tr") : null)),
+          opts, explain);
+        return row;
+      });
+      function finish(sc) {
+        const again = h("button", { type: "button", class: "btn ghost", html: ICON.reset }, t(UI.again));
+        again.addEventListener("click", draw);
+        result.replaceChildren(h("div", { class: "card summary qa-summary" }, starRow(sc, a.questions.length), h("div", { class: "score" }, `${sc} / ${a.questions.length}`), again));
+        setTimeout(() => { burst(result, true); sfx("win"); }, 150);
+      }
+      box.replaceChildren(h("div", { class: "question-box qa-player" }, player, h("div", { class: "grow" }, t(UI.listenThenAnswer, "prompt"))), h("div", { class: "qa-list" }, rows), result);
+      if (a.questions.some((q) => q.autoplay)) setTimeout(() => { if (box.isConnected && box.closest(".slide.active")) say({ audio: q0.audio, zh: q0.tts }, player); }, 350);
+    }
+    draw();
+    return box;
+  }
+
   R.quiz = (a) => {
+    const shared = a.questions.length > 1 && (a.questions[0].audio || a.questions[0].tts) && a.questions.every((q) => !q.image && !q.context && q.audio === a.questions[0].audio && q.tts === a.questions[0].tts);
+    if (shared) return quizAllAtOnce(a);
     let index = 0, score = 0, firstTry = true;
     const box = h("div", { class: "body" });
     function draw() {
