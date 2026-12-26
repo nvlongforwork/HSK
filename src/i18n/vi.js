@@ -39,7 +39,7 @@ const vi = {
   "HSK Level": "HSK Cấp",
   "Upper-Intermediate": "Trung cao cấp",
   "Intermediate": "Trung cấp",
-  "Elementary": "Cơ bản",
+  "Elementary": "Sơ cấp",
   "Beginner": "Nhập môn",
   "Advanced": "Cao cấp",
   "Mastery": "Thành thạo",

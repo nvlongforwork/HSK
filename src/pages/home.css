@@ -57,3 +57,4 @@
   .home-card-top { padding: 16px 20px; }
   .home-card-bottom { padding: 14px 20px; }
 }
+.home-page .home-grid > :nth-child(7):last-child { grid-column: 1 / -1; }

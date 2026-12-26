@@ -41,7 +41,7 @@ export default function Home() {
                 border: "1px solid rgba(212, 160, 23, 0.15)" }}>
               <div className="home-card-top">
                 <div style={cardPatternStyle} aria-hidden="true" />
-                <span className="home-card-number" aria-hidden="true">{level.id}</span>
+                <span className="home-card-number" aria-hidden="true">{level.number || level.id}</span>
                 <h3 className="home-card-title"><PinyinText>{level.titleZh}</PinyinText></h3>
                 <p className="home-card-subtitle">{t(level.titleEn)}</p>
               </div>
