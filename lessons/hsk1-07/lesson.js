@@ -3813,7 +3813,8 @@ window.LESSON = {
         ],
         "answers": "(1) C 课 · (2) B 十二点半, E 见 · (3) D 现在 · (4) A 医院. (Đáp án của câu 4: 刘明：晚上八点。)",
         "tip": "Các câu đọc bằng giọng tiếng Trung của máy (sách không có bản ghi phần bài tập)."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

@@ -3533,7 +3533,8 @@ window.LESSON = {
         ],
         "answers": "(1) B 在 · (2) E 能 · (3) A 哪儿 · (4) C 桌子 · (5) D 书店.",
         "tip": "Câu 5 trong sách: 白家月：我们去书店，你去吗？——李文：我现在有事，不能去。"
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

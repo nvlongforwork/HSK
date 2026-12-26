@@ -632,7 +632,7 @@ window.LESSON = {
       },
     },
     {
-      part: "D", minutes: 3, type: "wordbank",
+      part: "D", minutes: 3, type: "wordbank", reading: true,
       title: { zh: "阅读 第四部分：选词填空", en: "Choose the word", vi: "Chọn từ điền vào chỗ trống" },
       kind: { en: "HSK Reading 4", vi: "Đọc HSK – phần 4" },
       instruction: { en: "Tap a sentence, then tap the word that fills the gap.", vi: "Chạm vào một câu, rồi chạm vào từ phù hợp để điền." },

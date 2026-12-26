@@ -848,7 +848,7 @@
     const rows = a.items.map((it, i) => {
       const blank = h("span", { class: "blank wb-blank" }, "?");
       const row = h("div", { class: "wb-row" }, h("span", { class: "wb-n" }, String(i + 1)), h("div", { class: "grow" },
-        h("div", { class: "wb-sentence", lang: "zh-CN" }, it.before || "", blank, it.after || ""), t(it, "tr")), canSay(it) ? speakBtn({ ...it, zh: it.tts || (it.before || "") + it.answer + (it.after || "") }) : null);
+        h("div", { class: "wb-sentence", lang: "zh-CN" }, it.before || "", blank, it.after || ""), t(it, "tr")), canSay(it) && !a.reading ? speakBtn({ ...it, zh: it.tts || (it.before || "") + it.answer + (it.after || "") }) : null);
       pressable(row, () => { if (!done.has(i)) { current = i; focus(); } });
       row._blank = blank;
       return row;

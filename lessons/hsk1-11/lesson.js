@@ -3661,7 +3661,8 @@ window.LESSON = {
         ],
         "answers": "Theo sách: (1) C 去不去 · (2) E 正在 · (3) A 那里 / D 要 · (4) B 睡觉.",
         "tip": "Các câu đọc bằng giọng tiếng Trung của máy (sách không có bản ghi cho phần bài tập)."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

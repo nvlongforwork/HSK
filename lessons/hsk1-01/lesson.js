@@ -3492,7 +3492,8 @@ window.LESSON = {
           }
         ],
         "answers": "1 您 · 2 们 · 3 不客气 · 4 大家 · 5 再见."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

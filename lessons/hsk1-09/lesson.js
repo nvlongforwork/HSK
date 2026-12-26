@@ -3869,7 +3869,8 @@ window.LESSON = {
         ],
         "answers": "Sách (1): 椅子上有一只小猫，房间外是一只小狗 → E 椅子, A 是 · (2) D 今天上午 · (3) B 好听 · (4) C 在学校.",
         "tip": "房间 (căn phòng) đã học ở Bài 8."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

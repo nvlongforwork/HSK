@@ -3372,7 +3372,8 @@ window.LESSON = {
         ],
         "answers": "(1) 去, 买 · (2) 坐 · (3) 米饭 · (4) 多少.",
         "tip": "Câu đầy đủ đọc bằng giọng tiếng Trung của máy (không có trong bản ghi của sách)."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

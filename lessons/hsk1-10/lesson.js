@@ -3685,7 +3685,8 @@ window.LESSON = {
           }
         ],
         "answers": "Đáp án sách: (1) C 多少 · (2) A 杯子, E 块 · (3) D 这些 · (4) B 怎么样."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

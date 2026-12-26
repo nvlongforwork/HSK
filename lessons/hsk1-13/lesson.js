@@ -3544,7 +3544,8 @@ window.LESSON = {
         ],
         "answers": "Theo sách: (1) C 给 · (2) E 要 · (3) B 可以 / D 问题 · (4) A 一下.",
         "tip": "没问题 (không vấn đề gì) là cách nói mới; 热水 = nước nóng."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",

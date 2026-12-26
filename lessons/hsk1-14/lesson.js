@@ -3707,7 +3707,8 @@ window.LESSON = {
           }
         ],
         "answers": "(1) 了 · (2) 听见 · (3) 有的 · (4) 上学 … 都."
-      }
+      },
+      "reading": true
     },
     {
       "part": "D",
