@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240"><defs></defs><rect width="400" height="240" fill="#EEF7FF"/><path d="M0 190 Q200 176 400 190 V240 H0 Z" fill="#F6DFC0"/><g transform="translate(200 200) scale(3 3)">
-  <path d="M-13 -40 H13 L10 0 H-10 Z" fill="#EAF4FF" stroke="#BFD7EA" stroke-width="2"/>
-  <path d="M-12 -26 H12 L10 0 H-10 Z" fill="#9FD3F5" opacity=".7"/></g><path transform="translate(270 80) scale(0.8)" d="M0 -10 C1.5 -2 2 -1.5 10 0 C2 1.5 1.5 2 0 10 C-1.5 2 -2 1.5 -10 0 C-2 -1.5 -1.5 -2 0 -10Z" fill="#2FA4E7"/></svg>

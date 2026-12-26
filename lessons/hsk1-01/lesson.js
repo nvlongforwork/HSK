@@ -35,17 +35,17 @@ window.LESSON = {
     "wangyifei": {
       "zh": "王一飞",
       "pinyin": "Wáng Yīfēi",
-      "avatar": "img/avatar-teacher.svg"
+      "avatar": "img/avatar-teacher.webp"
     },
     "xiaoyu": {
       "zh": "小语",
       "pinyin": "Xiǎoyǔ",
-      "avatar": "img/avatar-xiaoyu.svg"
+      "avatar": "img/avatar-xiaoyu.webp"
     },
     "students": {
       "zh": "学生们",
       "pinyin": "xuéshēngmen",
-      "avatar": "img/avatar-students.svg"
+      "avatar": "img/avatar-students.webp"
     }
   },
   "words": [
@@ -58,7 +58,7 @@ window.LESSON = {
         "en": "hello",
         "vi": "xin chào"
       },
-      "img": "img/nihao.svg",
+      "img": "img/nihao.webp",
       "audio": "w-nihao"
     },
     {
@@ -70,7 +70,7 @@ window.LESSON = {
         "en": "everybody",
         "vi": "mọi người"
       },
-      "img": "img/dajia.svg",
+      "img": "img/dajia.webp",
       "audio": "w-dajia"
     },
     {
@@ -82,7 +82,7 @@ window.LESSON = {
         "en": "good; fine",
         "vi": "tốt; khỏe"
       },
-      "img": "img/hao.svg",
+      "img": "img/hao.webp",
       "audio": "w-hao"
     },
     {
@@ -94,7 +94,7 @@ window.LESSON = {
         "en": "student",
         "vi": "học sinh"
       },
-      "img": "img/xuesheng.svg",
+      "img": "img/xuesheng.webp",
       "audio": "w-xuesheng"
     },
     {
@@ -106,7 +106,7 @@ window.LESSON = {
         "en": "plural for people",
         "vi": "số nhiều (chỉ người)"
       },
-      "img": "img/men.svg",
+      "img": "img/men.webp",
       "audio": "w-men"
     },
     {
@@ -118,7 +118,7 @@ window.LESSON = {
         "en": "teacher",
         "vi": "giáo viên; thầy, cô"
       },
-      "img": "img/laoshi.svg",
+      "img": "img/laoshi.webp",
       "audio": "w-laoshi"
     },
     {
@@ -130,7 +130,7 @@ window.LESSON = {
         "en": "you (polite)",
         "vi": "ông, bà, thầy, cô… (kính trọng)"
       },
-      "img": "img/nin.svg",
+      "img": "img/nin.webp",
       "audio": "w-nin"
     },
     {
@@ -142,7 +142,7 @@ window.LESSON = {
         "en": "you (more than one)",
         "vi": "các bạn"
       },
-      "img": "img/nimen.svg",
+      "img": "img/nimen.webp",
       "audio": "w-nimen"
     },
     {
@@ -154,7 +154,7 @@ window.LESSON = {
         "en": "thank you",
         "vi": "cảm ơn"
       },
-      "img": "img/xiexie.svg",
+      "img": "img/xiexie.webp",
       "audio": "w-xiexie"
     },
     {
@@ -166,7 +166,7 @@ window.LESSON = {
         "en": "you're welcome",
         "vi": "không có gì"
       },
-      "img": "img/bukeqi.svg",
+      "img": "img/bukeqi.webp",
       "audio": "w-bukeqi"
     },
     {
@@ -178,7 +178,7 @@ window.LESSON = {
         "en": "classmate",
         "vi": "bạn học"
       },
-      "img": "img/tongxue.svg",
+      "img": "img/tongxue.webp",
       "audio": "w-tongxue"
     },
     {
@@ -190,7 +190,7 @@ window.LESSON = {
         "en": "goodbye",
         "vi": "tạm biệt"
       },
-      "img": "img/zaijian.svg",
+      "img": "img/zaijian.webp",
       "audio": "w-zaijian"
     },
     {
@@ -202,7 +202,7 @@ window.LESSON = {
         "en": "Ms. Wang (a name)",
         "vi": "cô Vương (tên riêng)"
       },
-      "img": "img/wanglaoshi.svg",
+      "img": "img/wanglaoshi.webp",
       "audio": "w-wanglaoshi"
     }
   ],
@@ -224,7 +224,7 @@ window.LESSON = {
         "en": "Tap the speech bubble, listen and say it together.",
         "vi": "Chạm vào bong bóng lời thoại, nghe rồi cùng nói theo."
       },
-      "image": "img/nihao.svg",
+      "image": "img/nihao.webp",
       "hello": {
         "zh": "你好！",
         "pinyin": "Nǐ hǎo!",
@@ -286,7 +286,7 @@ window.LESSON = {
             "en": "Wang Yifei — the teacher",
             "vi": "Vương Nhất Phi — cô giáo"
           },
-          "avatar": "img/avatar-teacher.svg",
+          "avatar": "img/avatar-teacher.webp",
           "audio": "w-wanglaoshi"
         },
         {
@@ -296,7 +296,7 @@ window.LESSON = {
             "en": "Xiaoyu — the AI assistant",
             "vi": "Tiểu Ngữ — trợ giảng AI"
           },
-          "avatar": "img/avatar-xiaoyu.svg",
+          "avatar": "img/avatar-xiaoyu.webp",
           "tts": "小语"
         },
         {
@@ -306,7 +306,7 @@ window.LESSON = {
             "en": "The students",
             "vi": "Các học sinh"
           },
-          "avatar": "img/avatar-students.svg",
+          "avatar": "img/avatar-students.webp",
           "tts": "学生们"
         }
       ],
@@ -796,13 +796,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/nihao.svg"
+              "img": "img/nihao.webp"
             },
             {
-              "img": "img/wanglaoshi.svg"
+              "img": "img/wanglaoshi.webp"
             },
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             }
           ],
           "answer": 0,
@@ -820,13 +820,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/wanglaoshi.svg"
+              "img": "img/wanglaoshi.webp"
             },
             {
-              "img": "img/nihao.svg"
+              "img": "img/nihao.webp"
             },
             {
-              "img": "img/dajia.svg"
+              "img": "img/dajia.webp"
             }
           ],
           "answer": 0,
@@ -956,7 +956,7 @@ window.LESSON = {
         "en": "Look at the picture. Who is talking? Tap each line to listen.",
         "vi": "Nhìn tranh. Ai đang nói? Chạm vào từng câu để nghe."
       },
-      "image": "img/scene-office.svg",
+      "image": "img/scene-office.webp",
       "scene": {
         "zh": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。",
         "en": "First day of school, in the office: Wang Yifei greets the AI assistant Xiaoyu.",
@@ -1409,7 +1409,7 @@ window.LESSON = {
         "en": "Listen. Find the polite word 您.",
         "vi": "Nghe. Tìm từ lịch sự 您."
       },
-      "image": "img/scene-class-hello.svg",
+      "image": "img/scene-class-hello.webp",
       "scene": {
         "zh": "开学第一天，课堂上，学生们学习打招呼用语。",
         "en": "First day of school, in class: the students learn how to greet people.",
@@ -1785,7 +1785,7 @@ window.LESSON = {
       "cards": [
         {
           "id": "c1",
-          "img": "img/xiaoyu.svg",
+          "img": "img/xiaoyu.webp",
           "label": {
             "en": "Xiaoyu",
             "vi": "Tiểu Ngữ"
@@ -1794,7 +1794,7 @@ window.LESSON = {
         },
         {
           "id": "c2",
-          "img": "img/kid.svg",
+          "img": "img/kid.webp",
           "label": {
             "en": "a classmate",
             "vi": "một bạn học"
@@ -1803,7 +1803,7 @@ window.LESSON = {
         },
         {
           "id": "c3",
-          "img": "img/elder.svg",
+          "img": "img/elder.webp",
           "label": {
             "en": "a grandpa",
             "vi": "một ông cụ"
@@ -1812,7 +1812,7 @@ window.LESSON = {
         },
         {
           "id": "c4",
-          "img": "img/laoshi.svg",
+          "img": "img/laoshi.webp",
           "label": {
             "en": "your teacher",
             "vi": "cô giáo"
@@ -1821,7 +1821,7 @@ window.LESSON = {
         },
         {
           "id": "c5",
-          "img": "img/three.svg",
+          "img": "img/three.webp",
           "label": {
             "en": "three classmates",
             "vi": "ba bạn học"
@@ -1830,7 +1830,7 @@ window.LESSON = {
         },
         {
           "id": "c6",
-          "img": "img/two.svg",
+          "img": "img/two.webp",
           "label": {
             "en": "two new friends",
             "vi": "hai bạn mới"
@@ -1924,7 +1924,7 @@ window.LESSON = {
             "audio": "w-nihao"
           },
           "b": {
-            "img": "img/nihao.svg"
+            "img": "img/nihao.webp"
           }
         },
         {
@@ -1933,7 +1933,7 @@ window.LESSON = {
             "audio": "w-laoshi"
           },
           "b": {
-            "img": "img/laoshi.svg"
+            "img": "img/laoshi.webp"
           }
         },
         {
@@ -1942,7 +1942,7 @@ window.LESSON = {
             "audio": "w-xiexie"
           },
           "b": {
-            "img": "img/xiexie.svg"
+            "img": "img/xiexie.webp"
           }
         },
         {
@@ -1951,7 +1951,7 @@ window.LESSON = {
             "audio": "w-zaijian"
           },
           "b": {
-            "img": "img/zaijian.svg"
+            "img": "img/zaijian.webp"
           }
         },
         {
@@ -1960,7 +1960,7 @@ window.LESSON = {
             "audio": "w-nin"
           },
           "b": {
-            "img": "img/nin.svg"
+            "img": "img/nin.webp"
           }
         },
         {
@@ -1969,7 +1969,7 @@ window.LESSON = {
             "audio": "w-dajia"
           },
           "b": {
-            "img": "img/dajia.svg"
+            "img": "img/dajia.webp"
           }
         }
       ],
@@ -2095,7 +2095,7 @@ window.LESSON = {
         "en": "Listen. How do they say thank you and goodbye?",
         "vi": "Nghe. Họ cảm ơn và tạm biệt thế nào?"
       },
-      "image": "img/scene-class-bye.svg",
+      "image": "img/scene-class-bye.webp",
       "scene": {
         "zh": "开学第一天，课堂上，学生们学习致谢语、告别语。",
         "en": "First day of school, in class: the students learn to say thank you and goodbye.",
@@ -2538,7 +2538,7 @@ window.LESSON = {
         {
           "audio": "w-laoshi",
           "autoplay": true,
-          "image": "img/laoshi.svg",
+          "image": "img/laoshi.webp",
           "answer": true,
           "explain": {
             "en": "老师 lǎoshī — teacher. ✓",
@@ -2548,7 +2548,7 @@ window.LESSON = {
         {
           "audio": "w-xiexie",
           "autoplay": true,
-          "image": "img/zaijian.svg",
+          "image": "img/zaijian.webp",
           "answer": false,
           "explain": {
             "en": "You heard 谢谢 (thank you); the picture shows 再见 (goodbye).",
@@ -2558,7 +2558,7 @@ window.LESSON = {
         {
           "audio": "w-dajia",
           "autoplay": true,
-          "image": "img/dajia.svg",
+          "image": "img/dajia.webp",
           "answer": true,
           "explain": {
             "en": "大家 dàjiā — everybody. ✓",
@@ -2568,7 +2568,7 @@ window.LESSON = {
         {
           "audio": "w-nin",
           "autoplay": true,
-          "image": "img/nimen.svg",
+          "image": "img/nimen.webp",
           "answer": false,
           "explain": {
             "en": "You heard 您 (polite you, one person); the picture shows 你们 (a group).",
@@ -2578,7 +2578,7 @@ window.LESSON = {
         {
           "audio": "w-zaijian",
           "autoplay": true,
-          "image": "img/zaijian.svg",
+          "image": "img/zaijian.webp",
           "answer": true,
           "explain": {
             "en": "再见 zàijiàn — goodbye. ✓",
@@ -2588,7 +2588,7 @@ window.LESSON = {
         {
           "audio": "w-xuesheng",
           "autoplay": true,
-          "image": "img/hao.svg",
+          "image": "img/hao.webp",
           "answer": false,
           "explain": {
             "en": "You heard 学生 (student); the picture shows 好 (good).",
@@ -2640,13 +2640,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/xiexie.svg"
+              "img": "img/xiexie.webp"
             },
             {
-              "img": "img/laoshi.svg"
+              "img": "img/laoshi.webp"
             },
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             }
           ],
           "answer": 0,
@@ -2664,13 +2664,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/laoshi.svg"
+              "img": "img/laoshi.webp"
             },
             {
-              "img": "img/hao.svg"
+              "img": "img/hao.webp"
             },
             {
-              "img": "img/nimen.svg"
+              "img": "img/nimen.webp"
             }
           ],
           "answer": 0,
@@ -2688,13 +2688,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             },
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             },
             {
-              "img": "img/xuesheng.svg"
+              "img": "img/xuesheng.webp"
             }
           ],
           "answer": 0,
@@ -2712,13 +2712,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             },
             {
-              "img": "img/tongxue.svg"
+              "img": "img/tongxue.webp"
             },
             {
-              "img": "img/hao.svg"
+              "img": "img/hao.webp"
             }
           ],
           "answer": 0,
@@ -2736,13 +2736,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/hao.svg"
+              "img": "img/hao.webp"
             },
             {
-              "img": "img/xuesheng.svg"
+              "img": "img/xuesheng.webp"
             },
             {
-              "img": "img/dajia.svg"
+              "img": "img/dajia.webp"
             }
           ],
           "answer": 0,
@@ -2795,13 +2795,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-office.svg"
+              "img": "img/scene-office.webp"
             },
             {
-              "img": "img/scene-class-bye.svg"
+              "img": "img/scene-class-bye.webp"
             },
             {
-              "img": "img/xiexie.svg"
+              "img": "img/xiexie.webp"
             }
           ],
           "answer": 0,
@@ -2819,13 +2819,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-class-bye.svg"
+              "img": "img/scene-class-bye.webp"
             },
             {
-              "img": "img/scene-office.svg"
+              "img": "img/scene-office.webp"
             },
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             }
           ],
           "answer": 0,
@@ -2843,13 +2843,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/xiexie.svg"
+              "img": "img/xiexie.webp"
             },
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             },
             {
-              "img": "img/dajia.svg"
+              "img": "img/dajia.webp"
             }
           ],
           "answer": 0,
@@ -2867,13 +2867,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/nimen.svg"
+              "img": "img/nimen.webp"
             },
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             },
             {
-              "img": "img/xuesheng.svg"
+              "img": "img/xuesheng.webp"
             }
           ],
           "answer": 0,
@@ -3106,7 +3106,7 @@ window.LESSON = {
         {
           "zh": "老师",
           "pinyin": "lǎoshī",
-          "image": "img/laoshi.svg",
+          "image": "img/laoshi.webp",
           "answer": true,
           "explain": {
             "en": "老师 = teacher. ✓",
@@ -3116,7 +3116,7 @@ window.LESSON = {
         {
           "zh": "再见",
           "pinyin": "zàijiàn",
-          "image": "img/xiexie.svg",
+          "image": "img/xiexie.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows 谢谢 (thank you).",
@@ -3126,7 +3126,7 @@ window.LESSON = {
         {
           "zh": "学生",
           "pinyin": "xuéshēng",
-          "image": "img/xuesheng.svg",
+          "image": "img/xuesheng.webp",
           "answer": true,
           "explain": {
             "en": "学生 = student. ✓",
@@ -3136,7 +3136,7 @@ window.LESSON = {
         {
           "zh": "您",
           "pinyin": "nín",
-          "image": "img/nimen.svg",
+          "image": "img/nimen.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows 你们 (a group).",
@@ -3146,7 +3146,7 @@ window.LESSON = {
         {
           "zh": "大家",
           "pinyin": "dàjiā",
-          "image": "img/dajia.svg",
+          "image": "img/dajia.webp",
           "answer": true,
           "explain": {
             "en": "大家 = everybody. ✓",
@@ -3156,7 +3156,7 @@ window.LESSON = {
         {
           "zh": "谢谢",
           "pinyin": "xièxie",
-          "image": "img/zaijian.svg",
+          "image": "img/zaijian.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows 再见 (goodbye).",
@@ -3207,13 +3207,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/xiexie.svg"
+              "img": "img/xiexie.webp"
             },
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             },
             {
-              "img": "img/dajia.svg"
+              "img": "img/dajia.webp"
             }
           ],
           "answer": 0,
@@ -3231,13 +3231,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/zaijian.svg"
+              "img": "img/zaijian.webp"
             },
             {
-              "img": "img/nihao.svg"
+              "img": "img/nihao.webp"
             },
             {
-              "img": "img/xiexie.svg"
+              "img": "img/xiexie.webp"
             }
           ],
           "answer": 0,
@@ -3255,13 +3255,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             },
             {
-              "img": "img/nimen.svg"
+              "img": "img/nimen.webp"
             },
             {
-              "img": "img/tongxue.svg"
+              "img": "img/tongxue.webp"
             }
           ],
           "answer": 0,
@@ -3279,13 +3279,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/dajia.svg"
+              "img": "img/dajia.webp"
             },
             {
-              "img": "img/nin.svg"
+              "img": "img/nin.webp"
             },
             {
-              "img": "img/laoshi.svg"
+              "img": "img/laoshi.webp"
             }
           ],
           "answer": 0,
@@ -3518,7 +3518,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "img/nihao.svg",
+          "image": "img/nihao.webp",
           "prompt": {
             "en": "You meet your classmate 小语.",
             "vi": "Bạn gặp bạn học Tiểu Ngữ."
@@ -3533,7 +3533,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/nin.svg",
+          "image": "img/nin.webp",
           "prompt": {
             "en": "You meet your friend's grandpa.",
             "vi": "Bạn gặp ông của bạn mình."
@@ -3548,7 +3548,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/xiexie.svg",
+          "image": "img/xiexie.webp",
           "prompt": {
             "en": "A friend gives you a present.",
             "vi": "Bạn bè tặng bạn một món quà."
@@ -3563,7 +3563,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-class-bye.svg",
+          "image": "img/scene-class-bye.webp",
           "prompt": {
             "en": "Class is over. Say goodbye to your teacher.",
             "vi": "Tan học. Chào tạm biệt cô giáo."
@@ -4079,7 +4079,7 @@ window.LESSON = {
           "answer": 0
         },
         {
-          "image": "img/nin.svg",
+          "image": "img/nin.webp",
           "prompt": {
             "en": "You meet your friend's grandpa. You say:",
             "vi": "Bạn gặp ông của bạn mình. Bạn nói:"
@@ -4101,7 +4101,7 @@ window.LESSON = {
           "answer": 0
         },
         {
-          "image": "img/xiexie.svg",
+          "image": "img/xiexie.webp",
           "prompt": {
             "en": "Someone says 谢谢 to you. You say:",
             "vi": "Ai đó nói 谢谢 với bạn. Bạn nói:"
@@ -4144,7 +4144,7 @@ window.LESSON = {
           "answer": 0
         },
         {
-          "image": "img/zaijian.svg",
+          "image": "img/zaijian.webp",
           "prompt": {
             "en": "Class is over. You say to your teacher:",
             "vi": "Tan học. Bạn nói với cô giáo:"
