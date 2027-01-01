@@ -1,0 +1,242 @@
+[
+  {
+    "file": "scene-t1-plane.svg",
+    "ratio": "5:3",
+    "subject_vi": "Ảnh bìa / Bài khóa 1: Bạch Gia Nguyệt và Lý Văn trò chuyện trên máy bay về Trung Quốc ăn Tết",
+    "draw_vi": "Trong khoang máy bay, 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím — nếu mặc áo len sọc đen trắng cũng được) ngồi cạnh cửa sổ, 李文 (nam ~25 tuổi, tóc đen, áo len xám/cam) ngồi ghế bên cạnh; hai người quay sang nói chuyện vui vẻ. Bong bóng suy nghĩ phía trên có hình đĩa sủi cảo, đèn lồng đỏ và pháo hoa.",
+    "must_vi": "Phải thấy rõ đang ở trên máy bay và chủ đề Tết. Không có chữ trong tranh.",
+    "used_vi": "HĐ 1 Tôi đã học được cách gói sủi cảo (Khởi động); HĐ 8 Bài khóa 1 (Đọc và đóng vai); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "avatar-zhangayi.svg",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung nhân vật: 张阿姨 (mẹ Lý Văn)",
+    "draw_vi": "Chân dung nửa người 张阿姨 (mẹ Lý Văn, ~55 tuổi, tóc ngắn uốn, đeo kính, áo len đỏ), mỉm cười hiền hậu, nền tròn màu nhạt như các chân dung HSK 1.",
+    "must_vi": "Cùng phong cách các ảnh chân dung nhân vật đã vẽ. Không có chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 15 Bài khóa 2 (Đọc và đóng vai); HĐ 21 Bài khóa 3 (Đọc và đóng vai)"
+  },
+  {
+    "file": "avatar-lishushu.svg",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung nhân vật: 李叔叔 (bố Lý Văn)",
+    "draw_vi": "Chân dung nửa người 李叔叔 (bố Lý Văn, ~58 tuổi, tóc ngắn muối tiêu, áo len đỏ sẫm), cười niềm nở, nền tròn màu nhạt như các chân dung HSK 1.",
+    "must_vi": "Cùng phong cách các ảnh chân dung nhân vật đã vẽ. Không có chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 15 Bài khóa 2 (Đọc và đóng vai)"
+  },
+  {
+    "file": "ex-baojiaozi.svg",
+    "ratio": "5:3",
+    "subject_vi": "Khởi động: 包饺子 – gói sủi cảo",
+    "draw_vi": "Cận cảnh hai bàn tay đang gấp mép một chiếc sủi cảo trên thớt rắc bột mì; bên cạnh là vỏ bánh tròn, bát nhân thịt và một hàng sủi cảo đã gói xong.",
+    "must_vi": "Phải thấy rõ hành động GÓI bánh (không phải đĩa sủi cảo đã luộc). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: phong tục ngày Tết (Khởi động); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "ex-hongbao.svg",
+    "ratio": "5:3",
+    "subject_vi": "Khởi động: 给红包 – mừng tuổi bằng bao lì xì",
+    "draw_vi": "Trong phòng khách ngày Tết, một ông cụ ngồi trên ghế đưa bao lì xì đỏ cho cậu bé khoảng 7 tuổi đang cúi chào; bà cụ đứng bên cười.",
+    "must_vi": "Bao lì xì màu đỏ phải nổi bật, người lớn đưa cho trẻ em. Không viết chữ lên bao lì xì (chỉ hoa văn vàng).",
+    "used_vi": "HĐ 3 Khởi động 1: phong tục ngày Tết (Khởi động); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "ex-guonianhao.svg",
+    "ratio": "5:3",
+    "subject_vi": "Khởi động: 说“过年好” – chúc Tết",
+    "draw_vi": "Trước cửa nhà dán câu đối đỏ (chỉ hoa văn), một gia đình hai thế hệ chắp tay (tay phải nắm, tay trái bọc ngoài) chúc Tết ông bà; mọi người mặc áo đỏ, cười tươi.",
+    "must_vi": "Cử chỉ chắp tay chúc Tết phải rõ. Câu đối chỉ vẽ hoa văn, KHÔNG viết chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: phong tục ngày Tết (Khởi động)"
+  },
+  {
+    "file": "ex-dasao.svg",
+    "ratio": "5:3",
+    "subject_vi": "Khởi động: 打扫房子 – dọn dẹp nhà cửa",
+    "draw_vi": "Một người phụ nữ đứng trên ghế thấp lau cửa sổ bằng khăn; trên sàn có xô nước, chổi; ngoài cửa sổ treo đèn lồng đỏ (chuẩn bị đón Tết).",
+    "must_vi": "Phải thấy rõ đang DỌN DẸP nhà. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: phong tục ngày Tết (Khởi động); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-lianhuan.svg",
+    "ratio": "5:3",
+    "subject_vi": "联欢 / 看春节联欢晚会 – liên hoan, xem Gala đón Xuân",
+    "draw_vi": "Cả gia đình (ông bà, bố mẹ, hai con) ngồi trên sofa xem ti vi; màn hình ti vi là sân khấu Gala rực rỡ với nhiều diễn viên múa và đèn màu; trên bàn có hoa quả, kẹo.",
+    "must_vi": "Màn hình ti vi là chương trình biểu diễn đông người, không có chữ đọc được.",
+    "used_vi": "HĐ 3 Khởi động 1: phong tục ngày Tết (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-zenyang.svg",
+    "ratio": "5:3",
+    "subject_vi": "怎样 – thế nào, ra sao (hỏi cách làm)",
+    "draw_vi": "Một cô gái cầm một vỏ bánh sủi cảo, nhìn nó với vẻ bối rối, trên đầu có dấu chấm hỏi lớn và hai mũi tên cong chỉ hai cách gấp khác nhau.",
+    "must_vi": "Diễn tả câu hỏi “làm thế nào?”. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-jieri.svg",
+    "ratio": "5:3",
+    "subject_vi": "节日 / 节 – ngày lễ, ngày tết",
+    "draw_vi": "Đường phố ngày lễ: đèn lồng đỏ treo thành hàng, múa lân, pháo hoa trên trời, người đi chơi đông vui.",
+    "must_vi": "Không khí lễ hội rõ ràng. Không có biển chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "w-dagai.svg",
+    "ratio": "5:3",
+    "subject_vi": "大概 – khoảng, có lẽ",
+    "draw_vi": "Một tờ lịch tháng; bảy tám ô ngày liên tiếp được khoanh bằng một vòng bút đỏ mờ hình bầu dục không rõ điểm đầu cuối; bên cạnh một người đàn ông đưa bàn tay nghiêng qua lại (cử chỉ “khoảng chừng”).",
+    "must_vi": "Diễn tả con số ước chừng, không chính xác. Không viết số trên vòng khoanh.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-shou.svg",
+    "ratio": "5:3",
+    "subject_vi": "收 – nhận",
+    "draw_vi": "Một cô gái trẻ cúi người, đưa HAI TAY nhận một hộp quà thắt nơ đỏ từ tay một người phụ nữ trung niên.",
+    "must_vi": "Phải thấy rõ hành động NHẬN bằng hai tay. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zong.svg",
+    "ratio": "5:3",
+    "subject_vi": "总 – luôn, lúc nào cũng",
+    "draw_vi": "Ba khung nhỏ nối nhau (sáng – trưa – tối, có mặt trời/mặt trăng): trong cả ba khung, cùng một cậu bé đều đang cầm sách đọc.",
+    "must_vi": "Cùng một người, cùng một việc ở cả ba thời điểm (ý “lúc nào cũng”). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-qi.svg",
+    "ratio": "5:3",
+    "subject_vi": "起 (说起) – nhắc đến",
+    "draw_vi": "Hai người phụ nữ trung niên ngồi uống trà; một người đang nói, trên đầu có bong bóng lời thoại vẽ hình một chàng trai trẻ (con trai bà); người kia lắng nghe.",
+    "must_vi": "Bong bóng chỉ có hình người, không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-kuangquanshui.svg",
+    "ratio": "5:3",
+    "subject_vi": "矿泉水 – nước khoáng",
+    "draw_vi": "Hai chai nước khoáng nhựa trong suốt, nắp xanh, nhãn màu xanh dương có hình núi tuyết (không có chữ), đặt trên bàn.",
+    "must_vi": "Phải là CHAI nước khoáng (không phải cốc nước). Nhãn không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-ganggang.svg",
+    "ratio": "5:3",
+    "subject_vi": "刚刚 – vừa mới",
+    "draw_vi": "Một cô gái vừa tắt video hướng dẫn trên điện thoại, tay kia cầm chiếc sủi cảo vừa gói xong, mặt hãnh diện; màn hình điện thoại còn hiện hình hai bàn tay gói bánh.",
+    "must_vi": "Diễn tả việc vừa mới xảy ra (vừa học xong). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ)"
+  },
+  {
+    "file": "scene-t2-visit.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: Bạch Gia Nguyệt chúc Tết bố mẹ Lý Văn",
+    "draw_vi": "Phòng khách trang trí Tết (đèn lồng đỏ, chữ 福 dán trên tường). 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím — nếu mặc áo len sọc đen trắng cũng được) đưa hộp quà bằng hai tay cho 张阿姨 (mẹ Lý Văn, ~55 tuổi, tóc ngắn uốn, đeo kính, áo len đỏ); 李叔叔 (bố Lý Văn, ~58 tuổi, tóc ngắn muối tiêu, áo len đỏ sẫm) đứng cạnh cười; 李文 (nam ~25 tuổi, tóc đen, áo len xám/cam) đứng phía sau. Trên bàn có đồ uống và chai nước khoáng.",
+    "must_vi": "Chữ 福 được phép; không có chữ nào khác.",
+    "used_vi": "HĐ 15 Bài khóa 2 (Đọc và đóng vai); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-bujiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "不久 – không lâu",
+    "draw_vi": "Một chiếc đồng hồ cát nhỏ chỉ còn một ít cát chảy; bên cạnh là bức ảnh chụp cả nhà đặt trong khung, như một kỷ niệm mới đây.",
+    "must_vi": "Diễn tả khoảng thời gian ngắn. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-fasheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "发生 – xảy ra",
+    "draw_vi": "Trên phố, một quả bóng vừa làm vỡ kính cửa sổ; vài người đi đường quay lại nhìn, ngạc nhiên (có dấu chấm than nhỏ).",
+    "must_vi": "Phải thấy rõ một sự việc vừa xảy ra. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ và tranh (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-gang.svg",
+    "ratio": "5:3",
+    "subject_vi": "刚 – vừa, mới (đến)",
+    "draw_vi": "Một chàng trai kéo vali bước vào một căn hộ mới còn đầy thùng các-tông chưa mở; anh ấy nhìn quanh, vẻ còn lạ lẫm.",
+    "must_vi": "Diễn tả việc vừa mới đến (vừa chuyển tới). Không có chữ trên thùng.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ và tranh (Kiểm tra từ)"
+  },
+  {
+    "file": "w-zhiyao.svg",
+    "ratio": "5:3",
+    "subject_vi": "只要 – chỉ cần",
+    "draw_vi": "Tranh chia đôi có mũi tên ở giữa: bên trái một cây non được tưới nước mỗi ngày (bình tưới), bên phải cây đó đã lớn và ra hoa.",
+    "must_vi": "Diễn tả điều kiện → kết quả. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ và tranh (Kiểm tra từ)"
+  },
+  {
+    "file": "w-biye.svg",
+    "ratio": "5:3",
+    "subject_vi": "毕业 – tốt nghiệp",
+    "draw_vi": "Một nhóm sinh viên mặc áo cử nhân đen, đội mũ vuông, cùng tung mũ lên trời trước giảng đường; ai cũng cười.",
+    "must_vi": "Áo và mũ tốt nghiệp phải rõ. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ và tranh (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "scene-t3-album.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: Bạch Gia Nguyệt và mẹ Lý Văn xem album ảnh",
+    "draw_vi": "Trên sofa, 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím — nếu mặc áo len sọc đen trắng cũng được) và 张阿姨 (mẹ Lý Văn, ~55 tuổi, tóc ngắn uốn, đeo kính, áo len đỏ) cùng xem một cuốn album ảnh lớn; trang album có tấm ảnh cả gia đình Lý Văn đứng ở sân bay với vali.",
+    "must_vi": "Tấm ảnh trong album phải thấy là cảnh sân bay, có cả nhà ba người. Không có chữ.",
+    "used_vi": "HĐ 21 Bài khóa 3 (Đọc và đóng vai); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-chusheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "出生 – ra đời, sinh ra",
+    "draw_vi": "Trong phòng bệnh viện sáng sủa, một người mẹ bế em bé sơ sinh quấn khăn trắng, người bố đứng cạnh cười hạnh phúc.",
+    "must_vi": "Em bé phải là trẻ sơ sinh. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-dongde.svg",
+    "ratio": "5:3",
+    "subject_vi": "懂得 – hiểu, hiểu được",
+    "draw_vi": "Một cậu học sinh đang đọc sách bỗng mắt sáng lên, tay giơ ngón trỏ; phía trên đầu có bóng đèn sáng.",
+    "must_vi": "Diễn tả “hiểu ra”. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-jianchi.svg",
+    "ratio": "5:3",
+    "subject_vi": "坚持 – kiên trì",
+    "draw_vi": "Một người chạy marathon mồ hôi nhễ nhại nhưng vẫn cố chạy tiếp trên đường dài; vạch đích ở phía xa.",
+    "must_vi": "Diễn tả sự cố gắng không bỏ cuộc. Không có chữ hay số trên áo.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-wancheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "完成 – hoàn thành",
+    "draw_vi": "Một cô gái đặt mảnh ghép cuối cùng vào bức tranh ghép hình lớn đã gần xong; bên cạnh là danh sách việc cần làm với tất cả ô đã được đánh dấu ✓.",
+    "must_vi": "Danh sách chỉ có dấu ✓ và gạch ngang, không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-mubiao.svg",
+    "ratio": "5:3",
+    "subject_vi": "目标 – mục tiêu",
+    "draw_vi": "Một mũi tên cắm trúng hồng tâm của bia bắn (các vòng đỏ – trắng); phía xa là lá cờ trên đỉnh núi.",
+    "must_vi": "Hình ảnh mục tiêu rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-fazhan.svg",
+    "ratio": "5:3",
+    "subject_vi": "发展 – phát triển (thành phố)",
+    "draw_vi": "Tranh chia đôi: bên trái một thị trấn nhỏ nhà thấp; bên phải cùng nơi đó nay là thành phố với nhiều nhà cao tầng hiện đại bên sông, trời xanh.",
+    "must_vi": "Hai nửa phải cho thấy cùng một nơi trước và sau khi phát triển. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "scene-t4-family.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: ảnh chụp chung và nhật ký của Bạch Gia Nguyệt",
+    "draw_vi": "李叔叔 (bố Lý Văn, ~58 tuổi, tóc ngắn muối tiêu, áo len đỏ sẫm), 张阿姨 (mẹ Lý Văn, ~55 tuổi, tóc ngắn uốn, đeo kính, áo len đỏ), 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím — nếu mặc áo len sọc đen trắng cũng được) và 李文 (nam ~25 tuổi, tóc đen, áo len xám/cam) ngồi cạnh nhau trên sofa trong phòng khách ngày Tết, cùng cười nhìn về phía trước như đang chụp ảnh; góc tranh có cuốn nhật ký mở và cây bút.",
+    "must_vi": "Bốn người, thứ tự từ trái sang: chú Lý, cô Trương, Gia Nguyệt, Lý Văn. Trang nhật ký chỉ có nét gạch, không có chữ.",
+    "used_vi": "HĐ 27 Bài khóa 4 (Đọc to); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  }
+]

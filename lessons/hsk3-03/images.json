@@ -1,0 +1,170 @@
+[
+  {
+    "file": "scene-t1-apartment.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1 / ảnh bìa: hai vợ chồng xem nhà trên điện thoại",
+    "draw_vi": "Phòng khách buổi tối. 刘明 (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi trắng) và 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi cạnh nhau trên sofa, cùng nhìn màn hình điện thoại 刘明 đang cầm; trên màn hình là ảnh một khu dân cư có nhà thấp tầng, cây xanh và một khu vườn nhỏ. 王一雪 chỉ tay vào màn hình, vẻ hài lòng.",
+    "must_vi": "Phải thấy rõ họ đang XEM NHÀ trên điện thoại (ảnh nhà/khu dân cư trên màn hình). Không có chữ, không có giá tiền.",
+    "used_vi": "HĐ 1 Khu dân cư này khá tốt; HĐ 8 Bài khóa 1; HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-kongtiao.svg",
+    "ratio": "5:3",
+    "subject_vi": "空调 – máy điều hòa",
+    "draw_vi": "Một máy điều hòa treo tường màu trắng đang chạy (có vài đường gió xanh nhạt thổi ra), một bàn tay cầm điều khiển từ xa hướng về máy.",
+    "must_vi": "Phải là máy điều hòa treo tường. Không có chữ hay số nhiệt độ.",
+    "used_vi": "HĐ 3 Khởi động 1: đồ vật trong nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu và chọn tranh; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-bingxiang.svg",
+    "ratio": "5:3",
+    "subject_vi": "冰箱 – tủ lạnh",
+    "draw_vi": "Một tủ lạnh hai cánh màu bạc đang mở cửa, bên trong sáng đèn và đầy đồ ăn: rau, trái cây, sữa, trứng.",
+    "must_vi": "Bên trong phải có NHIỀU đồ ăn (dùng cho câu “冰箱里有很多吃的东西”). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: đồ vật trong nhà; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 33 Nghe câu và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-xiyiji.svg",
+    "ratio": "5:3",
+    "subject_vi": "洗衣机 – máy giặt",
+    "draw_vi": "Một chiếc máy giặt cửa trước màu bạc/xám đặt trong góc phòng giặt, nhìn thấy quần áo trong lồng giặt qua cửa kính tròn.",
+    "must_vi": "Chỉ một máy giặt, rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: đồ vật trong nhà; HĐ 31 Nghe: đúng hay sai?"
+  },
+  {
+    "file": "w-deng.svg",
+    "ratio": "5:3",
+    "subject_vi": "灯 – đèn",
+    "draw_vi": "Một chiếc đèn bàn chao vải màu kem đang sáng ấm áp trong phòng tối.",
+    "must_vi": "Đèn phải đang sáng, nổi bật. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: đồ vật trong nhà; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 31 Nghe: đúng hay sai?"
+  },
+  {
+    "file": "w-huayuan.svg",
+    "ratio": "5:3",
+    "subject_vi": "花园 – vườn hoa, khu vườn",
+    "draw_vi": "Một khu vườn nhiều bồn hoa uốn lượn nhiều màu (đỏ, tím, vàng, trắng), có thảm cỏ xanh và lối đi nhỏ.",
+    "must_vi": "Phải là khu vườn (nhiều hoa trồng dưới đất), không phải bó hoa. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: đồ vật trong nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-banjia.svg",
+    "ratio": "5:3",
+    "subject_vi": "搬家 – chuyển nhà (cũng dùng cho 搬 – khuân đồ)",
+    "draw_vi": "Căn phòng chất đầy thùng giấy (thùng các-tông) đã dán băng keo; hai người đàn ông đang cùng khuân một thùng to ra cửa; ngoài cửa sổ thấy một chiếc xe tải chuyển nhà.",
+    "must_vi": "Phải thấy nhiều thùng giấy VÀ người đang khuân đồ (dùng cho cả 搬家 và 搬). Việc chuyển nhà CHƯA xong (còn nhiều thùng). Không có chữ trên thùng hay xe.",
+    "used_vi": "HĐ 4 Khởi động 2: nói về nhà của bạn; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 29 Bài khóa 4; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu và hoạt động nhóm"
+  },
+  {
+    "file": "w-guan.svg",
+    "ratio": "5:3",
+    "subject_vi": "关 – tắt, đóng (tắt đèn)",
+    "draw_vi": "Cận cảnh một bàn tay đang bấm công tắc đèn trên tường về vị trí TẮT; phía sau, căn phòng chuyển sang tối.",
+    "must_vi": "Phải thấy rõ hành động TẮT (công tắc, phòng tối đi). Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-dasao.svg",
+    "ratio": "5:3",
+    "subject_vi": "打扫 – quét dọn",
+    "draw_vi": "Trong một căn hộ mới còn trống (vài thùng giấy ở góc), một người phụ nữ đang lau sàn bằng cây lau nhà, bên cạnh có xô nước và chổi.",
+    "must_vi": "Phải thấy rõ hành động dọn dẹp trong nhà mới. Cũng dùng cho bài “nhìn tranh nói”. Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu và hoạt động nhóm"
+  },
+  {
+    "file": "w-ceng.svg",
+    "ratio": "5:3",
+    "subject_vi": "层 – tầng",
+    "draw_vi": "Mặt cắt một tòa nhà 3 tầng nhìn từ phía trước: mỗi tầng là một căn hộ có cửa sổ; tầng MỘT (tầng dưới cùng) được tô sáng màu vàng và có một khu vườn nhỏ ngay cạnh, hai tầng trên màu nhạt.",
+    "must_vi": "Bắt buộc: tầng dưới cùng nổi bật và có vườn nhỏ. Không viết số tầng, không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "scene-t2-kitchen.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: ở nhà mới, tủ lạnh không dùng được",
+    "draw_vi": "Bếp của căn nhà mới, nhiều đồ còn để trong túi. 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) tay ôm một túi rau và đồ ăn, nhìn tủ lạnh đang mở (bên trong tối, không có đèn); 刘明 (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi trắng) cúi xuống kiểm tra tủ lạnh. Trên trần đèn vẫn đang sáng dù là ban ngày.",
+    "must_vi": "Tủ lạnh mở nhưng tối (không hoạt động); đèn trần đang bật. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-xuyao.svg",
+    "ratio": "5:3",
+    "subject_vi": "需要 – cần",
+    "draw_vi": "Một người chạy bộ mệt mỏi, mồ hôi nhễ nhại, dừng lại cúi người; bong bóng suy nghĩ phía trên đầu vẽ một chai nước (ý: cần nước).",
+    "must_vi": "Bong bóng suy nghĩ chỉ có hình chai nước, không có chữ.",
+    "used_vi": "HĐ 18 坏了 nào?"
+  },
+  {
+    "file": "w-xinyongka.svg",
+    "ratio": "5:3",
+    "subject_vi": "信用卡 – thẻ tín dụng",
+    "draw_vi": "Cận cảnh hai bàn tay: một tay cầm chiếc thẻ ngân hàng (thẻ tín dụng màu xanh có chip vàng), tay kia đặt trên bàn phím máy tính xách tay, như đang mua hàng trên mạng.",
+    "must_vi": "Thẻ phải nổi bật. Cũng dùng cho Bài khóa 3 và bài “nhìn tranh nói”. Không có chữ hay số trên thẻ.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 22 Bài khóa 3 (phần 1); HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu và chọn tranh; HĐ 39 Nhìn tranh nói câu và hoạt động nhóm"
+  },
+  {
+    "file": "w-yinhang.svg",
+    "ratio": "5:3",
+    "subject_vi": "银行 – ngân hàng",
+    "draw_vi": "Mặt tiền một tòa nhà ngân hàng trang trọng: cột đá, cửa kính lớn, bên cạnh có máy rút tiền ATM; trên biển chỉ có biểu tượng đồng tiền xu (không chữ).",
+    "must_vi": "Người xem phải nhận ra là ngân hàng nhờ biểu tượng tiền và máy ATM. KHÔNG có chữ (không viết 银行, BANK).",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-huan2.svg",
+    "ratio": "5:3",
+    "subject_vi": "还 – trả lại",
+    "draw_vi": "Hai bạn sinh viên ở hành lang trường: một bạn hai tay đưa trả lại quyển sách cho bạn kia, cả hai mỉm cười; bạn nhận sách chìa tay ra nhận.",
+    "must_vi": "Phải thấy rõ hành động TRẢ LẠI đồ vật cho người khác. Không có chữ trên sách.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-ban.svg",
+    "ratio": "5:3",
+    "subject_vi": "办 – làm (thủ tục)",
+    "draw_vi": "Tại quầy giao dịch ngân hàng: một khách hàng ngồi trước quầy điền tờ đơn, nhân viên ngân hàng (áo vest, cà vạt) phía sau quầy mỉm cười đưa cho khách một chiếc thẻ mới.",
+    "must_vi": "Phải thấy đang làm thủ tục ở quầy (điền đơn, nhận thẻ). Không có chữ.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu và chọn tranh; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-xiaoqu.svg",
+    "ratio": "5:3",
+    "subject_vi": "小区 – khu dân cư",
+    "draw_vi": "Một con đường lát gạch đỏ trong khu dân cư mới: hai bên là dãy nhà thấp tầng (2–3 tầng) tường gạch, mỗi nhà có khoảng vườn nhỏ trước cửa, cây xanh và bụi hoa; có cổng khu dân cư và vài người đi dạo; xa xa thấy một siêu thị nhỏ.",
+    "must_vi": "Phải là một KHU có nhiều nhà, cây xanh (không phải một căn nhà riêng lẻ). Cũng dùng cho bài “nhìn tranh nói”. Không có chữ, không biển tên.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và hoạt động nhóm"
+  },
+  {
+    "file": "w-huanjing.svg",
+    "ratio": "5:3",
+    "subject_vi": "环境 – môi trường, khung cảnh xung quanh",
+    "draw_vi": "Khung cảnh xanh sạch quanh khu nhà ở: hồ nước trong, hàng cây xanh, thảm cỏ, đường đi bộ sạch sẽ, vài người già tập thể dục, trẻ em chơi; trời xanh.",
+    "must_vi": "Diễn tả rõ “môi trường tốt, sạch đẹp”. Không có chữ.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-zhi.svg",
+    "ratio": "5:3",
+    "subject_vi": "纸 – giấy",
+    "draw_vi": "Một xấp giấy trắng A4 xếp ngay ngắn trên bàn, tờ trên cùng hơi cong lên; bên cạnh là một cuộn giấy và vài tờ giấy màu.",
+    "must_vi": "Chỉ có giấy (trắng), không có chữ in trên giấy.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-huan.svg",
+    "ratio": "5:3",
+    "subject_vi": "换 – đổi, thay (đổi nhà)",
+    "draw_vi": "Hai ngôi nhà đứng cạnh nhau: bên trái một căn hộ cũ, nhỏ, tường bạc màu; bên phải một căn nhà mới sáng sủa. Một mũi tên cong lớn màu cam đi từ nhà cũ sang nhà mới; một gia đình ba người đang kéo va li đi theo mũi tên.",
+    "must_vi": "Phải thấy rõ ý “đổi từ cái cũ sang cái mới” (mũi tên từ nhà cũ sang nhà mới). Không có chữ.",
+    "used_vi": "HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-ting.svg",
+    "ratio": "5:3",
+    "subject_vi": "挺 – khá, rất (挺好的)",
+    "draw_vi": "Một người phụ nữ trẻ đứng trong căn hộ mới sáng sủa, nhìn quanh và giơ ngón tay cái, mỉm cười hài lòng (ý: “挺好的” – khá tốt).",
+    "must_vi": "Cử chỉ giơ ngón tay cái phải rõ. Không có chữ, không có bong bóng lời.",
+    "used_vi": "Thẻ từ vựng"
+  }
+]

@@ -3,8 +3,9 @@ import { useParams } from "react-router-dom";
 import hskLevels from "../data/hskLevels";
 import hsk1Lessons from "../data/hsk1";
 import hsk2Lessons from "../data/hsk2";
+import hsk3Lessons from "../data/hsk3";
 
-const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons };
+const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons, 3: hsk3Lessons };
 import BounceCard from "../components/BounceCard";
 import PinyinText from "../components/PinyinText";
 

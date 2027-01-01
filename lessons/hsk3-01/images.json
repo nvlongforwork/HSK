@@ -1,0 +1,194 @@
+[
+  {
+    "file": "w-xiangzi.svg",
+    "ratio": "5:3",
+    "subject_vi": "箱子 – va li, cái hòm (va li màu đen)",
+    "draw_vi": "Một chiếc va li kéo màu ĐEN đứng trên sàn sân bay, có tay kéo dựng lên và một thẻ hành lý nhỏ màu trắng buộc ở quai.",
+    "must_vi": "Va li phải màu ĐEN (bài tập dựa vào chi tiết này). Thẻ hành lý không có chữ đọc được.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-toufa.svg",
+    "ratio": "5:3",
+    "subject_vi": "头发 – tóc",
+    "draw_vi": "Nhìn từ phía sau: một cô gái có mái tóc đen dài, óng mượt, gợn sóng xõa qua vai tới giữa lưng.",
+    "must_vi": "Tóc là trọng tâm, chiếm gần hết khung tranh. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 31 Nghe và chọn tranh; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-shengao.svg",
+    "ratio": "5:3",
+    "subject_vi": "身高 – chiều cao",
+    "draw_vi": "Hai cậu bé đứng sát bức tường có vạch đo chiều cao (thước kẻ vạch trên tường), một bé thấp, một bé cao hơn hẳn; đỉnh đầu mỗi bé có vạch đánh dấu.",
+    "must_vi": "Phải thấy rõ thước đo chiều cao trên tường. Không ghi số hay chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 34 Đọc: đúng hay sai?; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-huzhao.svg",
+    "ratio": "5:3",
+    "subject_vi": "护照 – hộ chiếu",
+    "draw_vi": "Cận cảnh một bàn tay cầm cuốn hộ chiếu bìa màu đỏ sẫm, có hình quốc huy/biểu tượng tròn dập vàng trên bìa; bên cạnh là bàn tay khác đang nhận.",
+    "must_vi": "Chỉ có hộ chiếu (không có vé máy bay), dễ phân biệt với vé. Không có chữ đọc được trên bìa.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 4 Khởi động 2: em sẽ làm gì?; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "w-xingli.svg",
+    "ratio": "5:3",
+    "subject_vi": "行李 – hành lý",
+    "draw_vi": "Một chiếc xe đẩy hành lý ở sân bay chất đầy đồ: hai va li, một túi du lịch và một ba lô.",
+    "must_vi": "Phải thấy nhiều món hành lý khác nhau (không chỉ một va li). Không có chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: em sẽ làm gì?; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2"
+  },
+  {
+    "file": "w-yiwei.svg",
+    "ratio": "5:3",
+    "subject_vi": "以为 – tưởng (là)",
+    "draw_vi": "Một người đàn ông vỗ vai một người đứng quay lưng ở phố, tưởng là bạn mình; người kia quay lại thì là một người lạ. Bong bóng suy nghĩ trên đầu người đàn ông vẽ khuôn mặt người bạn kèm dấu tích, nhưng khuôn mặt thật là người khác; người đàn ông ngạc nhiên, ngượng ngùng.",
+    "must_vi": "Thể hiện ý “tưởng là A nhưng thực ra là B”. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-xiang.svg",
+    "ratio": "5:3",
+    "subject_vi": "像 – giống",
+    "draw_vi": "Hai bố con đứng cạnh nhau, khuôn mặt rất giống nhau (cùng kiểu tóc, cùng đôi mắt, cùng nụ cười), cùng tạo một tư thế; giữa hai người có dấu “=” nhỏ màu cam.",
+    "must_vi": "Hai người phải trông giống nhau rõ ràng. Chỉ có dấu =, không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-zhang.svg",
+    "ratio": "5:3",
+    "subject_vi": "长 – lớn lên, mọc",
+    "draw_vi": "Ba hình nhỏ từ trái sang phải trên cùng một khung: một mầm cây nhỏ → cây non → cây to nhiều lá; mũi tên cong màu xanh nối giữa các hình.",
+    "must_vi": "Thể hiện quá trình lớn lên theo thời gian. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-mi.svg",
+    "ratio": "5:3",
+    "subject_vi": "米 – mét",
+    "draw_vi": "Một chiếc thước dây màu vàng kéo dài ngang khung, một đoạn từ vạch 0 đến vạch 1 m được tô nổi bằng màu cam; đầu thước có hộp thước cuộn.",
+    "must_vi": "Chỉ được ghi số 0 và 1 trên thước (chỉ số, không có chữ 米).",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-shou.svg",
+    "ratio": "5:3",
+    "subject_vi": "瘦 – gầy",
+    "draw_vi": "Hai người đứng cạnh nhau: một người rất gầy, mảnh khảnh, đang thắt dây lưng quần rộng thùng thình; bên cạnh là một người đầy đặn hơn để so sánh.",
+    "must_vi": "Người gầy phải nổi bật là trọng tâm. Tránh vẽ chế giễu ngoại hình. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t1-sofa.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: Lưu Minh và Vương Nhất Tuyết ngồi sofa xem ảnh trên điện thoại",
+    "draw_vi": "Phòng khách buổi tối. 刘明 (nam ~40 tuổi, đeo kính, áo sơ mi trắng) và 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi cạnh nhau trên ghế sofa; 刘明 cầm điện thoại, ngón tay chỉ vào màn hình, vẻ thắc mắc; 王一雪 ghé nhìn, mỉm cười giải thích. Trên màn hình điện thoại là ảnh nhỏ một chàng trai cao gầy tóc đen ngắn đứng cạnh một cô gái tóc vàng xoăn.",
+    "must_vi": "Phải thấy hai vợ chồng cùng XEM ĐIỆN THOẠI (không phải xem ti vi). Không có chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-diu.svg",
+    "ratio": "5:3",
+    "subject_vi": "丢 – đánh mất",
+    "draw_vi": "Một cô gái đi trên phố, túi xách có lỗ thủng; chiếc ví vừa rơi xuống đất phía sau mà cô không biết, có vệt chuyển động nhỏ thể hiện vật đang rơi.",
+    "must_vi": "Phải thấy rõ đồ vật bị rơi/mất mà người đó không biết. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-zhongyao.svg",
+    "ratio": "5:3",
+    "subject_vi": "重要 – quan trọng",
+    "draw_vi": "Một người cầm một phong bì/tập tài liệu bằng hai tay, ôm chặt trước ngực một cách cẩn thận; trên phong bì có ngôi sao đỏ và dấu chấm than lớn.",
+    "must_vi": "Diễn tả đồ vật rất quan trọng (ngôi sao, dấu chấm than). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-zhaoji.svg",
+    "ratio": "5:3",
+    "subject_vi": "着急 – sốt ruột, lo lắng",
+    "draw_vi": "Một cô gái đứng ở sân bay, tay ôm đầu, mặt lo lắng, giọt mồ hôi trên trán, nhìn quanh tìm kiếm; bên cạnh là băng chuyền hành lý trống.",
+    "must_vi": "Vẻ mặt phải sốt ruột rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-fuwutai.svg",
+    "ratio": "5:3",
+    "subject_vi": "服务台 – quầy dịch vụ (sân bay)",
+    "draw_vi": "Quầy dịch vụ ở sân bay: một nhân viên nữ mặc đồng phục đứng sau quầy, mỉm cười, giơ tay giúp; một hành khách đứng trước quầy đưa hộ chiếu và mô tả đồ bị mất; trên quầy có biểu tượng dấu chấm hỏi “?” (biểu tượng thông tin).",
+    "must_vi": "Chỉ dùng biểu tượng “?”, KHÔNG viết chữ 服务台 hay “Information”.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu và chọn tranh; HĐ 34 Đọc: đúng hay sai?; HĐ 35 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai; HĐ 42 Phiếu kết thúc bài"
+  },
+  {
+    "file": "scene-t2-baggage.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: ở băng chuyền hành lý, Gia Nguyệt sốt ruột tìm va li",
+    "draw_vi": "Khu nhận hành lý sân bay: băng chuyền chạy với vài chiếc va li nhiều màu (không có chiếc màu đen). 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) đứng cạnh băng chuyền, vẻ lo lắng, tay chỉ vào băng chuyền; 李文 (nam ~20 tuổi, rất cao ~1m8, dáng gầy, tóc đen ngắn) mặc áo khoác đen đứng bên cạnh, tay cầm hộ chiếu và vé máy bay, đang trấn an cô.",
+    "must_vi": "Trên băng chuyền KHÔNG có va li màu đen. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-yinggai.svg",
+    "ratio": "5:3",
+    "subject_vi": "应该 – nên; chắc là",
+    "draw_vi": "Một bạn học sinh nhìn đồng hồ trên tường đã 7 giờ 50, vội vàng đeo cặp chuẩn bị chạy đi; bong bóng suy nghĩ vẽ hình trường học và đồng hồ 8 giờ (ý “nên đi ngay”).",
+    "must_vi": "Đồng hồ chỉ cần kim, không có chữ. Thể hiện ý “nên làm gì”.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh"
+  },
+  {
+    "file": "w-zhongjian.svg",
+    "ratio": "5:3",
+    "subject_vi": "中间 – ở giữa",
+    "draw_vi": "Ba người đứng thành một hàng chụp ảnh; người đứng Ở GIỮA mặc áo đỏ nổi bật, hai người hai bên mặc áo màu xám.",
+    "must_vi": "Người ở giữa phải khác màu, nổi bật. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-duan.svg",
+    "ratio": "5:3",
+    "subject_vi": "短 – ngắn",
+    "draw_vi": "Hai chiếc bút chì đặt song song trên bàn: một chiếc rất dài, một chiếc rất NGẮN; chiếc ngắn được khoanh tròn màu cam.",
+    "must_vi": "Nhấn vào vật NGẮN. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-nianqing.svg",
+    "ratio": "5:3",
+    "subject_vi": "年轻 – trẻ",
+    "draw_vi": "Một nhóm ba bạn trẻ khoảng 20 tuổi, ăn mặc năng động, cười đùa trong công viên, một người cầm ván trượt.",
+    "must_vi": "Phải thấy rõ là người trẻ tuổi. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "scene-t3-arrival.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: sảnh đến sân bay – Lưu Minh và Vương Nhất Tuyết đón người",
+    "draw_vi": "Sảnh đến sân bay đông người. Ở phía trước, 刘明 (nam ~40 tuổi, đeo kính, áo sơ mi trắng) và 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) đứng Ở GIỮA lối ra, 王一雪 giơ tay chỉ về phía cửa ra. Ở cửa ra, 李文 (nam ~20 tuổi, rất cao ~1m8, dáng gầy, tóc đen ngắn) mặc ÁO ĐEN, tóc đen NGẮN, cao hơn hẳn mọi người, đang kéo va li đen; ngay SAU lưng cậu là 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) đang vẫy tay.",
+    "must_vi": "Bắt buộc: Lý Văn cao, mặc áo đen, tóc ngắn; Gia Nguyệt ở SAU Lý Văn; vợ chồng Lưu Minh đứng ở giữa. Không có chữ (biển sân bay chỉ có biểu tượng máy bay).",
+    "used_vi": "HĐ 22 Bài khóa 3; HĐ 32 Nghe câu và chọn tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "w-faxian.svg",
+    "ratio": "5:3",
+    "subject_vi": "发现 – phát hiện",
+    "draw_vi": "Một cậu bé cúi xuống nhìn dưới gầm ghế sofa và phát hiện ra chiếc chìa khóa bị mất; mắt mở to ngạc nhiên, có tia sáng lấp lánh quanh chìa khóa.",
+    "must_vi": "Phải thể hiện khoảnh khắc “tìm thấy / phát hiện ra”. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-bujian.svg",
+    "ratio": "5:3",
+    "subject_vi": "不见 – không thấy nữa, biến mất",
+    "draw_vi": "Một cô gái đứng cạnh bàn, chỉ vào chỗ trống trên bàn nơi chiếc điện thoại từng để (vẽ đường viền nét đứt hình điện thoại), mặt bối rối, dấu chấm hỏi trên đầu.",
+    "must_vi": "Chỗ đồ vật biến mất vẽ bằng nét đứt. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-dai.svg",
+    "ratio": "5:3",
+    "subject_vi": "带 – mang; dẫn (đi)",
+    "draw_vi": "Một người mẹ nắm tay cậu con trai nhỏ dẫn đi trên vỉa hè tới trường, tay kia mang túi đồ; cậu bé đeo ba lô.",
+    "must_vi": "Thể hiện ý dẫn ai đó đi / mang theo. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh"
+  }
+]

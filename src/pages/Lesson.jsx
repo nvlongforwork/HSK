@@ -3,8 +3,9 @@ import { Link, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/useLanguage";
 import hsk1Lessons from "../data/hsk1";
 import hsk2Lessons from "../data/hsk2";
+import hsk3Lessons from "../data/hsk3";
 
-const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons };
+const LESSONS_BY_LEVEL = { 1: hsk1Lessons, 2: hsk2Lessons, 3: hsk3Lessons };
 import PinyinText from "../components/PinyinText";
 import "./lesson.css";
 

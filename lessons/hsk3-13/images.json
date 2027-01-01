@@ -1,0 +1,210 @@
+[
+  {
+    "file": "scene-t4-neighbors.svg",
+    "ratio": "5:3",
+    "subject_vi": "Trang bìa + Bài khóa 4: uống trà ở nhà hàng xóm người Anh",
+    "draw_vi": "Phòng khách ấm cúng buổi tối. 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi trên sofa cùng vợ chồng người Anh (~60 tuổi; chồng tóc bạc, râu ngắn, áo len xanh; vợ tóc vàng búi, áo len kem); trên bàn có ấm trà, ba tách trà đen và đĩa bánh. Trên tường sau lưng là một tấm bản đồ thế giới lớn có nhiều chấm đỏ. Đồng hồ treo tường chỉ khoảng 12 giờ.",
+    "must_vi": "Phải thấy: ba người vừa uống trà vừa trò chuyện, bản đồ thế giới có chấm đỏ trên tường. Không có chữ.",
+    "used_vi": "HĐ 1 Hàng xóm mới của tôi đến từ Anh; HĐ 26 Nhìn tranh nói: vừa… vừa…; HĐ 29 Bài khóa 4; HĐ 33 Nghe câu và chọn tranh; HĐ 39 Nhìn tranh nói câu và thảo luận nhóm"
+  },
+  {
+    "file": "avatar-tongshi.svg",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung: đồng nghiệp của 杨同乐 (同事)",
+    "draw_vi": "Chân dung vuông nửa người: nam ~30 tuổi người Trung Quốc, đội mũ lưỡi trai xanh, áo khoác xám, cười nhẹ; nền tròn màu nhạt như các chân dung nhân vật khác.",
+    "must_vi": "Cùng phong cách với chân dung HSK 1. Không có chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật"
+  },
+  {
+    "file": "w-panzi.svg",
+    "ratio": "5:3",
+    "subject_vi": "盘子 – cái đĩa",
+    "draw_vi": "Một chiếc đĩa sứ trắng viền hoa văn xanh lam, tròn, nhìn hơi nghiêng từ trên xuống, đặt trên bàn gỗ; đĩa trống.",
+    "must_vi": "Chỉ một cái đĩa trống, rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 20 Kiểm tra từ: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 19 Bài khóa 3 · Từ mới"
+  },
+  {
+    "file": "w-linju.svg",
+    "ratio": "5:3",
+    "subject_vi": "邻居 – hàng xóm",
+    "draw_vi": "Hai cánh cửa căn hộ cạnh nhau ở hành lang chung cư; hai người phụ nữ (một trẻ, một lớn tuổi) đứng ở cửa nhà mình, quay sang chào nhau, một người đưa đĩa hoa quả cho người kia.",
+    "must_vi": "Phải thấy rõ hai nhà sát cạnh nhau và hai người ở hai cửa. Không có số nhà hay chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "scene-t1-restaurant.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: 杨同乐 mời đồng nghiệp ăn ở quán cơm miền Nam",
+    "draw_vi": "Trong một nhà hàng, bàn tròn trải khăn đỏ. 杨同乐 (nam ~30 tuổi, tóc ngắn, áo sơ mi xanh) cầm thực đơn, cười, tay mời; 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi cạnh xem thực đơn; đồng nghiệp (nam ~30 tuổi, đội mũ lưỡi trai xanh, áo khoác xám) ngồi bên phải. Trên bàn có ấm trà và chén.",
+    "must_vi": "Ba người ở bàn ăn, 杨同乐 đang mời gọi món. Thực đơn chỉ có hình món ăn, không có chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu và chọn tranh; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-fangxin.svg",
+    "ratio": "5:3",
+    "subject_vi": "放心 – yên tâm",
+    "draw_vi": "Một người mẹ đang lo lắng nhìn đồng hồ; người bố đặt tay lên vai bà, giơ ngón cái, mỉm cười trấn an; vẻ mặt người mẹ dịu lại.",
+    "must_vi": "Diễn tả rõ “đừng lo, yên tâm”. Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-jiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "酒 – rượu",
+    "draw_vi": "Một chai rượu vang đỏ và hai ly rượu có rượu đỏ đặt trên bàn, bên cạnh là một bình rượu gốm kiểu Trung Quốc nhỏ.",
+    "must_vi": "Phải nhìn ra là rượu (chai, ly rượu). Không có nhãn chữ trên chai.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 31 Nghe: đúng hay sai?; HĐ 35 Đọc: đúng hay sai?; HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-fang.svg",
+    "ratio": "5:3",
+    "subject_vi": "放 – đặt, để",
+    "draw_vi": "Một bàn tay đang đặt một chai nước ngọt vào ngăn tủ lạnh đang mở; mũi tên cong chỉ từ tay vào trong tủ.",
+    "must_vi": "Phải thấy rõ hành động ĐẶT vật vào một chỗ. Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-jia.svg",
+    "ratio": "5:3",
+    "subject_vi": "加 – thêm",
+    "draw_vi": "Bàn ăn đã có hai đĩa thức ăn; một nhân viên phục vụ đang đặt thêm đĩa thứ ba (đĩa gà) lên bàn; có dấu “+” nhỏ màu xanh cạnh đĩa mới.",
+    "must_vi": "Phải thấy rõ hành động thêm một món vào những món đã có. Chỉ có dấu +, không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 32 Nghe và chọn tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "scene-t2-fridge.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: 刘明 và 王一雪 chuẩn bị đón khách, cạnh tủ lạnh",
+    "draw_vi": "Bếp/phòng ăn sạch sẽ. 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) (váy hồng nhạt) cầm đĩa hoa quả, nhìn quanh tìm đồ; 刘明 (nam ~40 tuổi, đeo kính) đứng cạnh tủ lạnh hai cánh màu trắng, tay chỉ vào tủ lạnh. Trên bàn ăn đã bày sẵn bát đĩa; góc phòng có loa nhạc nhỏ.",
+    "must_vi": "Phải thấy tủ lạnh và 刘明 chỉ vào đó. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu và chọn tranh; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-yibian.svg",
+    "ratio": "5:3",
+    "subject_vi": "一边……一边…… – vừa… vừa…",
+    "draw_vi": "Một cô gái ngồi ở bàn, một tay cầm bánh mì đang ăn, tay kia cầm bút viết vào vở; hai hành động diễn ra cùng lúc.",
+    "must_vi": "Phải thấy rõ HAI hành động làm CÙNG LÚC. Không có chữ.",
+    "used_vi": "HĐ 20 Kiểm tra từ: tranh nào?; HĐ 26 Nhìn tranh nói: vừa… vừa…; HĐ 19 Bài khóa 3 · Từ mới"
+  },
+  {
+    "file": "scene-t3-party.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: tiệc sinh nhật của 刘小明, nhận bảng vẽ và bút vẽ",
+    "draw_vi": "Phòng khách trang trí bóng bay và dây cờ nhiều màu; trên bàn có bánh gato có nến. 刘小明 (bé trai 6 tuổi) đội mũ sinh nhật, vui sướng mở hộp quà có một bảng vẽ nhỏ và hộp bút vẽ; 杨同乐 (nam ~30 tuổi, tóc ngắn, áo sơ mi xanh) đứng cạnh cười; 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cầm một chồng đĩa đi tới.",
+    "must_vi": "Phải thấy: bé trai mở quà là bảng vẽ + bút vẽ, bánh gato, 王一雪 cầm đĩa. Không có chữ (không viết Happy Birthday).",
+    "used_vi": "HĐ 22 Bài khóa 3; HĐ 33 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-ditu.svg",
+    "ratio": "5:3",
+    "subject_vi": "地图 – bản đồ; 点 – chấm (dùng chung)",
+    "draw_vi": "Một tấm bản đồ thế giới treo trên tường, có khoảng 8–10 chấm đỏ nổi bật ở nhiều châu lục (châu Âu, châu Á, châu Mỹ…).",
+    "must_vi": "Chấm đỏ phải to, rõ (tranh dùng cho cả 地图 và 点). Không có chữ, không có tên nước.",
+    "used_vi": "HĐ 31 Nghe: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-dongfang.svg",
+    "ratio": "5:3",
+    "subject_vi": "东方 – phương Đông",
+    "draw_vi": "Bình minh: mặt trời đỏ mọc lên sau dãy núi và mái chùa kiểu phương Đông; góc tranh có la bàn nhỏ với mũi tên đỏ chỉ về phía mặt trời (hướng đông).",
+    "must_vi": "La bàn chỉ dùng hình mũi tên, không có chữ E/东.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-yingguo.svg",
+    "ratio": "5:3",
+    "subject_vi": "英国 – nước Anh",
+    "draw_vi": "Cảnh London: tháp đồng hồ Big Ben, xe buýt hai tầng màu đỏ và buồng điện thoại đỏ; một lá cờ Anh nhỏ bay trên cột.",
+    "must_vi": "Phải nhận ra ngay là nước Anh. Không có chữ.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-wenhua.svg",
+    "ratio": "5:3",
+    "subject_vi": "文化 – văn hóa",
+    "draw_vi": "Một bàn bày các vật văn hóa Trung Quốc: bút lông và nghiên mực trên giấy đỏ, bộ ấm chén trà, một chiếc đèn lồng đỏ, quạt giấy; phía sau là bức tranh thủy mặc núi non.",
+    "must_vi": "Nhiều vật văn hóa truyền thống. Không có chữ đọc được (giấy đỏ để trống).",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-zuoke.svg",
+    "ratio": "5:3",
+    "subject_vi": "做客 – đến chơi nhà, làm khách",
+    "draw_vi": "Trước cửa một căn nhà: hai người bạn trẻ (một nam, một nữ) cầm hộp quà và túi hoa quả đang gõ cửa/bấm chuông, vẻ vui vẻ; cửa đang hé mở.",
+    "must_vi": "Phải thấy rõ khách mang quà đến nhà người khác. Không có chữ, không có biển số nhà.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 39 Nhìn tranh nói câu và thảo luận nhóm; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-qingke.svg",
+    "ratio": "5:3",
+    "subject_vi": "请客 – mời, đãi (trả tiền bữa ăn)",
+    "draw_vi": "Cuối bữa ăn ở nhà hàng: một người đàn ông giơ tay ngăn bạn, tay kia đưa thẻ/điện thoại thanh toán cho nhân viên, vẻ “để tôi trả”; hai người bạn ngồi cười.",
+    "must_vi": "Phải thấy rõ một người trả tiền cho cả nhóm. Không có chữ, không có số tiền.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-butong.svg",
+    "ratio": "5:3",
+    "subject_vi": "不同 – khác nhau",
+    "draw_vi": "Hai quả táo đặt cạnh nhau: một quả đỏ to, một quả xanh nhỏ; giữa hai quả có dấu ≠ lớn.",
+    "must_vi": "Hai vật cùng loại nhưng khác rõ (màu, cỡ). Chỉ có dấu ≠, không có chữ.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-zuofa.svg",
+    "ratio": "5:3",
+    "subject_vi": "做法 – cách làm (món ăn)",
+    "draw_vi": "Cùng một con cá, hai cách nấu đặt cạnh nhau: bên trái cá hấp trong đĩa với hành gừng; bên phải cá kho/chiên sốt đỏ; giữa hai đĩa có hình dấu mũi tên hai chiều.",
+    "must_vi": "Phải là CÙNG một loại cá nhưng HAI cách làm khác nhau. Không có chữ.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-gandao.svg",
+    "ratio": "5:3",
+    "subject_vi": "感到 – cảm thấy",
+    "draw_vi": "Một cô gái đứng giữa phố cổ Trung Quốc (đèn lồng đỏ, mái ngói cong), đặt tay lên ngực, mắt sáng lên, ngạc nhiên thích thú; quanh đầu có vài ngôi sao nhỏ lấp lánh.",
+    "must_vi": "Diễn tả cảm xúc bên trong (thấy thú vị, thích thú). Không có chữ.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-laizi.svg",
+    "ratio": "5:3",
+    "subject_vi": "来自 – đến từ",
+    "draw_vi": "Một du khách kéo vali đi ra từ cổng sân bay; phía sau là hình quả địa cầu nhỏ với một đường bay nét đứt nối từ châu Âu đến Trung Quốc.",
+    "must_vi": "Phải thấy ý “từ nơi khác đến”. Không có chữ hay tên nước.",
+    "used_vi": "HĐ 32 Nghe và chọn tranh; HĐ 27 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "w-nanfang.svg",
+    "ratio": "5:3",
+    "subject_vi": "南方 – phương Nam, miền Nam",
+    "draw_vi": "Bản đồ Trung Quốc đơn giản (chỉ đường viền) có la bàn nhỏ ở góc; nửa DƯỚI (miền Nam) tô màu cam, có hình cây dừa/ruộng lúa nhỏ; nửa trên để trắng; mũi tên chỉ xuống.",
+    "must_vi": "Chỉ tô nổi nửa dưới (Nam). Không có chữ (kể cả chữ N/S trên la bàn thì chỉ dùng hình mũi tên).",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-beifang.svg",
+    "ratio": "5:3",
+    "subject_vi": "北方 – phương Bắc, miền Bắc",
+    "draw_vi": "Cùng bản đồ Trung Quốc đơn giản như tranh 南方; lần này nửa TRÊN (miền Bắc) tô màu xanh dương, có hình bông tuyết và bánh bao nhỏ; nửa dưới để trắng; mũi tên chỉ lên.",
+    "must_vi": "Chỉ tô nổi nửa trên (Bắc); cùng khung bản đồ với tranh 南方 để so sánh. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-dehua.svg",
+    "ratio": "5:3",
+    "subject_vi": "的话 – nếu… thì",
+    "draw_vi": "Tranh chia đôi bằng mũi tên: bên trái là mặt trời rực rỡ (điều kiện: trời đẹp); mũi tên sang bên phải: một bạn trẻ đeo ba lô đang leo núi, vui vẻ.",
+    "must_vi": "Phải đọc được quan hệ “nếu trời đẹp → thì đi leo núi” nhờ mũi tên. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-zhidao.svg",
+    "ratio": "5:3",
+    "subject_vi": "直到 – cho đến (khi)",
+    "draw_vi": "Hai người bạn ngồi trò chuyện ở bàn có tách trà; ngoài cửa sổ trời tối, có trăng; đồng hồ treo tường chỉ hơn 12 giờ, cạnh đó là biểu tượng thời gian trôi (vòng mũi tên).",
+    "must_vi": "Đồng hồ phải chỉ quá nửa đêm (khoảng 12:10) để thấy “mãi đến hơn 12 giờ”. Không có chữ.",
+    "used_vi": "HĐ 27 Bài khóa 4 · Từ mới"
+  }
+]

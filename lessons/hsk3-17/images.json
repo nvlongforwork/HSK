@@ -1,0 +1,202 @@
+[
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1 (và ảnh bìa): hành lang trước văn phòng thầy Lý",
+    "draw_vi": "Hành lang khu giảng đường trường trung học, bên phải là cửa gỗ văn phòng giáo viên (có ô kính), cuối hành lang là cầu thang. 刘小雪 (nữ 13 tuổi, tóc buộc đuôi ngựa, áo đồng phục trắng) dừng lại trước cửa văn phòng, tay chỉ vào cửa; cậu bạn cùng lớp của Tiểu Tuyết (nam ~13 tuổi, tóc đen ngắn, đeo kính gọng đen, áo đồng phục trắng, đeo ba lô) vẫn bước tiếp về phía cầu thang, tay gãi đầu, vẻ lo lắng.",
+    "must_vi": "Phải thấy cả cửa văn phòng và cầu thang; cậu bạn đang đi tiếp về phía cầu thang. Không có biển chữ trên cửa.",
+    "used_vi": "HĐ 1 Tôi phải học hỏi nhiều từ những người nghiêm túc (Khởi động); HĐ 8 Bài khóa 1 (Đọc và đóng vai); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-shengqi.svg",
+    "ratio": "5:3",
+    "subject_vi": "生气 – tức giận",
+    "draw_vi": "Trong bếp, người mẹ chống nạnh, mặt đỏ, cau mày nhìn cậu con trai nhỏ vừa làm đổ cốc sữa ra sàn; cậu bé cúi đầu. Trên đầu người mẹ có vài nét “bốc khói” kiểu truyện tranh.",
+    "must_vi": "Người mẹ phải đang GIẬN rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: cảm xúc và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "w-haipa.svg",
+    "ratio": "5:3",
+    "subject_vi": "害怕 – sợ",
+    "draw_vi": "Một cô gái trẻ co người lùi lại, hai tay đưa lên che nửa mặt, mắt mở to sợ hãi khi nhìn thấy một con nhện to trên tường.",
+    "must_vi": "Biểu cảm SỢ phải rõ ràng (khác với tức giận, lo lắng). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: cảm xúc và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-rongyi.svg",
+    "ratio": "5:3",
+    "subject_vi": "容易 – dễ",
+    "draw_vi": "Một cậu bé ~7 tuổi đứng trước bảng con, vừa xếp xong một bộ xếp hình chỉ có 4 miếng to, giơ ngón cái, vẻ rất thoải mái; bên cạnh là hộp xếp hình nhỏ.",
+    "must_vi": "Thể hiện việc rất DỄ (ít miếng, làm nhanh, vẻ nhẹ nhõm). Không có chữ hay số.",
+    "used_vi": "HĐ 3 Khởi động 1: cảm xúc và tranh (Khởi động); HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-xiang.svg",
+    "ratio": "5:3",
+    "subject_vi": "向 – về phía, hướng về",
+    "draw_vi": "Ở công viên, một em bé ~4 tuổi dang tay chạy về phía mẹ đang ngồi xổm dang tay đón; trên mặt đất có mũi tên cam nhỏ chỉ từ em bé tới người mẹ.",
+    "must_vi": "Phải rõ hướng chuyển động VỀ PHÍA người mẹ. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-changjian.svg",
+    "ratio": "5:3",
+    "subject_vi": "常见 – thường thấy, phổ biến",
+    "draw_vi": "Đường phố thành phố Trung Quốc buổi sáng: rất nhiều người (6–8 người) đạp xe đạp công cộng giống nhau trên làn đường dành cho xe đạp — một cảnh rất thường thấy.",
+    "must_vi": "Phải thấy NHIỀU người cùng làm một việc bình thường. Không có chữ, không biển hiệu.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-congming.svg",
+    "ratio": "5:3",
+    "subject_vi": "聪明 – thông minh",
+    "draw_vi": "Một cậu bé ~8 tuổi vừa giải xong khối rubik, giơ lên cười tự hào; trên đầu có một bóng đèn sáng; bạn bên cạnh nhìn với vẻ thán phục.",
+    "must_vi": "Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-renwei.svg",
+    "ratio": "5:3",
+    "subject_vi": "认为 – cho rằng",
+    "draw_vi": "Trong một buổi thảo luận nhóm quanh bàn, một cô gái giơ một ngón tay, tự tin nói ý kiến của mình; ba bạn khác lắng nghe, một bạn gật đầu. Bong bóng lời nói của cô gái chỉ có hình bóng đèn.",
+    "must_vi": "Thể hiện việc NÊU Ý KIẾN, quan điểm. Bong bóng không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-daochu.svg",
+    "ratio": "5:3",
+    "subject_vi": "到处 – khắp nơi",
+    "draw_vi": "Một căn phòng bừa bộn: đồ chơi, sách, quần áo, giấy nằm khắp nơi — trên sàn, trên giường, trên bàn, trên ghế, cả trên nóc tủ; một con mèo ngồi giữa đống đồ.",
+    "must_vi": "Đồ vật phải ở MỌI chỗ trong phòng. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-jixu.svg",
+    "ratio": "5:3",
+    "subject_vi": "继续 – tiếp tục",
+    "draw_vi": "Một vận động viên chạy đường dài mồ hôi nhễ nhại, mệt nhưng vẫn tiếp tục chạy; phía sau là đoạn đường đã chạy, phía trước con đường còn dài, khán giả hai bên cổ vũ.",
+    "must_vi": "Thể hiện việc vẫn TIẾP TỤC làm dù mệt. Không có chữ hay số trên áo.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-tongyi.svg",
+    "ratio": "5:3",
+    "subject_vi": "同意 – đồng ý",
+    "draw_vi": "Phòng khách: bố mẹ ngồi trên ghế sofa mỉm cười gật đầu, người bố giơ ngón cái; cô con gái tuổi teen đứng trước mặt, cầm một tờ giấy, vui mừng nhảy lên.",
+    "must_vi": "Rõ là bố mẹ gật đầu ĐỒNG Ý. Tờ giấy không có chữ đọc được.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-youguan.svg",
+    "ratio": "5:3",
+    "subject_vi": "有关 – có liên quan",
+    "draw_vi": "Trong thư viện, một bạn trẻ đứng trước một kệ sách; cả kệ đó đều là sách có hình máy tính/bàn phím/chuột trên bìa, bạn ấy đang rút ra một quyển. Kệ bên cạnh là sách có hình con vật.",
+    "must_vi": "Bìa sách chỉ có hình (máy tính, con vật), không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: Bạch Gia Nguyệt gặp Trần Thiên Trung ở cửa phòng đọc",
+    "draw_vi": "Cửa phòng đọc của thư viện trường đại học (cửa kính, bên trong thấy các kệ sách và bàn đọc). 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngạc nhiên, một tay chỉ vào bạn; 陈天中 (nam người Thái, tóc đen ngắn, áo xanh) ôm vài quyển sách, mỉm cười.",
+    "must_vi": "Phải thấy rõ là thư viện. Không có biển chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (Đọc và đóng vai); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-guanji.svg",
+    "ratio": "5:3",
+    "subject_vi": "关机 – tắt máy",
+    "draw_vi": "Cận cảnh một chiếc điện thoại di động màn hình ĐEN (đã tắt), biểu tượng pin rỗng màu đỏ nhỏ ở góc; một ngón tay đang nhấn nút nguồn bên cạnh máy.",
+    "must_vi": "Màn hình phải TỐI, khác hẳn điện thoại đang sáng. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 42 Phiếu kết thúc bài (Kiểm tra cuối bài)"
+  },
+  {
+    "file": "w-qiantian.svg",
+    "ratio": "5:3",
+    "subject_vi": "前天 – hôm kia",
+    "draw_vi": "Một tờ lịch tuần có 7 ô ngày (chỉ có số ngày 1–7); ô “hôm nay” (số 5) được khoanh tròn xanh; một mũi tên cong màu đỏ lùi lại HAI ô, ô số 3 được tô đỏ.",
+    "must_vi": "Phải lùi đúng HAI ngày so với hôm nay. Chỉ có số, không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-biru.svg",
+    "ratio": "5:3",
+    "subject_vi": "比如 – ví dụ như",
+    "draw_vi": "Cô giáo đứng cạnh bảng, tay chỉ vào ba hình nhỏ dán trên bảng (quả táo, quả chuối, quả cam) bên dưới một hình giỏ hoa quả to — minh họa “ví dụ như”.",
+    "must_vi": "Một nhóm chung (giỏ hoa quả) + các ví dụ cụ thể. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-youyong.svg",
+    "ratio": "5:3",
+    "subject_vi": "有用 – có ích, hữu ích",
+    "draw_vi": "Trời mưa to ở bến xe buýt: một người mở chiếc ô, không bị ướt, mỉm cười; người bên cạnh không có ô bị ướt sũng, nhìn chiếc ô với vẻ thèm muốn.",
+    "must_vi": "Thể hiện đồ vật HỮU ÍCH. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: Lý Văn và Trần Thiên Trung trò chuyện trong khuôn viên trường",
+    "draw_vi": "Khuôn viên trường đại học có cây xanh và dãy nhà phía sau. 李文 (nam, tóc đen, áo sơ mi xanh nhạt) cầm điện thoại đang sáng, chỉ vào màn hình; 陈天中 (nam người Thái, tóc đen ngắn, áo xanh) cầm điện thoại màn hình tối (hết pin), đang nghe bạn nói.",
+    "must_vi": "Điện thoại của Thiên Trung phải TỐI màn hình. Không có chữ.",
+    "used_vi": "HĐ 22 Bài khóa 3 (Đọc và đóng vai); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-huida.svg",
+    "ratio": "5:3",
+    "subject_vi": "回答 – trả lời",
+    "draw_vi": "Trong lớp học, cô giáo chỉ tay về phía một học sinh; em học sinh đứng dậy tự tin nói câu trả lời, các bạn khác quay lại lắng nghe. Bong bóng lời nói của em để trống.",
+    "must_vi": "Phải rõ là đang TRẢ LỜI (cô hỏi – trò đáp), khác với giơ tay hỏi. Bong bóng không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zhiyou.svg",
+    "ratio": "5:3",
+    "subject_vi": "只有 – chỉ có",
+    "draw_vi": "Một cánh cửa có ổ khóa lớn; trước cửa là chùm 6 chìa khóa xám, chỉ có MỘT chìa màu vàng phát sáng đang cắm vừa ổ khóa (dấu ✓ xanh), các chìa khác có dấu ✗ nhỏ.",
+    "must_vi": "Thể hiện DUY NHẤT một điều kiện (một chìa) mở được. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zhenzheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "真正 – thật sự",
+    "draw_vi": "Một cô gái đứng giữa nhiều món đồ (đàn guitar, quả bóng rổ, máy ảnh, cây cọ vẽ); cô ôm chặt cây cọ vẽ và bảng màu vào lòng, mắt sáng lên, những trái tim đỏ nhỏ bay quanh — thứ cô THẬT SỰ yêu thích.",
+    "must_vi": "Một món đồ phải nổi bật là thứ được thật sự yêu thích. Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-nanti.svg",
+    "ratio": "5:3",
+    "subject_vi": "难题 – vấn đề khó",
+    "draw_vi": "Một sinh viên ngồi ở bàn, hai tay ôm đầu trước một tờ giấy lớn vẽ mê cung rối rắm; trên đầu có nhiều dấu hỏi to nhỏ.",
+    "must_vi": "Không có chữ.",
+    "used_vi": "HĐ 25 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "sp-walk.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô gái một mình đi về phía xa",
+    "draw_vi": "Buổi trưa, một cô gái đeo túi màu vàng đi một mình trên con đường trong khuôn viên, quay lưng lại người xem, đi xa dần về phía cổng trường.",
+    "must_vi": "Cô gái phải quay lưng, đi MỘT MÌNH, đang đi XA. Không có chữ.",
+    "used_vi": "HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "sp-card.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô gái sắp đi du học",
+    "draw_vi": "Một cô gái trẻ tóc nâu cười tươi, giơ lên một tấm vé máy bay (chỉ có hình máy bay nhỏ trên vé), phía sau là chiếc vali và ba lô đã sắp xếp sẵn.",
+    "must_vi": "Vé không có chữ đọc được.",
+    "used_vi": "HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "sp-meeting.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: buổi họp giới thiệu du học",
+    "draw_vi": "Một hội trường nhỏ: người diễn giả đứng trên bục nói; màn chiếu phía sau chỉ có hình quả địa cầu và máy bay; phía dưới các sinh viên ngồi nghe, quay lưng về phía người xem.",
+    "must_vi": "Màn chiếu chỉ có hình, không có chữ.",
+    "used_vi": "HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  }
+]

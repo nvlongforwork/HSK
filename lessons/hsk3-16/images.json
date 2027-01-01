@@ -1,0 +1,242 @@
+[
+  {
+    "file": "scene-t3-pandas.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3 / ảnh bìa: cả nhà xem hai chú gấu trúc ở nhà gấu trúc",
+    "draw_vi": "Trong nhà gấu trúc của vườn thú (kính lớn, cây tre xanh). Phía sau kính có hai gấu trúc lớn (lông trắng, tai – quanh mắt – tay chân màu đen): một con đứng dậy há miệng tìm đồ ăn giữa đống lá tre; con bên cạnh nằm cuộn tròn quay mặt đi như đang ngủ. Phía trước kính: 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cầm điện thoại chuẩn bị chụp ảnh, 刘小雪 (nữ 13 tuổi, tóc buộc) chỉ tay vào con gấu trúc đang đứng, 刘小明 (nam 6 tuổi) áp mặt vào kính thích thú.",
+    "must_vi": "Phải có đúng HAI gấu trúc: một con đứng há miệng, một con nằm không thấy mặt. Không có chữ hay biển tên.",
+    "used_vi": "HĐ 1 Tôi nghe nói có những chú gấu trúc đã ra nước ngoài (Khởi động); HĐ 21 Bài khóa 3 (Đọc và đóng vai); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "warm-panda.svg",
+    "ratio": "5:3",
+    "subject_vi": "Khởi động 1: gấu trúc có các bộ phận được đánh số 1–5",
+    "draw_vi": "Một gấu trúc lớn (lông trắng, tai – quanh mắt – tay chân màu đen) ngồi trên cỏ, nhìn thẳng. Năm vòng tròn nét đứt kèm số to màu cam chỉ vào: ① mặt (cả khuôn mặt), ② miệng, ③ mắt, ④ tai, ⑤ bàn chân.",
+    "must_vi": "Bắt buộc: đúng thứ tự số ① mặt · ② miệng · ③ mắt · ④ tai · ⑤ bàn chân. Chỉ có các con số, KHÔNG viết chữ Hán hay tên bộ phận.",
+    "used_vi": "HĐ 3 Khởi động 1: gọi tên bộ phận của gấu trúc (Khởi động)"
+  },
+  {
+    "file": "w-dongwuyuan.svg",
+    "ratio": "5:3",
+    "subject_vi": "动物园 – vườn thú",
+    "draw_vi": "Toàn cảnh một vườn thú: lối đi lát gạch, hàng rào, phía xa có hươu cao cổ, voi và chuồng khỉ giữa cây xanh; vài gia đình đang đi dạo.",
+    "must_vi": "Phải nhận ra ngay là vườn thú (nhiều con vật). Không có biển chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: nói về động vật (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-zang.svg",
+    "ratio": "5:3",
+    "subject_vi": "脏 – bẩn",
+    "draw_vi": "Một chú mèo con lông xám lấm lem bùn đất, lông rối, ngồi trong hộp các-tông cũ; vài vệt bẩn trên mặt và chân.",
+    "must_vi": "Phải thấy rõ con vật BẨN. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-keai.svg",
+    "ratio": "5:3",
+    "subject_vi": "可爱 – dễ thương, đáng yêu",
+    "draw_vi": "Một chú mèo con lông vằn xám, mắt tròn to long lanh, nghiêng đầu nhìn người xem, một chân giơ lên như vẫy tay.",
+    "must_vi": "Thật dễ thương, sạch sẽ (đối lập với tranh 脏). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-yihuir.svg",
+    "ratio": "5:3",
+    "subject_vi": "一会儿……一会儿…… – lúc thì… lúc thì…",
+    "draw_vi": "Tranh chia đôi: bên trái chú mèo vằn nằm ngủ bên chân một cô bé đang ngồi; bên phải cùng chú mèo đó đang bò/trèo lên vai cô bé. Giữa hai nửa có mũi tên vòng qua lại.",
+    "must_vi": "Cùng một con mèo, cùng một cô bé ở hai nửa tranh. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-jiao.svg",
+    "ratio": "5:3",
+    "subject_vi": "脚 – chân, bàn chân",
+    "draw_vi": "Cận cảnh hai bàn chân trần của một em bé đứng trên thảm cỏ, các ngón chân nhỏ rõ ràng.",
+    "must_vi": "Chỉ thấy bàn chân (không thấy mặt). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-zhaogu.svg",
+    "ratio": "5:3",
+    "subject_vi": "照顾 – chăm sóc",
+    "draw_vi": "Một nhân viên nữ mặc tạp dề xanh lá đang cho một chú mèo con ăn bằng bát nhỏ, tay kia vuốt lưng mèo; bên cạnh có khăn và lược chải lông.",
+    "must_vi": "Phải thấy rõ hành động chăm sóc con vật. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-rende.svg",
+    "ratio": "5:3",
+    "subject_vi": "认得 – nhận ra, quen biết",
+    "draw_vi": "Ở cửa một căn hộ, một cô gái vừa đi làm về; chú mèo nhà hàng xóm chạy đến cọ đầu vào chân cô, cô cúi xuống cười — hai bên đã quen nhau. Có trái tim nhỏ phía trên chú mèo.",
+    "must_vi": "Thể hiện con vật nhận ra và thân quen với người. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-dongwu.svg",
+    "ratio": "5:3",
+    "subject_vi": "动物 – động vật",
+    "draw_vi": "Một nhóm nhiều con vật khác nhau đứng cạnh nhau như ảnh tập thể: sư tử, voi, khỉ, thỏ, hươu, chim.",
+    "must_vi": "Nhiều loài khác nhau trong cùng một tranh. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "scene-t1-petshop.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: ở trung tâm nhận nuôi thú cưng",
+    "draw_vi": "Trung tâm nhận nuôi thú cưng (kệ đồ ăn cho mèo chó, vài lồng có mèo con). nhân viên nữ của trung tâm nhận nuôi thú cưng (tạp dề xanh lá, giống chân dung 服务员 nữ của HSK 1) đang bế một chú mèo vằn xám sạch sẽ, xinh đẹp cho 刘小雪 (nữ 13 tuổi, tóc buộc) vuốt ve; 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) và 刘小明 (nam 6 tuổi) đứng bên cạnh nhìn.",
+    "must_vi": "Chú mèo phải sạch đẹp (giống tranh 可爱). Không có chữ, không biển hiệu.",
+    "used_vi": "HĐ 8 Bài khóa 1 (Đọc và đóng vai); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-daxiongmao.svg",
+    "ratio": "5:3",
+    "subject_vi": "大熊猫 – gấu trúc lớn",
+    "draw_vi": "Một gấu trúc lớn (lông trắng, tai – quanh mắt – tay chân màu đen) ngồi ôm một cành tre, đang nhai lá, vẻ mặt hiền lành.",
+    "must_vi": "Chỉ một con gấu trúc, rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1); HĐ 41 Phiếu kết thúc bài (Kiểm tra cuối bài)"
+  },
+  {
+    "file": "w-qiguai.svg",
+    "ratio": "5:3",
+    "subject_vi": "奇怪 – lạ, kỳ lạ",
+    "draw_vi": "Một cậu bé nhìn một con vật kỳ lạ trong sách tranh (con cá có chân đi trên cạn), tròn mắt, nhíu mày, gãi đầu; phía trên đầu có dấu chấm hỏi.",
+    "must_vi": "Diễn tả rõ cảm giác “lạ quá”. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-qishi.svg",
+    "ratio": "5:3",
+    "subject_vi": "其实 – thật ra",
+    "draw_vi": "Tranh hai ô: ô 1 – một cái bóng đen to đáng sợ trên tường, một bạn nhỏ sợ hãi; ô 2 – bật đèn lên, thật ra đó chỉ là chú mèo con đứng trước đèn pin, bạn nhỏ bật cười.",
+    "must_vi": "Thể hiện ý “tưởng là… nhưng thật ra là…”. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-zhuzi.svg",
+    "ratio": "5:3",
+    "subject_vi": "竹子 – cây tre, trúc",
+    "draw_vi": "Một bụi tre xanh với thân tre có đốt rõ ràng và nhiều lá dài thon, trên nền trời sáng.",
+    "must_vi": "Chỉ có tre (không có gấu trúc). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-guobao.svg",
+    "ratio": "5:3",
+    "subject_vi": "国宝 – báu vật quốc gia",
+    "draw_vi": "Một gấu trúc lớn (lông trắng, tai – quanh mắt – tay chân màu đen) ngồi trên một chiếc bục tròn màu đỏ như được trưng bày trang trọng, xung quanh có đèn chiếu sáng và dải lụa đỏ, mọi người đứng ngắm trầm trồ.",
+    "must_vi": "Thể hiện sự quý giá, trân trọng. Không có chữ, không có cờ hay biểu tượng quốc gia.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-quan.svg",
+    "ratio": "5:3",
+    "subject_vi": "全 – toàn, cả (全世界: cả thế giới)",
+    "draw_vi": "Một quả địa cầu lớn, xung quanh là nhiều người thuộc các màu da, trang phục khác nhau nắm tay nhau vòng quanh.",
+    "must_vi": "Thể hiện ý “tất cả, toàn bộ”. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-yesheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "野生 – hoang dã",
+    "draw_vi": "Một gấu trúc lớn (lông trắng, tai – quanh mắt – tay chân màu đen) đang đi trong rừng tre rậm rạp trên núi có sương mù, không có hàng rào hay người.",
+    "must_vi": "Phải là môi trường tự nhiên (không chuồng, không người). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-guanyu.svg",
+    "ratio": "5:3",
+    "subject_vi": "关于 – về (giới từ): sách về động vật",
+    "draw_vi": "Một quyển sách lớn đang mở trên bàn; hai trang sách là hình vẽ các con vật (gấu trúc, voi, hổ) kèm vài dòng kẻ thay cho chữ; một bạn nhỏ chống cằm đọc.",
+    "must_vi": "Bìa và trang sách KHÔNG có chữ đọc được (chỉ hình và nét gạch).",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "scene-t2-zoo.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: cả nhà vừa đi vừa trò chuyện trong vườn thú",
+    "draw_vi": "Lối đi trong vườn thú, xa xa là khu gấu trúc có rừng tre. 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) nắm tay 刘小明 (nam 6 tuổi); cậu bé ngước lên hỏi mẹ, phía trên đầu có bong bóng suy nghĩ vẽ một con gấu trúc và một con mèo cùng dấu chấm hỏi. 刘小雪 (nữ 13 tuổi, tóc buộc) đi bên cạnh, cười trêu em.",
+    "must_vi": "Bong bóng chỉ có hình (gấu trúc + mèo + dấu ?), không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (Đọc và đóng vai); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-bao.svg",
+    "ratio": "5:3",
+    "subject_vi": "饱 – no",
+    "draw_vi": "Một cậu bé ngả người trên ghế, xoa cái bụng căng tròn, mặt mãn nguyện; trên bàn là bát đĩa đã ăn hết.",
+    "must_vi": "Phải thấy rõ là ĂN NO. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-zhang.svg",
+    "ratio": "5:3",
+    "subject_vi": "张 – há, mở (miệng)",
+    "draw_vi": "Một chú chim non trong tổ đang há to miệng chờ chim mẹ mớm mồi; chim mẹ ngậm một con sâu.",
+    "must_vi": "Miệng há thật to, rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zui.svg",
+    "ratio": "5:3",
+    "subject_vi": "嘴 – miệng",
+    "draw_vi": "Cận cảnh khuôn mặt một bé gái đang cười, miệng được khoanh tròn bằng nét đứt màu cam.",
+    "must_vi": "Chỉ khoanh MIỆNG (không khoanh mắt, mũi). Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-shenbian.svg",
+    "ratio": "5:3",
+    "subject_vi": "身边 – bên cạnh (mình)",
+    "draw_vi": "Một bà cụ ngồi trên ghế đá công viên, chú chó nhỏ nằm sát ngay bên cạnh bà, bà đặt tay lên lưng chó.",
+    "must_vi": "Con vật ở SÁT BÊN người. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-bantian.svg",
+    "ratio": "5:3",
+    "subject_vi": "半天 – cả buổi, mãi lâu",
+    "draw_vi": "Một người đàn ông ngồi câu cá bên hồ; đồng hồ treo trên cành cây cạnh đó có mũi tên vòng cho thấy kim đã chạy rất lâu; xô cá vẫn trống, anh ta ngáp.",
+    "must_vi": "Thể hiện đã chờ/làm rất lâu. Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-lian.svg",
+    "ratio": "5:3",
+    "subject_vi": "脸 – mặt, khuôn mặt",
+    "draw_vi": "Cận cảnh khuôn mặt tròn của một em bé đang cười, cả khuôn mặt được khoanh bằng một đường nét đứt màu cam.",
+    "must_vi": "Khoanh CẢ KHUÔN MẶT (khác tranh 嘴 chỉ khoanh miệng). Không có chữ.",
+    "used_vi": "HĐ 18 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 19 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-daren.svg",
+    "ratio": "5:3",
+    "subject_vi": "大人 – người lớn",
+    "draw_vi": "Một đoàn tham quan: hai người lớn (một nam, một nữ) cao lớn đứng hai bên, nắm tay ba em nhỏ ở giữa; hai người lớn được tô sáng/viền vàng để nổi bật.",
+    "must_vi": "Phải phân biệt rõ người lớn (được làm nổi bật) với trẻ em. Không có chữ.",
+    "used_vi": "HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-xiai.svg",
+    "ratio": "5:3",
+    "subject_vi": "喜爱 – yêu thích",
+    "draw_vi": "Một bé gái ôm chặt con gấu trúc bông to, nhắm mắt cười hạnh phúc, nhiều trái tim nhỏ bay quanh.",
+    "must_vi": "Thể hiện tình cảm yêu thích mạnh. Không có chữ.",
+    "used_vi": "HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "ex-zoo-gate.svg",
+    "ratio": "5:3",
+    "subject_vi": "Cổng vườn thú Bắc Kinh, có đồng hồ",
+    "draw_vi": "Cổng vào vườn thú Bắc Kinh: cổng vòm cách điệu màu trắng xám giữa hàng cây xanh, trời xanh; du khách đang đi vào; bên cạnh cổng có một chiếc đồng hồ tròn lớn chỉ 7:30.",
+    "must_vi": "Đồng hồ phải chỉ 7 giờ 30. Không có biển chữ tên vườn thú.",
+    "used_vi": "HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "sp-vet.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 1: cô gái giúp việc ở bệnh viện thú y",
+    "draw_vi": "Trong phòng khám thú y: một cô gái đeo khẩu trang, mặc áo blouse trắng, đang nhẹ nhàng khám cho một chú mèo lông dài màu kem bằng ống nghe; trên bàn có vài lồng nhỏ có mèo con bị ốm; đồng hồ trên tường chỉ 11 giờ đêm (cửa sổ tối).",
+    "must_vi": "Đồng hồ chỉ 11 giờ, trời tối ngoài cửa sổ. Không có chữ.",
+    "used_vi": "HĐ 32 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 38 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  }
+]

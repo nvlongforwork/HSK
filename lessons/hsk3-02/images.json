@@ -1,0 +1,186 @@
+[
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bìa / Bài khóa 1: bốn người gọi món ở nhà hàng",
+    "draw_vi": "Trong một nhà hàng Trung Quốc ấm cúng (đèn lồng đỏ, bàn trải khăn trắng). 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) đưa thực đơn cho 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) và 李文 (nam trẻ, tóc đen, áo cam); 刘明 (nam ~40 tuổi, đeo kính) ngồi cạnh vợ, mỉm cười. Cạnh ghế của Gia Nguyệt có một chiếc va li (vừa xuống máy bay). Trên bàn có ấm trà và bốn cái cốc.",
+    "must_vi": "Phải đủ 4 người và tờ thực đơn đang được đưa; chưa có món ăn trên bàn. Không có chữ trong tranh.",
+    "used_vi": "HĐ 1 Các bạn muốn ăn gì thì gọi nấy; HĐ 8 Bài khóa 1; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-ji.svg",
+    "ratio": "5:3",
+    "subject_vi": "鸡 – gà",
+    "draw_vi": "Bên trái là một con gà mái màu nâu đứng trên cỏ; bên phải là một đĩa cơm gà (cơm trắng với thịt gà thái miếng).",
+    "must_vi": "Phải có cả con gà và món thịt gà. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: thực đơn có gì?; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-waimai.svg",
+    "ratio": "5:3",
+    "subject_vi": "外卖 – đồ ăn giao tận nơi",
+    "draw_vi": "Người giao đồ ăn đội mũ bảo hiểm, mặc áo khoác vàng, đứng trước cửa căn hộ trao túi đồ ăn cho một cô gái; phía sau là xe máy điện có thùng giao hàng.",
+    "must_vi": "Phải thấy rõ việc giao đồ ăn đến nhà. Không có logo hay chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: nói về chuyện ăn uống; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh; HĐ 39 Nhìn tranh nói câu và thảo luận nhóm"
+  },
+  {
+    "file": "w-shuang.svg",
+    "ratio": "5:3",
+    "subject_vi": "双 – đôi (lượng từ)",
+    "draw_vi": "Ba thứ xếp thành hàng trên nền sáng: một đôi đũa, một đôi giày thể thao, một đôi tất; mỗi thứ đúng hai chiếc.",
+    "must_vi": "Mỗi món phải đúng HAI chiếc (một đôi). Không có chữ, không có số.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2"
+  },
+  {
+    "file": "w-kuaizi.svg",
+    "ratio": "5:3",
+    "subject_vi": "筷子 – đũa",
+    "draw_vi": "Cận cảnh một đôi đũa gỗ màu nâu đặt trên gác đũa nhỏ, nền khăn bàn sáng màu.",
+    "must_vi": "Chỉ có đôi đũa (không có bát, thìa). Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 42 Phiếu kết thúc bài"
+  },
+  {
+    "file": "w-shaozi.svg",
+    "ratio": "5:3",
+    "subject_vi": "勺子 – cái thìa",
+    "draw_vi": "Một chiếc thìa sứ trắng kiểu Trung Quốc (thìa canh, cán ngắn) đặt trên một đĩa nhỏ.",
+    "must_vi": "Chỉ có cái thìa, nhìn rõ hình dáng. Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-mashang.svg",
+    "ratio": "5:3",
+    "subject_vi": "马上 – ngay, lập tức",
+    "draw_vi": "Trong nhà hàng, một nhân viên phục vụ trẻ đeo tạp dề đang quay người đi thật nhanh (có vệt chuyển động sau lưng), một tay giơ lên như nói “có ngay”; vị khách ngồi bàn phía sau đang chờ.",
+    "must_vi": "Phải thấy rõ sự nhanh chóng, làm ngay. Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2"
+  },
+  {
+    "file": "w-chang.svg",
+    "ratio": "5:3",
+    "subject_vi": "尝 – nếm",
+    "draw_vi": "Một cô gái dùng đũa gắp một miếng thức ăn nhỏ đưa lên miệng nếm thử, mắt hơi nhắm lại thưởng thức; trước mặt là một đĩa thức ăn.",
+    "must_vi": "Phải thấy hành động NẾM THỬ (miếng nhỏ, vẻ thưởng thức). Không có chữ.",
+    "used_vi": "HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: người phục vụ tặng hoa quả",
+    "draw_vi": "Trong nhà hàng: một nam phục vụ trẻ mặc đồng phục bưng một đĩa hoa quả lớn (dưa hấu, cam, nho) đặt lên bàn; 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cười cảm ơn. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím), 李文 (nam trẻ, tóc đen, áo cam) và 刘明 (nam ~40 tuổi, đeo kính) đang ăn; trên bàn nhiều món ăn, có thêm một đôi đũa, một cái thìa và một cái bát mới.",
+    "must_vi": "Phải thấy đĩa hoa quả đang được mang tới. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-zhang.svg",
+    "ratio": "5:3",
+    "subject_vi": "张 – tờ, tấm (lượng từ)",
+    "draw_vi": "Ba vật mỏng, phẳng đặt cạnh nhau trên bàn: một tờ thực đơn, một tấm ảnh, một tấm vé.",
+    "must_vi": "Chỉ các vật dạng tờ/tấm. Thực đơn và vé chỉ có hình, không có chữ đọc được.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh"
+  },
+  {
+    "file": "w-buyong.svg",
+    "ratio": "5:3",
+    "subject_vi": "不用 – không cần",
+    "draw_vi": "Ở bàn ăn, người phục vụ đưa một tờ thực đơn giấy; cô gái ngồi bàn xua tay từ chối, tay kia giơ điện thoại lên (ý: không cần, xem trên điện thoại).",
+    "must_vi": "Phải thấy rõ cử chỉ xua tay từ chối. Màn hình điện thoại không có chữ.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh"
+  },
+  {
+    "file": "w-xuan.svg",
+    "ratio": "5:3",
+    "subject_vi": "选 – chọn",
+    "draw_vi": "Cận cảnh bàn tay cầm điện thoại, màn hình có 6 hình món ăn; ngón tay đang chạm chọn một món, món đó có dấu tích xanh.",
+    "must_vi": "Phải thấy nhiều lựa chọn và một món được chọn. Không có chữ đọc được.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-fangbian.svg",
+    "ratio": "5:3",
+    "subject_vi": "方便 – tiện lợi",
+    "draw_vi": "Ở quầy thu ngân cửa hàng tiện lợi, một cô gái giơ điện thoại quét mã QR để trả tiền, rất nhanh, mỉm cười; nhân viên thu ngân cũng cười.",
+    "must_vi": "Phải thấy việc thanh toán bằng điện thoại nhanh gọn. Không có chữ.",
+    "used_vi": "HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: xem thực đơn trên điện thoại",
+    "draw_vi": "Cuối bữa ăn ở nhà hàng: 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) giơ điện thoại cho 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) xem (màn hình có hình các món ăn); 李文 (nam trẻ, tóc đen, áo cam) cầm tờ thực đơn giấy; trước mặt Gia Nguyệt là đĩa cơm gà đã ăn gần hết, cô cười thích thú.",
+    "must_vi": "Phải có cả điện thoại (thực đơn điện tử) và tờ thực đơn giấy. Không có chữ đọc được.",
+    "used_vi": "HĐ 22 Bài khóa 3; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "scene-t4.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Lý Văn viết nhật ký ở nhà",
+    "draw_vi": "Buổi tối ở nhà bố mẹ tại Trung Quốc: 李文 (nam trẻ, tóc đen, áo cam) ngồi ở bàn viết nhật ký dưới đèn bàn; qua cửa phòng thấy bàn ăn có mấy món mẹ nấu và mẹ đang bày bát đũa. Bong bóng suy nghĩ của Lý Văn: một cốc mì ăn liền bị gạch chéo.",
+    "must_vi": "Trang nhật ký chỉ có nét gạch, không có chữ đọc được.",
+    "used_vi": "HĐ 28 Bài khóa 4; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-fangbianmian.svg",
+    "ratio": "5:3",
+    "subject_vi": "方便面 – mì ăn liền",
+    "draw_vi": "Một cốc mì ăn liền đang được rót nước sôi từ ấm điện, hơi nước bốc lên; bên cạnh là gói gia vị nhỏ và đôi đũa dùng một lần.",
+    "must_vi": "Phải nhận ra ngay là mì ăn liền. Không có nhãn chữ.",
+    "used_vi": "HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-ke.svg",
+    "ratio": "5:3",
+    "subject_vi": "渴 – khát",
+    "draw_vi": "Dưới trời nắng to, một cô gái lau mồ hôi, tay cầm chai nước đã cạn dốc ngược, miệng khô, lè lưỡi.",
+    "must_vi": "Phải thấy rõ là KHÁT (chai nước cạn, nắng nóng). Không có chữ.",
+    "used_vi": "HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-e.svg",
+    "ratio": "5:3",
+    "subject_vi": "饿 – đói",
+    "draw_vi": "Một chàng trai trẻ ôm bụng, mặt mệt mỏi, bụng có mấy nét cong như đang kêu “ọc ọc”; mắt nhìn thèm thuồng vào một bát cơm đặt trên bàn.",
+    "must_vi": "Phải thấy rõ là ĐÓI (ôm bụng, nhìn đồ ăn), không phải đau bụng (mặt không nhăn vì đau). Không có chữ.",
+    "used_vi": "HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-yinliao.svg",
+    "ratio": "5:3",
+    "subject_vi": "饮料 – đồ uống",
+    "draw_vi": "Tủ lạnh trong cửa hàng xếp nhiều loại đồ uống: lon nước ngọt, chai nước cam, chai nước suối, hộp sữa, cốc trà xanh đóng chai.",
+    "must_vi": "Chỉ có đồ uống, nhiều loại khác nhau. Không có nhãn chữ đọc được.",
+    "used_vi": "HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-jiandan.svg",
+    "ratio": "5:3",
+    "subject_vi": "简单 – đơn giản",
+    "draw_vi": "Một bữa cơm đơn giản trên bàn gỗ: một bát cơm trắng và một đĩa trứng xào cà chua, một đôi đũa.",
+    "must_vi": "Chỉ 1–2 món, trông giản dị. Không có chữ.",
+    "used_vi": "HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-zhi.svg",
+    "ratio": "5:3",
+    "subject_vi": "只 – chỉ (chỉ còn một)",
+    "draw_vi": "Trên một chiếc đĩa lớn chỉ còn đúng MỘT chiếc bánh bao; một cậu bé nhìn chiếc đĩa, giơ một ngón tay, vẻ tiếc nuối.",
+    "must_vi": "Trên đĩa phải còn đúng 1 cái. Không có chữ.",
+    "used_vi": "HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-haojiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "好久 – lâu lắm (好久不见)",
+    "draw_vi": "Hai người bạn gặp lại nhau ở nhà ga, dang tay ôm nhau rất vui; phía trên có bong bóng hình tờ lịch bị lật bay nhiều trang (đã lâu lắm không gặp).",
+    "must_vi": "Phải diễn tả được “đã lâu lắm rồi” (lịch lật nhiều trang). Không có chữ, không có số năm.",
+    "used_vi": "HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-you.svg",
+    "ratio": "5:3",
+    "subject_vi": "又 – vừa… vừa… (又便宜又好吃)",
+    "draw_vi": "Một bát mì bò bốc khói trông rất ngon trên quầy quán ăn; bên cạnh là mấy đồng xu nhỏ (rẻ) và một bàn tay giơ ngón cái (ngon).",
+    "must_vi": "Phải thấy cùng lúc HAI đặc điểm: rẻ (vài đồng xu) và ngon (ngón cái). Không viết giá tiền hay chữ.",
+    "used_vi": "Thẻ từ"
+  }
+]

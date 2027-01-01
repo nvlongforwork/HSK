@@ -1,0 +1,210 @@
+[
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1 / trang bìa: Bạch Gia Nguyệt và Lý Văn vừa đi dạo vừa nói chuyện",
+    "draw_vi": "Trên phố (bậc thềm trước tòa nhà gạch đỏ), trời nắng đẹp. 白家月 (nữ người Pháp, 20 mấy tuổi, tóc vàng xoăn, áo tím) và 李文 (nam người Bắc Kinh, 20 mấy tuổi, tóc đen, áo khoác đen) vừa đi bộ vừa trò chuyện, cười vui; Lý Văn giơ tay chỉ về phía ngọn núi xa xa.",
+    "must_vi": "Trời phải nắng (có mặt trời/bóng nắng). Không có chữ trong tranh.",
+    "used_vi": "HĐ 1 Ảnh như thế này mới đẹp (Khởi động); HĐ 7 Bài khóa 1 (Đọc và đóng vai)"
+  },
+  {
+    "file": "w-pa.svg",
+    "ratio": "5:3",
+    "subject_vi": "爬 / 爬山 – leo, leo núi",
+    "draw_vi": "Hai người đeo ba lô đang leo lên một vách đá trên núi, người đi trước quay lại nắm tay kéo người đi sau; trời xanh.",
+    "must_vi": "Phải thấy rõ hành động LEO (tay bám, chân bước lên dốc). Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 爬 pá. HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 5 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-xie.svg",
+    "ratio": "5:3",
+    "subject_vi": "鞋 – giày",
+    "draw_vi": "Một đôi giày thể thao màu trắng, dây buộc gọn, đặt trên nền sáng.",
+    "must_vi": "Chỉ có đôi giày, nổi bật. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 鞋 xié. HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 5 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-shu.svg",
+    "ratio": "5:3",
+    "subject_vi": "树 – cây",
+    "draw_vi": "Một cây xanh to, tán lá rộng, đứng một mình trên bãi cỏ, trời xanh có mây trắng.",
+    "must_vi": "Chỉ một cây lớn làm trọng tâm, không có chim. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 树 shù. HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 17 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 18 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zongshi.svg",
+    "ratio": "5:3",
+    "subject_vi": "总是 – luôn luôn, lúc nào cũng",
+    "draw_vi": "Một tờ lịch tuần 7 ô (Thứ Hai → Chủ Nhật) chỉ bằng hình: cả 7 ô đều vẽ biểu tượng đám mây xám; một cô gái đứng cạnh nhìn lịch, vẻ chán nản.",
+    "must_vi": "7 ô đều là mây xám (ý: lúc nào cũng âm u). Tên các ngày chỉ dùng chấm/ô, không viết chữ.",
+    "used_vi": "Từ vựng: 总是 zǒngshì. HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-zhongyu.svg",
+    "ratio": "5:3",
+    "subject_vi": "终于 – cuối cùng (thì)",
+    "draw_vi": "Sau nhiều ngày mây, mặt trời cuối cùng cũng ló ra khỏi đám mây xám; một cô gái đứng ở cửa sổ giơ hai tay reo vui.",
+    "must_vi": "Phải thấy mây xám đang tan và mặt trời vừa ló ra (ý “cuối cùng”). Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 终于 zhōngyú. HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-shan.svg",
+    "ratio": "5:3",
+    "subject_vi": "山 – núi",
+    "draw_vi": "Phong cảnh dãy núi xanh nhiều đỉnh, một đỉnh cao ở giữa, con đường mòn nhỏ uốn quanh chân núi, trời xanh.",
+    "must_vi": "Núi là trọng tâm, không có người. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 山 shān. HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 5 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zhaoxiang.svg",
+    "ratio": "5:3",
+    "subject_vi": "照 / 照相 – chụp ảnh (cho ai đó)",
+    "draw_vi": "Một cô gái cầm máy ảnh đưa lên mắt, đang chụp ảnh cho một người bạn đứng tạo dáng trước mặt ở công viên.",
+    "must_vi": "Phải thấy rõ hai người: một người chụp, một người được chụp. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 照 zhào, 照相 zhàoxiàng. HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 5 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 10 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-dayi.svg",
+    "ratio": "5:3",
+    "subject_vi": "大衣 – áo khoác dài (áo măng tô)",
+    "draw_vi": "Một chiếc áo khoác dài màu nâu lạc đà, dài tới gối, treo trên móc áo.",
+    "must_vi": "Áo phải DÀI (quá hông, tới gối) để phân biệt với áo thường. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 大衣 dàyī. HĐ 4 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 5 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 34 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-ganxingqu.svg",
+    "ratio": "5:3",
+    "subject_vi": "感兴趣 / 兴趣 – hứng thú, thích thú",
+    "draw_vi": "Một cô gái mở to mắt, mỉm cười thích thú nhìn chiếc máy ảnh trên kệ cửa hàng, hai tay chắp lại, có vài ngôi sao lấp lánh quanh đầu.",
+    "must_vi": "Thể hiện rõ sự thích thú, say mê. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 感兴趣 gǎn xìngqù, 兴趣 xìngqù. HĐ 10 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-nankan.svg",
+    "ratio": "5:3",
+    "subject_vi": "难看 – xấu, khó coi",
+    "draw_vi": "Một tấm ảnh in bị chụp hỏng: người trong ảnh đang nhắm mắt, há miệng, tóc rối; người cầm ảnh nhăn mặt.",
+    "must_vi": "Ảnh phải trông xấu rõ (không phải cười đẹp). Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 难看 nánkàn. HĐ 10 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-bijiao.svg",
+    "ratio": "5:3",
+    "subject_vi": "比较 – so sánh",
+    "draw_vi": "Một người cầm hai tấm ảnh phong cảnh núi ở hai tay, đưa ra trước mặt, nhìn qua lại để so sánh; giữa hai tấm ảnh có dấu ⇄.",
+    "must_vi": "Phải thấy hai vật đặt cạnh nhau để so sánh. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 比较 bǐjiào. HĐ 10 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-shuiping.svg",
+    "ratio": "5:3",
+    "subject_vi": "水平 – trình độ",
+    "draw_vi": "Ba bậc cầu thang/bục như thang trình độ (thấp – vừa – cao), một người đeo máy ảnh đứng ở bậc cao nhất, hai người khác ở bậc thấp hơn.",
+    "must_vi": "Ý “trình độ cao thấp” thể hiện bằng độ cao của bậc. Không có chữ, không có số.",
+    "used_vi": "Từ vựng: 水平 shuǐpíng. HĐ 10 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 11 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ)"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: Vương Nhất Tuyết và Bạch Gia Nguyệt xem ảnh trên xe taxi",
+    "draw_vi": "Trong xe taxi (ghế sau), 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cầm điện thoại cho 白家月 (nữ người Pháp, 20 mấy tuổi, tóc vàng xoăn, áo tím) xem ảnh; trên màn hình là ảnh Nhất Tuyết đang cười to. Gia Nguyệt chỉ vào màn hình, mỉm cười.",
+    "must_vi": "Màn hình điện thoại chỉ có hình người cười, không có chữ. Không có chữ trong tranh.",
+    "used_vi": "HĐ 13 Bài khóa 2 (Đọc và đóng vai)"
+  },
+  {
+    "file": "w-gan.svg",
+    "ratio": "5:3",
+    "subject_vi": "干 – làm",
+    "draw_vi": "Một bạn trẻ ngồi trên ghế sofa, phía trên đầu có bong bóng suy nghĩ với nhiều hình nhỏ (đọc sách, chơi bóng, xem phim, nấu ăn) — đang nghĩ nên làm gì.",
+    "must_vi": "Bong bóng chỉ có hình, không có chữ.",
+    "used_vi": "Từ vựng: 干 gàn. HĐ 17 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 18 Kiểm tra từ: từ nào? (Kiểm tra từ)"
+  },
+  {
+    "file": "w-dian.svg",
+    "ratio": "5:3",
+    "subject_vi": "电 – điện (điện thoại hết pin)",
+    "draw_vi": "Một chiếc điện thoại di động màn hình tối, giữa màn hình có biểu tượng cục pin rỗng màu đỏ; cạnh đó là sợi dây sạc chưa cắm.",
+    "must_vi": "Phải thấy rõ biểu tượng pin hết (màu đỏ, rỗng). Không có chữ, không có số %.",
+    "used_vi": "Từ vựng: 电 diàn. HĐ 17 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 18 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 30 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: chụp ảnh trên núi giữa hàng cây",
+    "draw_vi": "Trên đồi có nhiều cây cao, nắng chiếu qua tán lá. 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) đứng giữa mấy cái cây, ngẩng nhìn lên mấy con chim trên cành; 白家月 (nữ người Pháp, 20 mấy tuổi, tóc vàng xoăn, áo tím) đeo găng tay len, cầm điện thoại giơ lên chụp.",
+    "must_vi": "Phải có cây, nắng, chim trên cành và người đang cầm điện thoại chụp. Không có chữ trong tranh.",
+    "used_vi": "HĐ 20 Bài khóa 3 (Đọc và đóng vai); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-shoudao.svg",
+    "ratio": "5:3",
+    "subject_vi": "收到 / 封 – nhận được (một bức thư)",
+    "draw_vi": "Một cô gái đứng ở cửa nhà, hai tay nhận một phong bì thư màu trắng từ người đưa thư, mặt vui vẻ.",
+    "must_vi": "Phong bì là trọng tâm; không viết địa chỉ hay chữ trên phong bì.",
+    "used_vi": "Từ vựng: 收到 shōudào, 封 fēng. HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-youjian.svg",
+    "ratio": "5:3",
+    "subject_vi": "邮件 – thư điện tử (email)",
+    "draw_vi": "Màn hình máy tính xách tay đang mở hộp thư, giữa màn hình là biểu tượng phong bì lớn đang mở có vài tấm ảnh nhỏ đính kèm bay ra.",
+    "must_vi": "Chỉ dùng biểu tượng phong bì/ảnh, không có chữ đọc được trên màn hình.",
+    "used_vi": "Từ vựng: 邮件 yóujiàn. HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-nanguo.svg",
+    "ratio": "5:3",
+    "subject_vi": "难过 – buồn",
+    "draw_vi": "Một cô gái ngồi ôm gối, cúi đầu, mặt buồn, khóe miệng trễ xuống, một giọt nước mắt trên má.",
+    "must_vi": "Cảm xúc BUỒN phải rõ (không phải tức giận). Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 难过 nánguò. HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 31 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-hui.svg",
+    "ratio": "5:3",
+    "subject_vi": "会 – buổi (hòa nhạc) – 音乐会",
+    "draw_vi": "Một buổi hòa nhạc dân tộc Trung Quốc trên sân khấu: vài nhạc công chơi đàn nhị, đàn tranh, sáo; khán giả ngồi kín hàng ghế phía dưới.",
+    "must_vi": "Phải nhận ra là một buổi biểu diễn có nhiều khán giả. Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 会 huì. HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-jieshu.svg",
+    "ratio": "5:3",
+    "subject_vi": "结束 – kết thúc",
+    "draw_vi": "Cuối buổi biểu diễn: rèm sân khấu đỏ đang khép lại, các nhạc công cúi chào, khán giả đứng dậy vỗ tay và bắt đầu ra về.",
+    "must_vi": "Thể hiện rõ lúc KẾT THÚC (rèm khép, mọi người đứng dậy). Không có chữ trong tranh.",
+    "used_vi": "Từ vựng: 结束 jiéshù. HĐ 24 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 35 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t4.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Vương Nhất Tuyết nhắn tin cho Bạch Gia Nguyệt trong quán cà phê",
+    "draw_vi": "Trong quán cà phê ấm cúng, 王一雪 (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) ngồi ở bàn gỗ cạnh cửa sổ, mỉm cười gõ tin nhắn trên điện thoại; trên bàn có tách cà phê và một tấm vé hòa nhạc.",
+    "must_vi": "Màn hình điện thoại không có chữ đọc được. Không có chữ trong tranh.",
+    "used_vi": "HĐ 26 Bài khóa 4 (Đọc to)"
+  },
+  {
+    "file": "sp-book.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói ①: hai người bạn xem một cuốn sách mới",
+    "draw_vi": "Trong phòng khách, hai chàng trai ngồi trên sofa; một người cầm cuốn sách bìa xanh lá vừa nhận được, quay sang hỏi bạn; người bạn cười gật đầu.",
+    "must_vi": "Cuốn sách là trọng tâm; bìa sách không có chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "sp-photos.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói ②: những tấm ảnh in rải trên bàn",
+    "draw_vi": "Nhiều tấm ảnh in (phong cảnh, núi, cây, hoa) rải đầy trên bàn gỗ cạnh máy tính xách tay; một bàn tay đang cầm một tấm ảnh lên xem; bên cạnh có một chiếc máy ảnh.",
+    "must_vi": "Ảnh phải đẹp (phong cảnh rõ ràng). Không có chữ trong tranh.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "sp-holiday.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói ③: cặp vợ chồng nghỉ lễ ở nhà với máy tính",
+    "draw_vi": "Buổi tối trong phòng khách ấm áp, một người vợ và người chồng ngồi trên sofa; người vợ đang mở máy tính xách tay, người chồng cười, giơ tay như nói “đừng xem nữa”.",
+    "must_vi": "Không khí nghỉ ngơi ở nhà. Màn hình máy tính không có chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  }
+]

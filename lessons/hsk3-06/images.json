@@ -1,0 +1,194 @@
+[
+  {
+    "file": "scene-t4-train.svg",
+    "ratio": "5:3",
+    "subject_vi": "Ảnh bìa / Bài khóa 4: gọi đồ ăn ngay trên tàu cao tốc",
+    "draw_vi": "Bên trong toa tàu cao tốc sáng sủa, ghế xếp hàng hai bên lối đi, ngoài cửa sổ cảnh vật lướt nhanh. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi cạnh cửa sổ, đang cười; một nữ nhân viên phục vụ tàu (đồng phục, mũ nhỏ) cúi xuống đưa cho cô một hộp cơm mang đi (外卖) có túi giấy.",
+    "must_vi": "Phải thấy rõ đang ở TRONG tàu cao tốc và nhân viên mang đồ ăn đến tận chỗ ngồi. Không có chữ.",
+    "used_vi": "HĐ 1 Trên tàu cao tốc còn có thể gọi đồ ăn; HĐ 32 Nghe câu và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-jianpiao.svg",
+    "ratio": "5:3",
+    "subject_vi": "检票 – soát vé",
+    "draw_vi": "Một dãy cửa soát vé tự động có cánh kính ở nhà ga (giống ảnh khởi động của sách); hành khách kéo vali lần lượt đi qua cửa.",
+    "must_vi": "Nhìn toàn cảnh dãy cửa soát vé (không cận cảnh bàn tay, để khác tranh 刷). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 39 Nhìn tranh nói và hoạt động nhóm"
+  },
+  {
+    "file": "w-lukou.svg",
+    "ratio": "5:3",
+    "subject_vi": "路口 – ngã tư, giao lộ",
+    "draw_vi": "Nhìn từ trên cao xuống một ngã tư đường phố: hai con đường lớn cắt nhau, có vạch kẻ cho người đi bộ, vài ô tô đang đi qua, cây xanh ở bốn góc (giống ảnh khởi động của sách).",
+    "must_vi": "Phải nhìn rõ là chỗ hai đường giao nhau. Không vẽ cột đèn giao thông nổi bật (để khác tranh 红绿灯). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-honglvdeng.svg",
+    "ratio": "5:3",
+    "subject_vi": "红绿灯 – đèn giao thông",
+    "draw_vi": "Cận cảnh một cột đèn giao thông ba màu trên nền trời xanh: đèn đỏ đang sáng, đèn vàng và xanh tắt (giống ảnh khởi động của sách).",
+    "must_vi": "Chỉ có cột đèn giao thông, nổi bật. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 31 Nghe và chọn tranh; HĐ 42 Phiếu kết thúc bài"
+  },
+  {
+    "file": "w-gai.svg",
+    "ratio": "5:3",
+    "subject_vi": "该 – đến lúc phải (làm gì)",
+    "draw_vi": "Đồng hồ treo tường chỉ đúng 8:00, chuông trường reo; một học sinh đang ngồi chơi điện thoại giật mình nhìn lên đồng hồ, vội cầm sách đứng dậy đi vào lớp.",
+    "must_vi": "Đồng hồ chỉ 8 giờ đúng; diễn tả ý “đến giờ phải làm rồi”. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-xiaoxin.svg",
+    "ratio": "5:3",
+    "subject_vi": "小心 – cẩn thận",
+    "draw_vi": "Một người mẹ đưa tay ra nhắc cậu con trai nhỏ đang chạy trên sàn nhà ướt; cạnh đó có tấm biển vàng hình người trượt ngã (chỉ có hình); cậu bé dừng lại.",
+    "must_vi": "Diễn tả rõ lời nhắc “cẩn thận!”. Biển báo chỉ có hình, không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-chidao.svg",
+    "ratio": "5:3",
+    "subject_vi": "迟到 – đến muộn",
+    "draw_vi": "Cửa lớp học: cả lớp đã ngồi học, cô giáo đứng cạnh bảng chỉ tay vào đồng hồ treo tường (chỉ 8:20); một học sinh nam đeo ba lô đứng ở cửa, thở hổn hển, gãi đầu ngại ngùng.",
+    "must_vi": "Phải thấy rõ: các bạn đã ngồi học, bạn nam đến sau giờ. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-ji.svg",
+    "ratio": "5:3",
+    "subject_vi": "急 – vội, sốt ruột",
+    "draw_vi": "Một người đàn ông ngồi trong ô tô giữa dòng xe kẹt, một tay nắm vô lăng, giơ tay kia nhìn đồng hồ đeo tay, trán lấm tấm mồ hôi, vẻ mặt sốt ruột.",
+    "must_vi": "Cảm xúc sốt ruột, vội vã phải rõ. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-houlai.svg",
+    "ratio": "5:3",
+    "subject_vi": "后来 – sau đó, về sau",
+    "draw_vi": "Tranh chia hai khung, nối bằng mũi tên từ trái sang phải. Khung trái: một người đàn ông lái xe trên con đường kẹt xe, mặt nhăn nhó. Khung phải (về sau): cùng người đó vui vẻ lái xe trên một con đường khác vắng và rộng.",
+    "must_vi": "Hai khung phải có thứ tự trước → sau rõ ràng (mũi tên). Cùng một người, cùng một chiếc xe. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-ruguo.svg",
+    "ratio": "5:3",
+    "subject_vi": "如果 – nếu",
+    "draw_vi": "Một cô gái đứng ở cửa nhà nhìn lên bầu trời nhiều mây, tay chống cằm suy nghĩ; bong bóng suy nghĩ chia đôi: nửa trái trời mưa → cô cầm ô; nửa phải trời nắng → cô đội mũ đi dạo công viên.",
+    "must_vi": "Phải thể hiện hai khả năng giả định trong bong bóng suy nghĩ. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "w-yiqian.svg",
+    "ratio": "5:3",
+    "subject_vi": "以前 – trước đây, trước kia",
+    "draw_vi": "Tranh chia đôi. Bên trái (tông nâu cũ như ảnh xưa): một con phố nhỏ nhà thấp, người đi xe đạp. Bên phải (màu tươi): cùng góc phố bây giờ có nhà cao tầng và một đoàn tàu cao tốc chạy trên cầu phía xa.",
+    "must_vi": "Bên trái phải trông “cũ” (tông nâu), bên phải là hiện nay. Không có chữ, không ghi năm.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "scene-t2-car.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: Lưu Minh lái xe đưa hai bạn ra ga",
+    "draw_vi": "Nhìn từ ghế sau trong ô tô: 刘明 (nam ~40 tuổi, đeo kính, áo sơ mi trắng) cầm vô lăng lái xe; 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) và 李文 (nam, tóc đen, áo cam) ngồi ghế sau, Gia Nguyệt chỉ tay về phía trước. Qua kính lái thấy một ngã tư đông xe, đèn giao thông đang đỏ, xa xa là tòa nhà ga lớn.",
+    "must_vi": "Phải thấy: Lưu Minh lái, hai bạn ngồi sau, phía trước có ngã tư + đèn giao thông + nhà ga. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-chongdianbao.svg",
+    "ratio": "5:3",
+    "subject_vi": "充电宝 – sạc dự phòng",
+    "draw_vi": "Cận cảnh một cục sạc dự phòng màu trắng, dây sạc cắm vào một chiếc điện thoại đặt cạnh; đèn báo pin trên cục sạc sáng xanh.",
+    "must_vi": "Cục sạc dự phòng là vật chính, to và rõ. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-jiancha.svg",
+    "ratio": "5:3",
+    "subject_vi": "检查 – kiểm tra",
+    "draw_vi": "Khu kiểm tra an ninh ở nhà ga: một chiếc vali đi qua băng chuyền máy soi, nhân viên an ninh mặc đồng phục chăm chú nhìn màn hình; hành khách đứng chờ phía sau.",
+    "must_vi": "Hành động kiểm tra phải rõ (máy soi, nhân viên nhìn màn hình). Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-shua.svg",
+    "ratio": "5:3",
+    "subject_vi": "刷 – quẹt (hộ chiếu, thẻ)",
+    "draw_vi": "Cận cảnh một bàn tay đặt cuốn hộ chiếu bìa đỏ lên đầu đọc của cửa soát vé tự động; đèn nhỏ trên cửa sáng màu xanh lá.",
+    "must_vi": "Cận cảnh bàn tay + hộ chiếu + đầu đọc. Hộ chiếu không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ và tranh; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-yue.svg",
+    "ratio": "5:3",
+    "subject_vi": "越 (越来越) – càng (ngày càng)",
+    "draw_vi": "Ba khung nhỏ từ trái sang phải, cùng một hàng người xếp hàng trước cửa soát vé nhà ga: khung 1 có 2 người, khung 2 có 5 người, khung 3 có rất đông người; dưới ba khung là một mũi tên to dần.",
+    "must_vi": "Số người phải tăng dần qua 3 khung (2 → 5 → rất đông). Không có chữ, không có số.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 25 Câu nào đúng?; HĐ 31 Nghe và chọn tranh; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-fenkai.svg",
+    "ratio": "5:3",
+    "subject_vi": "分开 – tách ra",
+    "draw_vi": "Sảnh nhà ga đông người: một cô gái và một chàng trai bị dòng người đi chen vào giữa nên bị tách ra hai bên, cả hai vươn tay về phía nhau, vẻ lo lắng.",
+    "must_vi": "Phải thấy rõ hai người bị tách ra bởi đám đông. Không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-changyong.svg",
+    "ratio": "5:3",
+    "subject_vi": "常用 – thường dùng",
+    "draw_vi": "Một chiếc túi đeo chéo mở nắp trên bàn, bên cạnh xếp gọn các đồ dùng hằng ngày: điện thoại, ví, hộ chiếu bìa đỏ, chìa khóa, tai nghe, sạc dự phòng.",
+    "must_vi": "Phải là nhiều đồ dùng hằng ngày xếp quanh chiếc túi. Hộ chiếu không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới"
+  },
+  {
+    "file": "scene-t3-station.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: xếp hàng vào ga tàu cao tốc",
+    "draw_vi": "Sảnh ga tàu cao tốc đông người. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) chỉ vào chiếc tai nghe của mình; 李文 (nam, tóc đen, áo cam) lấy cục sạc dự phòng từ ba lô đưa cho cô. Phía trước là hàng người xếp hàng kiểm tra an ninh; bên phải có thang cuốn đi lên tầng hai.",
+    "must_vi": "Có đủ: tai nghe, sạc dự phòng, hàng người phía trước, thang cuốn lên tầng trên. Không có chữ.",
+    "used_vi": "HĐ 22 Bài khóa 3; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-fangjia.svg",
+    "ratio": "5:3",
+    "subject_vi": "放假 – được nghỉ",
+    "draw_vi": "Cổng trường ngày cuối học kỳ: học sinh đeo ba lô ùa ra cổng, giơ tay reo vui, có bạn kéo vali; bên cạnh treo một tờ lịch có một dãy ngày khoanh màu đỏ.",
+    "must_vi": "Niềm vui được nghỉ phải rõ. Lịch chỉ có số ngày, không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh; HĐ 32 Nghe câu và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-beijingnanzhan.svg",
+    "ratio": "5:3",
+    "subject_vi": "北京南站 – ga Bắc Kinh Nam",
+    "draw_vi": "Toàn cảnh ga Bắc Kinh Nam lúc chạng vạng: tòa nhà ga hình bầu dục rất lớn, mái kính tròn sáng đèn, quảng trường và xe cộ phía trước (giống ảnh sách trang 49).",
+    "must_vi": "Nhà ga lớn hiện đại, mái kính hình bầu dục. KHÔNG ghi tên ga hay chữ nào trên tranh.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-bixu.svg",
+    "ratio": "5:3",
+    "subject_vi": "必须 – nhất định phải",
+    "draw_vi": "Cửa vào ga: một nhân viên nhà ga giơ tay ra hiệu dừng và chỉ vào biển báo hình cuốn hộ chiếu (chỉ có hình); hành khách vội mở túi lấy hộ chiếu ra.",
+    "must_vi": "Ý “bắt buộc phải có hộ chiếu” thể hiện bằng biển hình hộ chiếu và cử chỉ của nhân viên. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "sp-traffic.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 1: đường kẹt xe",
+    "draw_vi": "Nhìn từ trên cao một đường cao tốc trong thành phố kẹt xe: rất nhiều ô tô nối đuôi nhau kín các làn đường, hai bên là cây xanh (giống ảnh sách trang 54).",
+    "must_vi": "Xe phải rất đông, kín đường. Không có chữ.",
+    "used_vi": "HĐ 35 Câu và tranh; HĐ 39 Nhìn tranh nói và hoạt động nhóm"
+  },
+  {
+    "file": "sp-pack.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 2: xếp đồ vào vali trước chuyến đi",
+    "draw_vi": "Cận cảnh hai bàn tay xếp đồ vào một chiếc vali mở trên giường: quần áo gấp gọn, một cục sạc dự phòng; bên cạnh là một túi nhỏ có hộ chiếu và điện thoại.",
+    "must_vi": "Phải thấy vali đang xếp đồ và túi nhỏ đựng hộ chiếu, điện thoại. Không có chữ.",
+    "used_vi": "HĐ 35 Câu và tranh; HĐ 39 Nhìn tranh nói và hoạt động nhóm"
+  }
+]

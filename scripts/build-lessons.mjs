@@ -5,12 +5,13 @@ import { join, extname } from "node:path";
 import vm from "node:vm";
 import hsk1Lessons from "../src/data/hsk1.js";
 import hsk2Lessons from "../src/data/hsk2.js";
+import hsk3Lessons from "../src/data/hsk3.js";
 
 const root = new URL("..", import.meta.url).pathname;
 const read = (path) => readFileSync(join(root, path), "utf8");
 const MIME = { ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".mp3": "audio/mpeg" };
 
-export const COURSE = [...hsk1Lessons, ...hsk2Lessons].map((l) => ({ id: l.file.replace(/\.html$/, ""), file: l.file, ready: Boolean(l.ready) }));
+export const COURSE = [...hsk1Lessons, ...hsk2Lessons, ...hsk3Lessons].map((l) => ({ id: l.file.replace(/\.html$/, ""), file: l.file, ready: Boolean(l.ready) }));
 
 export function loadLesson(id) {
   const sandbox = { window: {} };

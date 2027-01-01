@@ -1,0 +1,202 @@
+[
+  {
+    "file": "hero-street.svg",
+    "ratio": "5:3",
+    "subject_vi": "Trang bìa / Bài khóa 1: cô Vương và Bạch Gia Nguyệt đi dạo trên con phố hoa nở",
+    "draw_vi": "Một con phố mùa xuân, hai bên là hàng cây nở đầy hoa hồng phấn và trắng (kiểu hoa đào/anh đào). 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) vừa đi vừa chỉ tay lên hàng cây, 王一飞 / cô Vương (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) đi bên cạnh, mỉm cười nhìn theo. Trời nắng, trong xanh.",
+    "must_vi": "Phải thấy rõ: con phố, hàng cây đang nở hoa, hai nhân vật đi bộ trò chuyện. Không có chữ, không có biển hiệu.",
+    "used_vi": "HĐ 1 Mùa này thời tiết thay đổi rất nhanh (Khởi động); HĐ 8 Bài khóa 1 (Đọc và đóng vai); HĐ 34 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-yuyi.svg",
+    "ratio": "5:3",
+    "subject_vi": "雨衣 – áo mưa",
+    "draw_vi": "Một bạn nhỏ mặc áo mưa màu vàng có mũ trùm, đi ủng đỏ, đứng dưới mưa nhỏ, không cầm ô.",
+    "must_vi": "Áo mưa phải nổi bật; KHÔNG có ô (để phân biệt với 伞). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ); HĐ 32 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 37 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-chuan.svg",
+    "ratio": "5:3",
+    "subject_vi": "船 – thuyền",
+    "draw_vi": "Một chiếc thuyền nhỏ màu trắng – đỏ trên mặt hồ trong công viên, hai người ngồi chèo thuyền, xung quanh có cây xanh và hoa.",
+    "must_vi": "Chiếc thuyền phải nổi bật, rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 32 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 36 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-san.svg",
+    "ratio": "5:3",
+    "subject_vi": "伞 – ô, dù",
+    "draw_vi": "Một chiếc ô màu xanh dương đang mở, tay cầm cong, đặt trên nền sáng; bên cạnh là một chiếc ô gấp gọn màu vàng.",
+    "must_vi": "Chỉ có ô, không có người, không có mưa (để không nhầm với 下雨). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 36 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-kaihua.svg",
+    "ratio": "5:3",
+    "subject_vi": "开花 – nở hoa",
+    "draw_vi": "Cận cảnh một cành cây mùa xuân: vài nụ hoa còn búp và nhiều bông hoa hồng phấn đã nở bung, có ong bay quanh; trong công viên có người đang chụp ảnh hoa ở phía xa.",
+    "must_vi": "Phải thấy rõ hoa ĐANG NỞ trên cành cây (có cả nụ và hoa nở). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 37 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 40 Nhìn tranh nói câu và nói về thành phố của bạn (Luyện nói)"
+  },
+  {
+    "file": "w-gongzuori.svg",
+    "ratio": "5:3",
+    "subject_vi": "工作日 – ngày làm việc",
+    "draw_vi": "Một tờ lịch tuần treo tường 7 ô: năm ô thứ Hai đến thứ Sáu tô màu xanh, mỗi ô có hình chiếc cặp công sở nhỏ; hai ô cuối tuần tô màu vàng, có hình mặt trời và quả bóng. Bên cạnh là một nhân viên văn phòng xách cặp đi làm.",
+    "must_vi": "Phân biệt rõ 5 ngày làm việc (cặp công sở) với 2 ngày cuối tuần. Chỉ dùng hình, không ghi tên thứ bằng chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-difang.svg",
+    "ratio": "5:3",
+    "subject_vi": "地方 – nơi, chỗ",
+    "draw_vi": "Một tấm bản đồ thành phố đơn giản, có một chiếc ghim định vị màu đỏ cắm vào một điểm (nơi có công viên nhỏ); một bàn tay đang chỉ vào chiếc ghim.",
+    "must_vi": "Nhấn mạnh “một địa điểm” được đánh dấu. Bản đồ không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-gangcai.svg",
+    "ratio": "5:3",
+    "subject_vi": "刚才 – vừa nãy, vừa rồi",
+    "draw_vi": "Tranh hai khung nối bằng mũi tên ngắn. Khung TRÁI (nhỏ, hơi mờ): trời nắng to, một cô gái đứng trên phố cười. Khung PHẢI (to, rõ): cùng cô gái đó, cùng chỗ đó, vài phút sau trời nổi gió, mây kéo đến, tóc cô bay; trên khung trái có biểu tượng đồng hồ chỉ lùi lại một chút.",
+    "must_vi": "Diễn tả “vừa nãy còn thế này, bây giờ đã khác”. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-gua.svg",
+    "ratio": "5:3",
+    "subject_vi": "刮 – (gió) thổi",
+    "draw_vi": "Một người đàn ông đi trên phố, một cơn gió mạnh (vẽ bằng các vệt gió cong) thổi bay chiếc mũ khỏi đầu anh ấy; anh giơ tay với theo, lá cây bay theo hướng gió.",
+    "must_vi": "Phải thấy rõ hành động gió THỔI làm bay đồ vật. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-feng.svg",
+    "ratio": "5:3",
+    "subject_vi": "风 – gió",
+    "draw_vi": "Hàng cây cọ (cây dừa) ven đường bị gió lớn thổi nghiêng hẳn về một phía, lá bay tung, trời nhiều mây xám, các vệt gió cong trong không khí.",
+    "must_vi": "Phải thấy gió rất to (cây nghiêng mạnh). Không có người, không có chữ. (Dùng cả cho bài Nhìn tranh nói câu 1 của sách.)",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ); HĐ 18 Thời tiết thay đổi rồi! (Luyện tập có hướng dẫn); HĐ 40 Nhìn tranh nói câu và nói về thành phố của bạn (Luyện nói)"
+  },
+  {
+    "file": "w-xinwen.svg",
+    "ratio": "5:3",
+    "subject_vi": "新闻 – tin tức",
+    "draw_vi": "Màn hình ti vi đang chiếu bản tin: một nữ phát thanh viên ngồi ở bàn tin, phía sau là bản đồ thời tiết có biểu tượng mây mưa; một gia đình ngồi trên ghế sofa xem.",
+    "must_vi": "Phải nhận ra là chương trình tin tức (phát thanh viên + bản đồ). Không có chữ đọc được trên màn hình.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-jie2.svg",
+    "ratio": "5:3",
+    "subject_vi": "借 – cho mượn, mượn",
+    "draw_vi": "王一飞 / cô Vương (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) đứng cạnh cốp xe ô tô đang mở, đưa một chiếc ô gấp cho 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím); Gia Nguyệt đưa hai tay ra nhận, cười cảm ơn. Trời bắt đầu có mây.",
+    "must_vi": "Phải thấy rõ hành động đưa cho mượn (một người đưa, một người nhận). Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-ba.svg",
+    "ratio": "5:3",
+    "subject_vi": "把 – lượng từ (đồ vật có tay cầm)",
+    "draw_vi": "Ba đồ vật có tay cầm xếp cạnh nhau trên nền trắng: một cái ô, một cái ghế, một con dao cắt bánh; tay cầm của mỗi đồ vật được tô viền màu cam nổi bật.",
+    "must_vi": "Điểm nhấn là TAY CẦM (tô màu cam). Không có chữ, không có số.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-bian.svg",
+    "ratio": "5:3",
+    "subject_vi": "变 – thay đổi",
+    "draw_vi": "Tranh một cái cây được vẽ ba lần theo mũi tên: cây xanh lá → cây lá vàng → cây trụi lá có tuyết; mũi tên cong nối ba hình.",
+    "must_vi": "Diễn tả sự thay đổi của cùng một vật. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-jijie.svg",
+    "ratio": "5:3",
+    "subject_vi": "季节 – mùa",
+    "draw_vi": "Một hình tròn chia làm bốn phần như bánh xe: phần hoa nở (xuân), phần mặt trời và biển (hè), phần lá vàng rơi (thu), phần tuyết và người tuyết (đông); ở giữa là hình một cái cây nhỏ.",
+    "must_vi": "Phải đủ 4 phần tượng trưng 4 mùa. Không có chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2 (Kiểm tra từ)"
+  },
+  {
+    "file": "scene-t2-rain.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: trời đổi gió, mưa bắt đầu rơi trên phố",
+    "draw_vi": "Trên vỉa hè có hàng cây, nửa bên trái bầu trời còn chút nắng, nửa bên phải mây đen kéo đến, gió thổi tóc bay, những giọt mưa đầu tiên rơi. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) đeo cặp sách ngẩng nhìn trời lo lắng; 王一飞 / cô Vương (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) chỉ tay về chiếc ô tô đỗ gần đó.",
+    "must_vi": "Phải thấy: trời chuyển từ nắng sang gió mưa, hai nhân vật chưa có ô. Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (Đọc và đóng vai); HĐ 34 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-changchang.svg",
+    "ratio": "5:3",
+    "subject_vi": "常常 – thường, thường xuyên",
+    "draw_vi": "Một tờ lịch tháng treo tường: hầu hết các ô ngày đều có biểu tượng đám mây mưa nhỏ, chỉ có 2–3 ô là mặt trời; bên cạnh, một cô gái đứng nhìn tờ lịch, tay cầm ô, vẻ chán nản.",
+    "must_vi": "Nhấn mạnh “rất nhiều ngày đều mưa” = thường xuyên. Không ghi số ngày, không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 36 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-guanzhu.svg",
+    "ratio": "5:3",
+    "subject_vi": "关注 – quan tâm, theo dõi",
+    "draw_vi": "Một người đàn ông trẻ ngồi ở ghế, chăm chú nhìn điện thoại đang mở trang dự báo thời tiết (các biểu tượng nắng/mưa), mắt mở to tập trung, tay kia cầm bút ghi chú vào sổ.",
+    "must_vi": "Phải thấy sự chăm chú theo dõi. Màn hình chỉ có biểu tượng, không có chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-siji.svg",
+    "ratio": "5:3",
+    "subject_vi": "四季 – bốn mùa",
+    "draw_vi": "Bốn khung nhỏ xếp hàng ngang cùng một cảnh công viên có cây và hồ: khung 1 hoa hồng phấn nở (xuân), khung 2 cây xanh rậm, nắng gắt (hè), khung 3 lá đỏ và vàng (thu), khung 4 tuyết trắng phủ cây (đông).",
+    "must_vi": "Cùng một cảnh qua 4 mùa, thứ tự xuân → hè → thu → đông. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 40 Nhìn tranh nói câu và nói về thành phố của bạn (Luyện nói)"
+  },
+  {
+    "file": "w-chuntian.svg",
+    "ratio": "5:3",
+    "subject_vi": "春天 – mùa xuân",
+    "draw_vi": "Công viên mùa xuân: cây nở hoa hồng phấn, cỏ non xanh, chim bay, hai người mặc áo khoác mỏng đi dạo, trời nắng nhẹ.",
+    "must_vi": "Phải nhận ra ngay là mùa xuân (hoa nở, cỏ non). Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-liangkuai.svg",
+    "ratio": "5:3",
+    "subject_vi": "凉快 – mát mẻ",
+    "draw_vi": "Buổi tối mùa hè, một người ngồi trên ghế ngoài ban công, gió nhẹ thổi tóc bay, vẻ mặt thư thái dễ chịu; trên trời có trăng, cây lá khẽ đung đưa.",
+    "must_vi": "Diễn tả cảm giác mát mẻ dễ chịu (không phải lạnh: không co ro, không mặc áo dày). Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "w-qiutian.svg",
+    "ratio": "5:3",
+    "subject_vi": "秋天 – mùa thu",
+    "draw_vi": "Một con đường trong công viên mùa thu: hai hàng cây lá đỏ và vàng rực, lá rơi đầy mặt đường, một người mặc áo len đi dạo.",
+    "must_vi": "Lá phải có màu ĐỎ và VÀNG rõ ràng. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 37 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 43 Phiếu kết thúc bài (Kiểm tra cuối bài)"
+  },
+  {
+    "file": "w-biancheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "变成 – trở thành, biến thành",
+    "draw_vi": "Cận cảnh một chiếc lá cây được vẽ ba lần theo mũi tên: lá xanh → lá nửa xanh nửa vàng → lá đỏ.",
+    "must_vi": "Diễn tả sự chuyển thành màu khác của cùng một chiếc lá. Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "scene-t4-diary.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: cô Vương viết nhật ký về bốn mùa Bắc Kinh",
+    "draw_vi": "Buổi tối trong căn phòng nhỏ, 王一飞 / cô Vương (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) ngồi ở bàn dưới ánh đèn bàn viết nhật ký; trên tường có một tấm ảnh Bắc Kinh mùa thu (lá vàng, mái cung điện cổ); bong bóng suy nghĩ trên đầu có bốn hình nhỏ: hoa, mặt trời, lá đỏ, tuyết.",
+    "must_vi": "Trang nhật ký chỉ có nét gạch, không có chữ đọc được.",
+    "used_vi": "HĐ 28 Bài khóa 4 (Đọc to); HĐ 34 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "sp-balcony.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói câu 2: ban công sau cơn mưa",
+    "draw_vi": "Ban công một căn hộ sau cơn mưa: lan can và chậu cây còn đọng nước, mặt trời ló ra sau mây, một cô gái mặc áo ngắn tay đứng hít thở vẻ dễ chịu; cây bên ngoài đung đưa nhẹ trong gió.",
+    "must_vi": "Phải thấy: vừa mưa xong (còn đọng nước), trời mát và có gió nhẹ. Không có chữ.",
+    "used_vi": "HĐ 37 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 40 Nhìn tranh nói câu và nói về thành phố của bạn (Luyện nói)"
+  }
+]

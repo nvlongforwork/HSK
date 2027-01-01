@@ -1,0 +1,146 @@
+[
+  {
+    "file": "w-bei.svg",
+    "ratio": "5:3",
+    "subject_vi": "被 – bị (sách bị người khác mượn mất)",
+    "draw_vi": "Trong thư viện, 李文 (nam ~20 tuổi, tóc đen, áo cam/xanh, giống chân dung HSK 1) đứng trước giá sách, tay chỉ vào một khoảng trống giữa hàng sách (cuốn sách cần tìm đã không còn), mặt thất vọng; phía xa một bạn sinh viên khác đang ôm đúng cuốn sách bìa đỏ đó đi ra cửa.",
+    "must_vi": "Phải thấy rõ chỗ trống trên giá và cuốn sách bìa đỏ đang được người khác mang đi. Không có chữ (không ghi tên sách).",
+    "used_vi": "HĐ 1 Cuốn sách này đã bị người khác mượn mất rồi (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "w-cidian.svg",
+    "ratio": "5:3",
+    "subject_vi": "词典 – từ điển",
+    "draw_vi": "Một cuốn từ điển dày bìa cứng màu đỏ sẫm đang mở trên bàn, trang giấy mỏng nhiều cột chữ nhỏ (chỉ là nét gạch), có dải ruy băng đánh dấu trang.",
+    "must_vi": "Phải nhận ra là từ điển (dày, nhiều trang). Chữ trên trang chỉ là nét gạch, không đọc được.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-baozhi.svg",
+    "ratio": "5:3",
+    "subject_vi": "报纸 – báo",
+    "draw_vi": "Một chồng báo giấy gấp đôi xếp trên bàn, tờ trên cùng mở ra có ảnh và các cột chữ (chỉ là nét gạch).",
+    "must_vi": "Phải nhận ra là báo giấy. Không có chữ đọc được.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-tushuguan.svg",
+    "ratio": "5:3",
+    "subject_vi": "图书馆 – thư viện",
+    "draw_vi": "Phòng đọc lớn của thư viện: nhiều giá sách cao, các dãy bàn dài có đèn bàn, vài sinh viên ngồi đọc sách yên lặng.",
+    "must_vi": "Phải thấy rõ giá sách và bàn đọc. Không có biển chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "w-dianzishu.svg",
+    "ratio": "5:3",
+    "subject_vi": "电子书 – sách điện tử",
+    "draw_vi": "Cận cảnh hai bàn tay cầm một máy đọc sách điện tử (màn hình hiện trang sách với các dòng nét gạch), ngón tay đang vuốt sang trang.",
+    "must_vi": "Phải là thiết bị đọc sách điện tử (không phải sách giấy). Không có chữ đọc được.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-xiaozhang.svg",
+    "ratio": "5:3",
+    "subject_vi": "校长 – hiệu trưởng",
+    "draw_vi": "Một người đàn ông trung niên mặc vest, đeo kính, tóc hơi bạc, đứng trên bục phát biểu có micro ở sân trường, phía sau là tòa nhà trường học; học sinh phía dưới lắng nghe.",
+    "must_vi": "Phải cho thấy là người đứng đầu trường (trang trọng, phát biểu trước học sinh). Không có chữ, không có biển tên.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-jiemu.svg",
+    "ratio": "5:3",
+    "subject_vi": "节目 – tiết mục (dạ hội năm mới của trường)",
+    "draw_vi": "Sân khấu dạ hội năm mới của trường buổi tối: dây cờ đuôi nheo và đèn màu, một nhóm sinh viên quốc tế đang nhảy trên sân khấu; khán giả phía dưới giơ điện thoại quay và vỗ tay.",
+    "must_vi": "Phải thấy rõ đây là một tiết mục trên sân khấu có khán giả. Không có chữ (không viết 新年晚会).",
+    "used_vi": "HĐ 4 Khởi động 2: sau giờ học và hoạt động ở trường (Khởi động · hoạt động cặp); HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-zuihao.svg",
+    "ratio": "5:3",
+    "subject_vi": "最好 – tốt nhất là, nên",
+    "draw_vi": "Ở cửa ra vào, người mẹ đưa chiếc ô cho cậu con trai đang đeo ba lô chuẩn bị đi học; ngoài cửa sổ mây đen kéo đến, sắp mưa. Người mẹ giơ một ngón tay như đang dặn dò.",
+    "must_vi": "Phải thấy ý khuyên “nên mang ô” (trời sắp mưa, mẹ đưa ô). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-mingren.svg",
+    "ratio": "5:3",
+    "subject_vi": "名人 – người nổi tiếng",
+    "draw_vi": "Một ca sĩ nổi tiếng đeo kính râm đứng giữa đám đông người hâm mộ, đang ký tên lên cuốn sổ của một bạn trẻ; xung quanh nhiều người giơ điện thoại chụp ảnh, có đèn flash.",
+    "must_vi": "Phải thấy rõ là người nổi tiếng được hâm mộ (ký tặng, chụp ảnh). Không có chữ, không giống người thật nào.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-gushi.svg",
+    "ratio": "5:3",
+    "subject_vi": "故事 – câu chuyện (mẹ kể chuyện trước khi ngủ)",
+    "draw_vi": "Phòng ngủ buổi tối ánh đèn ngủ vàng ấm: người mẹ ngồi cạnh giường cầm cuốn truyện tranh mở (có hình cây táo), kể chuyện cho cậu con trai nhỏ đang nằm đắp chăn, mắt lim dim sắp ngủ.",
+    "must_vi": "Phải thấy mẹ đang kể chuyện và con sắp ngủ; trong sách có hình quả táo (dùng cho bài nhìn tranh nói). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: Gia Nguyệt tìm thẻ sinh viên trong túi",
+    "draw_vi": "Trên lối đi trong khuôn viên trường có tường gạch đỏ: 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi xổm lục tìm trong chiếc túi xách đen, mặt lo lắng; 安妮 (nữ người Canada, tóc nâu dài) cúi xuống nhìn, tay chỉ vào túi như đang hỏi.",
+    "must_vi": "Phải thấy rõ đang tìm một vật trong túi. Không vẽ thẻ sinh viên (vì thẻ bị mất). Không có chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (phần 1) (Đọc và đóng vai); HĐ 16 Bài khóa 2 (phần 2) (Đọc và đóng vai); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-nvsheng.svg",
+    "ratio": "5:3",
+    "subject_vi": "女生 – nữ sinh",
+    "draw_vi": "Bốn bạn nữ sinh viên đứng cạnh nhau trên sân trường, ôm sách, cười nói vui vẻ.",
+    "must_vi": "Tất cả đều là nữ. Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-zenmeban.svg",
+    "ratio": "5:3",
+    "subject_vi": "怎么办 – làm thế nào, phải làm sao",
+    "draw_vi": "Một bạn nam sinh viên đứng trước tấm áp phích trống (chỉ có hình nốt nhạc), một tay gãi đầu, tay kia cầm cây đàn ukulele, mặt bối rối; trên đầu có ba dấu chấm hỏi.",
+    "must_vi": "Diễn tả rõ sự bối rối không biết làm sao. Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 36 Câu và tranh (Đọc HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-mianqian.svg",
+    "ratio": "5:3",
+    "subject_vi": "面前 – trước mặt",
+    "draw_vi": "Một bạn nữ đứng trên bục trong hội trường, phía trước (trước mặt) là rất nhiều khán giả ngồi kín ghế nhìn lên; góc nhìn từ phía sau khán giả.",
+    "must_vi": "Phải thấy rõ người đứng trước mặt đông người. Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3); HĐ 39 Nhìn tranh nói câu và hoạt động cặp (Luyện nói)"
+  },
+  {
+    "file": "w-xiangxin.svg",
+    "ratio": "5:3",
+    "subject_vi": "相信 – tin, tin tưởng",
+    "draw_vi": "Hai bạn trẻ: một bạn đặt tay lên vai bạn kia và giơ ngón cái cổ vũ, mỉm cười tin tưởng; bạn kia cầm micro, nét mặt từ lo lắng chuyển sang tự tin.",
+    "must_vi": "Phải thấy ý động viên, tin tưởng. Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 21 Từ và tranh: Bài khóa 3 (Kiểm tra từ); HĐ 31 Nghe: đúng hay sai? (Nghe HSK 3 – phần 1); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: Lý Văn kể chuyện muốn hát ở dạ hội",
+    "draw_vi": "Trong nhà ăn của trường: 李文 (nam ~20 tuổi, tóc đen, áo cam/xanh, giống chân dung HSK 1) ngồi bên bàn ăn, ôm cây đàn ukulele, vẻ hơi lo lắng; đối diện 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) vừa ăn vừa nói chuyện, tay giơ lên động viên. Trên bàn có hai khay cơm.",
+    "must_vi": "Phải thấy nhà ăn, Lý Văn có đàn ukulele, Gia Nguyệt đang nói chuyện. Không có chữ.",
+    "used_vi": "HĐ 23 Bài khóa 3 (Đọc và đóng vai); HĐ 33 Nghe câu và chọn tranh (Nghe HSK 3 – phần 3)"
+  },
+  {
+    "file": "w-zuihou.svg",
+    "ratio": "5:3",
+    "subject_vi": "最后 – cuối cùng",
+    "draw_vi": "Một hàng năm người đang xếp hàng mua vé; người cuối cùng của hàng (một bạn nam áo vàng) được đánh dấu bằng mũi tên đỏ chỉ vào.",
+    "must_vi": "Mũi tên phải chỉ vào người đứng cuối hàng. Không có chữ hay số.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 35 Đọc: đúng hay sai? (Đọc HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-shipin.svg",
+    "ratio": "5:3",
+    "subject_vi": "视频 – video",
+    "draw_vi": "Cận cảnh tay cầm điện thoại đặt ngang, trên màn hình đang phát video một tiết mục nhảy trên sân khấu, có nút ▶ và thanh thời gian phía dưới.",
+    "must_vi": "Phải thấy rõ đang xem video (nút phát, thanh thời gian). Không có chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 32 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  }
+]

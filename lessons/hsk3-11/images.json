@@ -1,0 +1,210 @@
+[
+  {
+    "file": "w-huiyi.svg",
+    "ratio": "5:3",
+    "subject_vi": "会议 – cuộc họp (phòng họp đang chuẩn bị họp)",
+    "draw_vi": "Một phòng họp công ty: bàn dài, nhiều ghế, màn chiếu lớn ở đầu bàn, trên bàn có tài liệu, chai nước, bút; cửa kính nhìn ra hành lang văn phòng. Chưa có người hoặc chỉ có 1–2 người đang đặt tài liệu.",
+    "must_vi": "Phải nhận ra ngay là PHÒNG HỌP (bàn dài + màn chiếu). Không có chữ trên màn chiếu (chỉ biểu đồ đơn giản).",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2); HĐ 44 Ôn tập: Bài 10 và các bài trước (Ôn tập · dạng HSK tổng hợp)"
+  },
+  {
+    "file": "w-kaihui.svg",
+    "ratio": "5:3",
+    "subject_vi": "开会 – họp",
+    "draw_vi": "Năm sáu nhân viên ngồi quanh bàn họp dài; một người đứng chỉ vào biểu đồ trên màn chiếu, những người khác ghi chép, có người giơ tay phát biểu.",
+    "must_vi": "Phải có NHIỀU NGƯỜI đang họp (khác tranh 会议 chỉ có phòng trống). Không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-fa.svg",
+    "ratio": "5:3",
+    "subject_vi": "发 (邮件) – gửi (email)",
+    "draw_vi": "Một người ngồi trước máy tính xách tay, ngón tay nhấn nút gửi; từ màn hình bay ra những phong bì thư nhỏ có cánh bay về phía nhiều biểu tượng người.",
+    "must_vi": "Phải thấy động tác GỬI (phong bì bay đi). Không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 32 Nghe: tranh có đúng không? (Nghe HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-jingli.svg",
+    "ratio": "5:3",
+    "subject_vi": "经理 – giám đốc, quản lý",
+    "draw_vi": "Một người quản lý trung niên mặc vest, cà vạt, đeo thẻ nhân viên, đứng tự tin trước cửa phòng làm việc riêng, tay cầm tập hồ sơ; phía sau là nhân viên đang làm việc ở bàn.",
+    "must_vi": "Thể hiện vai trò người đứng đầu (vest, phòng riêng). Không có biển tên hay chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh (Khởi động); HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ)"
+  },
+  {
+    "file": "w-houtian.svg",
+    "ratio": "5:3",
+    "subject_vi": "后天 – ngày kia",
+    "draw_vi": "Một tờ lịch tuần treo tường: ô HÔM NAY có hình mặt trời nhỏ và dấu chấm đỏ, ô kế bên (ngày mai) để trống, ô thứ ba (ngày kia) được khoanh tròn đỏ; hai mũi tên cong nối từ hôm nay → ngày mai → ngày kia.",
+    "must_vi": "Chỉ dùng số ngày (ví dụ 12, 13, 14) và hình, không viết chữ 今天/明天/后天.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 32 Nghe: tranh có đúng không? (Nghe HSK 3 – phần 1)"
+  },
+  {
+    "file": "w-didian.svg",
+    "ratio": "5:3",
+    "subject_vi": "地点 – địa điểm",
+    "draw_vi": "Một bản đồ tòa nhà văn phòng đơn giản nhìn từ trên xuống, có nhiều phòng; một cây ghim định vị màu đỏ to cắm vào một phòng họp; bên cạnh có đồng hồ nhỏ chỉ 10 giờ.",
+    "must_vi": "Trọng tâm là ghim định vị chỉ MỘT nơi cụ thể. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 6 Nghe và chạm: từ của Bài khóa 1 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-huozhe.svg",
+    "ratio": "5:3",
+    "subject_vi": "或者 / 或 – hoặc (cái nào cũng được)",
+    "draw_vi": "Một bạn trẻ đứng ở ngã ba, nhìn hai lựa chọn: bên trái là lối vào ga tàu điện ngầm, bên phải là chiếc taxi; CẢ HAI đều có dấu ✓ xanh, bạn ấy nhún vai mỉm cười kiểu “cái nào cũng được”.",
+    "must_vi": "Hai lựa chọn đều có dấu ✓ (khác tranh 还是 của HSK 2 chỉ có một ✓). Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới (Từ vựng qua tranh); HĐ 11 还是 hay 或者? (Luyện tập có hướng dẫn); HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh)"
+  },
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: trong văn phòng, bàn chuyện cuộc họp",
+    "draw_vi": "Văn phòng sáng sủa: 杨同乐 (nam ~30, tóc ngắn, áo sơ mi xanh) ngồi ở bàn trước máy tính, quay sang nói chuyện; 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) đứng cạnh bàn cầm cuốn sổ và tách trà. Trên tường có lịch tuần; ngoài cửa kính thấy cửa phòng họp.",
+    "must_vi": "Hai nhân vật giống chân dung HSK 1. Không chữ trên lịch và màn hình.",
+    "used_vi": "HĐ 8 Bài khóa 1 (Đọc và đóng vai)"
+  },
+  {
+    "file": "w-kanlai.svg",
+    "ratio": "5:3",
+    "subject_vi": "看来 – xem ra, có vẻ",
+    "draw_vi": "Một người đàn ông đứng bên cửa sổ văn phòng nhìn ra ngoài: mây đen kéo đến, lá cây bay; anh ấy cầm ô lên, vẻ mặt “xem ra sắp mưa rồi”. Bong bóng suy nghĩ có đám mây mưa.",
+    "must_vi": "Thể hiện việc NHÌN THẤY dấu hiệu rồi SUY RA. Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-banfa.svg",
+    "ratio": "5:3",
+    "subject_vi": "办法 – cách, biện pháp",
+    "draw_vi": "Một cô gái đang gãi đầu trước một chiếc hộp bị khóa, rồi bóng đèn sáng bừng trên đầu, cô giơ chiếc chìa khóa lên mỉm cười (đã nghĩ ra cách).",
+    "must_vi": "Có bóng đèn ý tưởng + vật giải quyết vấn đề (chìa khóa). Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-jiejue.svg",
+    "ratio": "5:3",
+    "subject_vi": "解决 – giải quyết",
+    "draw_vi": "Một kỹ thuật viên vừa nối lại dây cáp phía sau máy chiếu; màn hình chuyển từ đen sang sáng có hình, bên cạnh có dấu ✓ xanh lớn; mọi người vỗ tay.",
+    "must_vi": "Trước/sau rõ: có vấn đề → đã xong (✓). Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-zhineng.svg",
+    "ratio": "5:3",
+    "subject_vi": "只能 – chỉ có thể",
+    "draw_vi": "Trước cửa thang máy có biển hình thang máy bị gạch chéo (hỏng); hai nhân viên văn phòng quay sang đi bộ xuống cầu thang bộ bên cạnh, vẻ bất đắc dĩ.",
+    "must_vi": "Thang máy HỎNG (biểu tượng gạch chéo, không chữ) + người phải đi cầu thang.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 1–2 (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-bieren.svg",
+    "ratio": "5:3",
+    "subject_vi": "别人 – người khác",
+    "draw_vi": "Một nhân viên văn phòng đứng bối rối cạnh chiếc máy tính có dấu hỏi, tay chỉ sang một người khác (kỹ thuật viên mặc áo đồng phục, cầm hộp đồ nghề) đang bước tới giúp.",
+    "must_vi": "Thể hiện ý nhờ MỘT NGƯỜI KHÁC. Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: trong phòng họp, máy tính có vấn đề",
+    "draw_vi": "Phòng họp: 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) ngồi trước máy tính xách tay nối với máy chiếu, nhíu mày nghiêng tai nghe (loa nhỏ tiếng); 杨同乐 (nam ~30, tóc ngắn, áo sơ mi xanh) cúi dưới gầm bàn kiểm tra dây cáp. Màn chiếu sáng nhưng biểu tượng loa nhỏ có sóng rất yếu.",
+    "must_vi": "Phải thấy vấn đề ÂM THANH nhỏ (biểu tượng loa). Không chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (Đọc và đóng vai)"
+  },
+  {
+    "file": "w-qingjia.svg",
+    "ratio": "5:3",
+    "subject_vi": "请假 – xin nghỉ",
+    "draw_vi": "Một người đàn ông trung niên (老张: tóc hơi bạc, áo len nâu) đứng ở nhà gọi điện thoại, vẻ áy náy, một tay đặt lên ngực; phía sau là cảnh trong nhà (có người nhà đang cần giúp, ví dụ bà cụ ngồi ghế). Bong bóng nhỏ hình tờ lịch có dấu ✗ một ngày.",
+    "must_vi": "Thể hiện đang XIN NGHỈ qua điện thoại. Không chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ)"
+  },
+  {
+    "file": "w-pa.svg",
+    "ratio": "5:3",
+    "subject_vi": "怕 – sợ",
+    "draw_vi": "Một nhân viên văn phòng nữ nhìn chồng tài liệu cao ngất trên bàn và đồng hồ treo tường sắp đến giờ, hai tay ôm má, mắt mở to lo sợ, giọt mồ hôi trên trán.",
+    "must_vi": "Nét mặt SỢ/LO rõ ràng. Không chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ)"
+  },
+  {
+    "file": "w-youxiang.svg",
+    "ratio": "5:3",
+    "subject_vi": "邮箱 – hộp thư (điện tử)",
+    "draw_vi": "Màn hình máy tính hiển thị giao diện hộp thư điện tử: biểu tượng phong bì lớn, danh sách thư (chỉ là các vạch ngang), một thư mới có chấm đỏ; bên cạnh có biểu tượng @.",
+    "must_vi": "Chỉ có biểu tượng phong bì, @ và vạch, KHÔNG có chữ đọc được.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới (Từ vựng qua tranh); HĐ 20 Kiểm tra từ: từ nào? (Kiểm tra từ); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: giờ trưa ở văn phòng, nhiều việc",
+    "draw_vi": "Văn phòng lúc trưa (đồng hồ treo tường chỉ 12 giờ hơn), nhiều bàn trống (đồng nghiệp nghỉ); 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) ngồi trước chồng tài liệu cao, vẻ mệt; 杨同乐 (nam ~30, tóc ngắn, áo sơ mi xanh) đứng cạnh, cầm áo khoác, tay chỉ ra cửa rủ đi ăn.",
+    "must_vi": "Có đồng hồ ~12 giờ, bàn trống và chồng việc. Không chữ.",
+    "used_vi": "HĐ 22 Bài khóa 3 (Đọc và đóng vai)"
+  },
+  {
+    "file": "w-yuanyi.svg",
+    "ratio": "5:3",
+    "subject_vi": "愿意 – bằng lòng, muốn",
+    "draw_vi": "Trong phòng họp, quản lý hỏi ai muốn nhận một việc; một nhân viên trẻ hăng hái giơ tay, gật đầu mỉm cười, những người khác nhìn sang.",
+    "must_vi": "Thể hiện sự SẴN LÒNG (giơ tay, gật đầu). Không chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-likai.svg",
+    "ratio": "5:3",
+    "subject_vi": "离开 – rời khỏi, rời xa",
+    "draw_vi": "Trước cửa một căn hộ, người phụ nữ kéo vali bước đi, quay lại vẫy tay; chồng và hai con đứng ở cửa vẫy tay tạm biệt, vẻ buồn.",
+    "must_vi": "Phải thấy hướng RỜI ĐI (vali, quay lưng đi) và người ở lại. Không dùng nhân vật chính của sách để khỏi lẫn với bài khóa.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-jihui.svg",
+    "ratio": "5:3",
+    "subject_vi": "机会 – cơ hội",
+    "draw_vi": "Một cánh cửa lớn mở ra, ánh sáng rực rỡ chiếu vào; bên kia cửa là thành phố hiện đại với nhà cao tầng; một người trẻ mặc vest đứng trước cửa, tay nắm chặt, mắt sáng lên.",
+    "must_vi": "Hình ảnh “cánh cửa mở ra” tượng trưng cơ hội. Không chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "w-wei.svg",
+    "ratio": "5:3",
+    "subject_vi": "为 – vì, cho (chuẩn bị cho ai)",
+    "draw_vi": "Các đồng nghiệp trong văn phòng cùng đưa một hộp quà thắt nơ và bánh kem nhỏ cho một đồng nghiệp nữ; cô ấy ngạc nhiên, vui sướng.",
+    "must_vi": "Rõ ý mọi người chuẩn bị CHO một người. Không chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới (Từ vựng qua tranh); HĐ 33 Nghe và chọn tranh (Nghe HSK 3 – phần 2)"
+  },
+  {
+    "file": "scene-t4.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: 王一雪 viết nhật ký ở nhà",
+    "draw_vi": "Buổi tối ở nhà, 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) (áo ở nhà màu đỏ) ngồi bên bàn viết nhật ký dưới đèn bàn; trên bàn có ảnh gia đình (chồng đeo kính, con gái 13 tuổi, con trai nhỏ); bong bóng suy nghĩ có hình tàu cao tốc đi Thượng Hải và tháp Minh Châu.",
+    "must_vi": "Trang nhật ký chỉ có vạch, không chữ. Ảnh gia đình phải rõ.",
+    "used_vi": "HĐ 28 Bài khóa 4 (Đọc to)"
+  },
+  {
+    "file": "sp-men.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 1: hai người đàn ông bàn cách giải quyết",
+    "draw_vi": "Trong văn phòng, hai nhân viên nam đứng trước bảng trắng đầy sơ đồ rối; một người gãi đầu bối rối, người kia giơ ngón tay lên như vừa nghĩ ra cách, có bóng đèn nhỏ.",
+    "must_vi": "Không chữ trên bảng (chỉ mũi tên, hình vẽ).",
+    "used_vi": "HĐ 40 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "sp-women.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 2: hai đồng nghiệp nữ nói chuyện đi Thượng Hải làm việc",
+    "draw_vi": "Giờ nghỉ ở phòng trà công ty, hai phụ nữ ~30 tuổi cầm cốc nói chuyện; một người cầm tờ thông báo có hình tháp Minh Châu (Thượng Hải), người kia lắc đầu, tay chỉ vào ảnh gia đình trên điện thoại.",
+    "must_vi": "Hình tháp Minh Châu để gợi Thượng Hải; không chữ.",
+    "used_vi": "HĐ 40 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  },
+  {
+    "file": "sp-phone.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói 3: anh ấy vừa gọi điện vừa làm việc với máy tính",
+    "draw_vi": "Một nhân viên nam ngồi ở bàn làm việc, kẹp điện thoại giữa vai và tai, tay gõ máy tính; trên màn hình có vài biểu tượng phong bì (email đang gửi); cạnh đó hai bàn trống (đồng nghiệp vắng).",
+    "must_vi": "Thấy rõ điện thoại + email trên màn hình. Không chữ.",
+    "used_vi": "HĐ 40 Nhìn tranh nói câu và hoạt động nhóm (Luyện nói)"
+  }
+]

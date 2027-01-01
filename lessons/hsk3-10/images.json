@@ -1,0 +1,218 @@
+[
+  {
+    "file": "scene-t1.svg",
+    "ratio": "5:3",
+    "subject_vi": "Ảnh bìa / Bài khóa 1: Tiểu Tuyết chia sẻ cách học, hai bạn cùng xem vở ghi",
+    "draw_vi": "Lớp học buổi chiều, có bảng đen phía sau với vài dòng phấn trắng nguệch ngoạc (không đọc được). 刘小雪 (nữ 14 tuổi, tóc đen buộc hai bím có nơ đỏ như chân dung HSK 1, áo sơ mi đồng phục trắng cổ tròn, váy xanh đậm) và bạn cùng lớp (nam 14 tuổi, tóc đen ngắn, đeo kính gọng đen, áo sơ mi đồng phục trắng, quần xanh đậm) ngồi cạnh nhau ở một bàn học. Tiểu Tuyết mở quyển vở ghi chép rất ngăn nắp (nhiều dòng kẻ gọn, có gạch chân màu), chỉ tay vào trang vở và mỉm cười giải thích; bạn nam cúi sát nhìn, vẻ ngưỡng mộ, tay đẩy gọng kính.",
+    "must_vi": "Phải thấy rõ: quyển vở ghi gọn gàng là trọng tâm, hai nhân vật đúng trang phục. Không có chữ đọc được.",
+    "used_vi": "HĐ 1 Ngày mai em trả sách cho cô nhé; HĐ 8 Bài khóa 1; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "avatar-tongxue.svg",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung: bạn cùng lớp của Tiểu Tuyết (同学)",
+    "draw_vi": "Chân dung nửa người, nền tròn xanh nhạt: bạn cùng lớp (nam 14 tuổi, tóc đen ngắn, đeo kính gọng đen, áo sơ mi đồng phục trắng, quần xanh đậm), mặt hiền, cười nhẹ, nhìn thẳng. Cùng phong cách với chân dung HSK 1 (màu nước, nét mềm).",
+    "must_vi": "Kính gọng đen và áo đồng phục trắng phải rõ; chỉ một người; không chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật; Chân dung người nói trong Bài khóa 1–3; HSK 3 Bài 17: Chân dung trong hội thoại Bài khóa 1; HĐ 2 Làm quen nhân vật (Khởi động)"
+  },
+  {
+    "file": "avatar-lilaoshi.svg",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung: cô Lý 李老师",
+    "draw_vi": "Chân dung nửa người, nền tròn vàng nhạt: cô Lý 李老师 (nữ ~35 tuổi, tóc đen ngang vai, áo len xám nhạt, quần tây tối màu), cười hiền, dáng điềm đạm của cô giáo. Cùng phong cách với chân dung HSK 1.",
+    "must_vi": "Phải khác rõ với cô giáo 王一飞 của HSK 1 (tóc ngang vai, áo len xám). Chỉ một người; không chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật; Chân dung người nói trong Bài khóa 3"
+  },
+  {
+    "file": "w-lishi.svg",
+    "ratio": "5:3",
+    "subject_vi": "历史 – lịch sử",
+    "draw_vi": "Trên bàn trưng bày: một chiếc bình gốm cổ màu xanh trắng, một cuộn thẻ tre cổ và một đồng tiền xu cổ có lỗ vuông; phía sau mờ mờ là bức tranh Vạn Lý Trường Thành. Cảm giác cổ xưa, như góc bảo tàng.",
+    "must_vi": "Đồ cổ là trọng tâm; không người; không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 30 Nghe: đúng hay sai?"
+  },
+  {
+    "file": "ex-chengji.svg",
+    "ratio": "5:3",
+    "subject_vi": "成绩 – thành tích, điểm số (Khởi động 1)",
+    "draw_vi": "Một nữ sinh tóc đuôi ngựa, áo đồng phục, giơ cao bài kiểm tra trước ngực, góc trên tờ giấy có số “100” khoanh tròn bằng mực đỏ thật to; cô bé cười rạng rỡ.",
+    "must_vi": "Số 100 đỏ phải to và rõ — là chữ số duy nhất trong tranh. Không có chữ khác.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh"
+  },
+  {
+    "file": "w-biji.svg",
+    "ratio": "5:3",
+    "subject_vi": "笔记 – vở ghi, bài ghi chép",
+    "draw_vi": "Cận cảnh một quyển vở mở trên bàn, hai trang ghi chép gọn gàng: các dòng “chữ” giả bằng nét gạch, vài chỗ tô dạ quang vàng, một hình vẽ nhỏ khoanh tròn; cây bút đặt bên cạnh.",
+    "must_vi": "Vở ghi ngăn nắp là trọng tâm; dòng chữ chỉ là nét gạch, không đọc được.",
+    "used_vi": "HĐ 4 Khởi động 2: nói theo cặp; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 30 Nghe: đúng hay sai?"
+  },
+  {
+    "file": "w-zuoye.svg",
+    "ratio": "5:3",
+    "subject_vi": "作业 – bài tập về nhà",
+    "draw_vi": "Buổi tối ở nhà: một cậu bé ngồi ở bàn học dưới đèn bàn, đang viết vào vở bài tập; bên cạnh là cặp sách mở và chồng sách giáo khoa.",
+    "must_vi": "Phải thấy đây là làm bài ở NHÀ (đèn bàn, phòng riêng), không phải lớp học. Không chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: nói theo cặp; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-tigao.svg",
+    "ratio": "5:3",
+    "subject_vi": "提高 – nâng cao, tiến bộ",
+    "draw_vi": "Biểu đồ cột bốn cột tăng dần từ thấp đến cao, mũi tên đỏ đi lên; bên cạnh một học sinh giơ nắm tay vui mừng.",
+    "must_vi": "Xu hướng đi lên phải rõ; không có số, không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-renzhen.svg",
+    "ratio": "5:3",
+    "subject_vi": "认真 – nghiêm túc, chăm chú",
+    "draw_vi": "Trong lớp: 刘小雪 (nữ 14 tuổi, tóc đen buộc hai bím có nơ đỏ như chân dung HSK 1, áo sơ mi đồng phục trắng cổ tròn, váy xanh đậm) ngồi thẳng lưng, mắt nhìn lên bảng rất tập trung, tay cầm bút ghi chép; xung quanh mờ, chỉ có cô bé rõ nét.",
+    "must_vi": "Vẻ mặt tập trung cao độ phải rõ. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-bian.svg",
+    "ratio": "5:3",
+    "subject_vi": "遍 – một lượt (từ đầu đến cuối)",
+    "draw_vi": "Một quyển sách mở, một mũi tên vòng tròn màu xanh chạy từ trang đầu đến trang cuối rồi quay về, bên cạnh có số “1” to trong vòng tròn nhỏ; tượng trưng cho đọc hết một lượt.",
+    "must_vi": "Mũi tên chạy trọn một vòng phải rõ; chỉ có chữ số 1, không chữ khác.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-qingchu.svg",
+    "ratio": "5:3",
+    "subject_vi": "清楚 – rõ ràng",
+    "draw_vi": "Tranh chia đôi: bên trái một tấm ảnh/tờ giấy bị mờ nhòe, có dấu ✗; bên phải cùng tấm đó nhưng sắc nét, rõ ràng, có dấu ✓ xanh. Một chiếc kính lúp đặt giữa hai nửa.",
+    "must_vi": "So sánh mờ ↔ rõ phải dễ hiểu; chỉ có ký hiệu ✗ và ✓, không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-ba.svg",
+    "ratio": "5:3",
+    "subject_vi": "把 – giới từ 把 (đặt vật vào đâu)",
+    "draw_vi": "Một bàn tay đang cầm quyển sách đặt vào trong cặp sách mở; có mũi tên cong màu cam chỉ từ tay vào cặp, thể hiện vật được chuyển đến chỗ mới.",
+    "must_vi": "Mũi tên chỉ hướng chuyển động phải rõ. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
+  },
+  {
+    "file": "w-nan.svg",
+    "ratio": "5:3",
+    "subject_vi": "难 – khó",
+    "draw_vi": "Một học sinh ôm đầu nhìn tờ bài tập chi chít công thức rối rắm (ký hiệu toán giả), trên đầu có đám mây xoắn rối; vẻ mặt bối rối, khổ sở.",
+    "must_vi": "Cảm giác “khó quá” phải rõ; ký hiệu chỉ là nét rối, không chữ đọc được.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-cha.svg",
+    "ratio": "5:3",
+    "subject_vi": "差 – kém, tệ",
+    "draw_vi": "Một học sinh cúi đầu buồn bã cầm bài kiểm tra có nhiều dấu ✗ đỏ và số “45” khoanh đỏ ở góc.",
+    "must_vi": "Nhiều dấu ✗ đỏ và điểm thấp phải rõ; chỉ có số 45, không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-waiyu.svg",
+    "ratio": "5:3",
+    "subject_vi": "外语 – ngoại ngữ",
+    "draw_vi": "Một học sinh đeo tai nghe ngồi trước sách mở; xung quanh có bốn bong bóng lời thoại chứa các ký tự của nhiều ngôn ngữ: “ABC”, “あ”, “한”, “Ж”, cùng vài lá cờ nhỏ không rõ quốc gia.",
+    "must_vi": "Ý “nhiều ngôn ngữ nước ngoài” phải rõ. Chỉ các ký tự ABC / あ / 한 / Ж trong bong bóng; không có chữ Hán.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: từ của Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-dangran.svg",
+    "ratio": "5:3",
+    "subject_vi": "当然 – tất nhiên",
+    "draw_vi": "Hai bạn học sinh: một bạn hỏi, tay cầm vở đưa ra; bạn kia gật đầu mạnh, giơ ngón cái, cười tự tin, trên đầu có dấu ✓ lớn.",
+    "must_vi": "Cử chỉ gật đầu + giơ ngón cái “đương nhiên rồi!” phải rõ. Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-yaoqiu.svg",
+    "ratio": "5:3",
+    "subject_vi": "要求 – yêu cầu",
+    "draw_vi": "Cô giáo đứng trước lớp giơ một tờ giấy có ba gạch đầu dòng và ba ô ✓ (chưa đánh dấu), tay kia chỉ vào từng dòng; học sinh phía dưới chăm chú nghe.",
+    "must_vi": "Tờ danh sách yêu cầu phải rõ; dòng chữ chỉ là nét gạch. Không chữ đọc được.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới"
+  },
+  {
+    "file": "scene-t2.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: hai bạn nói chuyện về bài thi hôm qua",
+    "draw_vi": "Trong lớp học giờ ra chơi: bạn cùng lớp (nam 14 tuổi, tóc đen ngắn, đeo kính gọng đen, áo sơ mi đồng phục trắng, quần xanh đậm) gãi đầu, vẻ buồn, cầm tờ bài thi toán có vài dấu ✗ đỏ; 刘小雪 (nữ 14 tuổi, tóc đen buộc hai bím có nơ đỏ như chân dung HSK 1, áo sơ mi đồng phục trắng cổ tròn, váy xanh đậm) đứng cạnh, tay cầm quyển sách ngoại ngữ (bìa có chữ “ABC”), vẻ an ủi, chỉ về phía sách như rủ ôn bài.",
+    "must_vi": "Bài thi có dấu ✗ và sách ngoại ngữ (ABC) phải rõ. Không chữ Hán.",
+    "used_vi": "HĐ 15 Bài khóa 2; HĐ 32 Nghe câu và chọn tranh; HĐ 38 Nhìn tranh nói câu và hoạt động nhóm"
+  },
+  {
+    "file": "w-ye.svg",
+    "ratio": "5:3",
+    "subject_vi": "页 – trang",
+    "draw_vi": "Cận cảnh quyển sách mở, ngón tay chỉ vào số trang “5” ở góc dưới trang; số trang được khoanh tròn vàng.",
+    "must_vi": "Số trang 5 là điểm nhấn; không chữ khác.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ nào?; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "scene-t3.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: cô Lý giảng bài cho hai học sinh ở văn phòng (cũng dùng cho từ 讲)",
+    "draw_vi": "Văn phòng giáo viên có giá sách và chậu cây. cô Lý 李老师 (nữ ~35 tuổi, tóc đen ngang vai, áo len xám nhạt, quần tây tối màu) ngồi ở bàn làm việc, quyển sách mở trước mặt, ngón tay chỉ vào trang sách và đang giảng; 刘小雪 (nữ 14 tuổi, tóc đen buộc hai bím có nơ đỏ như chân dung HSK 1, áo sơ mi đồng phục trắng cổ tròn, váy xanh đậm) và bạn cùng lớp (nam 14 tuổi, tóc đen ngắn, đeo kính gọng đen, áo sơ mi đồng phục trắng, quần xanh đậm) đứng hai bên bàn, cúi xuống nghe, vẻ đã hiểu (một bạn gật đầu).",
+    "must_vi": "Cô giáo đang giảng và hai học sinh nghe là trọng tâm; ba nhân vật đúng trang phục. Không chữ.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Kiểm tra từ: từ nào?; HĐ 22 Bài khóa 3; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu và chọn tranh"
+  },
+  {
+    "file": "w-juzi.svg",
+    "ratio": "5:3",
+    "subject_vi": "句子 / 句 – câu",
+    "draw_vi": "Một dải giấy dài như một câu gồm các thẻ chữ nhỏ nối nhau (thẻ trống, nhiều màu) và kết thúc bằng dấu chấm tròn lớn “。”; một bàn tay đang gắn tấm thẻ cuối vào.",
+    "must_vi": "Phải thấy ý “nhiều từ ghép thành một câu, có dấu chấm”. Thẻ để trống; chỉ có dấu “。”.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-nuli.svg",
+    "ratio": "5:3",
+    "subject_vi": "努力 – cố gắng, nỗ lực",
+    "draw_vi": "Đêm khuya, một nữ sinh ngồi học dưới đèn bàn, chồng sách cao, đồng hồ trên tường chỉ 11 giờ; em xắn tay áo, lau mồ hôi trán nhưng vẫn viết chăm chỉ.",
+    "must_vi": "Cảm giác chăm chỉ, nỗ lực (đêm khuya, nhiều sách) phải rõ. Không chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-nianji.svg",
+    "ratio": "5:3",
+    "subject_vi": "年级 – lớp, khối (năm học)",
+    "draw_vi": "Ba bậc cầu thang lớn, mỗi bậc có một học sinh cao dần (bé → lớn hơn), mỗi em cầm một lá cờ nhỏ ghi số “1”, “2”, “3”.",
+    "must_vi": "Ý tăng dần theo năm học phải rõ; chỉ có chữ số 1, 2, 3.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-hounian.svg",
+    "ratio": "5:3",
+    "subject_vi": "后年 – năm sau nữa",
+    "draw_vi": "Ba tờ lịch lớn đặt cạnh nhau, có mũi tên nối từ trái sang phải; tờ thứ nhất có chấm xanh (năm nay), tờ thứ hai trống, tờ thứ ba được khoanh tròn đỏ và có ngôi sao (năm sau nữa).",
+    "must_vi": "Phải thấy nhảy qua HAI năm tới tờ thứ ba. Không có chữ hay năm cụ thể.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-yiban.svg",
+    "ratio": "5:3",
+    "subject_vi": "一般 – thông thường, thường",
+    "draw_vi": "Một dãy mười quả táo đỏ giống nhau xếp hàng, chỉ có một quả màu xanh nổi bật ở cuối; chín quả đỏ được đóng khung chung — tượng trưng cho “phần lớn, thông thường”.",
+    "must_vi": "Phần giống nhau chiếm đa số phải rõ. Không chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới"
+  },
+  {
+    "file": "scene-t4.svg",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Tiểu Tuyết viết thư cho chị Gia Nguyệt, bên cạnh là máy ảnh",
+    "draw_vi": "Phòng của Tiểu Tuyết buổi tối. 刘小雪 (nữ 14 tuổi, tóc đen buộc hai bím có nơ đỏ như chân dung HSK 1, áo sơ mi đồng phục trắng cổ tròn, váy xanh đậm) (mặc áo ở nhà màu hồng) ngồi trước máy tính xách tay đang gõ thư (màn hình có khung thư với dòng gạch, không đọc được). Trên bàn có một chiếc máy ảnh; trên tường dán vài tấm ảnh phong cảnh cô bé tự chụp; cạnh đó có chồng sách giáo khoa.",
+    "must_vi": "Máy tính đang viết thư, máy ảnh và các tấm ảnh trên tường phải rõ. Không chữ đọc được.",
+    "used_vi": "HĐ 28 Bài khóa 4; HĐ 32 Nghe câu và chọn tranh; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "sp-praise.svg",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: thầy giáo khen học sinh vì thành tích tiến bộ",
+    "draw_vi": "Trong lớp: thầy giáo (nam ~40, đeo kính, áo sơ mi xanh) vỗ vai một nam sinh và giơ ngón cái khen; nam sinh cười ngượng, cầm bài thi có số “95” khoanh đỏ. Trên bảng phía sau vẽ đơn giản một chiếc bình cổ (giờ lịch sử).",
+    "must_vi": "Thầy khen + bài thi điểm cao + gợi ý giờ lịch sử (hình bình cổ) phải rõ; chỉ có số 95, không chữ.",
+    "used_vi": "HĐ 38 Nhìn tranh nói câu và hoạt động nhóm"
+  }
+]
