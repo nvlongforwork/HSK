@@ -119,7 +119,7 @@ window.LESSON = {
         "en": "room",
         "vi": "phòng"
       },
-      "img": "hsk2-02/img/w-jiaoshi.svg",
+      "img": "hsk2-02/img/w-jiaoshi.webp",
       "audio": "w-shi"
     },
     {
@@ -143,7 +143,7 @@ window.LESSON = {
         "en": "laptop",
         "vi": "máy tính xách tay"
       },
-      "img": "hsk2-14/img/ex-hand.svg",
+      "img": "hsk2-14/img/ex-hand.webp",
       "audio": "w-bijiben"
     },
     {
@@ -263,7 +263,7 @@ window.LESSON = {
         "en": "to take a vacation, to be on leave",
         "vi": "nghỉ phép"
       },
-      "img": "hsk2-01/img/sp-camper.svg",
+      "img": "hsk2-01/img/sp-camper.webp",
       "audio": "w-xiujia"
     },
     {
@@ -311,7 +311,7 @@ window.LESSON = {
         "en": "city",
         "vi": "thành phố"
       },
-      "img": "hsk2-12/img/w-lou.svg",
+      "img": "hsk2-12/img/w-lou.webp",
       "audio": "w-chengshi"
     },
     {
@@ -565,7 +565,7 @@ window.LESSON = {
             "audio": "w-xiujia"
           },
           "right": {
-            "img": "hsk2-01/img/sp-camper.svg"
+            "img": "hsk2-01/img/sp-camper.webp"
           }
         },
         {
@@ -575,7 +575,7 @@ window.LESSON = {
             "audio": "w-bijiben"
           },
           "right": {
-            "img": "hsk2-14/img/ex-hand.svg"
+            "img": "hsk2-14/img/ex-hand.webp"
           }
         },
         {
@@ -1231,7 +1231,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "hsk2-02/img/w-haishi.svg",
+          "image": "hsk2-02/img/w-haishi.webp",
           "promptZh": "我们坐公交车＿＿打车？",
           "promptPinyin": "Wǒmen zuò gōngjiāochē ＿＿ dǎchē?",
           "options": [
@@ -3375,7 +3375,7 @@ window.LESSON = {
         {
           "audio": "t3-2",
           "autoplay": true,
-          "image": "hsk2-01/img/sp-camper.svg",
+          "image": "hsk2-01/img/sp-camper.webp",
           "answer": false,
           "explain": {
             "en": "You heard 老张……请假了 (asked for a day off because of something at home); the picture shows a family trip.",
@@ -4983,7 +4983,7 @@ window.LESSON = {
               "img": "img/w-huiyi.svg"
             },
             {
-              "img": "hsk2-10/img/w-kaoshi.svg"
+              "img": "hsk2-10/img/w-kaoshi.webp"
             }
           ],
           "answer": 0,
@@ -5079,7 +5079,7 @@ window.LESSON = {
               "img": "hsk1-13/img/dadianhua.webp"
             },
             {
-              "img": "hsk2-15/img/w-jipiao.svg"
+              "img": "hsk2-15/img/w-jipiao.webp"
             }
           ],
           "answer": 1,

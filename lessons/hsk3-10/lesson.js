@@ -64,7 +64,7 @@ window.LESSON = {
         "en": "mathematics",
         "vi": "toán học"
       },
-      "img": "hsk2-10/img/w-ti.svg",
+      "img": "hsk2-10/img/w-ti.webp",
       "audio": "w-shuxue"
     },
     {
@@ -112,7 +112,7 @@ window.LESSON = {
         "en": "blackboard",
         "vi": "bảng đen"
       },
-      "img": "hsk2-13/img/sp-teacher.svg",
+      "img": "hsk2-13/img/sp-teacher.webp",
       "audio": "w-heiban"
     },
     {
@@ -220,7 +220,7 @@ window.LESSON = {
         "en": "to review",
         "vi": "ôn tập"
       },
-      "img": "hsk2-10/img/scene-t2.svg",
+      "img": "hsk2-10/img/scene-t2.webp",
       "audio": "w-fuxi"
     },
     {
@@ -304,7 +304,7 @@ window.LESSON = {
         "en": "to understand; clear",
         "vi": "hiểu; rõ ràng"
       },
-      "img": "hsk2-01/img/w-dong.svg",
+      "img": "hsk2-01/img/w-dong.webp",
       "audio": "w-mingbai"
     },
     {
@@ -566,7 +566,7 @@ window.LESSON = {
             "audio": "w-heiban"
           },
           "right": {
-            "img": "hsk2-13/img/sp-teacher.svg"
+            "img": "hsk2-13/img/sp-teacher.webp"
           }
         },
         {
@@ -576,7 +576,7 @@ window.LESSON = {
             "audio": "w-shuxue"
           },
           "right": {
-            "img": "hsk2-10/img/w-ti.svg"
+            "img": "hsk2-10/img/w-ti.webp"
           }
         },
         {
@@ -586,7 +586,7 @@ window.LESSON = {
             "audio": "hsk2-10/w-kaoshi"
           },
           "right": {
-            "img": "hsk2-10/img/w-kaoshi.svg"
+            "img": "hsk2-10/img/w-kaoshi.webp"
           }
         },
         {
@@ -1407,7 +1407,7 @@ window.LESSON = {
             "audio": "w-fuxi"
           },
           "b": {
-            "img": "hsk2-10/img/scene-t2.svg"
+            "img": "hsk2-10/img/scene-t2.webp"
           }
         },
         {
@@ -2141,7 +2141,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-01/img/w-dong.svg",
+          "image": "hsk2-01/img/w-dong.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -3064,7 +3064,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-15/img/w-gaozhong.svg",
+          "image": "hsk2-15/img/w-gaozhong.webp",
           "promptZh": "刘小雪什么时候考高中？",
           "promptPinyin": "Liú Xiǎoxuě shénme shíhou kǎo gāozhōng?",
           "options": [
@@ -3750,7 +3750,7 @@ window.LESSON = {
             "audio": "t1-4"
           },
           "right": {
-            "img": "hsk2-13/img/sp-teacher.svg"
+            "img": "hsk2-13/img/sp-teacher.webp"
           }
         },
         {
@@ -3770,7 +3770,7 @@ window.LESSON = {
             "tts": "明天还有考试，先复习一下吧。"
           },
           "right": {
-            "img": "hsk2-10/img/scene-t2.svg"
+            "img": "hsk2-10/img/scene-t2.webp"
           }
         },
         {

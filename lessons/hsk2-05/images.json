@@ -1,234 +1,234 @@
 [
- {
-  "file": "hero-visit.svg",
-  "ratio": "5:3",
-  "subject_vi": "Lần đầu đến nhà bạn Trung Quốc: khách mang quà đứng ở cửa",
-  "draw_vi": "Cửa căn hộ nhà Vương Nhất Tuyết đang mở. Bên ngoài: Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) và Anne (nữ Canada, tóc nâu dài) mỗi người cầm một hộp quà thắt nơ đỏ, cười tươi. Bên trong: Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) mở cửa, giơ tay mời vào. Phía sau thấy thấp thoáng phòng khách ấm cúng.",
-  "must_vi": "Hai vị khách đứng NGOÀI cửa, chủ nhà đứng TRONG cửa. Không có chữ trong tranh.",
-  "used_vi": "HĐ 1 Lần đầu đến nhà bạn Trung Quốc; HĐ 39 Nhìn tranh nói câu và đóng vai"
- },
- {
-  "file": "avatar-liuyeye.svg",
-  "ratio": "1:1",
-  "subject_vi": "Chân dung ông Lưu (刘爷爷)",
-  "draw_vi": "Chân dung vuông, nửa người: ông cụ ~70 tuổi người Trung Quốc, tóc bạc ngắn, đeo kính gọng mảnh, mặt hiền, cười to; áo len màu nâu đỏ ngoài sơ mi trắng. Nền trơn màu kem như các chân dung nhân vật của HSK 1.",
-  "must_vi": "Cùng phong cách và khung với các chân dung nhân vật HSK 1 (avatar). Không chữ.",
-  "used_vi": "HĐ 2 Làm quen nhân vật; Avatar người nói trong hội thoại"
- },
- {
-  "file": "scene-t1-hotel.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 1: Anne đứng dưới sảnh khách sạn gọi điện cho Bạch Gia Nguyệt ở trên lầu",
-  "draw_vi": "Mặt trước một khách sạn 2–3 tầng. Dưới sân trước cửa: Anne (tóc nâu dài, áo sơ mi trắng) cầm điện thoại áp tai, tay kia vẫy, nhìn lên. Trên ban công tầng 2: Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) cầm điện thoại, nhìn xuống. Có một đồng hồ treo ở sảnh chỉ khoảng 10 giờ.",
-  "must_vi": "Anne ở DƯỚI, Gia Nguyệt ở TRÊN — học sinh dùng để phân biệt 上来/上去/下来/下去. Đồng hồ khoảng 10:00 (trước 11 giờ). Không chữ.",
-  "used_vi": "HĐ 8 Bài khóa 1; HĐ 9 Đọc và trả lời: Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "ex-upstairs.svg",
-  "ratio": "5:3",
-  "subject_vi": "Sơ đồ người nói ở trên / ở dưới cầu thang",
-  "draw_vi": "Hình cắt ngang một ngôi nhà hai tầng có cầu thang ở giữa. Tầng trên: một cô gái đứng đầu cầu thang. Tầng dưới: một chàng trai đứng chân cầu thang. Mỗi người có một bong bóng lời nói trống (không chữ). Hai mũi tên lớn: mũi tên đi LÊN theo cầu thang và mũi tên đi XUỐNG.",
-  "must_vi": "Bong bóng lời nói để trống, không có chữ 来/去. Rõ ai ở trên, ai ở dưới.",
-  "used_vi": "HĐ 11 Hoàn thành hội thoại (1)"
- },
- {
-  "file": "w-kuai.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhanh, mau lên (快)",
-  "draw_vi": "Một cô gái vừa chạy vừa nhìn đồng hồ đeo tay, tóc bay, vệt gió phía sau; bạn đứng chờ ở cửa vẫy tay giục.",
-  "must_vi": "Cảm giác vội, nhanh. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-xialai.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi xuống (về phía người nói) — 下来",
-  "draw_vi": "Cầu thang trong tòa nhà: một người đàn ông xách cặp đang đi XUỐNG cầu thang, mặt hướng về người xem. Người nói đứng ở chân cầu thang (tiền cảnh, thấy vai và tay vẫy).",
-  "must_vi": "Người nói ở DƯỚI, người đi xuống tiến lại gần người nói. Không chữ.",
-  "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
- },
- {
-  "file": "w-shanglai.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi lên (về phía người nói) — 上来",
-  "draw_vi": "Người nói (Bạch Gia Nguyệt, tóc vàng xoăn, áo tím) đứng ở đầu cầu thang tầng trên, vẫy tay gọi; một người bạn đang bước LÊN cầu thang về phía cô.",
-  "must_vi": "Người nói ở TRÊN, người kia đi lên về phía người nói. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "w-shangqu.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi lên (rời xa người nói) — 上去",
-  "draw_vi": "Người nói đứng ở chân cầu thang (tiền cảnh), nhìn theo; một người khác quay lưng, đang leo LÊN cầu thang đi xa dần.",
-  "must_vi": "Người nói ở DƯỚI, người kia đi lên, rời xa người nói. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-xiaqu.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi xuống (rời xa người nói) — 下去",
-  "draw_vi": "Người nói đứng ở đầu cầu thang tầng trên (tiền cảnh), nhìn xuống; một người đàn ông xách cặp quay lưng đi XUỐNG cầu thang, xa dần.",
-  "must_vi": "Người nói ở TRÊN, người kia đi xuống, rời xa người nói. Không chữ.",
-  "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "w-xiamian.svg",
-  "ratio": "5:3",
-  "subject_vi": "Phía dưới, ở dưới (下面)",
-  "draw_vi": "Một chiếc bàn gỗ; DƯỚI gầm bàn có một chiếc cặp sách màu xanh lá và một con mèo nhỏ. Trên mặt bàn trống.",
-  "must_vi": "Đồ vật nằm rõ ràng ở DƯỚI bàn. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-mian.svg",
-  "ratio": "5:3",
-  "subject_vi": "Hậu tố chỉ vị trí 面: trên – dưới – trước – sau",
-  "draw_vi": "Sơ đồ đơn giản: một hộp quà ở giữa; bốn quả bóng màu đặt ở bốn phía: trên hộp, dưới hộp, trước hộp, sau hộp; mỗi quả bóng có một mũi tên nhỏ chỉ về hộp.",
-  "must_vi": "Bốn vị trí rõ ràng quanh một vật. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
- },
- {
-  "file": "w-deng.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đợi, chờ (等)",
-  "draw_vi": "Anne (tóc nâu dài) đứng trước cửa khách sạn, tựa tường, nhìn đồng hồ đeo tay, vẻ chờ đợi; bên cạnh có chiếc ghế dài.",
-  "must_vi": "Cảm giác đứng chờ ai đó. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "w-yihuir.svg",
-  "ratio": "5:3",
-  "subject_vi": "Một lát nữa, chốc nữa (一会儿)",
-  "draw_vi": "Đồng hồ treo tường với kim phút có một cung màu nhỏ (khoảng 5 phút) tô sáng; bên cạnh một cô gái giơ tay ra hiệu “đợi một chút” (bàn tay giơ lên, mỉm cười).",
-  "must_vi": "Chỉ khoảng thời gian ngắn. Không chữ, không số.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
- },
- {
-  "file": "w-jinlai.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi vào (về phía người nói) — 进来",
-  "draw_vi": "Nhìn từ trong phòng khách ra cửa: Vương Nhất Tuyết (tóc đen ngang vai, áo đỏ) đứng trong phòng, giơ tay mời; hai cô gái đang bước qua cửa đi VÀO phía cô.",
-  "must_vi": "Người nói ở TRONG phòng, khách đi vào về phía người nói. Không chữ.",
-  "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 42 Phiếu kết thúc bài"
- },
- {
-  "file": "w-yeye.svg",
-  "ratio": "5:3",
-  "subject_vi": "Ông nội (爷爷)",
-  "draw_vi": "Một ông cụ tóc bạc, đeo kính, áo len đỏ nâu, cười tươi (giống ông Lưu – chân dung avatar-liuyeye), đang ôm cháu trai nhỏ 6 tuổi (Lưu Tiểu Minh) ngồi trên đùi.",
-  "must_vi": "Rõ là ông cụ. Không chữ.",
-  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-nainai.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bà nội (奶奶)",
-  "draw_vi": "Một bà cụ ~65 tuổi, tóc ngắn hoa râm, khăn quàng nâu, áo trắng, cười hiền; cầm tay cháu gái 13 tuổi tóc buộc (Lưu Tiểu Tuyết).",
-  "must_vi": "Rõ là bà cụ. Không chữ.",
-  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-liwu.svg",
-  "ratio": "5:3",
-  "subject_vi": "Quà, món quà (礼物)",
-  "draw_vi": "Một hộp quà bọc giấy nâu, thắt nơ ruy băng đỏ to, đặt trên bàn; bên cạnh có một túi quà nhỏ màu đỏ.",
-  "must_vi": "Không chữ.",
-  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 16 Bài khóa 2 (phần 2); HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-zhunbei.svg",
-  "ratio": "5:3",
-  "subject_vi": "Chuẩn bị (准备)",
-  "draw_vi": "Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) đang ngồi gói quà: trên bàn có giấy gói, ruy băng, kéo và hai hộp quà đã gói xong.",
-  "must_vi": "Hành động đang chuẩn bị/gói quà. Không chữ.",
-  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t2-gifts.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 2: ở nhà Vương Nhất Tuyết, hai vị khách tặng quà cho ông bà",
-  "draw_vi": "Phòng khách nhà Vương Nhất Tuyết. Từ trái sang: ông Lưu (tóc bạc, kính, áo len nâu đỏ), bà Lưu (tóc ngắn hoa râm, áo trắng), Vương Nhất Tuyết (tóc đen ngang vai, áo đỏ) đang giới thiệu bằng tay, Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) đưa hộp quà, Anne (tóc nâu dài) cười. Trên bàn trà có hộp quà màu đỏ và ấm chén.",
-  "must_vi": "Có ông và bà; khách đang trao quà; không chữ.",
-  "used_vi": "HĐ 15 Bài khóa 2 (phần 1); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "w-naicha.svg",
-  "ratio": "5:3",
-  "subject_vi": "Trà sữa (奶茶)",
-  "draw_vi": "Hai cốc trà sữa trân châu có ống hút to, trân châu đen ở đáy cốc, đặt trên bàn ăn.",
-  "must_vi": "Không chữ, không logo.",
-  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Kiểm tra từ; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "w-gen.svg",
-  "ratio": "5:3",
-  "subject_vi": "Cùng với, theo (跟)",
-  "draw_vi": "Vương Nhất Tuyết (áo đỏ) đi trước chỉ tay về phía trung tâm thương mại; Bạch Gia Nguyệt và Anne đi theo ngay sau cô, ba người cùng đi.",
-  "must_vi": "Rõ là hai người đi theo / đi cùng một người. Không chữ.",
-  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Kiểm tra từ; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "scene-t3-meal.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 3: cả nhà và khách ăn trưa bên bàn tròn lúc 12 giờ",
-  "draw_vi": "Bàn ăn tròn đầy món ăn Trung Quốc. Ngồi quanh bàn: ông Lưu, bà Lưu, Vương Nhất Tuyết (áo đỏ), Lưu Tiểu Tuyết (13 tuổi, tóc buộc), Lưu Tiểu Minh (6 tuổi), Bạch Gia Nguyệt, Anne. Mọi người nâng cốc. Trên bàn có vài cốc trà sữa. Đồng hồ treo tường chỉ đúng 12 giờ.",
-  "must_vi": "Đồng hồ chỉ 12:00. Có trà sữa trên bàn. Không chữ.",
-  "used_vi": "HĐ 23 Bài khóa 3; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-zou.svg",
-  "ratio": "5:3",
-  "subject_vi": "Đi bộ (走)",
-  "draw_vi": "Buổi tối trên vỉa hè, hai cô gái (Bạch Gia Nguyệt và Anne) đang đi bộ, bước chân rõ ràng; đèn đường sáng.",
-  "must_vi": "Rõ là đi bộ (không đi xe). Không chữ.",
-  "used_vi": "HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-jiudian.svg",
-  "ratio": "5:3",
-  "subject_vi": "Khách sạn (酒店)",
-  "draw_vi": "Một khách sạn cao tầng hiện đại, cửa kính xoay, có người gác cửa và vali ở sảnh; bên cạnh có hình phòng ngủ khách sạn với hai giường trắng.",
-  "must_vi": "Không có chữ “HOTEL” hay chữ Hán trên biển.",
-  "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
- },
- {
-  "file": "scene-t4-walk.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 4: ăn no, hai bạn đi bộ về khách sạn buổi tối",
-  "draw_vi": "Buổi tối, phố có đèn. Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) và Anne (tóc nâu dài) đi bộ, một tay xoa bụng vì no, cười vui; phía xa cuối đường là khách sạn sáng đèn.",
-  "must_vi": "Hai người đi bộ (không taxi, không xe buýt), có cử chỉ no bụng; khách sạn ở phía trước. Không chữ.",
-  "used_vi": "HĐ 29 Bài khóa 4; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "ex-alarm.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: đồng hồ báo thức reo, có người vẫn nằm trên giường",
-  "draw_vi": "Phòng ngủ buổi sáng có nắng. Một người đang trùm chăn ngủ; một bàn tay vươn ra tắt đồng hồ báo thức kiểu cổ (hai chuông) đặt trên tủ đầu giường. Đồng hồ chỉ 8 giờ 30.",
-  "must_vi": "Kim đồng hồ chỉ đúng 8:30 (câu đáp án: 都八点半了). Không chữ.",
-  "used_vi": "HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
- },
- {
-  "file": "ex-cinema.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: mẹ và con bước vào rạp chiếu phim",
-  "draw_vi": "Trong rạp chiếu phim tối, màn hình đã sáng (phim đang chiếu). Một người mẹ cầm cốc nước và một cậu bé bước vào từ cửa, nhìn quanh tìm chỗ. Có đồng hồ nhỏ trên tường chỉ 8 giờ 10.",
-  "must_vi": "Phim đã bắt đầu (màn hình sáng, khán giả đang xem) — đáp án: 晚了 / 都八点多了. Đồng hồ 8:10. Không chữ.",
-  "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
- },
- {
-  "file": "ex-dinner-ready.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: bố đang nấu bữa tối, con gái đứng chờ",
-  "draw_vi": "Trong bếp: người bố đang đảo thức ăn trong chảo, khói thơm bốc lên; cô con gái nhỏ (~6 tuổi) đứng cạnh bàn bếp nhìn, vẻ đói bụng.",
-  "must_vi": "Món ăn sắp xong (đáp án: 一会儿就做好了). Không chữ.",
-  "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
- },
- {
-  "file": "ex-fridge.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: cô gái đứng trước tủ lạnh đang mở, tay cầm quả táo",
-  "draw_vi": "Bếp sáng sủa. Một cô gái trẻ đeo tạp dề hồng đứng trước tủ lạnh đang mở, tay giơ một quả táo đỏ vừa lấy ra, mỉm cười. Trong tủ lạnh có rau và trái cây.",
-  "must_vi": "Đúng MỘT quả táo trong tay (đáp án: 她拿出了一个苹果). Không chữ.",
-  "used_vi": "HĐ 19 Hoàn thành hội thoại (2); HĐ 39 Nhìn tranh nói câu và đóng vai"
- }
+  {
+    "file": "hero-visit.webp",
+    "ratio": "5:3",
+    "subject_vi": "Lần đầu đến nhà bạn Trung Quốc: khách mang quà đứng ở cửa",
+    "draw_vi": "Cửa căn hộ nhà Vương Nhất Tuyết đang mở. Bên ngoài: Bạch Gia Nguyệt (nữ người Pháp, tóc vàng xoăn, áo tím) và Anne (nữ Canada, tóc nâu dài) mỗi người cầm một hộp quà thắt nơ đỏ, cười tươi. Bên trong: Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) mở cửa, giơ tay mời vào. Phía sau thấy thấp thoáng phòng khách ấm cúng.",
+    "must_vi": "Hai vị khách đứng NGOÀI cửa, chủ nhà đứng TRONG cửa. Không có chữ trong tranh.",
+    "used_vi": "HĐ 1 Lần đầu đến nhà bạn Trung Quốc; HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "avatar-liuyeye.webp",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung ông Lưu (刘爷爷)",
+    "draw_vi": "Chân dung vuông, nửa người: ông cụ ~70 tuổi người Trung Quốc, tóc bạc ngắn, đeo kính gọng mảnh, mặt hiền, cười to; áo len màu nâu đỏ ngoài sơ mi trắng. Nền trơn màu kem như các chân dung nhân vật của HSK 1.",
+    "must_vi": "Cùng phong cách và khung với các chân dung nhân vật HSK 1 (avatar). Không chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật; Avatar người nói trong hội thoại"
+  },
+  {
+    "file": "scene-t1-hotel.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: Anne đứng dưới sảnh khách sạn gọi điện cho Bạch Gia Nguyệt ở trên lầu",
+    "draw_vi": "Mặt trước một khách sạn 2–3 tầng. Dưới sân trước cửa: Anne (tóc nâu dài, áo sơ mi trắng) cầm điện thoại áp tai, tay kia vẫy, nhìn lên. Trên ban công tầng 2: Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) cầm điện thoại, nhìn xuống. Có một đồng hồ treo ở sảnh chỉ khoảng 10 giờ.",
+    "must_vi": "Anne ở DƯỚI, Gia Nguyệt ở TRÊN — học sinh dùng để phân biệt 上来/上去/下来/下去. Đồng hồ khoảng 10:00 (trước 11 giờ). Không chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1; HĐ 9 Đọc và trả lời: Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "ex-upstairs.webp",
+    "ratio": "5:3",
+    "subject_vi": "Sơ đồ người nói ở trên / ở dưới cầu thang",
+    "draw_vi": "Hình cắt ngang một ngôi nhà hai tầng có cầu thang ở giữa. Tầng trên: một cô gái đứng đầu cầu thang. Tầng dưới: một chàng trai đứng chân cầu thang. Mỗi người có một bong bóng lời nói trống (không chữ). Hai mũi tên lớn: mũi tên đi LÊN theo cầu thang và mũi tên đi XUỐNG.",
+    "must_vi": "Bong bóng lời nói để trống, không có chữ 来/去. Rõ ai ở trên, ai ở dưới.",
+    "used_vi": "HĐ 11 Hoàn thành hội thoại (1)"
+  },
+  {
+    "file": "w-kuai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhanh, mau lên (快)",
+    "draw_vi": "Một cô gái vừa chạy vừa nhìn đồng hồ đeo tay, tóc bay, vệt gió phía sau; bạn đứng chờ ở cửa vẫy tay giục.",
+    "must_vi": "Cảm giác vội, nhanh. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-xialai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi xuống (về phía người nói) — 下来",
+    "draw_vi": "Cầu thang trong tòa nhà: một người đàn ông xách cặp đang đi XUỐNG cầu thang, mặt hướng về người xem. Người nói đứng ở chân cầu thang (tiền cảnh, thấy vai và tay vẫy).",
+    "must_vi": "Người nói ở DƯỚI, người đi xuống tiến lại gần người nói. Không chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-shanglai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi lên (về phía người nói) — 上来",
+    "draw_vi": "Người nói (Bạch Gia Nguyệt, tóc vàng xoăn, áo tím) đứng ở đầu cầu thang tầng trên, vẫy tay gọi; một người bạn đang bước LÊN cầu thang về phía cô.",
+    "must_vi": "Người nói ở TRÊN, người kia đi lên về phía người nói. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "w-shangqu.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi lên (rời xa người nói) — 上去",
+    "draw_vi": "Người nói đứng ở chân cầu thang (tiền cảnh), nhìn theo; một người khác quay lưng, đang leo LÊN cầu thang đi xa dần.",
+    "must_vi": "Người nói ở DƯỚI, người kia đi lên, rời xa người nói. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-xiaqu.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi xuống (rời xa người nói) — 下去",
+    "draw_vi": "Người nói đứng ở đầu cầu thang tầng trên (tiền cảnh), nhìn xuống; một người đàn ông xách cặp quay lưng đi XUỐNG cầu thang, xa dần.",
+    "must_vi": "Người nói ở TRÊN, người kia đi xuống, rời xa người nói. Không chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "w-xiamian.webp",
+    "ratio": "5:3",
+    "subject_vi": "Phía dưới, ở dưới (下面)",
+    "draw_vi": "Một chiếc bàn gỗ; DƯỚI gầm bàn có một chiếc cặp sách màu xanh lá và một con mèo nhỏ. Trên mặt bàn trống.",
+    "must_vi": "Đồ vật nằm rõ ràng ở DƯỚI bàn. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-mian.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hậu tố chỉ vị trí 面: trên – dưới – trước – sau",
+    "draw_vi": "Sơ đồ đơn giản: một hộp quà ở giữa; bốn quả bóng màu đặt ở bốn phía: trên hộp, dưới hộp, trước hộp, sau hộp; mỗi quả bóng có một mũi tên nhỏ chỉ về hộp.",
+    "must_vi": "Bốn vị trí rõ ràng quanh một vật. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
+  },
+  {
+    "file": "w-deng.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đợi, chờ (等)",
+    "draw_vi": "Anne (tóc nâu dài) đứng trước cửa khách sạn, tựa tường, nhìn đồng hồ đeo tay, vẻ chờ đợi; bên cạnh có chiếc ghế dài.",
+    "must_vi": "Cảm giác đứng chờ ai đó. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "w-yihuir.webp",
+    "ratio": "5:3",
+    "subject_vi": "Một lát nữa, chốc nữa (一会儿)",
+    "draw_vi": "Đồng hồ treo tường với kim phút có một cung màu nhỏ (khoảng 5 phút) tô sáng; bên cạnh một cô gái giơ tay ra hiệu “đợi một chút” (bàn tay giơ lên, mỉm cười).",
+    "must_vi": "Chỉ khoảng thời gian ngắn. Không chữ, không số.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1"
+  },
+  {
+    "file": "w-jinlai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi vào (về phía người nói) — 进来",
+    "draw_vi": "Nhìn từ trong phòng khách ra cửa: Vương Nhất Tuyết (tóc đen ngang vai, áo đỏ) đứng trong phòng, giơ tay mời; hai cô gái đang bước qua cửa đi VÀO phía cô.",
+    "must_vi": "Người nói ở TRONG phòng, khách đi vào về phía người nói. Không chữ.",
+    "used_vi": "HĐ 4 Khởi động 2: đi hướng nào?; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 42 Phiếu kết thúc bài"
+  },
+  {
+    "file": "w-yeye.webp",
+    "ratio": "5:3",
+    "subject_vi": "Ông nội (爷爷)",
+    "draw_vi": "Một ông cụ tóc bạc, đeo kính, áo len đỏ nâu, cười tươi (giống ông Lưu – chân dung avatar-liuyeye), đang ôm cháu trai nhỏ 6 tuổi (Lưu Tiểu Minh) ngồi trên đùi.",
+    "must_vi": "Rõ là ông cụ. Không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-nainai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bà nội (奶奶)",
+    "draw_vi": "Một bà cụ ~65 tuổi, tóc ngắn hoa râm, khăn quàng nâu, áo trắng, cười hiền; cầm tay cháu gái 13 tuổi tóc buộc (Lưu Tiểu Tuyết).",
+    "must_vi": "Rõ là bà cụ. Không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-liwu.webp",
+    "ratio": "5:3",
+    "subject_vi": "Quà, món quà (礼物)",
+    "draw_vi": "Một hộp quà bọc giấy nâu, thắt nơ ruy băng đỏ to, đặt trên bàn; bên cạnh có một túi quà nhỏ màu đỏ.",
+    "must_vi": "Không chữ.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 16 Bài khóa 2 (phần 2); HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-zhunbei.webp",
+    "ratio": "5:3",
+    "subject_vi": "Chuẩn bị (准备)",
+    "draw_vi": "Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) đang ngồi gói quà: trên bàn có giấy gói, ruy băng, kéo và hai hộp quà đã gói xong.",
+    "must_vi": "Hành động đang chuẩn bị/gói quà. Không chữ.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Trò chơi lật thẻ: đến thăm nhà; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t2-gifts.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: ở nhà Vương Nhất Tuyết, hai vị khách tặng quà cho ông bà",
+    "draw_vi": "Phòng khách nhà Vương Nhất Tuyết. Từ trái sang: ông Lưu (tóc bạc, kính, áo len nâu đỏ), bà Lưu (tóc ngắn hoa râm, áo trắng), Vương Nhất Tuyết (tóc đen ngang vai, áo đỏ) đang giới thiệu bằng tay, Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) đưa hộp quà, Anne (tóc nâu dài) cười. Trên bàn trà có hộp quà màu đỏ và ấm chén.",
+    "must_vi": "Có ông và bà; khách đang trao quà; không chữ.",
+    "used_vi": "HĐ 15 Bài khóa 2 (phần 1); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-naicha.webp",
+    "ratio": "5:3",
+    "subject_vi": "Trà sữa (奶茶)",
+    "draw_vi": "Hai cốc trà sữa trân châu có ống hút to, trân châu đen ở đáy cốc, đặt trên bàn ăn.",
+    "must_vi": "Không chữ, không logo.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Kiểm tra từ; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "w-gen.webp",
+    "ratio": "5:3",
+    "subject_vi": "Cùng với, theo (跟)",
+    "draw_vi": "Vương Nhất Tuyết (áo đỏ) đi trước chỉ tay về phía trung tâm thương mại; Bạch Gia Nguyệt và Anne đi theo ngay sau cô, ba người cùng đi.",
+    "must_vi": "Rõ là hai người đi theo / đi cùng một người. Không chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 21 Kiểm tra từ; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "scene-t3-meal.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: cả nhà và khách ăn trưa bên bàn tròn lúc 12 giờ",
+    "draw_vi": "Bàn ăn tròn đầy món ăn Trung Quốc. Ngồi quanh bàn: ông Lưu, bà Lưu, Vương Nhất Tuyết (áo đỏ), Lưu Tiểu Tuyết (13 tuổi, tóc buộc), Lưu Tiểu Minh (6 tuổi), Bạch Gia Nguyệt, Anne. Mọi người nâng cốc. Trên bàn có vài cốc trà sữa. Đồng hồ treo tường chỉ đúng 12 giờ.",
+    "must_vi": "Đồng hồ chỉ 12:00. Có trà sữa trên bàn. Không chữ.",
+    "used_vi": "HĐ 23 Bài khóa 3; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-zou.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi bộ (走)",
+    "draw_vi": "Buổi tối trên vỉa hè, hai cô gái (Bạch Gia Nguyệt và Anne) đang đi bộ, bước chân rõ ràng; đèn đường sáng.",
+    "must_vi": "Rõ là đi bộ (không đi xe). Không chữ.",
+    "used_vi": "HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-jiudian.webp",
+    "ratio": "5:3",
+    "subject_vi": "Khách sạn (酒店)",
+    "draw_vi": "Một khách sạn cao tầng hiện đại, cửa kính xoay, có người gác cửa và vali ở sảnh; bên cạnh có hình phòng ngủ khách sạn với hai giường trắng.",
+    "must_vi": "Không có chữ “HOTEL” hay chữ Hán trên biển.",
+    "used_vi": "HĐ 3 Khởi động 1: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh; HĐ 33 Nghe câu: tranh nào?"
+  },
+  {
+    "file": "scene-t4-walk.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: ăn no, hai bạn đi bộ về khách sạn buổi tối",
+    "draw_vi": "Buổi tối, phố có đèn. Bạch Gia Nguyệt (tóc vàng xoăn, áo tím) và Anne (tóc nâu dài) đi bộ, một tay xoa bụng vì no, cười vui; phía xa cuối đường là khách sạn sáng đèn.",
+    "must_vi": "Hai người đi bộ (không taxi, không xe buýt), có cử chỉ no bụng; khách sạn ở phía trước. Không chữ.",
+    "used_vi": "HĐ 29 Bài khóa 4; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "ex-alarm.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: đồng hồ báo thức reo, có người vẫn nằm trên giường",
+    "draw_vi": "Phòng ngủ buổi sáng có nắng. Một người đang trùm chăn ngủ; một bàn tay vươn ra tắt đồng hồ báo thức kiểu cổ (hai chuông) đặt trên tủ đầu giường. Đồng hồ chỉ 8 giờ 30.",
+    "must_vi": "Kim đồng hồ chỉ đúng 8:30 (câu đáp án: 都八点半了). Không chữ.",
+    "used_vi": "HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "ex-cinema.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: mẹ và con bước vào rạp chiếu phim",
+    "draw_vi": "Trong rạp chiếu phim tối, màn hình đã sáng (phim đang chiếu). Một người mẹ cầm cốc nước và một cậu bé bước vào từ cửa, nhìn quanh tìm chỗ. Có đồng hồ nhỏ trên tường chỉ 8 giờ 10.",
+    "must_vi": "Phim đã bắt đầu (màn hình sáng, khán giả đang xem) — đáp án: 晚了 / 都八点多了. Đồng hồ 8:10. Không chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "ex-dinner-ready.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: bố đang nấu bữa tối, con gái đứng chờ",
+    "draw_vi": "Trong bếp: người bố đang đảo thức ăn trong chảo, khói thơm bốc lên; cô con gái nhỏ (~6 tuổi) đứng cạnh bàn bếp nhìn, vẻ đói bụng.",
+    "must_vi": "Món ăn sắp xong (đáp án: 一会儿就做好了). Không chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu và đóng vai"
+  },
+  {
+    "file": "ex-fridge.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô gái đứng trước tủ lạnh đang mở, tay cầm quả táo",
+    "draw_vi": "Bếp sáng sủa. Một cô gái trẻ đeo tạp dề hồng đứng trước tủ lạnh đang mở, tay giơ một quả táo đỏ vừa lấy ra, mỉm cười. Trong tủ lạnh có rau và trái cây.",
+    "must_vi": "Đúng MỘT quả táo trong tay (đáp án: 她拿出了一个苹果). Không chữ.",
+    "used_vi": "HĐ 19 Hoàn thành hội thoại (2); HĐ 39 Nhìn tranh nói câu và đóng vai"
+  }
 ]

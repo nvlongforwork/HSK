@@ -129,7 +129,7 @@ window.LESSON = {
         "en": "to seem; to be like",
         "vi": "hình như; giống như"
       },
-      "img": "hsk2-15/img/w-haoxiang.svg",
+      "img": "hsk2-15/img/w-haoxiang.webp",
       "audio": "w-haoxiang"
     },
     {
@@ -2775,7 +2775,7 @@ window.LESSON = {
         "en": "Listen and read Wang Yixue's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Vương Nhất Tuyết từng câu. Sau đó đọc to."
       },
-      "image": "hsk2-09/img/scene-t4-riji.svg",
+      "image": "hsk2-09/img/scene-t4-riji.webp",
       "scene": {
         "zh": "在家里，王一雪在写日记。",
         "en": "At home, Wang Yixue is writing her diary.",
@@ -4977,7 +4977,7 @@ window.LESSON = {
               "img": "hsk1-09/img/gou.webp"
             },
             {
-              "img": "hsk2-15/img/w-niao.svg"
+              "img": "hsk2-15/img/w-niao.webp"
             },
             {
               "img": "hsk1-08/img/mao.webp"

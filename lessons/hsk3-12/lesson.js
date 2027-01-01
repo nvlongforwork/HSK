@@ -83,7 +83,7 @@ window.LESSON = {
         "en": "park",
         "vi": "công viên"
       },
-      "img": "hsk2-07/img/w-yundong.svg",
+      "img": "hsk2-07/img/w-yundong.webp",
       "audio": "w-gongyuan"
     },
     {
@@ -359,7 +359,7 @@ window.LESSON = {
         "en": "leaf",
         "vi": "lá cây"
       },
-      "img": "hsk2-04/img/w-lvse.svg",
+      "img": "hsk2-04/img/w-lvse.webp",
       "audio": "w-yezi"
     },
     {
@@ -559,7 +559,7 @@ window.LESSON = {
             "audio": "w-gongyuan"
           },
           "right": {
-            "img": "hsk2-07/img/w-yundong.svg"
+            "img": "hsk2-07/img/w-yundong.webp"
           }
         },
         {
@@ -2310,7 +2310,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "hsk2-02/img/w-jiaoshi.svg",
+      "image": "hsk2-02/img/w-jiaoshi.webp",
       "scene": {
         "zh": "在教室里，王一飞和白家月躲雨。",
         "en": "In a classroom, Wang Yifei and Bai Jiayue are sheltering from the rain.",
@@ -3559,7 +3559,7 @@ window.LESSON = {
               "img": "hsk1-04/img/scene-street.webp"
             },
             {
-              "img": "hsk2-07/img/w-yundong.svg"
+              "img": "hsk2-07/img/w-yundong.webp"
             },
             {
               "img": "img/w-chuan.svg"
@@ -3645,7 +3645,7 @@ window.LESSON = {
               "img": "img/scene-t2-rain.svg"
             },
             {
-              "img": "hsk2-02/img/w-jiaoshi.svg"
+              "img": "hsk2-02/img/w-jiaoshi.webp"
             }
           ],
           "answer": 1,
@@ -3663,7 +3663,7 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-02/img/w-jiaoshi.svg"
+              "img": "hsk2-02/img/w-jiaoshi.webp"
             },
             {
               "img": "img/hero-street.svg"
@@ -3876,7 +3876,7 @@ window.LESSON = {
         {
           "zh": "叶子",
           "pinyin": "yèzi",
-          "image": "hsk2-04/img/w-lvse.svg",
+          "image": "hsk2-04/img/w-lvse.webp",
           "answer": true,
           "explain": {
             "en": "A leaf. ✓",
@@ -5151,10 +5151,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-12/img/w-qing.svg"
+              "img": "hsk2-12/img/w-qing.webp"
             },
             {
-              "img": "hsk2-12/img/w-yin.svg"
+              "img": "hsk2-12/img/w-yin.webp"
             },
             {
               "img": "hsk1-12/img/xiayu.webp"

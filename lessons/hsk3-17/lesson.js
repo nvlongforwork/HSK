@@ -84,7 +84,7 @@ window.LESSON = {
         "en": "stairs",
         "vi": "cầu thang"
       },
-      "img": "hsk2-05/img/w-shangqu.svg",
+      "img": "hsk2-05/img/w-shangqu.webp",
       "audio": "w-louti"
     },
     {
@@ -139,7 +139,7 @@ window.LESSON = {
         "en": "mistake",
         "vi": "cái sai, lỗi"
       },
-      "img": "hsk2-10/img/w-cuo.svg",
+      "img": "hsk2-10/img/w-cuo.webp",
       "audio": "w-cuo"
     },
     {
@@ -194,7 +194,7 @@ window.LESSON = {
         "en": "but",
         "vi": "nhưng"
       },
-      "img": "hsk2-02/img/w-dan.svg",
+      "img": "hsk2-02/img/w-dan.webp",
       "audio": "w-ke"
     },
     {
@@ -249,7 +249,7 @@ window.LESSON = {
         "en": "to study abroad",
         "vi": "du học"
       },
-      "img": "hsk2-02/img/w-waiguo.svg",
+      "img": "hsk2-02/img/w-waiguo.webp",
       "audio": "w-liuxue"
     },
     {
@@ -326,7 +326,7 @@ window.LESSON = {
         "en": "direction",
         "vi": "phương hướng, hướng"
       },
-      "img": "hsk2-10/img/speak-road.svg",
+      "img": "hsk2-10/img/speak-road.webp",
       "audio": "w-fangxiang"
     },
     {
@@ -572,7 +572,7 @@ window.LESSON = {
             "audio": "hsk3-06/w-xuanze"
           },
           "right": {
-            "img": "hsk2-02/img/w-haishi.svg"
+            "img": "hsk2-02/img/w-haishi.webp"
           }
         }
       ],
@@ -617,7 +617,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-10/img/w-kaoshi.svg",
+          "image": "hsk2-10/img/w-kaoshi.webp",
           "frame": "什么时候你会觉得紧张？为什么？",
           "answer": {
             "zh": "考试的时候我会觉得紧张，因为我怕考得不好。",
@@ -2756,7 +2756,7 @@ window.LESSON = {
         "en": "Listen and read Chen Tianzhong's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Trần Thiên Trung từng câu. Sau đó đọc to."
       },
-      "image": "hsk2-07/img/scene-t4.svg",
+      "image": "hsk2-07/img/scene-t4.webp",
       "scene": {
         "zh": "在家里，陈天中在写日记。",
         "en": "At home, Chen Tianzhong is writing in his diary.",
@@ -3232,7 +3232,7 @@ window.LESSON = {
         {
           "audio": "t3-5",
           "autoplay": true,
-          "image": "hsk2-02/img/w-waiguo.svg",
+          "image": "hsk2-02/img/w-waiguo.webp",
           "answer": true,
           "explain": {
             "en": "…那里有很多好大学，也有很多留学生。 ✓",
@@ -3454,7 +3454,7 @@ window.LESSON = {
               "img": "img/scene-t2.svg"
             },
             {
-              "img": "hsk2-07/img/scene-t4.svg"
+              "img": "hsk2-07/img/scene-t4.webp"
             }
           ],
           "answer": 1,
@@ -3499,7 +3499,7 @@ window.LESSON = {
               "img": "img/w-congming.svg"
             },
             {
-              "img": "hsk2-10/img/speak-road.svg"
+              "img": "hsk2-10/img/speak-road.webp"
             },
             {
               "img": "img/w-shengqi.svg"
@@ -4961,13 +4961,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-13/img/w-shangwang.svg"
+              "img": "hsk2-13/img/w-shangwang.webp"
             },
             {
-              "img": "hsk2-10/img/w-kaoshi.svg"
+              "img": "hsk2-10/img/w-kaoshi.webp"
             },
             {
-              "img": "hsk2-11/img/w-jingchang.svg"
+              "img": "hsk2-11/img/w-jingchang.webp"
             }
           ],
           "answer": 1,

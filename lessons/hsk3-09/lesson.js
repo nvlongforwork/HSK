@@ -136,7 +136,7 @@ window.LESSON = {
         "en": "to practise",
         "vi": "luyện, tập"
       },
-      "img": "hsk2-07/img/w-da.svg",
+      "img": "hsk2-07/img/w-da.webp",
       "audio": "w-lian"
     },
     {
@@ -316,7 +316,7 @@ window.LESSON = {
         "en": "sports",
         "vi": "thể thao, thể dục"
       },
-      "img": "hsk2-07/img/w-qiu.svg",
+      "img": "hsk2-07/img/w-qiu.webp",
       "audio": "w-tiyu"
     },
     {
@@ -581,7 +581,7 @@ window.LESSON = {
             "audio": "hsk2-07/w-zuqiu"
           },
           "right": {
-            "img": "hsk2-07/img/w-zuqiu.svg"
+            "img": "hsk2-07/img/w-zuqiu.webp"
           }
         },
         {
@@ -591,7 +591,7 @@ window.LESSON = {
             "audio": "hsk2-07/w-lanqiu"
           },
           "right": {
-            "img": "hsk2-07/img/w-lanqiu.svg"
+            "img": "hsk2-07/img/w-lanqiu.webp"
           }
         }
       ],
@@ -636,7 +636,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-07/img/w-yundong.svg",
+          "image": "hsk2-07/img/w-yundong.webp",
           "frame": "你喜欢什么运动？你参加过什么比赛？",
           "answer": {
             "zh": "我喜欢游泳，我参加过学校的游泳比赛。",
@@ -3189,7 +3189,7 @@ window.LESSON = {
               "img": "img/w-wangqiu.svg"
             },
             {
-              "img": "hsk2-07/img/w-lanqiu.svg"
+              "img": "hsk2-07/img/w-lanqiu.webp"
             }
           ],
           "answer": 1,
@@ -4021,7 +4021,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-07/img/w-da.svg",
+          "image": "hsk2-07/img/w-da.webp",
           "frame": "B：去。为了____，我们每天下课后都去球场练习。",
           "answer": {
             "zh": "为了参加比赛，我们每天下课后都去球场练习。",
@@ -4054,7 +4054,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-07/img/w-yundong.svg",
+          "image": "hsk2-07/img/w-yundong.webp",
           "frame": "（小组活动）我最喜欢的运动是____，因为____。",
           "answer": {
             "zh": "我最喜欢的运动是打网球，因为打网球能锻炼身体。",
@@ -4758,7 +4758,7 @@ window.LESSON = {
               "img": "hsk1-02/img/gaoxing.webp"
             },
             {
-              "img": "hsk2-11/img/w-shenti.svg"
+              "img": "hsk2-11/img/w-shenti.webp"
             },
             {
               "img": "hsk1-12/img/shengbing.webp"
@@ -4853,13 +4853,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-07/img/w-youyong.svg"
+              "img": "hsk2-07/img/w-youyong.webp"
             },
             {
-              "img": "hsk2-07/img/w-paobu.svg"
+              "img": "hsk2-07/img/w-paobu.webp"
             },
             {
-              "img": "hsk2-07/img/w-lanqiu.svg"
+              "img": "hsk2-07/img/w-lanqiu.webp"
             }
           ],
           "answer": 1,

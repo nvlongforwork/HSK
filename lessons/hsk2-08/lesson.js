@@ -64,7 +64,7 @@ window.LESSON = {
         "en": "(wrist) watch",
         "vi": "đồng hồ đeo tay"
       },
-      "img": "img/w-shoubiao.svg",
+      "img": "img/w-shoubiao.webp",
       "audio": "w-shoubiao"
     },
     {
@@ -76,7 +76,7 @@ window.LESSON = {
         "en": "left; left side",
         "vi": "bên trái"
       },
-      "img": "img/w-zuobian.svg",
+      "img": "img/w-zuobian.webp",
       "audio": "w-zuobian"
     },
     {
@@ -88,7 +88,7 @@ window.LESSON = {
         "en": "left",
         "vi": "trái"
       },
-      "img": "img/w-zuobian.svg",
+      "img": "img/w-zuobian.webp",
       "audio": "w-zuo"
     },
     {
@@ -100,7 +100,7 @@ window.LESSON = {
         "en": "than; to compare",
         "vi": "hơn; so sánh"
       },
-      "img": "img/w-bi.svg",
+      "img": "img/w-bi.webp",
       "audio": "w-bi"
     },
     {
@@ -112,7 +112,7 @@ window.LESSON = {
         "en": "right; right side",
         "vi": "bên phải"
       },
-      "img": "img/w-youbian.svg",
+      "img": "img/w-youbian.webp",
       "audio": "w-youbian"
     },
     {
@@ -124,7 +124,7 @@ window.LESSON = {
         "en": "right",
         "vi": "phải"
       },
-      "img": "img/w-youbian.svg",
+      "img": "img/w-youbian.webp",
       "audio": "w-you"
     },
     {
@@ -136,7 +136,7 @@ window.LESSON = {
         "en": "to remember",
         "vi": "nhớ"
       },
-      "img": "img/w-jide.svg",
+      "img": "img/w-jide.webp",
       "audio": "w-jide"
     },
     {
@@ -148,7 +148,7 @@ window.LESSON = {
         "en": "romantic movie",
         "vi": "phim tình cảm"
       },
-      "img": "img/w-aiqingpian.svg",
+      "img": "img/w-aiqingpian.webp",
       "audio": "w-aiqingpian"
     },
     {
@@ -160,7 +160,7 @@ window.LESSON = {
         "en": "interesting",
         "vi": "thú vị, hay"
       },
-      "img": "img/w-youyisi.svg",
+      "img": "img/w-youyisi.webp",
       "audio": "w-youyisi"
     },
     {
@@ -172,7 +172,7 @@ window.LESSON = {
         "en": "to select; to order (dishes)",
         "vi": "chọn; gọi (món)"
       },
-      "img": "img/w-dian.svg",
+      "img": "img/w-dian.webp",
       "audio": "w-dian"
     },
     {
@@ -184,7 +184,7 @@ window.LESSON = {
         "en": "though; although",
         "vi": "tuy, mặc dù"
       },
-      "img": "img/w-suiran.svg",
+      "img": "img/w-suiran.webp",
       "audio": "w-suiran"
     },
     {
@@ -196,7 +196,7 @@ window.LESSON = {
         "en": "but; yet",
         "vi": "nhưng"
       },
-      "img": "img/w-danshi.svg",
+      "img": "img/w-danshi.webp",
       "audio": "w-danshi"
     },
     {
@@ -208,7 +208,7 @@ window.LESSON = {
         "en": "to spend",
         "vi": "tiêu (tiền), tốn"
       },
-      "img": "img/w-hua.svg",
+      "img": "img/w-hua.webp",
       "audio": "w-hua"
     },
     {
@@ -220,7 +220,7 @@ window.LESSON = {
         "en": "wife",
         "vi": "vợ"
       },
-      "img": "img/w-qizi.svg",
+      "img": "img/w-qizi.webp",
       "audio": "w-qizi"
     },
     {
@@ -232,7 +232,7 @@ window.LESSON = {
         "en": "husband",
         "vi": "chồng"
       },
-      "img": "img/w-zhangfu.svg",
+      "img": "img/w-zhangfu.webp",
       "audio": "w-zhangfu"
     },
     {
@@ -244,7 +244,7 @@ window.LESSON = {
         "en": "restaurant",
         "vi": "quán ăn, nhà hàng"
       },
-      "img": "img/w-fanguan.svg",
+      "img": "img/w-fanguan.webp",
       "audio": "w-fanguan"
     }
   ],
@@ -266,7 +266,7 @@ window.LESSON = {
         "en": "Tap the bubble and listen. What is Liu Ming giving Wang Yixue?",
         "vi": "Chạm vào bong bóng và nghe. Lưu Minh đang tặng Vương Nhất Tuyết cái gì?"
       },
-      "image": "img/scene-gift.svg",
+      "image": "img/scene-gift.webp",
       "hello": {
         "zh": "虽然你忘了，但是我记得",
         "pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde",
@@ -397,7 +397,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "img/w-zuobian.svg",
+          "image": "img/w-zuobian.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -426,7 +426,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-youbian.svg",
+          "image": "img/w-youbian.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -455,7 +455,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-qizi.svg",
+          "image": "img/w-qizi.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -484,7 +484,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-zhangfu.svg",
+          "image": "img/w-zhangfu.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -697,7 +697,7 @@ window.LESSON = {
             "audio": "w-shoubiao"
           },
           "right": {
-            "img": "img/w-shoubiao.svg"
+            "img": "img/w-shoubiao.webp"
           }
         },
         {
@@ -707,7 +707,7 @@ window.LESSON = {
             "audio": "w-zuobian"
           },
           "right": {
-            "img": "img/w-zuobian.svg"
+            "img": "img/w-zuobian.webp"
           }
         },
         {
@@ -717,7 +717,7 @@ window.LESSON = {
             "audio": "w-bi"
           },
           "right": {
-            "img": "img/w-bi.svg"
+            "img": "img/w-bi.webp"
           }
         },
         {
@@ -727,7 +727,7 @@ window.LESSON = {
             "audio": "w-youbian"
           },
           "right": {
-            "img": "img/w-youbian.svg"
+            "img": "img/w-youbian.webp"
           }
         }
       ],
@@ -848,7 +848,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-watches.svg",
+      "image": "img/scene-watches.webp",
       "scene": {
         "zh": "在商场，王一雪和刘明在购物。",
         "en": "In the mall, Wang Yixue and Liu Ming are shopping.",
@@ -1552,7 +1552,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-cinema.svg",
+      "image": "img/scene-cinema.webp",
       "scene": {
         "zh": "在电影院外面，王一雪和刘明在聊天儿。",
         "en": "Outside the cinema, Wang Yixue and Liu Ming are chatting.",
@@ -2164,7 +2164,7 @@ window.LESSON = {
             "audio": "w-dian"
           },
           "b": {
-            "img": "img/w-dian.svg"
+            "img": "img/w-dian.webp"
           }
         },
         {
@@ -2173,7 +2173,7 @@ window.LESSON = {
             "audio": "w-hua"
           },
           "b": {
-            "img": "img/w-hua.svg"
+            "img": "img/w-hua.webp"
           }
         },
         {
@@ -2182,7 +2182,7 @@ window.LESSON = {
             "audio": "w-suiran"
           },
           "b": {
-            "img": "img/w-suiran.svg"
+            "img": "img/w-suiran.webp"
           }
         },
         {
@@ -2191,7 +2191,7 @@ window.LESSON = {
             "audio": "w-danshi"
           },
           "b": {
-            "img": "img/w-danshi.svg"
+            "img": "img/w-danshi.webp"
           }
         },
         {
@@ -2200,7 +2200,7 @@ window.LESSON = {
             "audio": "w-jide"
           },
           "b": {
-            "img": "img/w-jide.svg"
+            "img": "img/w-jide.webp"
           }
         },
         {
@@ -2209,7 +2209,7 @@ window.LESSON = {
             "audio": "w-shoubiao"
           },
           "b": {
-            "img": "img/w-shoubiao.svg"
+            "img": "img/w-shoubiao.webp"
           }
         }
       ],
@@ -2330,7 +2330,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-gift.svg",
+      "image": "img/scene-gift.webp",
       "scene": {
         "zh": "在饭馆，王一雪和刘明在点菜。",
         "en": "At the restaurant, Wang Yixue and Liu Ming are ordering food.",
@@ -2405,7 +2405,7 @@ window.LESSON = {
         "en": "Listen and read the rest of Text 3. Then role-play in pairs.",
         "vi": "Nghe và đọc phần còn lại của Bài khóa 3. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-gift.svg",
+      "image": "img/scene-gift.webp",
       "scene": {
         "zh": "在饭馆，刘明给王一雪一个生日礼物。",
         "en": "At the restaurant, Liu Ming gives Wang Yixue a birthday present.",
@@ -2995,7 +2995,7 @@ window.LESSON = {
         "en": "Listen and read Xiaoyu's story. Then read it aloud.",
         "vi": "Nghe và đọc câu chuyện Tiểu Ngữ kể. Sau đó đọc to."
       },
-      "image": "img/scene-story.svg",
+      "image": "img/scene-story.webp",
       "scene": {
         "zh": "小语在讲述王一雪和刘明的一天。",
         "en": "Xiaoyu is telling the story of Wang Yixue and Liu Ming's day.",
@@ -3183,7 +3183,7 @@ window.LESSON = {
         {
           "audio": "w-shoubiao",
           "autoplay": true,
-          "image": "img/w-shoubiao.svg",
+          "image": "img/w-shoubiao.webp",
           "answer": true,
           "explain": {
             "en": "手表 — watch. ✓",
@@ -3193,7 +3193,7 @@ window.LESSON = {
         {
           "audio": "w-fanguan",
           "autoplay": true,
-          "image": "img/w-qizi.svg",
+          "image": "img/w-qizi.webp",
           "answer": false,
           "explain": {
             "en": "You heard 饭馆 (restaurant); the picture shows a wife (妻子).",
@@ -3203,7 +3203,7 @@ window.LESSON = {
         {
           "audio": "w-aiqingpian",
           "autoplay": true,
-          "image": "img/w-aiqingpian.svg",
+          "image": "img/w-aiqingpian.webp",
           "answer": true,
           "explain": {
             "en": "爱情片 — romantic movie. ✓",
@@ -3213,7 +3213,7 @@ window.LESSON = {
         {
           "audio": "w-youbian",
           "autoplay": true,
-          "image": "img/w-zuobian.svg",
+          "image": "img/w-zuobian.webp",
           "answer": false,
           "explain": {
             "en": "You heard 右边 (right); the arrow points left (左边).",
@@ -3223,7 +3223,7 @@ window.LESSON = {
         {
           "audio": "t2-1",
           "autoplay": true,
-          "image": "img/scene-cinema.svg",
+          "image": "img/scene-cinema.webp",
           "answer": true,
           "explain": {
             "en": "今天有不少电影，我们看个电影吧。 — outside the cinema. ✓",
@@ -3233,7 +3233,7 @@ window.LESSON = {
         {
           "audio": "t1-1",
           "autoplay": true,
-          "image": "img/scene-gift.svg",
+          "image": "img/scene-gift.webp",
           "answer": false,
           "explain": {
             "en": "You heard 这两块手表怎么样 (choosing watches in a shop); the picture shows the birthday dinner.",
@@ -3285,13 +3285,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-qizi.svg"
+              "img": "img/w-qizi.webp"
             },
             {
-              "img": "img/w-zhangfu.svg"
+              "img": "img/w-zhangfu.webp"
             },
             {
-              "img": "img/w-fanguan.svg"
+              "img": "img/w-fanguan.webp"
             }
           ],
           "answer": 1,
@@ -3309,13 +3309,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-dian.svg"
+              "img": "img/w-dian.webp"
             },
             {
-              "img": "img/w-shoubiao.svg"
+              "img": "img/w-shoubiao.webp"
             },
             {
-              "img": "img/w-hua.svg"
+              "img": "img/w-hua.webp"
             }
           ],
           "answer": 2,
@@ -3333,13 +3333,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-dian.svg"
+              "img": "img/w-dian.webp"
             },
             {
-              "img": "img/w-hua.svg"
+              "img": "img/w-hua.webp"
             },
             {
-              "img": "img/w-jide.svg"
+              "img": "img/w-jide.webp"
             }
           ],
           "answer": 0,
@@ -3357,13 +3357,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-youyisi.svg"
+              "img": "img/w-youyisi.webp"
             },
             {
-              "img": "img/w-bi.svg"
+              "img": "img/w-bi.webp"
             },
             {
-              "img": "img/w-youbian.svg"
+              "img": "img/w-youbian.webp"
             }
           ],
           "answer": 1,
@@ -3381,13 +3381,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-aiqingpian.svg"
+              "img": "img/w-aiqingpian.webp"
             },
             {
-              "img": "img/w-fanguan.svg"
+              "img": "img/w-fanguan.webp"
             },
             {
-              "img": "img/w-jide.svg"
+              "img": "img/w-jide.webp"
             }
           ],
           "answer": 2,
@@ -3441,13 +3441,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-cinema.svg"
+              "img": "img/scene-cinema.webp"
             },
             {
-              "img": "img/scene-watches.svg"
+              "img": "img/scene-watches.webp"
             },
             {
-              "img": "img/scene-story.svg"
+              "img": "img/scene-story.webp"
             }
           ],
           "answer": 1,
@@ -3465,13 +3465,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-gift.svg"
+              "img": "img/scene-gift.webp"
             },
             {
-              "img": "img/scene-watches.svg"
+              "img": "img/scene-watches.webp"
             },
             {
-              "img": "img/scene-cinema.svg"
+              "img": "img/scene-cinema.webp"
             }
           ],
           "answer": 2,
@@ -3489,13 +3489,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-gift.svg"
+              "img": "img/scene-gift.webp"
             },
             {
-              "img": "img/speak-classroom.svg"
+              "img": "img/speak-classroom.webp"
             },
             {
-              "img": "img/scene-cinema.svg"
+              "img": "img/scene-cinema.webp"
             }
           ],
           "answer": 0,
@@ -3513,13 +3513,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/speak-plates.svg"
+              "img": "img/speak-plates.webp"
             },
             {
-              "img": "img/speak-cooking.svg"
+              "img": "img/speak-cooking.webp"
             },
             {
-              "img": "img/speak-classroom.svg"
+              "img": "img/speak-classroom.webp"
             }
           ],
           "answer": 2,
@@ -3537,13 +3537,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/speak-cooking.svg"
+              "img": "img/speak-cooking.webp"
             },
             {
-              "img": "img/speak-twoclothes.svg"
+              "img": "img/speak-twoclothes.webp"
             },
             {
-              "img": "img/scene-watches.svg"
+              "img": "img/scene-watches.webp"
             }
           ],
           "answer": 0,
@@ -3758,7 +3758,7 @@ window.LESSON = {
         {
           "zh": "这两块手表都很漂亮。",
           "pinyin": "Zhè liǎng kuài shǒubiǎo dōu hěn piàoliang.",
-          "image": "img/scene-watches.svg",
+          "image": "img/scene-watches.webp",
           "answer": true,
           "explain": {
             "en": "Two watches in the shop. ✓",
@@ -3768,7 +3768,7 @@ window.LESSON = {
         {
           "zh": "他们在饭馆吃饭。",
           "pinyin": "Tāmen zài fànguǎn chī fàn.",
-          "image": "img/scene-cinema.svg",
+          "image": "img/scene-cinema.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows the cinema, not a restaurant.",
@@ -3778,7 +3778,7 @@ window.LESSON = {
         {
           "zh": "他点了很多菜，都吃完了。",
           "pinyin": "Tā diǎnle hěn duō cài, dōu chīwán le.",
-          "image": "img/speak-plates.svg",
+          "image": "img/speak-plates.webp",
           "answer": true,
           "explain": {
             "en": "Lots of empty plates. ✓",
@@ -3788,7 +3788,7 @@ window.LESSON = {
         {
           "zh": "丈夫给妻子一个生日礼物。",
           "pinyin": "Zhàngfu gěi qīzi yí ge shēngrì lǐwù.",
-          "image": "img/scene-gift.svg",
+          "image": "img/scene-gift.webp",
           "answer": true,
           "explain": {
             "en": "The husband gives his wife a present. ✓",
@@ -3798,7 +3798,7 @@ window.LESSON = {
         {
           "zh": "很晚了，教室里有很多学生。",
           "pinyin": "Hěn wǎn le, jiàoshì li yǒu hěn duō xuésheng.",
-          "image": "img/speak-classroom.svg",
+          "image": "img/speak-classroom.webp",
           "answer": false,
           "explain": {
             "en": "Only one student is left in the classroom.",
@@ -3808,7 +3808,7 @@ window.LESSON = {
         {
           "zh": "左边的比右边的大。",
           "pinyin": "Zuǒbian de bǐ yòubian de dà.",
-          "image": "img/w-bi.svg",
+          "image": "img/w-bi.webp",
           "answer": false,
           "explain": {
             "en": "In the picture the one on the right is taller/bigger.",
@@ -3860,7 +3860,7 @@ window.LESSON = {
             "audio": "t1-1"
           },
           "right": {
-            "img": "img/scene-watches.svg"
+            "img": "img/scene-watches.webp"
           }
         },
         {
@@ -3870,7 +3870,7 @@ window.LESSON = {
             "audio": "t2-5"
           },
           "right": {
-            "img": "img/scene-cinema.svg"
+            "img": "img/scene-cinema.webp"
           }
         },
         {
@@ -3880,7 +3880,7 @@ window.LESSON = {
             "tts": "虽然他点了很多菜，但是都吃完了。"
           },
           "right": {
-            "img": "img/speak-plates.svg"
+            "img": "img/speak-plates.webp"
           }
         },
         {
@@ -3890,7 +3890,7 @@ window.LESSON = {
             "tts": "我觉得黑色的比白色的更好看。"
           },
           "right": {
-            "img": "img/speak-twoclothes.svg"
+            "img": "img/speak-twoclothes.webp"
           }
         },
         {
@@ -3900,7 +3900,7 @@ window.LESSON = {
             "tts": "丈夫请妻子去饭馆吃饭、去电影院看电影。"
           },
           "right": {
-            "img": "img/scene-story.svg"
+            "img": "img/scene-story.webp"
           }
         }
       ],
@@ -4140,7 +4140,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "img/speak-plates.svg",
+          "image": "img/speak-plates.webp",
           "frame": "虽然他____，但是都吃完了。",
           "answer": {
             "zh": "虽然他点了很多菜，但是都吃完了。",
@@ -4151,7 +4151,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/speak-classroom.svg",
+          "image": "img/speak-classroom.webp",
           "frame": "____很晚了，____他还在教室里学习。",
           "answer": {
             "zh": "虽然很晚了，但是他还在教室里学习。",
@@ -4162,7 +4162,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/speak-twoclothes.svg",
+          "image": "img/speak-twoclothes.webp",
           "frame": "这两件衣服都不错，但是我觉得黑色的____白色的____好看。",
           "answer": {
             "zh": "这两件衣服都不错，但是我觉得黑色的比白色的更好看。",
@@ -4173,7 +4173,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/speak-cooking.svg",
+          "image": "img/speak-cooking.webp",
           "frame": "我觉得你做的菜____饭馆的菜还好吃。",
           "answer": {
             "zh": "我觉得你做的菜比饭馆的菜还好吃。",
@@ -4184,7 +4184,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-restaurant.svg",
+          "image": "img/scene-restaurant.webp",
           "prompt": {
             "en": "Role-play in groups of three: a waiter and two customers ordering in a restaurant (prices, tastes, compare with home cooking).",
             "vi": "Đóng vai nhóm ba người: một phục vụ và hai khách gọi món ở quán ăn (hỏi giá, hương vị, so sánh với món nấu ở nhà)."
@@ -4708,7 +4708,7 @@ window.LESSON = {
           "answer": 0
         },
         {
-          "image": "img/scene-watches.svg",
+          "image": "img/scene-watches.webp",
           "prompt": {
             "en": "Choose the correct sentence.",
             "vi": "Chọn câu đúng."
@@ -4810,13 +4810,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-07/img/w-lanqiu.svg"
+              "img": "hsk2-07/img/w-lanqiu.webp"
             },
             {
-              "img": "hsk2-07/img/w-zuqiu.svg"
+              "img": "hsk2-07/img/w-zuqiu.webp"
             },
             {
-              "img": "hsk2-07/img/w-youyong.svg"
+              "img": "hsk2-07/img/w-youyong.webp"
             }
           ],
           "answer": 0,
@@ -4834,13 +4834,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-07/img/w-paobu.svg"
+              "img": "hsk2-07/img/w-paobu.webp"
             },
             {
-              "img": "hsk2-07/img/w-youyong.svg"
+              "img": "hsk2-07/img/w-youyong.webp"
             },
             {
-              "img": "hsk2-07/img/w-ti.svg"
+              "img": "hsk2-07/img/w-ti.webp"
             }
           ],
           "answer": 1,
@@ -4968,13 +4968,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-04/img/w-hongse.svg"
+              "img": "hsk2-04/img/w-hongse.webp"
             },
             {
-              "img": "hsk2-04/img/w-baise.svg"
+              "img": "hsk2-04/img/w-baise.webp"
             },
             {
-              "img": "hsk2-04/img/w-heise.svg"
+              "img": "hsk2-04/img/w-heise.webp"
             }
           ],
           "answer": 2,
@@ -5051,7 +5051,7 @@ window.LESSON = {
         {
           "audio": "hsk2-07/w-ti",
           "autoplay": true,
-          "image": "hsk2-07/img/w-ti.svg",
+          "image": "hsk2-07/img/w-ti.webp",
           "answer": true,
           "explain": {
             "en": "Lesson 7: 踢 tī — to kick. ✓",
@@ -5061,7 +5061,7 @@ window.LESSON = {
         {
           "audio": "hsk2-07/w-paobu",
           "autoplay": true,
-          "image": "hsk2-07/img/w-youyong.svg",
+          "image": "hsk2-07/img/w-youyong.webp",
           "answer": false,
           "explain": {
             "en": "Lesson 7: you heard 跑步 (run); the picture shows 游泳 (swim).",
@@ -5071,7 +5071,7 @@ window.LESSON = {
         {
           "audio": "hsk2-07/w-yundong",
           "autoplay": true,
-          "image": "hsk2-07/img/w-yundong.svg",
+          "image": "hsk2-07/img/w-yundong.webp",
           "answer": true,
           "explain": {
             "en": "Lesson 7: 运动 yùndòng — sport, exercise. ✓",
@@ -5081,7 +5081,7 @@ window.LESSON = {
         {
           "audio": "hsk2-03/w-lei",
           "autoplay": true,
-          "image": "hsk2-03/img/w-lei.svg",
+          "image": "hsk2-03/img/w-lei.webp",
           "answer": true,
           "explain": {
             "en": "Lesson 3: 累 lèi — tired. ✓",

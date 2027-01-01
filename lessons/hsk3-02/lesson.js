@@ -68,7 +68,7 @@ window.LESSON = {
         "en": "menu",
         "vi": "thực đơn"
       },
-      "img": "hsk2-08/img/w-dian.svg",
+      "img": "hsk2-08/img/w-dian.webp",
       "audio": "w-caidan"
     },
     {
@@ -200,7 +200,7 @@ window.LESSON = {
         "en": "bowl",
         "vi": "cái bát"
       },
-      "img": "hsk2-03/img/w-wan.svg",
+      "img": "hsk2-03/img/w-wan.webp",
       "audio": "w-wan"
     },
     {
@@ -222,7 +222,7 @@ window.LESSON = {
         "en": "warm, friendly",
         "vi": "nhiệt tình"
       },
-      "img": "hsk2-14/img/w-wei.svg",
+      "img": "hsk2-14/img/w-wei.webp",
       "audio": "w-reqing"
     },
     {
@@ -244,7 +244,7 @@ window.LESSON = {
         "en": "to remember",
         "vi": "nhớ, ghi nhớ"
       },
-      "img": "hsk2-08/img/w-jide.svg",
+      "img": "hsk2-08/img/w-jide.webp",
       "audio": "w-ji2"
     },
     {
@@ -255,7 +255,7 @@ window.LESSON = {
         "en": "to eat; to drink; to use",
         "vi": "dùng (ăn, uống)"
       },
-      "img": "hsk2-03/img/w-ziji.svg",
+      "img": "hsk2-03/img/w-ziji.webp",
       "audio": "w-yong"
     },
     {
@@ -332,7 +332,7 @@ window.LESSON = {
         "en": "cake",
         "vi": "bánh ga-tô"
       },
-      "img": "hsk2-06/img/w-dangao.svg",
+      "img": "hsk2-06/img/w-dangao.webp",
       "audio": "w-dangao"
     },
     {
@@ -584,7 +584,7 @@ window.LESSON = {
         },
         {
           "id": "c2",
-          "img": "hsk2-06/img/w-yu.svg",
+          "img": "hsk2-06/img/w-yu.webp",
           "label": {
             "en": "鱼肉 yúròu · fish",
             "vi": "鱼肉 yúròu · thịt cá"
@@ -593,7 +593,7 @@ window.LESSON = {
         },
         {
           "id": "c3",
-          "img": "hsk2-06/img/w-dangao.svg",
+          "img": "hsk2-06/img/w-dangao.webp",
           "label": {
             "en": "蛋糕 dàngāo · cake",
             "vi": "蛋糕 dàngāo · bánh ga-tô"
@@ -638,7 +638,7 @@ window.LESSON = {
         },
         {
           "id": "c8",
-          "img": "hsk2-09/img/w-kafei.svg",
+          "img": "hsk2-09/img/w-kafei.webp",
           "label": {
             "en": "咖啡 kāfēi · coffee",
             "vi": "咖啡 kāfēi · cà phê"
@@ -647,7 +647,7 @@ window.LESSON = {
         },
         {
           "id": "c9",
-          "img": "hsk2-05/img/w-naicha.svg",
+          "img": "hsk2-05/img/w-naicha.webp",
           "label": {
             "en": "奶茶 nǎichá · milk tea",
             "vi": "奶茶 nǎichá · trà sữa"
@@ -716,7 +716,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-08/img/w-fanguan.svg",
+          "image": "hsk2-08/img/w-fanguan.webp",
           "frame": "有外国朋友来中国，你想带他/她去吃什么？为什么？",
           "answer": {
             "zh": "我想带他去吃饺子，因为饺子很好吃。",
@@ -1479,7 +1479,7 @@ window.LESSON = {
             "audio": "w-reqing"
           },
           "b": {
-            "img": "hsk2-14/img/w-wei.svg"
+            "img": "hsk2-14/img/w-wei.webp"
           }
         }
       ],
@@ -3215,7 +3215,7 @@ window.LESSON = {
               "img": "img/w-kuaizi.svg"
             },
             {
-              "img": "hsk2-03/img/w-wan.svg"
+              "img": "hsk2-03/img/w-wan.webp"
             }
           ],
           "answer": 1,
@@ -3391,7 +3391,7 @@ window.LESSON = {
               "img": "img/w-fangbianmian.svg"
             },
             {
-              "img": "hsk2-06/img/w-dangao.svg"
+              "img": "hsk2-06/img/w-dangao.webp"
             },
             {
               "img": "hsk1-05/img/jiaozi.webp"
@@ -4047,7 +4047,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-08/img/scene-restaurant.svg",
+          "image": "hsk2-08/img/scene-restaurant.webp",
           "frame": "A：这是菜单，你看看，____就点什么。 B：谢谢，您点吧，我____都可以。",
           "answer": {
             "zh": "这是菜单，你看看，想吃什么就点什么。谢谢，您点吧，我吃什么都可以。",

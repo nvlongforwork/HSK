@@ -93,7 +93,7 @@ window.LESSON = {
         "en": "affair; matter",
         "vi": "việc, chuyện"
       },
-      "img": "img/w-shiqing.svg",
+      "img": "img/w-shiqing.webp",
       "audio": "w-shiqing"
     },
     {
@@ -105,7 +105,7 @@ window.LESSON = {
         "en": "sunny",
         "vi": "nắng, quang đãng"
       },
-      "img": "img/w-qing.svg",
+      "img": "img/w-qing.webp",
       "audio": "w-qing"
     },
     {
@@ -117,7 +117,7 @@ window.LESSON = {
         "en": "(an action is) just happening",
         "vi": "đang (đúng lúc)"
       },
-      "img": "img/w-zheng.svg",
+      "img": "img/w-zheng.webp",
       "audio": "w-zheng"
     },
     {
@@ -129,7 +129,7 @@ window.LESSON = {
         "en": "outside",
         "vi": "bên ngoài"
       },
-      "img": "img/w-waimian.svg",
+      "img": "img/w-waimian.webp",
       "audio": "w-waimian"
     },
     {
@@ -141,7 +141,7 @@ window.LESSON = {
         "en": "cloudy",
         "vi": "âm u, nhiều mây"
       },
-      "img": "img/w-yin.svg",
+      "img": "img/w-yin.webp",
       "audio": "w-yin"
     },
     {
@@ -153,7 +153,7 @@ window.LESSON = {
         "en": "since childhood",
         "vi": "từ nhỏ"
       },
-      "img": "img/w-congxiao.svg",
+      "img": "img/w-congxiao.webp",
       "audio": "w-congxiao"
     },
     {
@@ -165,7 +165,7 @@ window.LESSON = {
         "en": "subway",
         "vi": "tàu điện ngầm"
       },
-      "img": "img/w-ditie.svg",
+      "img": "img/w-ditie.webp",
       "audio": "w-ditie"
     },
     {
@@ -177,7 +177,7 @@ window.LESSON = {
         "en": "building",
         "vi": "tòa nhà, lầu"
       },
-      "img": "img/w-lou.svg",
+      "img": "img/w-lou.webp",
       "audio": "w-lou"
     },
     {
@@ -189,7 +189,7 @@ window.LESSON = {
         "en": "stop; station",
         "vi": "bến, ga, trạm"
       },
-      "img": "img/w-zhan.svg",
+      "img": "img/w-zhan.webp",
       "audio": "w-zhan"
     },
     {
@@ -201,7 +201,7 @@ window.LESSON = {
         "en": "childhood",
         "vi": "hồi nhỏ"
       },
-      "img": "img/w-xiaoshihou.svg",
+      "img": "img/w-xiaoshihou.webp",
       "audio": "w-xiaoshihou"
     },
     {
@@ -213,7 +213,7 @@ window.LESSON = {
         "en": "very; quite",
         "vi": "rất, thật (là)"
       },
-      "img": "img/w-hao.svg",
+      "img": "img/w-hao.webp",
       "audio": "w-hao"
     }
   ],
@@ -235,7 +235,7 @@ window.LESSON = {
         "en": "Tap the bubble and listen. Where is it snowing — in Beijing or where Bai Jiayue is?",
         "vi": "Chạm vào bong bóng và nghe. Tuyết đang rơi ở đâu — Bắc Kinh hay chỗ Bạch Gia Nguyệt?"
       },
-      "image": "img/hero-call.svg",
+      "image": "img/hero-call.webp",
       "hello": {
         "zh": "这里比北京冷多了",
         "pinyin": "Zhèli bǐ Běijīng lěngduō le",
@@ -370,7 +370,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "img/w-ditie.svg",
+          "image": "img/w-ditie.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -399,7 +399,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-qing.svg",
+          "image": "img/w-qing.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -428,7 +428,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-yin.svg",
+          "image": "img/w-yin.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -457,7 +457,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-lou.svg",
+          "image": "img/w-lou.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -548,7 +548,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-t3-run.svg",
+          "image": "img/scene-t3-run.webp",
           "frame": "你跑步快不快？",
           "answer": {
             "zh": "我跑步跑得不快。",
@@ -641,7 +641,7 @@ window.LESSON = {
             "audio": "w-shiqing"
           },
           "right": {
-            "img": "img/w-shiqing.svg"
+            "img": "img/w-shiqing.webp"
           }
         },
         {
@@ -651,7 +651,7 @@ window.LESSON = {
             "audio": "w-qing"
           },
           "right": {
-            "img": "img/w-qing.svg"
+            "img": "img/w-qing.webp"
           }
         },
         {
@@ -661,7 +661,7 @@ window.LESSON = {
             "audio": "w-zheng"
           },
           "right": {
-            "img": "img/w-zheng.svg"
+            "img": "img/w-zheng.webp"
           }
         },
         {
@@ -671,7 +671,7 @@ window.LESSON = {
             "audio": "w-ditie"
           },
           "right": {
-            "img": "img/w-ditie.svg"
+            "img": "img/w-ditie.webp"
           }
         }
       ],
@@ -792,7 +792,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/hero-call.svg",
+      "image": "img/hero-call.webp",
       "scene": {
         "zh": "在房间，王一雪接到白家月的电话。",
         "en": "In the room, Wang Yixue is receiving a call from Bai Jiayue.",
@@ -1387,7 +1387,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t2-snow.svg",
+      "image": "img/scene-t2-snow.webp",
       "scene": {
         "zh": "在客厅，王一雪给王一飞打电话。",
         "en": "In the living room, Wang Yixue is making a call to Wang Yifei.",
@@ -1470,7 +1470,7 @@ window.LESSON = {
         "en": "Listen and read the rest of Text 2. Then role-play the whole dialogue.",
         "vi": "Nghe và đọc phần còn lại của Bài khóa 2. Sau đó đóng vai cả hội thoại."
       },
-      "image": "img/scene-t2-snow.svg",
+      "image": "img/scene-t2-snow.webp",
       "scene": {
         "zh": "在客厅，王一雪给王一飞打电话。",
         "en": "In the living room, Wang Yixue is making a call to Wang Yifei.",
@@ -1978,7 +1978,7 @@ window.LESSON = {
             "audio": "w-qing"
           },
           "b": {
-            "img": "img/w-qing.svg"
+            "img": "img/w-qing.webp"
           }
         },
         {
@@ -1987,7 +1987,7 @@ window.LESSON = {
             "audio": "w-yin"
           },
           "b": {
-            "img": "img/w-yin.svg"
+            "img": "img/w-yin.webp"
           }
         },
         {
@@ -1996,7 +1996,7 @@ window.LESSON = {
             "audio": "w-waimian"
           },
           "b": {
-            "img": "img/w-waimian.svg"
+            "img": "img/w-waimian.webp"
           }
         },
         {
@@ -2005,7 +2005,7 @@ window.LESSON = {
             "audio": "w-congxiao"
           },
           "b": {
-            "img": "img/w-congxiao.svg"
+            "img": "img/w-congxiao.webp"
           }
         },
         {
@@ -2014,7 +2014,7 @@ window.LESSON = {
             "audio": "w-ditie"
           },
           "b": {
-            "img": "img/w-ditie.svg"
+            "img": "img/w-ditie.webp"
           }
         },
         {
@@ -2023,7 +2023,7 @@ window.LESSON = {
             "audio": "w-lou"
           },
           "b": {
-            "img": "img/w-lou.svg"
+            "img": "img/w-lou.webp"
           }
         }
       ],
@@ -2143,7 +2143,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t3-run.svg",
+      "image": "img/scene-t3-run.webp",
       "scene": {
         "zh": "在房间，李文给白家月打电话。",
         "en": "In the room, Li Wen is making a call to Bai Jiayue.",
@@ -2683,7 +2683,7 @@ window.LESSON = {
         "en": "Listen and read Bai Jiayue's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Bạch Gia Nguyệt từng câu. Sau đó đọc to."
       },
-      "image": "img/scene-t4-diary.svg",
+      "image": "img/scene-t4-diary.webp",
       "scene": {
         "zh": "在房间，白家月在写日记。",
         "en": "In the room, Bai Jiayue is writing in her diary.",
@@ -2862,7 +2862,7 @@ window.LESSON = {
         {
           "audio": "t3-7",
           "autoplay": true,
-          "image": "img/w-ditie.svg",
+          "image": "img/w-ditie.webp",
           "answer": true,
           "explain": {
             "en": "我现在坐地铁去找你 — the subway. ✓",
@@ -2872,7 +2872,7 @@ window.LESSON = {
         {
           "audio": "t2-7",
           "autoplay": true,
-          "image": "img/w-qing.svg",
+          "image": "img/w-qing.webp",
           "answer": false,
           "explain": {
             "en": "You heard 阴天下雪 (cloudy, snowy days); the picture is a sunny day.",
@@ -2882,7 +2882,7 @@ window.LESSON = {
         {
           "audio": "t1-6",
           "autoplay": true,
-          "image": "img/w-zheng.svg",
+          "image": "img/w-zheng.webp",
           "answer": true,
           "explain": {
             "en": "外边还正下着雪呢 — it is snowing outside right now. ✓",
@@ -2892,7 +2892,7 @@ window.LESSON = {
         {
           "tts": "我小时候经常跟爸爸一起跑步。",
           "autoplay": true,
-          "image": "img/w-congxiao.svg",
+          "image": "img/w-congxiao.webp",
           "answer": true,
           "explain": {
             "en": "我小时候经常跟爸爸一起跑步 — a child running with his dad. ✓",
@@ -2902,7 +2902,7 @@ window.LESSON = {
         {
           "audio": "t3-1",
           "autoplay": true,
-          "image": "img/w-lou.svg",
+          "image": "img/w-lou.webp",
           "answer": false,
           "explain": {
             "en": "You heard 我们去跑步吧 (let's go running); the picture shows buildings.",
@@ -2955,13 +2955,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-qing.svg"
+              "img": "img/w-qing.webp"
             },
             {
-              "img": "img/w-yin.svg"
+              "img": "img/w-yin.webp"
             },
             {
-              "img": "img/w-zheng.svg"
+              "img": "img/w-zheng.webp"
             }
           ],
           "answer": 1,
@@ -2979,13 +2979,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-zhan.svg"
+              "img": "img/w-zhan.webp"
             },
             {
-              "img": "img/w-lou.svg"
+              "img": "img/w-lou.webp"
             },
             {
-              "img": "img/w-ditie.svg"
+              "img": "img/w-ditie.webp"
             }
           ],
           "answer": 0,
@@ -3003,13 +3003,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-hao.svg"
+              "img": "img/w-hao.webp"
             },
             {
-              "img": "img/w-xiaoshihou.svg"
+              "img": "img/w-xiaoshihou.webp"
             },
             {
-              "img": "img/w-congxiao.svg"
+              "img": "img/w-congxiao.webp"
             }
           ],
           "answer": 1,
@@ -3027,13 +3027,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-waimian.svg"
+              "img": "img/w-waimian.webp"
             },
             {
-              "img": "img/w-shiqing.svg"
+              "img": "img/w-shiqing.webp"
             },
             {
-              "img": "img/w-yin.svg"
+              "img": "img/w-yin.webp"
             }
           ],
           "answer": 0,
@@ -3051,13 +3051,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-ditie.svg"
+              "img": "img/w-ditie.webp"
             },
             {
-              "img": "img/w-shiqing.svg"
+              "img": "img/w-shiqing.webp"
             },
             {
-              "img": "img/w-lou.svg"
+              "img": "img/w-lou.webp"
             }
           ],
           "answer": 1,
@@ -3110,13 +3110,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t3-run.svg"
+              "img": "img/scene-t3-run.webp"
             },
             {
-              "img": "img/hero-call.svg"
+              "img": "img/hero-call.webp"
             },
             {
-              "img": "img/ex-singer.svg"
+              "img": "img/ex-singer.webp"
             }
           ],
           "answer": 1,
@@ -3134,13 +3134,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t2-snow.svg"
+              "img": "img/scene-t2-snow.webp"
             },
             {
-              "img": "img/scene-t4-diary.svg"
+              "img": "img/scene-t4-diary.webp"
             },
             {
-              "img": "img/ex-kids-run.svg"
+              "img": "img/ex-kids-run.webp"
             }
           ],
           "answer": 0,
@@ -3158,13 +3158,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/ex-brothers.svg"
+              "img": "img/ex-brothers.webp"
             },
             {
-              "img": "img/ex-kids-run.svg"
+              "img": "img/ex-kids-run.webp"
             },
             {
-              "img": "img/ex-weather.svg"
+              "img": "img/ex-weather.webp"
             }
           ],
           "answer": 1,
@@ -3182,13 +3182,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/ex-weather.svg"
+              "img": "img/ex-weather.webp"
             },
             {
-              "img": "img/w-yin.svg"
+              "img": "img/w-yin.webp"
             },
             {
-              "img": "img/scene-t2-snow.svg"
+              "img": "img/scene-t2-snow.webp"
             }
           ],
           "answer": 0,
@@ -3206,13 +3206,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-lou.svg"
+              "img": "img/w-lou.webp"
             },
             {
-              "img": "img/ex-singer.svg"
+              "img": "img/ex-singer.webp"
             },
             {
-              "img": "img/w-ditie.svg"
+              "img": "img/w-ditie.webp"
             }
           ],
           "answer": 2,
@@ -3425,7 +3425,7 @@ window.LESSON = {
         {
           "zh": "今天是阴天，没有太阳。",
           "pinyin": "Jīntiān shì yīntiān, méiyǒu tàiyang.",
-          "image": "img/w-yin.svg",
+          "image": "img/w-yin.webp",
           "answer": true,
           "explain": {
             "en": "Cloudy, no sun. ✓",
@@ -3435,7 +3435,7 @@ window.LESSON = {
         {
           "zh": "我每天坐地铁去公司。",
           "pinyin": "Wǒ měi tiān zuò dìtiě qù gōngsī.",
-          "image": "img/w-lou.svg",
+          "image": "img/w-lou.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows buildings (楼), not a subway.",
@@ -3445,7 +3445,7 @@ window.LESSON = {
         {
           "zh": "外面正下着雪呢。",
           "pinyin": "Wàimiàn zhèng xiàzhe xuě ne.",
-          "image": "img/w-zheng.svg",
+          "image": "img/w-zheng.webp",
           "answer": true,
           "explain": {
             "en": "Snow is falling outside right now. ✓",
@@ -3455,7 +3455,7 @@ window.LESSON = {
         {
           "zh": "今天是个大晴天。",
           "pinyin": "Jīntiān shì ge dà qíngtiān.",
-          "image": "img/w-yin.svg",
+          "image": "img/w-yin.webp",
           "answer": false,
           "explain": {
             "en": "The picture is a cloudy day (阴天), not a sunny day.",
@@ -3465,7 +3465,7 @@ window.LESSON = {
         {
           "zh": "这是我小时候的照片。",
           "pinyin": "Zhè shì wǒ xiǎoshíhou de zhàopiàn.",
-          "image": "img/w-xiaoshihou.svg",
+          "image": "img/w-xiaoshihou.webp",
           "answer": true,
           "explain": {
             "en": "Photos of someone as a child. ✓ (照片 = photo)",
@@ -3516,7 +3516,7 @@ window.LESSON = {
             "tts": "昨天比今天下得大，今天不大。"
           },
           "right": {
-            "img": "img/scene-t2-snow.svg"
+            "img": "img/scene-t2-snow.webp"
           }
         },
         {
@@ -3526,7 +3526,7 @@ window.LESSON = {
             "tts": "我从小就经常跟爸爸跑步。"
           },
           "right": {
-            "img": "img/w-congxiao.svg"
+            "img": "img/w-congxiao.webp"
           }
         },
         {
@@ -3536,7 +3536,7 @@ window.LESSON = {
             "tts": "弟弟跑得比姐姐快。"
           },
           "right": {
-            "img": "img/ex-kids-run.svg"
+            "img": "img/ex-kids-run.webp"
           }
         },
         {
@@ -3546,7 +3546,7 @@ window.LESSON = {
             "tts": "她唱歌唱得很好，大家都很喜欢。"
           },
           "right": {
-            "img": "img/ex-singer.svg"
+            "img": "img/ex-singer.webp"
           }
         },
         {
@@ -3556,7 +3556,7 @@ window.LESSON = {
             "tts": "公司这几天事情很多，我太忙了。"
           },
           "right": {
-            "img": "img/w-shiqing.svg"
+            "img": "img/w-shiqing.webp"
           }
         }
       ],
@@ -3794,7 +3794,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "img/ex-brothers.svg",
+          "image": "img/ex-brothers.webp",
           "frame": "____我比弟弟高多了，但现在没有他高了。",
           "answer": {
             "zh": "小时候我比弟弟高多了，但现在没有他高了。",
@@ -3805,7 +3805,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/ex-weather.svg",
+          "image": "img/ex-weather.webp",
           "frame": "明天的天气会____今天____得多。",
           "answer": {
             "zh": "明天的天气会比今天热得多。",
@@ -3816,7 +3816,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/ex-kids-run.svg",
+          "image": "img/ex-kids-run.webp",
           "frame": "弟弟跑得____姐姐____。",
           "answer": {
             "zh": "弟弟跑得比姐姐快。",
@@ -3827,7 +3827,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/ex-singer.svg",
+          "image": "img/ex-singer.webp",
           "frame": "她____唱得____。",
           "answer": {
             "zh": "她唱歌唱得很好。",
@@ -3838,7 +3838,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/hero-call.svg",
+          "image": "img/hero-call.webp",
           "prompt": {
             "en": "Pair work: make a phone call. Talk about the weather and compare two places.",
             "vi": "Làm theo cặp: gọi điện thoại. Nói về thời tiết và so sánh hai nơi."
@@ -4267,7 +4267,7 @@ window.LESSON = {
           "answer": 0
         },
         {
-          "image": "img/w-yin.svg",
+          "image": "img/w-yin.webp",
           "prompt": {
             "en": "What is the weather like?",
             "vi": "Thời tiết thế nào?"
@@ -4310,7 +4310,7 @@ window.LESSON = {
           "answer": 1
         },
         {
-          "image": "img/ex-kids-run.svg",
+          "image": "img/ex-kids-run.webp",
           "prompt": {
             "en": "Who runs faster?",
             "vi": "Ai chạy nhanh hơn?"

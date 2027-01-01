@@ -100,7 +100,7 @@ window.LESSON = {
         "en": "road; street",
         "vi": "đường cái, đường phố"
       },
-      "img": "hsk2-04/img/w-guoqu.svg",
+      "img": "hsk2-04/img/w-guoqu.webp",
       "audio": "w-malu"
     },
     {
@@ -112,7 +112,7 @@ window.LESSON = {
         "en": "ordinarily; usually",
         "vi": "ngày thường, bình thường"
       },
-      "img": "hsk2-11/img/w-jingchang.svg",
+      "img": "hsk2-11/img/w-jingchang.webp",
       "audio": "w-pingshi"
     },
     {
@@ -148,7 +148,7 @@ window.LESSON = {
         "en": "old people; the elderly",
         "vi": "người già, người cao tuổi"
       },
-      "img": "hsk2-05/img/w-nainai.svg",
+      "img": "hsk2-05/img/w-nainai.webp",
       "audio": "w-laoren"
     },
     {
@@ -172,7 +172,7 @@ window.LESSON = {
         "en": "to understand; to know about",
         "vi": "hiểu, tìm hiểu"
       },
-      "img": "hsk2-01/img/w-dong.svg",
+      "img": "hsk2-01/img/w-dong.webp",
       "audio": "w-liaojie"
     },
     {
@@ -184,7 +184,7 @@ window.LESSON = {
         "en": "but; however",
         "vi": "nhưng, nhưng mà"
       },
-      "img": "hsk2-02/img/w-dan.svg",
+      "img": "hsk2-02/img/w-dan.webp",
       "audio": "w-keshi"
     },
     {
@@ -220,7 +220,7 @@ window.LESSON = {
         "en": "scenic spot; tourist attraction",
         "vi": "điểm du lịch, thắng cảnh"
       },
-      "img": "hsk2-15/img/w-yiheyuan.svg",
+      "img": "hsk2-15/img/w-yiheyuan.webp",
       "audio": "w-jingdian"
     },
     {
@@ -232,7 +232,7 @@ window.LESSON = {
         "en": "tourist; visitor",
         "vi": "du khách"
       },
-      "img": "hsk2-01/img/w-lvyou.svg",
+      "img": "hsk2-01/img/w-lvyou.webp",
       "audio": "w-youke"
     },
     {
@@ -533,7 +533,7 @@ window.LESSON = {
             "audio": "w-laoren"
           },
           "right": {
-            "img": "hsk2-05/img/w-nainai.svg"
+            "img": "hsk2-05/img/w-nainai.webp"
           }
         },
         {
@@ -563,7 +563,7 @@ window.LESSON = {
             "audio": "w-malu"
           },
           "right": {
-            "img": "hsk2-04/img/w-guoqu.svg"
+            "img": "hsk2-04/img/w-guoqu.webp"
           }
         },
         {
@@ -2643,7 +2643,7 @@ window.LESSON = {
         "en": "Listen and read Wang Yixue's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Vương Nhất Tuyết từng câu. Sau đó đọc to."
       },
-      "image": "hsk2-09/img/scene-t4-riji.svg",
+      "image": "hsk2-09/img/scene-t4-riji.webp",
       "scene": {
         "zh": "在家里，王一雪在写日记。",
         "en": "At home, Wang Yixue is writing her diary.",
@@ -3030,7 +3030,7 @@ window.LESSON = {
         {
           "audio": "t4-3",
           "autoplay": true,
-          "image": "hsk2-07/img/w-youyong.svg",
+          "image": "hsk2-07/img/w-youyong.webp",
           "answer": true,
           "explain": {
             "en": "一到夏天我就去河里游泳 — swimming. ✓",
@@ -3108,10 +3108,10 @@ window.LESSON = {
               "img": "hsk1-09/img/wan.webp"
             },
             {
-              "img": "hsk2-05/img/w-nainai.svg"
+              "img": "hsk2-05/img/w-nainai.webp"
             },
             {
-              "img": "hsk2-01/img/w-lvyou.svg"
+              "img": "hsk2-01/img/w-lvyou.webp"
             }
           ],
           "answer": 2,
@@ -3242,7 +3242,7 @@ window.LESSON = {
               "img": "img/scene-t3-huanghe.svg"
             },
             {
-              "img": "hsk2-09/img/scene-t4-riji.svg"
+              "img": "hsk2-09/img/scene-t4-riji.webp"
             }
           ],
           "answer": 1,
@@ -3583,7 +3583,7 @@ window.LESSON = {
             "tts": "每年去那个景点旅游的游客特别多。"
           },
           "right": {
-            "img": "hsk2-15/img/w-yiheyuan.svg"
+            "img": "hsk2-15/img/w-yiheyuan.webp"
           }
         }
       ],
@@ -3918,7 +3918,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-04/img/speak-beijing.svg",
+          "image": "hsk2-04/img/speak-beijing.webp",
           "frame": "A：你平时____吗？B：喜欢，我已经去过____了。A：给我讲讲你遇到的有意思的事吧。B：没问题，我____给你讲。",
           "answer": {
             "zh": "A：你平时喜欢旅游吗？B：喜欢，我已经去过很多有名的景点了。A：给我讲讲你遇到的有意思的事吧。B：没问题，我一点儿一点儿给你讲。",
@@ -4757,10 +4757,10 @@ window.LESSON = {
               "img": "hsk1-06/img/chaoshi.webp"
             },
             {
-              "img": "hsk2-14/img/w-fangzi.svg"
+              "img": "hsk2-14/img/w-fangzi.webp"
             },
             {
-              "img": "hsk2-07/img/w-youyong.svg"
+              "img": "hsk2-07/img/w-youyong.webp"
             }
           ],
           "answer": 1,
@@ -4778,10 +4778,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-15/img/w-niao.svg"
+              "img": "hsk2-15/img/w-niao.webp"
             },
             {
-              "img": "hsk2-13/img/w-hua.svg"
+              "img": "hsk2-13/img/w-hua.webp"
             },
             {
               "img": "hsk1-06/img/chaoshi.webp"

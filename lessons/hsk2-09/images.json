@@ -1,178 +1,178 @@
 [
- {
-  "file": "scene-t2-naicha.svg",
-  "ratio": "5:3",
-  "subject_vi": "Cửa cửa hàng, bên cạnh có tiệm trà sữa (tranh mở đầu và Bài khóa 2)",
-  "draw_vi": "Lối ra của một cửa hàng quần áo nhìn ra phố. Ngay cạnh cửa là một quầy trà sữa nhỏ với vài cốc trà sữa trân châu trên quầy và một menu hình cốc. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) vừa bước ra, tay chỉ về phía quầy trà sữa, vẻ hào hứng. Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt) đứng cạnh, tay cầm túi mua sắm, đang suy nghĩ (có thể vẽ một bong bóng suy nghĩ hình tách cà phê trên đầu anh).",
-  "must_vi": "Phải thấy rõ quầy trà sữa ở ngay cửa ra và hai nhân vật đang đi ra. Bong bóng suy nghĩ chỉ có hình tách cà phê, không có chữ. Không viết tên quán hay chữ trên menu.",
-  "used_vi": "HĐ 1 Em đi mua cốc trà sữa; HĐ 15 Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh"
- },
- {
-  "file": "w-gezi.svg",
-  "ratio": "5:3",
-  "subject_vi": "个子 — vóc người, chiều cao",
-  "draw_vi": "Một bé trai đứng thẳng lưng sát tường có vạch đo chiều cao (thước dán tường có vạch, không số). Người bố đặt bàn tay ngang đỉnh đầu bé để đánh dấu chiều cao, mỉm cười.",
-  "must_vi": "Trọng tâm là việc đo chiều cao của một người (khác với tranh 高 là tòa tháp cao). Không chữ, không số.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "w-zoulu.svg",
-  "ratio": "5:3",
-  "subject_vi": "走路 — đi bộ",
-  "draw_vi": "Một người đàn ông mặc áo khoác, xách cặp, đang sải bước đi bộ trên vỉa hè phố, nhìn nghiêng thấy rõ dáng bước chân. Phía sau có vài tòa nhà.",
-  "must_vi": "Rõ hành động đi bộ (một chân bước lên trước). Không có xe taxi gần người đó. Không chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "w-kafei.svg",
-  "ratio": "5:3",
-  "subject_vi": "咖啡 — cà phê",
-  "draw_vi": "Một tách cà phê sữa nóng có hình trái tim trên lớp bọt (latte art), đặt trên đĩa nhỏ kèm thìa, trên bàn gỗ.",
-  "must_vi": "Phải nhìn ra ngay là cà phê (khác cốc trà sữa có trân châu). Không chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh; HĐ 42 Ôn tập: HSK 2 Bài 5–8 và HSK 1"
- },
- {
-  "file": "w-menkou.svg",
-  "ratio": "5:3",
-  "subject_vi": "门口 — cửa, lối vào",
-  "draw_vi": "Cửa trước của một ngôi nhà nhỏ: cánh cửa trắng có kính, hai chậu hoa hai bên, tấm thảm chùi chân trước cửa, đèn tường. Không có người.",
-  "must_vi": "Trọng tâm là khu vực cửa ra vào. Không chữ trên thảm hay biển.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "w-huai.svg",
-  "ratio": "5:3",
-  "subject_vi": "坏 — hỏng, rách",
-  "draw_vi": "Một cái quần dài trẻ em màu xanh trải trên giường, đầu gối bị rách thủng một lỗ to, sợi vải tưa ra. Bên cạnh có thể vẽ bé trai nhìn cái quần, mặt buồn.",
-  "must_vi": "Thấy rõ chỗ rách/hỏng trên quần. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe: đúng hay sai?; HĐ 34 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-pangbian.svg",
-  "ratio": "5:3",
-  "subject_vi": "旁边 — bên cạnh",
-  "draw_vi": "Một con mèo màu cam ngồi BÊN CẠNH một cái hộp các-tông đang mở, trên sàn nhà. Có thể vẽ mũi tên nhỏ chỉ từ hộp sang con mèo.",
-  "must_vi": "Con mèo phải ở NGOÀI, ngay bên cạnh cái hộp — KHÔNG ở trong hộp (bài Đọc HSK hỏi “猫在盒子里边” là sai). Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-nanhair.svg",
-  "ratio": "5:3",
-  "subject_vi": "男孩儿 — cậu bé, bé trai",
-  "draw_vi": "Một cậu bé khoảng 8 tuổi, tóc ngắn, áo phông và quần soóc, đứng vẫy tay cười, nền công viên đơn giản.",
-  "must_vi": "Một bé trai duy nhất, rõ là con trai. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "w-zheyang.svg",
-  "ratio": "5:3",
-  "subject_vi": "这样 — như thế này, kiểu này",
-  "draw_vi": "Một cô gái cầm chiếc cốc trà có hoa văn trong tay, giơ lên gần mặt và chỉ vào nó, nói với người bạn bên cạnh (ý: “cái cốc kiểu này”). Người bạn gật đầu.",
-  "must_vi": "Vật được chỉ phải ở GẦN người nói (trong tay) để phân biệt với 那么 (xa). Bong bóng lời thoại nếu có thì để trống. Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
- },
- {
-  "file": "w-name.svg",
-  "ratio": "5:3",
-  "subject_vi": "那么 — như thế, đến thế (xa)",
-  "draw_vi": "Hai bạn nhỏ đứng ở công viên, một bạn chỉ tay về một cái cây rất cao ở đằng xa, ngửa cổ nhìn lên vẻ ngạc nhiên (ý: “cao đến thế kia!”).",
-  "must_vi": "Vật được chỉ phải ở XA người nói (khác với tranh 这样). Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
- },
- {
-  "file": "w-gao.svg",
-  "ratio": "5:3",
-  "subject_vi": "高 — cao",
-  "draw_vi": "Một tòa tháp/cao ốc rất cao, mảnh, đứng cạnh một ngôi nhà nhỏ thấp, trời xanh. Có thể vẽ mũi tên dọc chỉ chiều cao của tòa tháp.",
-  "must_vi": "So sánh cao – thấp rõ ràng giữa tòa tháp và ngôi nhà; không có người đo chiều cao (để khác tranh 个子). Không chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t1-kuzi.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 1: hai vợ chồng chọn quần cho con trong cửa hàng",
-  "draw_vi": "Trong cửa hàng quần áo trẻ em có giá treo và kệ quần áo. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cầm giơ một cái quần dài màu đen của trẻ em, hỏi chồng. Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt) lắc đầu nhẹ. Ở bên cạnh có một cậu bé khoảng 10 tuổi, cao, đang mặc đúng kiểu quần đó, đi ngang qua.",
-  "must_vi": "Cái quần trong tay chị phải màu ĐEN; cậu bé bên cạnh mặc quần cùng kiểu và cao. Không có chữ, không biển hiệu.",
-  "used_vi": "HĐ 8 Bài khóa 1; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh"
- },
- {
-  "file": "w-li.svg",
-  "ratio": "5:3",
-  "subject_vi": "离 — cách (khoảng cách)",
-  "draw_vi": "Bản đồ đơn giản kiểu tranh minh họa: bên trái là một ngôi nhà, bên phải là trường học; giữa hai nơi là con đường cong có mũi tên hai đầu thể hiện khoảng cách, vài dấu bước chân trên đường.",
-  "must_vi": "Phải thể hiện KHOẢNG CÁCH giữa hai nơi (mũi tên hai đầu). Nhà và trường ở cách xa nhau một đoạn (khác tranh 近). Không chữ, không số km.",
-  "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "w-jin.svg",
-  "ratio": "5:3",
-  "subject_vi": "近 — gần",
-  "draw_vi": "Một ngôi nhà nằm sát ngay cạnh cổng trường học, chỉ cách vài bước; một bé đeo cặp vừa bước ra khỏi nhà đã tới cổng trường, mặt vui.",
-  "must_vi": "Nhà và trường phải RẤT GẦN nhau (khác tranh 离 có con đường dài). Không chữ trên biển trường.",
-  "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t3-zoulu.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 3: hai vợ chồng đi bộ về nhà",
-  "draw_vi": "Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) khoác tay Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt), hai người vui vẻ đi bộ trên vỉa hè có hàng cây xanh, buổi chiều. Phía sau là cửa quán cà phê họ vừa đi ra. Lưu Minh vẫn xách túi mua sắm.",
-  "must_vi": "Hai người đang ĐI BỘ; không vẽ taxi đang chở họ (bài Đọc hỏi “他们打车回家” là sai). Không chữ trên biển quán.",
-  "used_vi": "HĐ 22 Bài khóa 3; HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 35 Câu và tranh"
- },
- {
-  "file": "w-zhou.svg",
-  "ratio": "5:3",
-  "subject_vi": "周 — tuần",
-  "draw_vi": "Một tờ lịch tháng treo tường, một hàng 7 ngày (một tuần) được khoanh tròn/tô nổi bằng bút đỏ, bên cạnh là cây bút.",
-  "must_vi": "Làm nổi bật đúng MỘT hàng 7 ô (một tuần). Ô lịch để trống hoặc chỉ có chấm, không cần số hay chữ.",
-  "used_vi": "HĐ 26 Bài khóa 4 · Từ mới: 周; HĐ 31 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t4-riji.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 4: Vương Nhất Tuyết viết nhật ký",
-  "draw_vi": "Buổi tối trong phòng, Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) (mặc áo ở nhà) ngồi ở bàn làm việc có đèn bàn và chậu lan nhỏ, đang cầm bút viết vào cuốn sổ nhật ký, mỉm cười. Phía sau có giá sách.",
-  "must_vi": "Rõ hành động viết nhật ký; trang sổ chỉ có những nét gạch, không có chữ đọc được.",
-  "used_vi": "HĐ 28 Bài khóa 4: Nhật ký của Vương Nhất Tuyết; HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?"
- },
- {
-  "file": "speak-yifu.svg",
-  "ratio": "5:3",
-  "subject_vi": "Cô gái chọn áo: thích cái áo trong tay hơn cái treo xa",
-  "draw_vi": "Trong cửa hàng, một cô gái cầm áp vào người một chiếc áo màu xanh lá nhạt (cái “này”), mỉm cười hài lòng; phía sau trên giá treo xa hơn là một chiếc áo màu xanh dương (cái “kia”), cô liếc nhìn nhưng không thích bằng.",
-  "must_vi": "Phải phân biệt rõ cái áo GẦN (trong tay, đang thích) và cái áo XA (trên giá). Không chữ.",
-  "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
- },
- {
-  "file": "speak-desk.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bàn học ngay cạnh cửa lớp",
-  "draw_vi": "Một lớp học: cửa lớp ở bên trái, chiếc bàn học có một học sinh đang ngồi ngay sát bên cửa (được đánh dấu nổi bật, ví dụ có ba lô màu đỏ trên ghế). Các bàn khác ở xa hơn phía sau.",
-  "must_vi": "Chiếc bàn được nói đến phải ở RẤT GẦN cửa lớp. Không chữ trên bảng.",
-  "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
- },
- {
-  "file": "speak-height.svg",
-  "ratio": "5:3",
-  "subject_vi": "Hai cậu bé đứng cạnh thước đo chiều cao (bên trái thấp hơn)",
-  "draw_vi": "Hai cậu bé đứng cạnh nhau sát một thước đo chiều cao dán tường: cậu bên TRÁI thấp hơn rõ (áo xanh), cậu bên PHẢI cao hơn (áo trắng, quần jean). Hai bé nhìn thẳng, mỉm cười.",
-  "must_vi": "Bên TRÁI phải THẤP hơn bên PHẢI (đáp án: 左边的孩子没有右边的孩子高). Không chữ, không số trên thước.",
-  "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
- },
- {
-  "file": "speak-chaoshi.svg",
-  "ratio": "5:3",
-  "subject_vi": "Siêu thị ở ngay gần đây",
-  "draw_vi": "Hai người bạn đứng trên vỉa hè, một người chỉ tay sang bên kia đường hẹp nơi có một siêu thị (cửa kính, xe đẩy hàng, kệ hàng nhìn thấy qua cửa) chỉ cách vài bước.",
-  "must_vi": "Siêu thị phải ở rất gần chỗ hai người đứng. Không viết chữ “超市” hay tên siêu thị.",
-  "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
- },
- {
-  "file": "scene-travel.svg",
-  "ratio": "5:3",
-  "subject_vi": "Hoạt động cặp: so sánh các cách đi du lịch",
-  "draw_vi": "Hai bạn trẻ ngồi cạnh bàn, giữa họ là tấm bản đồ; phía trên là ba hình biểu tượng lớn: ô tô, tàu hỏa, máy bay — mỗi hình kèm một đồng hồ nhỏ (đồng hồ ô tô kim chỉ nhiều giờ, máy bay ít giờ). Hai bạn đang bàn bạc, một người chỉ vào máy bay.",
-  "must_vi": "Có đủ ba phương tiện ô tô, tàu hỏa, máy bay. Không chữ, không số.",
-  "used_vi": "HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
- }
+  {
+    "file": "scene-t2-naicha.webp",
+    "ratio": "5:3",
+    "subject_vi": "Cửa cửa hàng, bên cạnh có tiệm trà sữa (tranh mở đầu và Bài khóa 2)",
+    "draw_vi": "Lối ra của một cửa hàng quần áo nhìn ra phố. Ngay cạnh cửa là một quầy trà sữa nhỏ với vài cốc trà sữa trân châu trên quầy và một menu hình cốc. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) vừa bước ra, tay chỉ về phía quầy trà sữa, vẻ hào hứng. Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt) đứng cạnh, tay cầm túi mua sắm, đang suy nghĩ (có thể vẽ một bong bóng suy nghĩ hình tách cà phê trên đầu anh).",
+    "must_vi": "Phải thấy rõ quầy trà sữa ở ngay cửa ra và hai nhân vật đang đi ra. Bong bóng suy nghĩ chỉ có hình tách cà phê, không có chữ. Không viết tên quán hay chữ trên menu.",
+    "used_vi": "HĐ 1 Em đi mua cốc trà sữa; HĐ 15 Bài khóa 2; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-gezi.webp",
+    "ratio": "5:3",
+    "subject_vi": "个子 — vóc người, chiều cao",
+    "draw_vi": "Một bé trai đứng thẳng lưng sát tường có vạch đo chiều cao (thước dán tường có vạch, không số). Người bố đặt bàn tay ngang đỉnh đầu bé để đánh dấu chiều cao, mỉm cười.",
+    "must_vi": "Trọng tâm là việc đo chiều cao của một người (khác với tranh 高 là tòa tháp cao). Không chữ, không số.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-zoulu.webp",
+    "ratio": "5:3",
+    "subject_vi": "走路 — đi bộ",
+    "draw_vi": "Một người đàn ông mặc áo khoác, xách cặp, đang sải bước đi bộ trên vỉa hè phố, nhìn nghiêng thấy rõ dáng bước chân. Phía sau có vài tòa nhà.",
+    "must_vi": "Rõ hành động đi bộ (một chân bước lên trước). Không có xe taxi gần người đó. Không chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-kafei.webp",
+    "ratio": "5:3",
+    "subject_vi": "咖啡 — cà phê",
+    "draw_vi": "Một tách cà phê sữa nóng có hình trái tim trên lớp bọt (latte art), đặt trên đĩa nhỏ kèm thìa, trên bàn gỗ.",
+    "must_vi": "Phải nhìn ra ngay là cà phê (khác cốc trà sữa có trân châu). Không chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh; HĐ 42 Ôn tập: HSK 2 Bài 5–8 và HSK 1"
+  },
+  {
+    "file": "w-menkou.webp",
+    "ratio": "5:3",
+    "subject_vi": "门口 — cửa, lối vào",
+    "draw_vi": "Cửa trước của một ngôi nhà nhỏ: cánh cửa trắng có kính, hai chậu hoa hai bên, tấm thảm chùi chân trước cửa, đèn tường. Không có người.",
+    "must_vi": "Trọng tâm là khu vực cửa ra vào. Không chữ trên thảm hay biển.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 30 Nghe: đúng hay sai?; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-huai.webp",
+    "ratio": "5:3",
+    "subject_vi": "坏 — hỏng, rách",
+    "draw_vi": "Một cái quần dài trẻ em màu xanh trải trên giường, đầu gối bị rách thủng một lỗ to, sợi vải tưa ra. Bên cạnh có thể vẽ bé trai nhìn cái quần, mặt buồn.",
+    "must_vi": "Thấy rõ chỗ rách/hỏng trên quần. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 30 Nghe: đúng hay sai?; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-pangbian.webp",
+    "ratio": "5:3",
+    "subject_vi": "旁边 — bên cạnh",
+    "draw_vi": "Một con mèo màu cam ngồi BÊN CẠNH một cái hộp các-tông đang mở, trên sàn nhà. Có thể vẽ mũi tên nhỏ chỉ từ hộp sang con mèo.",
+    "must_vi": "Con mèo phải ở NGOÀI, ngay bên cạnh cái hộp — KHÔNG ở trong hộp (bài Đọc HSK hỏi “猫在盒子里边” là sai). Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-nanhair.webp",
+    "ratio": "5:3",
+    "subject_vi": "男孩儿 — cậu bé, bé trai",
+    "draw_vi": "Một cậu bé khoảng 8 tuổi, tóc ngắn, áo phông và quần soóc, đứng vẫy tay cười, nền công viên đơn giản.",
+    "must_vi": "Một bé trai duy nhất, rõ là con trai. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-zheyang.webp",
+    "ratio": "5:3",
+    "subject_vi": "这样 — như thế này, kiểu này",
+    "draw_vi": "Một cô gái cầm chiếc cốc trà có hoa văn trong tay, giơ lên gần mặt và chỉ vào nó, nói với người bạn bên cạnh (ý: “cái cốc kiểu này”). Người bạn gật đầu.",
+    "must_vi": "Vật được chỉ phải ở GẦN người nói (trong tay) để phân biệt với 那么 (xa). Bong bóng lời thoại nếu có thì để trống. Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
+  },
+  {
+    "file": "w-name.webp",
+    "ratio": "5:3",
+    "subject_vi": "那么 — như thế, đến thế (xa)",
+    "draw_vi": "Hai bạn nhỏ đứng ở công viên, một bạn chỉ tay về một cái cây rất cao ở đằng xa, ngửa cổ nhìn lên vẻ ngạc nhiên (ý: “cao đến thế kia!”).",
+    "must_vi": "Vật được chỉ phải ở XA người nói (khác với tranh 这样). Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới"
+  },
+  {
+    "file": "w-gao.webp",
+    "ratio": "5:3",
+    "subject_vi": "高 — cao",
+    "draw_vi": "Một tòa tháp/cao ốc rất cao, mảnh, đứng cạnh một ngôi nhà nhỏ thấp, trời xanh. Có thể vẽ mũi tên dọc chỉ chiều cao của tòa tháp.",
+    "must_vi": "So sánh cao – thấp rõ ràng giữa tòa tháp và ngôi nhà; không có người đo chiều cao (để khác tranh 个子). Không chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t1-kuzi.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: hai vợ chồng chọn quần cho con trong cửa hàng",
+    "draw_vi": "Trong cửa hàng quần áo trẻ em có giá treo và kệ quần áo. Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) cầm giơ một cái quần dài màu đen của trẻ em, hỏi chồng. Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt) lắc đầu nhẹ. Ở bên cạnh có một cậu bé khoảng 10 tuổi, cao, đang mặc đúng kiểu quần đó, đi ngang qua.",
+    "must_vi": "Cái quần trong tay chị phải màu ĐEN; cậu bé bên cạnh mặc quần cùng kiểu và cao. Không có chữ, không biển hiệu.",
+    "used_vi": "HĐ 8 Bài khóa 1; HĐ 30 Nghe: đúng hay sai?; HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-li.webp",
+    "ratio": "5:3",
+    "subject_vi": "离 — cách (khoảng cách)",
+    "draw_vi": "Bản đồ đơn giản kiểu tranh minh họa: bên trái là một ngôi nhà, bên phải là trường học; giữa hai nơi là con đường cong có mũi tên hai đầu thể hiện khoảng cách, vài dấu bước chân trên đường.",
+    "must_vi": "Phải thể hiện KHOẢNG CÁCH giữa hai nơi (mũi tên hai đầu). Nhà và trường ở cách xa nhau một đoạn (khác tranh 近). Không chữ, không số km.",
+    "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-jin.webp",
+    "ratio": "5:3",
+    "subject_vi": "近 — gần",
+    "draw_vi": "Một ngôi nhà nằm sát ngay cạnh cổng trường học, chỉ cách vài bước; một bé đeo cặp vừa bước ra khỏi nhà đã tới cổng trường, mặt vui.",
+    "must_vi": "Nhà và trường phải RẤT GẦN nhau (khác tranh 离 có con đường dài). Không chữ trên biển trường.",
+    "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t3-zoulu.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: hai vợ chồng đi bộ về nhà",
+    "draw_vi": "Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) khoác tay Lưu Minh (nam ~40 tuổi, bác sĩ, đeo kính, áo sơ mi xanh nhạt), hai người vui vẻ đi bộ trên vỉa hè có hàng cây xanh, buổi chiều. Phía sau là cửa quán cà phê họ vừa đi ra. Lưu Minh vẫn xách túi mua sắm.",
+    "must_vi": "Hai người đang ĐI BỘ; không vẽ taxi đang chở họ (bài Đọc hỏi “他们打车回家” là sai). Không chữ trên biển quán.",
+    "used_vi": "HĐ 22 Bài khóa 3; HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 35 Câu và tranh"
+  },
+  {
+    "file": "w-zhou.webp",
+    "ratio": "5:3",
+    "subject_vi": "周 — tuần",
+    "draw_vi": "Một tờ lịch tháng treo tường, một hàng 7 ngày (một tuần) được khoanh tròn/tô nổi bằng bút đỏ, bên cạnh là cây bút.",
+    "must_vi": "Làm nổi bật đúng MỘT hàng 7 ô (một tuần). Ô lịch để trống hoặc chỉ có chấm, không cần số hay chữ.",
+    "used_vi": "HĐ 26 Bài khóa 4 · Từ mới: 周; HĐ 31 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t4-riji.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Vương Nhất Tuyết viết nhật ký",
+    "draw_vi": "Buổi tối trong phòng, Vương Nhất Tuyết (nữ ~35 tuổi, tóc đen ngang vai, áo đỏ) (mặc áo ở nhà) ngồi ở bàn làm việc có đèn bàn và chậu lan nhỏ, đang cầm bút viết vào cuốn sổ nhật ký, mỉm cười. Phía sau có giá sách.",
+    "must_vi": "Rõ hành động viết nhật ký; trang sổ chỉ có những nét gạch, không có chữ đọc được.",
+    "used_vi": "HĐ 28 Bài khóa 4: Nhật ký của Vương Nhất Tuyết; HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "speak-yifu.webp",
+    "ratio": "5:3",
+    "subject_vi": "Cô gái chọn áo: thích cái áo trong tay hơn cái treo xa",
+    "draw_vi": "Trong cửa hàng, một cô gái cầm áp vào người một chiếc áo màu xanh lá nhạt (cái “này”), mỉm cười hài lòng; phía sau trên giá treo xa hơn là một chiếc áo màu xanh dương (cái “kia”), cô liếc nhìn nhưng không thích bằng.",
+    "must_vi": "Phải phân biệt rõ cái áo GẦN (trong tay, đang thích) và cái áo XA (trên giá). Không chữ.",
+    "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
+  },
+  {
+    "file": "speak-desk.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bàn học ngay cạnh cửa lớp",
+    "draw_vi": "Một lớp học: cửa lớp ở bên trái, chiếc bàn học có một học sinh đang ngồi ngay sát bên cửa (được đánh dấu nổi bật, ví dụ có ba lô màu đỏ trên ghế). Các bàn khác ở xa hơn phía sau.",
+    "must_vi": "Chiếc bàn được nói đến phải ở RẤT GẦN cửa lớp. Không chữ trên bảng.",
+    "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
+  },
+  {
+    "file": "speak-height.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hai cậu bé đứng cạnh thước đo chiều cao (bên trái thấp hơn)",
+    "draw_vi": "Hai cậu bé đứng cạnh nhau sát một thước đo chiều cao dán tường: cậu bên TRÁI thấp hơn rõ (áo xanh), cậu bên PHẢI cao hơn (áo trắng, quần jean). Hai bé nhìn thẳng, mỉm cười.",
+    "must_vi": "Bên TRÁI phải THẤP hơn bên PHẢI (đáp án: 左边的孩子没有右边的孩子高). Không chữ, không số trên thước.",
+    "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 34 Đọc: đúng hay sai?; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
+  },
+  {
+    "file": "speak-chaoshi.webp",
+    "ratio": "5:3",
+    "subject_vi": "Siêu thị ở ngay gần đây",
+    "draw_vi": "Hai người bạn đứng trên vỉa hè, một người chỉ tay sang bên kia đường hẹp nơi có một siêu thị (cửa kính, xe đẩy hàng, kệ hàng nhìn thấy qua cửa) chỉ cách vài bước.",
+    "must_vi": "Siêu thị phải ở rất gần chỗ hai người đứng. Không viết chữ “超市” hay tên siêu thị.",
+    "used_vi": "HĐ 32 Nghe câu: tranh nào?; HĐ 35 Câu và tranh; HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
+  },
+  {
+    "file": "scene-travel.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hoạt động cặp: so sánh các cách đi du lịch",
+    "draw_vi": "Hai bạn trẻ ngồi cạnh bàn, giữa họ là tấm bản đồ; phía trên là ba hình biểu tượng lớn: ô tô, tàu hỏa, máy bay — mỗi hình kèm một đồng hồ nhỏ (đồng hồ ô tô kim chỉ nhiều giờ, máy bay ít giờ). Hai bạn đang bàn bạc, một người chỉ vào máy bay.",
+    "must_vi": "Có đủ ba phương tiện ô tô, tàu hỏa, máy bay. Không chữ, không số.",
+    "used_vi": "HĐ 38 Nhìn tranh nói câu và hoạt động cặp"
+  }
 ]

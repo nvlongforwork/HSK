@@ -218,7 +218,7 @@ window.LESSON = {
         "en": "guest",
         "vi": "khách"
       },
-      "img": "hsk2-05/img/w-jinlai.svg",
+      "img": "hsk2-05/img/w-jinlai.webp",
       "audio": "w-keren"
     },
     {
@@ -230,7 +230,7 @@ window.LESSON = {
         "en": "evening party",
         "vi": "buổi tiệc tối, dạ hội"
       },
-      "img": "hsk2-06/img/w-guo.svg",
+      "img": "hsk2-06/img/w-guo.webp",
       "audio": "w-wanhui"
     },
     {
@@ -242,7 +242,7 @@ window.LESSON = {
         "en": "gift; present",
         "vi": "quà"
       },
-      "img": "hsk2-05/img/w-liwu.svg",
+      "img": "hsk2-05/img/w-liwu.webp",
       "audio": "w-liwu"
     },
     {
@@ -254,7 +254,7 @@ window.LESSON = {
         "en": "painter",
         "vi": "họa sĩ"
       },
-      "img": "hsk2-07/img/speak-paint.svg",
+      "img": "hsk2-07/img/speak-paint.webp",
       "audio": "w-huajia"
     },
     {
@@ -601,7 +601,7 @@ window.LESSON = {
             "audio": "w-liwu"
           },
           "right": {
-            "img": "hsk2-05/img/w-liwu.svg"
+            "img": "hsk2-05/img/w-liwu.webp"
           }
         },
         {
@@ -621,7 +621,7 @@ window.LESSON = {
             "audio": "w-huajia"
           },
           "right": {
-            "img": "hsk2-07/img/speak-paint.svg"
+            "img": "hsk2-07/img/speak-paint.webp"
           }
         }
       ],
@@ -664,7 +664,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-05/img/w-liwu.svg",
+          "image": "hsk2-05/img/w-liwu.webp",
           "frame": "你去朋友家做客会带什么礼物？为什么？",
           "answer": {
             "zh": "我会带水果，因为大家都喜欢吃。",
@@ -1427,7 +1427,7 @@ window.LESSON = {
             "audio": "w-keren"
           },
           "b": {
-            "img": "hsk2-05/img/w-jinlai.svg"
+            "img": "hsk2-05/img/w-jinlai.webp"
           }
         },
         {
@@ -2077,10 +2077,10 @@ window.LESSON = {
               "img": "img/w-panzi.svg"
             },
             {
-              "img": "hsk2-05/img/w-liwu.svg"
+              "img": "hsk2-05/img/w-liwu.webp"
             },
             {
-              "img": "hsk2-07/img/speak-paint.svg"
+              "img": "hsk2-07/img/speak-paint.webp"
             }
           ],
           "answer": 0,
@@ -2097,10 +2097,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-06/img/w-guo.svg"
+              "img": "hsk2-06/img/w-guo.webp"
             },
             {
-              "img": "hsk2-07/img/speak-paint.svg"
+              "img": "hsk2-07/img/speak-paint.webp"
             },
             {
               "img": "img/w-yibian.svg"
@@ -2143,10 +2143,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-06/img/w-guo.svg"
+              "img": "hsk2-06/img/w-guo.webp"
             },
             {
-              "img": "hsk2-05/img/w-liwu.svg"
+              "img": "hsk2-05/img/w-liwu.webp"
             },
             {
               "img": "hsk1-03/img/scene-cafe.webp"
@@ -2786,7 +2786,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "hsk2-07/img/w-paobu.svg",
+          "image": "hsk2-07/img/w-paobu.webp",
           "promptZh": "他在做什么？",
           "promptPinyin": "Tā zài zuò shénme?",
           "options": [
@@ -3239,7 +3239,7 @@ window.LESSON = {
         {
           "audio": "t1-2",
           "autoplay": true,
-          "image": "hsk2-06/img/w-yu.svg",
+          "image": "hsk2-06/img/w-yu.webp",
           "answer": true,
           "explain": {
             "en": "听说这家饭馆的鱼做得很特别 — fish. ✓",
@@ -3732,7 +3732,7 @@ window.LESSON = {
         {
           "zh": "画家",
           "pinyin": "huàjiā",
-          "image": "hsk2-07/img/speak-paint.svg",
+          "image": "hsk2-07/img/speak-paint.webp",
           "answer": true,
           "explain": {
             "en": "A painter in her studio. ✓",
@@ -3792,7 +3792,7 @@ window.LESSON = {
             "tts": "小明以后想做一名画家。"
           },
           "right": {
-            "img": "hsk2-07/img/speak-paint.svg"
+            "img": "hsk2-07/img/speak-paint.webp"
           }
         },
         {
@@ -5051,7 +5051,7 @@ window.LESSON = {
             "audio": "hsk2-06/w-dangao"
           },
           "right": {
-            "img": "hsk2-06/img/w-dangao.svg"
+            "img": "hsk2-06/img/w-dangao.webp"
           }
         },
         {
@@ -5061,7 +5061,7 @@ window.LESSON = {
             "audio": "hsk2-06/w-yu"
           },
           "right": {
-            "img": "hsk2-06/img/w-yu.svg"
+            "img": "hsk2-06/img/w-yu.webp"
           }
         },
         {
@@ -5071,7 +5071,7 @@ window.LESSON = {
             "audio": "hsk2-08/w-fanguan"
           },
           "right": {
-            "img": "hsk2-08/img/w-fanguan.svg"
+            "img": "hsk2-08/img/w-fanguan.webp"
           }
         },
         {
@@ -5081,7 +5081,7 @@ window.LESSON = {
             "audio": "hsk2-01/w-lvyou"
           },
           "right": {
-            "img": "hsk2-01/img/w-lvyou.svg"
+            "img": "hsk2-01/img/w-lvyou.webp"
           }
         },
         {
@@ -5091,7 +5091,7 @@ window.LESSON = {
             "audio": "hsk2-07/w-paobu"
           },
           "right": {
-            "img": "hsk2-07/img/w-paobu.svg"
+            "img": "hsk2-07/img/w-paobu.webp"
           }
         }
       ],

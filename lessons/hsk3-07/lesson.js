@@ -112,7 +112,7 @@ window.LESSON = {
         "en": "to try",
         "vi": "thử"
       },
-      "img": "hsk2-04/img/w-shi.svg",
+      "img": "hsk2-04/img/w-shi.webp",
       "audio": "w-shi"
     },
     {
@@ -184,7 +184,7 @@ window.LESSON = {
         "en": "more; even more",
         "vi": "càng, hơn"
       },
-      "img": "hsk2-04/img/w-geng.svg",
+      "img": "hsk2-04/img/w-geng.webp",
       "audio": "w-geng"
     },
     {
@@ -741,7 +741,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-13/img/w-shangwang.svg",
+          "image": "hsk2-13/img/w-shangwang.webp",
           "frame": "你喜欢在网上买东西吗？为什么？",
           "answer": {
             "zh": "我喜欢在网上买东西，因为很方便，也很便宜。",
@@ -877,7 +877,7 @@ window.LESSON = {
               "img": "img/w-ai.svg"
             },
             {
-              "img": "hsk2-04/img/w-shi.svg"
+              "img": "hsk2-04/img/w-shi.webp"
             },
             {
               "img": "img/w-liang.svg"
@@ -904,7 +904,7 @@ window.LESSON = {
               "img": "img/w-liang.svg"
             },
             {
-              "img": "hsk2-04/img/w-shi.svg"
+              "img": "hsk2-04/img/w-shi.webp"
             }
           ],
           "answer": 2,
@@ -1433,7 +1433,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-03/img/w-ziji.svg",
+          "image": "hsk2-03/img/w-ziji.webp",
           "frame": "小明____吃饭。",
           "answer": {
             "zh": "小明坐着吃饭。",
@@ -1444,7 +1444,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-08/img/scene-restaurant.svg",
+          "image": "hsk2-08/img/scene-restaurant.webp",
           "frame": "服务员____跟客人说话。",
           "answer": {
             "zh": "服务员站着跟客人说话。",
@@ -1455,7 +1455,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-09/img/scene-t3-zoulu.svg",
+          "image": "hsk2-09/img/scene-t3-zoulu.webp",
           "frame": "他们____回家。",
           "answer": {
             "zh": "他们走着回家。",
@@ -2764,7 +2764,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-06/img/scene-sleep.svg",
+          "image": "hsk2-06/img/scene-sleep.webp",
           "frame": "我昨天晚上睡得____。",
           "answer": {
             "zh": "我昨天晚上睡得好极了。",
@@ -4322,7 +4322,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-10/img/w-xiao.svg",
+          "image": "hsk2-10/img/w-xiao.webp",
           "frame": "他们____聊天儿。猜猜他们是谁？",
           "answer": {
             "zh": "他们坐着看手机聊天儿。",
@@ -5113,7 +5113,7 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-04/img/w-kuzi.svg"
+              "img": "hsk2-04/img/w-kuzi.webp"
             },
             {
               "img": "img/w-duanku.svg"

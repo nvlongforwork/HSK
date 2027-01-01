@@ -1,6 +1,6 @@
 [
   {
-    "file": "scene-gift.svg",
+    "file": "scene-gift.webp",
     "ratio": "5:3",
     "subject_vi": "Bữa tối sinh nhật: chồng tặng vợ đồng hồ",
     "draw_vi": "Trong một quán ăn ấm cúng buổi tối, 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) và chồng 刘明 (bác sĩ ~40, đeo kính, áo sơ mi xanh nhạt) ngồi đối diện nhau bên bàn có vài món ăn và một bình hoa nhỏ. 刘明 mỉm cười đưa cho vợ một hộp quà nhỏ màu xanh lá đã mở nắp, bên trong là chiếc đồng hồ đeo tay. 王一雪 ngạc nhiên, vui mừng, hai tay đưa lên.",
@@ -8,7 +8,7 @@
     "used_vi": "HĐ 1 Tuy bạn quên, nhưng tôi nhớ; HĐ 22 Bài khóa 3 (phần 1); HĐ 23 Bài khóa 3 (phần 2); HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "w-zuobian.svg",
+    "file": "w-zuobian.webp",
     "ratio": "5:3",
     "subject_vi": "Bên trái (左边, 左)",
     "draw_vi": "Một biển chỉ đường màu xanh dương trên cột, mũi tên trắng to chỉ sang TRÁI; nền trời xanh có mây.",
@@ -16,7 +16,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe: đúng hay sai?"
   },
   {
-    "file": "w-youbian.svg",
+    "file": "w-youbian.webp",
     "ratio": "5:3",
     "subject_vi": "Bên phải (右边, 右)",
     "draw_vi": "Một biển chỉ đường màu xanh dương trên cột, mũi tên trắng to chỉ sang PHẢI; nền trời xanh có mây (cùng kiểu với tranh 左边).",
@@ -24,7 +24,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-qizi.svg",
+    "file": "w-qizi.webp",
     "ratio": "5:3",
     "subject_vi": "Người vợ (妻子)",
     "draw_vi": "Một bà cụ tóc bạc, áo len nâu, ngồi bên bàn ăn cười hiền, hai tay chắp trước ngực; bên cạnh (mờ, một phần) là vai ông cụ — gợi ý bà là vợ.",
@@ -32,7 +32,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 3 Khởi động: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-zhangfu.svg",
+    "file": "w-zhangfu.webp",
     "ratio": "5:3",
     "subject_vi": "Người chồng (丈夫)",
     "draw_vi": "Một ông cụ tóc bạc, áo len nâu, ngồi bên bàn ăn cười vui; bên cạnh (mờ, một phần) là bà cụ — gợi ý ông là chồng (cùng cặp vợ chồng với tranh 妻子).",
@@ -40,7 +40,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 3 Khởi động: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-shoubiao.svg",
+    "file": "w-shoubiao.webp",
     "ratio": "5:3",
     "subject_vi": "Đồng hồ đeo tay (手表)",
     "draw_vi": "Cận cảnh một chiếc đồng hồ đeo tay kim loại bạc mặt tròn, dây kim loại, đặt trên nền vải nhung đỏ trong tủ kính cửa hàng.",
@@ -48,7 +48,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-bi.svg",
+    "file": "w-bi.webp",
     "ratio": "5:3",
     "subject_vi": "So sánh (比)",
     "draw_vi": "Hai bạn nhỏ đứng quay lưng vào nhau đo chiều cao; một bạn nữ (bên TRÁI, thấp hơn) và một bạn nam (bên PHẢI, cao hơn hẳn); cô giáo đặt tay ngang đầu hai bạn để so; trên tường có thước đo chiều cao.",
@@ -56,7 +56,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "scene-watches.svg",
+    "file": "scene-watches.webp",
     "ratio": "5:3",
     "subject_vi": "Chọn đồng hồ ở trung tâm thương mại (Bài khóa 1)",
     "draw_vi": "Tại quầy đồng hồ trong trung tâm thương mại, 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) và chồng 刘明 (bác sĩ ~40, đeo kính, áo sơ mi xanh nhạt) cúi nhìn vào tủ kính; trong tủ có HAI chiếc đồng hồ đeo tay nổi bật đặt cạnh nhau: chiếc bên trái mặt vàng, chiếc bên phải mặt bạc. 王一雪 chỉ vào chiếc bên trái; 刘明 gật đầu.",
@@ -64,7 +64,7 @@
     "used_vi": "HĐ 8 Bài khóa 1; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 42 Phiếu kết thúc bài"
   },
   {
-    "file": "w-jide.svg",
+    "file": "w-jide.webp",
     "ratio": "5:3",
     "subject_vi": "Nhớ (记得)",
     "draw_vi": "Một người đàn ông trẻ nhìn tờ lịch treo tường, một ngày được khoanh tròn đỏ; trong bong bóng suy nghĩ có hình chiếc bánh sinh nhật — anh ấy nhớ ra ngày sinh nhật của ai đó, mặt vui, ngón tay chỉ lên.",
@@ -72,7 +72,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-aiqingpian.svg",
+    "file": "w-aiqingpian.webp",
     "ratio": "5:3",
     "subject_vi": "Phim tình cảm (爱情片)",
     "draw_vi": "Trong rạp chiếu phim tối, màn hình lớn chiếu cảnh một đôi nam nữ nắm tay nhau dưới hoàng hôn, có vài hình trái tim bay; khán giả nhìn từ phía sau.",
@@ -80,7 +80,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-youyisi.svg",
+    "file": "w-youyisi.webp",
     "ratio": "5:3",
     "subject_vi": "Thú vị, hay (有意思)",
     "draw_vi": "Hai bạn trẻ ngồi đọc chung một cuốn truyện tranh, cười rất thích thú, mắt sáng lên; xung quanh có vài ngôi sao nhỏ thể hiện sự hào hứng.",
@@ -88,7 +88,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "scene-cinema.svg",
+    "file": "scene-cinema.webp",
     "ratio": "5:3",
     "subject_vi": "Trước rạp chiếu phim (Bài khóa 2)",
     "draw_vi": "Buổi tối trước sảnh rạp chiếu phim có các áp phích phim (chỉ là hình, không chữ) và đèn sáng; 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) và chồng 刘明 (bác sĩ ~40, đeo kính, áo sơ mi xanh nhạt) đứng cạnh nhau, 王一雪 đeo túi xách, cả hai cùng nhìn vào điện thoại của 刘明 (đang chọn/mua vé trên mạng).",
@@ -96,7 +96,7 @@
     "used_vi": "HĐ 15 Bài khóa 2; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
   },
   {
-    "file": "w-dian.svg",
+    "file": "w-dian.webp",
     "ratio": "5:3",
     "subject_vi": "Gọi món (点)",
     "draw_vi": "Ở quán ăn, một người khách cầm thực đơn, ngón tay chỉ vào một món trong thực đơn; người phục vụ đứng bên cạnh cầm sổ ghi.",
@@ -104,7 +104,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-suiran.svg",
+    "file": "w-suiran.webp",
     "ratio": "5:3",
     "subject_vi": "Tuy… (虽然) – trời mưa vẫn chạy bộ",
     "draw_vi": "Trời đang mưa to, một người trẻ mặc đồ thể thao vẫn chạy bộ trong công viên, mặt quyết tâm, nước mưa bắn lên.",
@@ -112,7 +112,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh"
   },
   {
-    "file": "w-danshi.svg",
+    "file": "w-danshi.webp",
     "ratio": "5:3",
     "subject_vi": "Nhưng (但是) – ngon nhưng đắt",
     "draw_vi": "Một khách hàng cầm hóa đơn dài, mặt hơi nhăn vì đắt, nhưng tay kia vẫn cầm đũa gắp món ăn trông rất ngon, miệng cười; bố cục chia đôi hai cảm xúc.",
@@ -120,7 +120,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh"
   },
   {
-    "file": "w-hua.svg",
+    "file": "w-hua.webp",
     "ratio": "5:3",
     "subject_vi": "Tiêu tiền, tốn tiền (花)",
     "draw_vi": "Một người phụ nữ ở quầy thanh toán đưa nhiều tờ tiền cho thu ngân, tay kia xách nhiều túi mua sắm; ví mở gần như trống.",
@@ -128,7 +128,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-fanguan.svg",
+    "file": "w-fanguan.webp",
     "ratio": "5:3",
     "subject_vi": "Quán ăn (饭馆)",
     "draw_vi": "Mặt tiền một quán ăn nhỏ kiểu Trung Quốc: đèn lồng đỏ trước cửa, cửa kính nhìn vào thấy bàn ghế và khách đang ăn.",
@@ -136,7 +136,7 @@
     "used_vi": "Tranh từ vựng (thẻ từ); HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "scene-story.svg",
+    "file": "scene-story.webp",
     "ratio": "5:3",
     "subject_vi": "Một ngày sinh nhật — tranh kể chuyện 3 khung (Bài khóa 4)",
     "draw_vi": "Một tranh chia 3 khung từ trái sang phải, cùng cặp vợ chồng 王一雪 (nữ ~35, tóc đen ngang vai, áo đỏ) và chồng 刘明 (bác sĩ ~40, đeo kính, áo sơ mi xanh nhạt): (1) ăn tối ở quán ăn; (2) ngồi trong rạp xem phim, cầm bắp rang; (3) chồng đeo chiếc đồng hồ mới vào cổ tay vợ, vợ cười rạng rỡ.",
@@ -144,7 +144,7 @@
     "used_vi": "HĐ 29 Bài khóa 4: Một ngày của Vương Nhất Tuyết và Lưu Minh; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
   },
   {
-    "file": "speak-classroom.svg",
+    "file": "speak-classroom.webp",
     "ratio": "5:3",
     "subject_vi": "Học muộn trong lớp",
     "draw_vi": "Một phòng học lớn kiểu giảng đường với nhiều dãy bàn trắng trống; ngoài cửa sổ trời đã tối; chỉ còn MỘT nam sinh ngồi ở dãy giữa cúi đầu học bài dưới ánh đèn.",
@@ -152,7 +152,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "speak-plates.svg",
+    "file": "speak-plates.webp",
     "ratio": "5:3",
     "subject_vi": "Gọi nhiều món, ăn hết sạch",
     "draw_vi": "Nhìn từ trên xuống một mặt bàn có rất nhiều đĩa, bát và khay đã ăn hết sạch (chỉ còn chút nước sốt), đũa và thìa đặt bên cạnh.",
@@ -160,7 +160,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "speak-cooking.svg",
+    "file": "speak-cooking.webp",
     "ratio": "5:3",
     "subject_vi": "Món ăn tự nấu",
     "draw_vi": "Trong bếp ở nhà, một chàng trai đeo tạp dề hai tay bưng đĩa món ăn vừa nấu (thịt xào) đưa cho bạn gái nếm; cô gái cười, giơ ngón cái khen ngon.",
@@ -168,7 +168,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "speak-twoclothes.svg",
+    "file": "speak-twoclothes.webp",
     "ratio": "5:3",
     "subject_vi": "Hai bộ quần áo: đen và trắng",
     "draw_vi": "Hai cô gái trẻ trong phòng thử đồ cửa hàng: một cô cầm một chiếc áo đầm TRẮNG ướm lên người, cô kia mặc áo đầm ĐEN, cả hai cười nói, nhìn vào gương.",
@@ -176,7 +176,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "scene-restaurant.svg",
+    "file": "scene-restaurant.webp",
     "ratio": "5:3",
     "subject_vi": "Đóng vai: gọi món ở quán ăn",
     "draw_vi": "Trong một quán ăn, một người phục vụ (đeo tạp dề, cầm sổ và bút) đứng cạnh bàn; HAI người khách ngồi bàn, một người cầm thực đơn chỉ vào món, người kia đang hỏi; trên bàn có ấm trà.",

@@ -208,7 +208,7 @@ window.LESSON = {
         "en": "earphone; headphone",
         "vi": "tai nghe"
       },
-      "img": "hsk2-11/img/wu-music.svg",
+      "img": "hsk2-11/img/wu-music.webp",
       "audio": "w-erji"
     },
     {
@@ -352,7 +352,7 @@ window.LESSON = {
         "en": "to choose",
         "vi": "chọn, lựa chọn"
       },
-      "img": "hsk2-10/img/w-haishi.svg",
+      "img": "hsk2-10/img/w-haishi.webp",
       "audio": "w-xuanze"
     },
     {
@@ -564,7 +564,7 @@ window.LESSON = {
             "audio": "w-erji"
           },
           "right": {
-            "img": "hsk2-11/img/wu-music.svg"
+            "img": "hsk2-11/img/wu-music.webp"
           }
         },
         {
@@ -659,7 +659,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-12/img/w-ditie.svg",
+          "image": "hsk2-12/img/w-ditie.webp",
           "frame": "我每天坐____上班，非常方便。",
           "answer": {
             "zh": "我每天坐地铁上班，非常方便。",
@@ -2064,7 +2064,7 @@ window.LESSON = {
             "audio": "w-erji"
           },
           "right": {
-            "img": "hsk2-11/img/wu-music.svg"
+            "img": "hsk2-11/img/wu-music.webp"
           }
         },
         {
@@ -4880,7 +4880,7 @@ window.LESSON = {
               "img": "hsk1-14/img/huoche.webp"
             },
             {
-              "img": "hsk2-12/img/w-ditie.svg"
+              "img": "hsk2-12/img/w-ditie.webp"
             },
             {
               "img": "hsk1-15/img/feiji.webp"

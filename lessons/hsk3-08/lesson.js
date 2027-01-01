@@ -76,7 +76,7 @@ window.LESSON = {
         "en": "often",
         "vi": "thường, hay"
       },
-      "img": "hsk2-11/img/w-jingchang.svg",
+      "img": "hsk2-11/img/w-jingchang.webp",
       "audio": "w-chang"
     },
     {
@@ -124,7 +124,7 @@ window.LESSON = {
         "en": "healthy",
         "vi": "khỏe mạnh"
       },
-      "img": "hsk2-11/img/w-shenti.svg",
+      "img": "hsk2-11/img/w-shenti.webp",
       "audio": "w-jiankang"
     },
     {
@@ -635,7 +635,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-11/img/w-shenti.svg",
+          "image": "hsk2-11/img/w-shenti.webp",
           "frame": "你有哪些健康的生活习惯？ 我每天____。",
           "answer": {
             "zh": "我每天早上跑步，晚上十一点以前睡觉。",
@@ -646,7 +646,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-11/img/w-teng.svg",
+          "image": "hsk2-11/img/w-teng.webp",
           "frame": "身体不舒服的时候，你会怎么办？ 我会____。",
           "answer": {
             "zh": "我会先休息一下，如果还不舒服，就去看医生。",
@@ -3380,10 +3380,10 @@ window.LESSON = {
               "img": "img/w-yumaoqiu.svg"
             },
             {
-              "img": "hsk2-07/img/w-paobu.svg"
+              "img": "hsk2-07/img/w-paobu.webp"
             },
             {
-              "img": "hsk2-07/img/w-youyong.svg"
+              "img": "hsk2-07/img/w-youyong.webp"
             }
           ],
           "answer": 0,
@@ -4209,7 +4209,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-11/img/w-shenti.svg",
+          "image": "hsk2-11/img/w-shenti.webp",
           "frame": "你怎么锻炼身体？每周锻炼几次？每次锻炼多长时间？",
           "answer": {
             "zh": "我常跑步，每周跑三次，每次跑一个小时步。",
@@ -4986,13 +4986,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-11/img/w-yaodian.svg"
+              "img": "hsk2-11/img/w-yaodian.webp"
             },
             {
               "img": "hsk1-07/img/yiyuan.webp"
             },
             {
-              "img": "hsk2-04/img/w-shangchang.svg"
+              "img": "hsk2-04/img/w-shangchang.webp"
             }
           ],
           "answer": 0,

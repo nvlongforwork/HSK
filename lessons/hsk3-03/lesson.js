@@ -95,7 +95,7 @@ window.LESSON = {
         "en": "house; flat",
         "vi": "căn nhà, nhà ở"
       },
-      "img": "hsk2-14/img/w-fangzi.svg",
+      "img": "hsk2-14/img/w-fangzi.webp",
       "audio": "w-fangzi"
     },
     {
@@ -227,7 +227,7 @@ window.LESSON = {
         "en": "bathroom",
         "vi": "nhà vệ sinh, phòng tắm"
       },
-      "img": "hsk2-13/img/w-xishoujian.svg",
+      "img": "hsk2-13/img/w-xishoujian.webp",
       "audio": "w-weishengjian"
     },
     {
@@ -299,7 +299,7 @@ window.LESSON = {
         "en": "to hear about; it is said",
         "vi": "nghe nói"
       },
-      "img": "hsk2-13/img/w-gaosu.svg",
+      "img": "hsk2-13/img/w-gaosu.webp",
       "audio": "w-tingshuo"
     },
     {
@@ -323,7 +323,7 @@ window.LESSON = {
         "en": "not until; only then",
         "vi": "mới (muộn, chậm)"
       },
-      "img": "hsk2-03/img/scene-t1.svg",
+      "img": "hsk2-03/img/scene-t1.webp",
       "audio": "w-cai"
     },
     {
@@ -512,7 +512,7 @@ window.LESSON = {
             "audio": "w-weishengjian"
           },
           "right": {
-            "img": "hsk2-13/img/w-xishoujian.svg"
+            "img": "hsk2-13/img/w-xishoujian.webp"
           }
         },
         {
@@ -606,7 +606,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-14/img/w-fangzi.svg",
+          "image": "hsk2-14/img/w-fangzi.webp",
           "frame": "你喜欢现在住的房子吗？为什么？—— 我____。",
           "answer": {
             "zh": "我很喜欢现在住的房子，因为房子很大，离学校也很近。",
@@ -1833,7 +1833,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "hsk2-03/img/w-lei.svg",
+          "image": "hsk2-03/img/w-lei.webp",
           "promptZh": "她工作了一天，＿＿。",
           "promptPinyin": "Tā gōngzuòle yì tiān, ＿＿.",
           "options": [
@@ -2038,7 +2038,7 @@ window.LESSON = {
             "audio": "w-cai"
           },
           "right": {
-            "img": "hsk2-03/img/scene-t1.svg"
+            "img": "hsk2-03/img/scene-t1.webp"
           }
         }
       ],
@@ -3191,7 +3191,7 @@ window.LESSON = {
               "img": "img/w-yinhang.svg"
             },
             {
-              "img": "hsk2-14/img/w-fangzi.svg"
+              "img": "hsk2-14/img/w-fangzi.webp"
             },
             {
               "img": "hsk1-07/img/yiyuan.webp"
@@ -4867,10 +4867,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-12/img/w-ditie.svg"
+              "img": "hsk2-12/img/w-ditie.webp"
             },
             {
-              "img": "hsk2-14/img/w-fangzi.svg"
+              "img": "hsk2-14/img/w-fangzi.webp"
             },
             {
               "img": "hsk1-07/img/yiyuan.webp"

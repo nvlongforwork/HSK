@@ -79,7 +79,7 @@ window.LESSON = {
         "en": "to celebrate a festival",
         "vi": "đón lễ, ăn Tết"
       },
-      "img": "hsk2-13/img/w-xinnian.svg",
+      "img": "hsk2-13/img/w-xinnian.webp",
       "audio": "w-guojie"
     },
     {
@@ -134,7 +134,7 @@ window.LESSON = {
         "en": "Spring Festival (Chinese New Year)",
         "vi": "Tết Nguyên đán"
       },
-      "img": "hsk2-14/img/w-guonian.svg",
+      "img": "hsk2-14/img/w-guonian.webp",
       "audio": "w-chunjie"
     },
     {
@@ -200,7 +200,7 @@ window.LESSON = {
         "en": "to meet",
         "vi": "gặp mặt"
       },
-      "img": "hsk2-14/img/w-xing.svg",
+      "img": "hsk2-14/img/w-xing.webp",
       "audio": "w-jianmian"
     },
     {
@@ -233,7 +233,7 @@ window.LESSON = {
         "en": "to set off; to depart",
         "vi": "xuất phát, lên đường"
       },
-      "img": "hsk2-15/img/w-chumen.svg",
+      "img": "hsk2-15/img/w-chumen.webp",
       "audio": "w-chufa"
     },
     {
@@ -288,7 +288,7 @@ window.LESSON = {
         "en": "semester; term",
         "vi": "học kỳ"
       },
-      "img": "hsk2-10/img/w-kaixue.svg",
+      "img": "hsk2-10/img/w-kaixue.webp",
       "audio": "w-xueqi"
     },
     {
@@ -321,7 +321,7 @@ window.LESSON = {
         "en": "the past",
         "vi": "quá khứ, trước đây"
       },
-      "img": "hsk2-12/img/w-xiaoshihou.svg",
+      "img": "hsk2-12/img/w-xiaoshihou.webp",
       "audio": "w-guoqu"
     },
     {
@@ -575,7 +575,7 @@ window.LESSON = {
             "tts": "吃年夜饭"
           },
           "right": {
-            "img": "hsk2-14/img/w-guonian.svg"
+            "img": "hsk2-14/img/w-guonian.webp"
           }
         },
         {
@@ -1447,7 +1447,7 @@ window.LESSON = {
             "audio": "w-jianmian"
           },
           "b": {
-            "img": "hsk2-14/img/w-xing.svg"
+            "img": "hsk2-14/img/w-xing.webp"
           }
         },
         {
@@ -1474,7 +1474,7 @@ window.LESSON = {
             "audio": "w-chunjie"
           },
           "b": {
-            "img": "hsk2-14/img/w-guonian.svg"
+            "img": "hsk2-14/img/w-guonian.webp"
           }
         },
         {
@@ -2017,7 +2017,7 @@ window.LESSON = {
             "audio": "w-chufa"
           },
           "right": {
-            "img": "hsk2-15/img/w-chumen.svg"
+            "img": "hsk2-15/img/w-chumen.webp"
           }
         },
         {
@@ -3150,7 +3150,7 @@ window.LESSON = {
         {
           "audio": "t1-1",
           "autoplay": true,
-          "image": "hsk2-15/img/w-chuguo.svg",
+          "image": "hsk2-15/img/w-chuguo.webp",
           "answer": false,
           "explain": {
             "en": "You heard 我要在中国过年 (spend New Year in China); the picture shows someone going abroad at the airport.",
@@ -3217,7 +3217,7 @@ window.LESSON = {
               "img": "img/w-biye.svg"
             },
             {
-              "img": "hsk2-10/img/w-kaixue.svg"
+              "img": "hsk2-10/img/w-kaixue.webp"
             }
           ],
           "answer": 1,
@@ -3238,7 +3238,7 @@ window.LESSON = {
               "img": "img/w-shou.svg"
             },
             {
-              "img": "hsk2-14/img/w-xing.svg"
+              "img": "hsk2-14/img/w-xing.webp"
             },
             {
               "img": "img/w-fasheng.svg"
@@ -3286,7 +3286,7 @@ window.LESSON = {
               "img": "img/w-jieri.svg"
             },
             {
-              "img": "hsk2-14/img/w-guonian.svg"
+              "img": "hsk2-14/img/w-guonian.webp"
             },
             {
               "img": "img/w-lianhuan.svg"
@@ -4011,7 +4011,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-15/img/scene-t2-cafe.svg",
+          "image": "hsk2-15/img/scene-t2-cafe.webp",
           "frame": "A：马上就要过春节了，你____？ B：我刚刚____，要和家人一起过。",
           "answer": {
             "zh": "A：马上就要过春节了，你怎样过节？B：我刚刚买了回家的机票，要和家人一起过。",
@@ -4022,7 +4022,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-15/img/w-chuguo.svg",
+          "image": "hsk2-15/img/w-chuguo.webp",
           "frame": "A：行李都准备好了吗？什么时候____？ B：还有大概____。",
           "answer": {
             "zh": "A：行李都准备好了吗？什么时候出发？B：还有大概两三天。",
@@ -4992,10 +4992,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-15/img/w-chuguo.svg"
+              "img": "hsk2-15/img/w-chuguo.webp"
             },
             {
-              "img": "hsk2-14/img/w-guonian.svg"
+              "img": "hsk2-14/img/w-guonian.webp"
             },
             {
               "img": "hsk1-05/img/diannao.webp"
@@ -5016,10 +5016,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-15/img/w-chuguo.svg"
+              "img": "hsk2-15/img/w-chuguo.webp"
             },
             {
-              "img": "hsk2-13/img/w-xinnian.svg"
+              "img": "hsk2-13/img/w-xinnian.webp"
             },
             {
               "img": "hsk1-15/img/feiji.webp"
@@ -5067,10 +5067,10 @@ window.LESSON = {
               "img": "hsk1-15/img/jichang.webp"
             },
             {
-              "img": "hsk2-10/img/w-kaixue.svg"
+              "img": "hsk2-10/img/w-kaixue.webp"
             },
             {
-              "img": "hsk2-13/img/w-xinnian.svg"
+              "img": "hsk2-13/img/w-xinnian.webp"
             }
           ],
           "answer": 2,

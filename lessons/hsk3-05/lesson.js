@@ -112,7 +112,7 @@ window.LESSON = {
         "en": "to take exercise",
         "vi": "rèn luyện, tập thể dục"
       },
-      "img": "hsk2-07/img/w-yundong.svg",
+      "img": "hsk2-07/img/w-yundong.webp",
       "audio": "w-duanlian"
     },
     {
@@ -160,7 +160,7 @@ window.LESSON = {
         "en": "to take a picture",
         "vi": "chụp ảnh"
       },
-      "img": "hsk2-04/img/speak-beijing.svg",
+      "img": "hsk2-04/img/speak-beijing.webp",
       "audio": "w-paizhao"
     },
     {
@@ -232,7 +232,7 @@ window.LESSON = {
         "en": "sun",
         "vi": "mặt trời"
       },
-      "img": "hsk2-12/img/w-qing.svg",
+      "img": "hsk2-12/img/w-qing.webp",
       "audio": "w-taiyang"
     },
     {
@@ -328,7 +328,7 @@ window.LESSON = {
         "en": "haha (laughter)",
         "vi": "ha ha (tiếng cười)"
       },
-      "img": "hsk2-10/img/w-xiao.svg",
+      "img": "hsk2-10/img/w-xiao.webp",
       "audio": "w-haha"
     },
     {
@@ -340,7 +340,7 @@ window.LESSON = {
         "en": "music",
         "vi": "âm nhạc"
       },
-      "img": "hsk2-11/img/wu-music.svg",
+      "img": "hsk2-11/img/wu-music.webp",
       "audio": "w-yinyue"
     },
     {
@@ -539,7 +539,7 @@ window.LESSON = {
             "audio": "w-taiyang"
           },
           "right": {
-            "img": "hsk2-12/img/w-qing.svg"
+            "img": "hsk2-12/img/w-qing.webp"
           }
         },
         {
@@ -569,7 +569,7 @@ window.LESSON = {
             "audio": "w-paizhao"
           },
           "right": {
-            "img": "hsk2-04/img/speak-beijing.svg"
+            "img": "hsk2-04/img/speak-beijing.webp"
           }
         },
         {
@@ -579,7 +579,7 @@ window.LESSON = {
             "audio": "w-yinyue"
           },
           "right": {
-            "img": "hsk2-11/img/wu-music.svg"
+            "img": "hsk2-11/img/wu-music.webp"
           }
         },
         {
@@ -3123,7 +3123,7 @@ window.LESSON = {
         {
           "audio": "t2-6",
           "autoplay": true,
-          "image": "hsk2-11/img/wu-music.svg",
+          "image": "hsk2-11/img/wu-music.webp",
           "answer": false,
           "explain": {
             "en": "You heard 比较一下你们两个谁的水平高 (compare who is better); the picture shows a boy listening to music.",
@@ -3133,7 +3133,7 @@ window.LESSON = {
         {
           "audio": "t3-7",
           "autoplay": true,
-          "image": "hsk2-15/img/w-niao.svg",
+          "image": "hsk2-15/img/w-niao.webp",
           "answer": true,
           "explain": {
             "en": "树上飞来了几只鸟 — birds on a branch. ✓",
@@ -3269,7 +3269,7 @@ window.LESSON = {
               "img": "img/w-nanguo.svg"
             },
             {
-              "img": "hsk2-10/img/w-xiao.svg"
+              "img": "hsk2-10/img/w-xiao.webp"
             },
             {
               "img": "img/w-ganxingqu.svg"
@@ -3587,7 +3587,7 @@ window.LESSON = {
         {
           "zh": "太阳出来了，天气好得很。",
           "pinyin": "Tàiyáng chūlai le, tiānqì hǎo de hěn.",
-          "image": "hsk2-12/img/w-qing.svg",
+          "image": "hsk2-12/img/w-qing.webp",
           "answer": true,
           "explain": {
             "en": "Sun and blue sky. ✓",
@@ -3607,7 +3607,7 @@ window.LESSON = {
         {
           "zh": "她难过得很。",
           "pinyin": "Tā nánguò de hěn.",
-          "image": "hsk2-10/img/w-xiao.svg",
+          "image": "hsk2-10/img/w-xiao.webp",
           "answer": false,
           "explain": {
             "en": "The people in the picture are laughing (哈哈), not sad.",
@@ -3657,7 +3657,7 @@ window.LESSON = {
             "tts": "我对音乐很感兴趣，天天都听。"
           },
           "right": {
-            "img": "hsk2-11/img/wu-music.svg"
+            "img": "hsk2-11/img/wu-music.webp"
           }
         },
         {
@@ -4065,7 +4065,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-04/img/speak-beijing.svg",
+          "image": "hsk2-04/img/speak-beijing.webp",
           "frame": "你对拍照感兴趣吗？为什么？ → 我对……感兴趣，因为……",
           "answer": {
             "zh": "我对拍照感兴趣，因为我喜欢把好看的东西都照下来。天气好的时候，我还喜欢去爬山。",
@@ -4942,10 +4942,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-07/img/w-yundong.svg"
+              "img": "hsk2-07/img/w-yundong.webp"
             },
             {
-              "img": "hsk2-12/img/w-yin.svg"
+              "img": "hsk2-12/img/w-yin.webp"
             },
             {
               "img": "hsk1-06/img/shouji.webp"

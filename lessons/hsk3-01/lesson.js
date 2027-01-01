@@ -200,7 +200,7 @@ window.LESSON = {
         "en": "seemingly; it seems",
         "vi": "hình như, dường như"
       },
-      "img": "hsk2-15/img/w-haoxiang.svg",
+      "img": "hsk2-15/img/w-haoxiang.webp",
       "audio": "w-haoxiang",
       "n": 12
     },
@@ -272,7 +272,7 @@ window.LESSON = {
         "en": "to stand",
         "vi": "đứng"
       },
-      "img": "hsk2-14/img/w-zhan.svg",
+      "img": "hsk2-14/img/w-zhan.webp",
       "audio": "w-zhan",
       "n": 18
     },
@@ -368,7 +368,7 @@ window.LESSON = {
         "en": "to help",
         "vi": "giúp đỡ"
       },
-      "img": "hsk2-10/img/w-bang.svg",
+      "img": "hsk2-10/img/w-bang.webp",
       "audio": "w-bangzhu",
       "n": 26
     },
@@ -403,7 +403,7 @@ window.LESSON = {
         "en": "Tap the bubble and listen. Where are the people? What are they doing?",
         "vi": "Chạm vào bong bóng và nghe. Mọi người đang ở đâu? Họ đang làm gì?"
       },
-      "image": "hsk2-01/img/scene-t1-airport.svg",
+      "image": "hsk2-01/img/scene-t1-airport.webp",
       "hello": {
         "zh": "我们去机场接你们",
         "pinyin": "Wǒmen qù jīchǎng jiē nǐmen",
@@ -2138,7 +2138,7 @@ window.LESSON = {
             "audio": "w-zhan"
           },
           "right": {
-            "img": "hsk2-14/img/w-zhan.svg"
+            "img": "hsk2-14/img/w-zhan.webp"
           }
         },
         {
@@ -3193,7 +3193,7 @@ window.LESSON = {
               "img": "img/w-duan.svg"
             },
             {
-              "img": "hsk2-14/img/w-zhan.svg"
+              "img": "hsk2-14/img/w-zhan.webp"
             },
             {
               "img": "img/w-zhongjian.svg"
@@ -4747,7 +4747,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-15/img/w-jipiao.svg",
+          "image": "hsk2-15/img/w-jipiao.webp",
           "prompt": {
             "en": "What is this? (HSK 2 Lesson 15)",
             "vi": "Đây là gì? (HSK 2 Bài 15)"

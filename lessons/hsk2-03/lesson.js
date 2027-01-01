@@ -59,7 +59,7 @@ window.LESSON = {
         "en": "to come back",
         "vi": "về, quay về (đây)"
       },
-      "img": "img/w-huilai.svg",
+      "img": "img/w-huilai.webp",
       "audio": "w-huilai"
     },
     {
@@ -71,7 +71,7 @@ window.LESSON = {
         "en": "so; like this",
         "vi": "như thế này, đến thế"
       },
-      "img": "img/w-zheme.svg",
+      "img": "img/w-zheme.webp",
       "audio": "w-zheme"
     },
     {
@@ -83,7 +83,7 @@ window.LESSON = {
         "en": "to end; to finish",
         "vi": "xong, hết"
       },
-      "img": "img/w-wan.svg",
+      "img": "img/w-wan.webp",
       "audio": "w-wan"
     },
     {
@@ -95,7 +95,7 @@ window.LESSON = {
         "en": "together",
         "vi": "cùng nhau"
       },
-      "img": "img/w-yiqi.svg",
+      "img": "img/w-yiqi.webp",
       "audio": "w-yiqi"
     },
     {
@@ -107,7 +107,7 @@ window.LESSON = {
         "en": "to go out; to get out",
         "vi": "đi ra ngoài"
       },
-      "img": "img/w-chuqu.svg",
+      "img": "img/w-chuqu.webp",
       "audio": "w-chuqu"
     },
     {
@@ -119,7 +119,7 @@ window.LESSON = {
         "en": "to wash",
         "vi": "rửa, giặt"
       },
-      "img": "img/w-xi.svg",
+      "img": "img/w-xi.webp",
       "audio": "w-xi"
     },
     {
@@ -131,7 +131,7 @@ window.LESSON = {
         "en": "oneself",
         "vi": "tự mình, bản thân"
       },
-      "img": "img/w-ziji.svg",
+      "img": "img/w-ziji.webp",
       "audio": "w-ziji"
     },
     {
@@ -143,7 +143,7 @@ window.LESSON = {
         "en": "to take; to hold",
         "vi": "cầm, lấy"
       },
-      "img": "img/w-na.svg",
+      "img": "img/w-na.webp",
       "audio": "w-na"
     },
     {
@@ -155,7 +155,7 @@ window.LESSON = {
         "en": "hand",
         "vi": "tay"
       },
-      "img": "img/w-shou.svg",
+      "img": "img/w-shou.webp",
       "audio": "w-shou"
     },
     {
@@ -167,7 +167,7 @@ window.LESSON = {
         "en": "why",
         "vi": "tại sao, vì sao"
       },
-      "img": "img/w-weishenme.svg",
+      "img": "img/w-weishenme.webp",
       "audio": "w-weishenme"
     },
     {
@@ -179,7 +179,7 @@ window.LESSON = {
         "en": "not bad; pretty good",
         "vi": "khá tốt, không tệ"
       },
-      "img": "img/w-bucuo.svg",
+      "img": "img/w-bucuo.webp",
       "audio": "w-bucuo"
     },
     {
@@ -191,7 +191,7 @@ window.LESSON = {
         "en": "to take sb somewhere; to give (as a gift)",
         "vi": "đưa (ai đến đâu); tặng"
       },
-      "img": "img/w-song.svg",
+      "img": "img/w-song.webp",
       "audio": "w-song"
     },
     {
@@ -203,7 +203,7 @@ window.LESSON = {
         "en": "to go back; to return",
         "vi": "quay về, trở về (chỗ cũ)"
       },
-      "img": "img/w-huiqu.svg",
+      "img": "img/w-huiqu.webp",
       "audio": "w-huiqu"
     },
     {
@@ -215,7 +215,7 @@ window.LESSON = {
         "en": "each; every",
         "vi": "mỗi"
       },
-      "img": "img/w-mei.svg",
+      "img": "img/w-mei.webp",
       "audio": "w-mei"
     },
     {
@@ -227,7 +227,7 @@ window.LESSON = {
         "en": "tired",
         "vi": "mệt"
       },
-      "img": "img/w-lei.svg",
+      "img": "img/w-lei.webp",
       "audio": "w-lei"
     },
     {
@@ -261,7 +261,7 @@ window.LESSON = {
         "en": "Tap the bubble and listen. Which city does this family want to visit?",
         "vi": "Chạm vào bong bóng và nghe. Gia đình này muốn đi du lịch thành phố nào?"
       },
-      "image": "img/scene-xian.svg",
+      "image": "img/scene-xian.webp",
       "hello": {
         "zh": "西安",
         "pinyin": "Xī'ān",
@@ -401,7 +401,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "img/w-bucuo.svg",
+          "image": "img/w-bucuo.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -430,7 +430,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-xi.svg",
+          "image": "img/w-xi.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -459,7 +459,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-lei.svg",
+          "image": "img/w-lei.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -488,7 +488,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-na.svg",
+          "image": "img/w-na.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -814,7 +814,7 @@ window.LESSON = {
             "audio": "w-huilai"
           },
           "right": {
-            "img": "img/w-huilai.svg"
+            "img": "img/w-huilai.webp"
           }
         },
         {
@@ -824,7 +824,7 @@ window.LESSON = {
             "audio": "w-zheme"
           },
           "right": {
-            "img": "img/w-zheme.svg"
+            "img": "img/w-zheme.webp"
           }
         },
         {
@@ -834,7 +834,7 @@ window.LESSON = {
             "audio": "w-wan"
           },
           "right": {
-            "img": "img/w-wan.svg"
+            "img": "img/w-wan.webp"
           }
         }
       ],
@@ -954,7 +954,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t1.svg",
+      "image": "img/scene-t1.webp",
       "scene": {
         "zh": "在家门口，刘明开门进到家里。",
         "en": "At the doorway, Liu Ming opened the door and went into the house.",
@@ -1565,7 +1565,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t2.svg",
+      "image": "img/scene-t2.webp",
       "scene": {
         "zh": "在客厅，刘明和王一雪在聊天儿。",
         "en": "In the living room, Liu Ming and Wang Yixue were chatting.",
@@ -2127,7 +2127,7 @@ window.LESSON = {
             "audio": "w-xi"
           },
           "b": {
-            "img": "img/w-xi.svg"
+            "img": "img/w-xi.webp"
           }
         },
         {
@@ -2136,7 +2136,7 @@ window.LESSON = {
             "audio": "w-ziji"
           },
           "b": {
-            "img": "img/w-ziji.svg"
+            "img": "img/w-ziji.webp"
           }
         },
         {
@@ -2145,7 +2145,7 @@ window.LESSON = {
             "audio": "w-na"
           },
           "b": {
-            "img": "img/w-na.svg"
+            "img": "img/w-na.webp"
           }
         },
         {
@@ -2154,7 +2154,7 @@ window.LESSON = {
             "audio": "w-shou"
           },
           "b": {
-            "img": "img/w-shou.svg"
+            "img": "img/w-shou.webp"
           }
         },
         {
@@ -2163,7 +2163,7 @@ window.LESSON = {
             "audio": "w-weishenme"
           },
           "b": {
-            "img": "img/w-weishenme.svg"
+            "img": "img/w-weishenme.webp"
           }
         },
         {
@@ -2172,7 +2172,7 @@ window.LESSON = {
             "audio": "w-bucuo"
           },
           "b": {
-            "img": "img/w-bucuo.svg"
+            "img": "img/w-bucuo.webp"
           }
         }
       ],
@@ -2291,7 +2291,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t3.svg",
+      "image": "img/scene-t3.webp",
       "scene": {
         "zh": "在客厅，刘明和王一雪在聊天儿。",
         "en": "In the living room, Liu Ming and Wang Yixue were chatting.",
@@ -2672,7 +2672,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "img/w-song.svg",
+          "image": "img/w-song.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -2701,7 +2701,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-huiqu.svg",
+          "image": "img/w-huiqu.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -2730,7 +2730,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-mei.svg",
+          "image": "img/w-mei.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -2759,7 +2759,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-lei.svg",
+          "image": "img/w-lei.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -2896,7 +2896,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then read it aloud as Wang Yixue.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đọc to như Vương Nhất Tuyết."
       },
-      "image": "img/scene-t4.svg",
+      "image": "img/scene-t4.webp",
       "scene": {
         "zh": "在家里，王一雪给好朋友打电话。",
         "en": "At home, Wang Yixue was calling her best friend.",
@@ -3163,7 +3163,7 @@ window.LESSON = {
         {
           "audio": "w-xi",
           "autoplay": true,
-          "image": "img/w-xi.svg",
+          "image": "img/w-xi.webp",
           "answer": true,
           "explain": {
             "en": "洗 — washing an apple. ✓",
@@ -3173,7 +3173,7 @@ window.LESSON = {
         {
           "audio": "w-lei",
           "autoplay": true,
-          "image": "img/w-bucuo.svg",
+          "image": "img/w-bucuo.webp",
           "answer": false,
           "explain": {
             "en": "You heard 累 (tired); the picture shows 不错 (thumbs up).",
@@ -3183,7 +3183,7 @@ window.LESSON = {
         {
           "audio": "w-yiqi",
           "autoplay": true,
-          "image": "img/w-chuqu.svg",
+          "image": "img/w-chuqu.webp",
           "answer": false,
           "explain": {
             "en": "You heard 一起 (together); the picture shows 出去 (going out alone).",
@@ -3193,7 +3193,7 @@ window.LESSON = {
         {
           "audio": "t4-1",
           "autoplay": true,
-          "image": "img/w-song.svg",
+          "image": "img/w-song.webp",
           "answer": true,
           "explain": {
             "en": "早上，刘明开车送孩子去学校。 ✓",
@@ -3203,7 +3203,7 @@ window.LESSON = {
         {
           "audio": "t1-3",
           "autoplay": true,
-          "image": "img/scene-dinner.svg",
+          "image": "img/scene-dinner.webp",
           "answer": true,
           "explain": {
             "en": "菜都做好了，过来吃饭吧。 — the table is full of dishes. ✓",
@@ -3213,7 +3213,7 @@ window.LESSON = {
         {
           "audio": "t2-5",
           "autoplay": true,
-          "image": "img/scene-read.svg",
+          "image": "img/scene-read.webp",
           "answer": false,
           "explain": {
             "en": "You heard …我来买票 (I'll buy the tickets); the picture shows someone reading.",
@@ -3265,13 +3265,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-huilai.svg"
+              "img": "img/w-huilai.webp"
             },
             {
-              "img": "img/w-chuqu.svg"
+              "img": "img/w-chuqu.webp"
             },
             {
-              "img": "img/w-huiqu.svg"
+              "img": "img/w-huiqu.webp"
             }
           ],
           "answer": 0,
@@ -3289,13 +3289,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-shou.svg"
+              "img": "img/w-shou.webp"
             },
             {
-              "img": "img/w-na.svg"
+              "img": "img/w-na.webp"
             },
             {
-              "img": "img/w-xi.svg"
+              "img": "img/w-xi.webp"
             }
           ],
           "answer": 1,
@@ -3313,13 +3313,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-wan.svg"
+              "img": "img/w-wan.webp"
             },
             {
-              "img": "img/w-zheme.svg"
+              "img": "img/w-zheme.webp"
             },
             {
-              "img": "img/w-mei.svg"
+              "img": "img/w-mei.webp"
             }
           ],
           "answer": 2,
@@ -3337,13 +3337,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-ziji.svg"
+              "img": "img/w-ziji.webp"
             },
             {
-              "img": "img/w-yiqi.svg"
+              "img": "img/w-yiqi.webp"
             },
             {
-              "img": "img/w-song.svg"
+              "img": "img/w-song.webp"
             }
           ],
           "answer": 0,
@@ -3361,13 +3361,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-bucuo.svg"
+              "img": "img/w-bucuo.webp"
             },
             {
-              "img": "img/w-weishenme.svg"
+              "img": "img/w-weishenme.webp"
             },
             {
-              "img": "img/w-lei.svg"
+              "img": "img/w-lei.webp"
             }
           ],
           "answer": 1,
@@ -3420,13 +3420,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t3.svg"
+              "img": "img/scene-t3.webp"
             },
             {
-              "img": "img/scene-dinner.svg"
+              "img": "img/scene-dinner.webp"
             },
             {
-              "img": "img/scene-read.svg"
+              "img": "img/scene-read.webp"
             }
           ],
           "answer": 0,
@@ -3444,13 +3444,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-rest.svg"
+              "img": "img/scene-rest.webp"
             },
             {
-              "img": "img/scene-tickets.svg"
+              "img": "img/scene-tickets.webp"
             },
             {
-              "img": "img/scene-t1.svg"
+              "img": "img/scene-t1.webp"
             }
           ],
           "answer": 1,
@@ -3468,13 +3468,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-pair.svg"
+              "img": "img/scene-pair.webp"
             },
             {
-              "img": "img/scene-xian.svg"
+              "img": "img/scene-xian.webp"
             },
             {
-              "img": "img/scene-rest.svg"
+              "img": "img/scene-rest.webp"
             }
           ],
           "answer": 2,
@@ -3492,13 +3492,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-bingmayong.svg"
+              "img": "img/scene-bingmayong.webp"
             },
             {
-              "img": "img/scene-dinner.svg"
+              "img": "img/scene-dinner.webp"
             },
             {
-              "img": "img/scene-t2.svg"
+              "img": "img/scene-t2.webp"
             }
           ],
           "answer": 0,
@@ -3516,13 +3516,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t2.svg"
+              "img": "img/scene-t2.webp"
             },
             {
-              "img": "img/scene-t4.svg"
+              "img": "img/scene-t4.webp"
             },
             {
-              "img": "img/scene-t1.svg"
+              "img": "img/scene-t1.webp"
             }
           ],
           "answer": 2,
@@ -3754,7 +3754,7 @@ window.LESSON = {
         {
           "zh": "她今天很累。",
           "pinyin": "Tā jīntiān hěn lèi.",
-          "image": "img/w-lei.svg",
+          "image": "img/w-lei.webp",
           "answer": true,
           "explain": {
             "en": "累 — tired. ✓",
@@ -3764,7 +3764,7 @@ window.LESSON = {
         {
           "zh": "苹果我都洗好了。",
           "pinyin": "Píngguǒ wǒ dōu xǐhǎo le.",
-          "image": "img/w-xi.svg",
+          "image": "img/w-xi.webp",
           "answer": true,
           "explain": {
             "en": "Washing the apple. ✓",
@@ -3774,7 +3774,7 @@ window.LESSON = {
         {
           "zh": "他们一起出去玩。",
           "pinyin": "Tāmen yìqǐ chūqu wán.",
-          "image": "img/w-mei.svg",
+          "image": "img/w-mei.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows a calendar (每天), not people going out.",
@@ -3784,7 +3784,7 @@ window.LESSON = {
         {
           "zh": "爸爸送孩子去学校。",
           "pinyin": "Bàba sòng háizi qù xuéxiào.",
-          "image": "img/w-song.svg",
+          "image": "img/w-song.webp",
           "answer": true,
           "explain": {
             "en": "送 — Dad takes the child to school. ✓",
@@ -3794,7 +3794,7 @@ window.LESSON = {
         {
           "zh": "饭菜都做好了。",
           "pinyin": "Fàncài dōu zuòhǎo le.",
-          "image": "img/scene-read.svg",
+          "image": "img/scene-read.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows someone reading a book.",
@@ -3804,7 +3804,7 @@ window.LESSON = {
         {
           "zh": "这个菜很不错！",
           "pinyin": "Zhège cài hěn búcuò!",
-          "image": "img/w-lei.svg",
+          "image": "img/w-lei.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows a tired woman (累), not 不错.",
@@ -3855,7 +3855,7 @@ window.LESSON = {
             "tts": "我有点儿累，想休息休息。"
           },
           "right": {
-            "img": "img/scene-rest.svg"
+            "img": "img/scene-rest.webp"
           }
         },
         {
@@ -3865,7 +3865,7 @@ window.LESSON = {
             "tts": "这本书她还没看完。"
           },
           "right": {
-            "img": "img/scene-read.svg"
+            "img": "img/scene-read.webp"
           }
         },
         {
@@ -3875,7 +3875,7 @@ window.LESSON = {
             "audio": "t1-3"
           },
           "right": {
-            "img": "img/scene-dinner.svg"
+            "img": "img/scene-dinner.webp"
           }
         },
         {
@@ -3885,7 +3885,7 @@ window.LESSON = {
             "tts": "我们去西安看看吧！"
           },
           "right": {
-            "img": "img/scene-bingmayong.svg"
+            "img": "img/scene-bingmayong.webp"
           }
         },
         {
@@ -3895,7 +3895,7 @@ window.LESSON = {
             "tts": "你想好了，我来买票。"
           },
           "right": {
-            "img": "img/scene-tickets.svg"
+            "img": "img/scene-tickets.webp"
           }
         }
       ],
@@ -4132,7 +4132,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "img/w-xi.svg",
+          "image": "img/w-xi.webp",
           "frame": "你吃苹果吗？我去给你____。",
           "answer": {
             "zh": "你吃苹果吗？我去给你洗洗。",
@@ -4143,7 +4143,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-rest.svg",
+          "image": "img/scene-rest.webp",
           "frame": "每天回家后他就想____。",
           "answer": {
             "zh": "每天回家后他就想休息休息。",
@@ -4154,7 +4154,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-read.svg",
+          "image": "img/scene-read.webp",
           "frame": "这本书她还没____。",
           "answer": {
             "zh": "这本书她还没看完。",
@@ -4165,7 +4165,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-dinner.svg",
+          "image": "img/scene-dinner.webp",
           "frame": "饭菜____，你们来吃饭吧。",
           "answer": {
             "zh": "饭菜做好了，你们来吃饭吧。",
@@ -4176,7 +4176,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-pair.svg",
+          "image": "img/scene-pair.webp",
           "frame": "A：你想去旅游吗？想好去哪儿了吗？为什么？ B：……",
           "answer": {
             "zh": "我想去西安旅游。我看了看网上的介绍，西安很不错。",
@@ -5003,7 +5003,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "hsk2-01/img/w-beijingkaoya.svg",
+          "image": "hsk2-01/img/w-beijingkaoya.webp",
           "prompt": {
             "en": "Lesson 1: what is this?",
             "vi": "Bài 1: đây là gì?"

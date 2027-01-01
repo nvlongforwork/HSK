@@ -172,7 +172,7 @@ window.LESSON = {
         "en": "to forget",
         "vi": "quên"
       },
-      "img": "hsk2-06/img/w-wang.svg",
+      "img": "hsk2-06/img/w-wang.webp",
       "audio": "w-wangji"
     },
     {
@@ -208,7 +208,7 @@ window.LESSON = {
         "en": "to perform",
         "vi": "biểu diễn"
       },
-      "img": "hsk2-12/img/ex-singer.svg",
+      "img": "hsk2-12/img/ex-singer.webp",
       "audio": "w-biaoyan"
     },
     {
@@ -292,7 +292,7 @@ window.LESSON = {
         "en": "New Year",
         "vi": "năm mới"
       },
-      "img": "hsk2-13/img/w-xinnian.svg",
+      "img": "hsk2-13/img/w-xinnian.webp",
       "audio": "w-xinnian"
     },
     {
@@ -304,7 +304,7 @@ window.LESSON = {
         "en": "classes and grades (in school)",
         "vi": "lớp (các lớp trong trường)"
       },
-      "img": "hsk2-13/img/w-ban.svg",
+      "img": "hsk2-13/img/w-ban.webp",
       "audio": "w-banji"
     },
     {
@@ -316,7 +316,7 @@ window.LESSON = {
         "en": "to jump; to dance",
         "vi": "nhảy"
       },
-      "img": "hsk2-14/img/w-tiaowu.svg",
+      "img": "hsk2-14/img/w-tiaowu.webp",
       "audio": "w-tiao"
     },
     {
@@ -328,7 +328,7 @@ window.LESSON = {
         "en": "international student",
         "vi": "du học sinh, lưu học sinh"
       },
-      "img": "hsk2-02/img/w-waiguo.svg",
+      "img": "hsk2-02/img/w-waiguo.webp",
       "audio": "w-liuxuesheng"
     },
     {
@@ -352,7 +352,7 @@ window.LESSON = {
         "en": "together; the same place",
         "vi": "cùng nhau"
       },
-      "img": "hsk2-03/img/w-yiqi.svg",
+      "img": "hsk2-03/img/w-yiqi.webp",
       "audio": "w-yikuair"
     },
     {
@@ -364,7 +364,7 @@ window.LESSON = {
         "en": "website",
         "vi": "trang web"
       },
-      "img": "hsk2-02/img/w-wangshang.svg",
+      "img": "hsk2-02/img/w-wangshang.webp",
       "audio": "w-wangzhan"
     },
     {
@@ -569,7 +569,7 @@ window.LESSON = {
             "audio": "w-banji"
           },
           "right": {
-            "img": "hsk2-13/img/w-ban.svg"
+            "img": "hsk2-13/img/w-ban.webp"
           }
         },
         {
@@ -1374,7 +1374,7 @@ window.LESSON = {
             "audio": "w-wangji"
           },
           "b": {
-            "img": "hsk2-06/img/w-wang.svg"
+            "img": "hsk2-06/img/w-wang.webp"
           }
         },
         {
@@ -2756,7 +2756,7 @@ window.LESSON = {
         "en": "Listen and read Bai Jiayue's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Bạch Gia Nguyệt từng câu. Sau đó đọc to."
       },
-      "image": "hsk2-11/img/scene-diary.svg",
+      "image": "hsk2-11/img/scene-diary.webp",
       "scene": {
         "zh": "在家里，白家月在写日记。",
         "en": "At home, Bai Jiayue is writing in her diary.",
@@ -3205,7 +3205,7 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-03/img/w-yiqi.svg"
+              "img": "hsk2-03/img/w-yiqi.webp"
             },
             {
               "img": "img/w-zenmeban.svg"
@@ -3235,7 +3235,7 @@ window.LESSON = {
               "img": "img/w-dianzishu.svg"
             },
             {
-              "img": "hsk2-02/img/w-wangshang.svg"
+              "img": "hsk2-02/img/w-wangshang.webp"
             }
           ],
           "answer": 0,
@@ -3553,7 +3553,7 @@ window.LESSON = {
         {
           "zh": "她在很多人面前唱歌。",
           "pinyin": "Tā zài hěn duō rén miànqián chàng gē.",
-          "image": "hsk2-12/img/ex-singer.svg",
+          "image": "hsk2-12/img/ex-singer.webp",
           "answer": true,
           "explain": {
             "en": "A girl singing on stage, the audience clapping. ✓",
@@ -3920,7 +3920,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-12/img/ex-singer.svg",
+          "image": "hsk2-12/img/ex-singer.webp",
           "frame": "A：明天的晚会你____什么节目？",
           "answer": {
             "zh": "明天的晚会你表演什么节目？",
@@ -4757,10 +4757,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-09/img/w-kafei.svg"
+              "img": "hsk2-09/img/w-kafei.webp"
             },
             {
-              "img": "hsk2-05/img/w-liwu.svg"
+              "img": "hsk2-05/img/w-liwu.webp"
             },
             {
               "img": "hsk1-09/img/chang.webp"

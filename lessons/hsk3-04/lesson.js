@@ -197,7 +197,7 @@ window.LESSON = {
         "vi": "khách sạn"
       },
       "audio": "w-binguan",
-      "img": "hsk2-05/img/w-jiudian.svg"
+      "img": "hsk2-05/img/w-jiudian.webp"
     },
     {
       "id": "tebie",
@@ -305,7 +305,7 @@ window.LESSON = {
         "vi": "lâu"
       },
       "audio": "w-jiu",
-      "img": "hsk2-05/img/w-deng.svg"
+      "img": "hsk2-05/img/w-deng.webp"
     },
     {
       "id": "chule",
@@ -559,7 +559,7 @@ window.LESSON = {
             "audio": "w-binguan"
           },
           "right": {
-            "img": "hsk2-05/img/w-jiudian.svg"
+            "img": "hsk2-05/img/w-jiudian.webp"
           }
         },
         {
@@ -623,7 +623,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-01/img/w-lvyou.svg",
+          "image": "hsk2-01/img/w-lvyou.webp",
           "frame": "你喜欢旅游吗？为什么？ — 我____旅游，因为____。",
           "answer": {
             "zh": "我很喜欢旅游，因为旅游的时候能看到很多漂亮的地方。",
@@ -2106,7 +2106,7 @@ window.LESSON = {
             "audio": "w-jiu"
           },
           "right": {
-            "img": "hsk2-05/img/w-deng.svg"
+            "img": "hsk2-05/img/w-deng.webp"
           }
         },
         {
@@ -3321,7 +3321,7 @@ window.LESSON = {
               "img": "img/hero-grassland.svg"
             },
             {
-              "img": "hsk2-05/img/w-jiudian.svg"
+              "img": "hsk2-05/img/w-jiudian.webp"
             }
           ],
           "answer": 0,
@@ -3652,7 +3652,7 @@ window.LESSON = {
             "tts": "这几个月我累坏了，每天除了工作，还是工作。"
           },
           "right": {
-            "img": "hsk2-03/img/w-lei.svg"
+            "img": "hsk2-03/img/w-lei.webp"
           }
         },
         {
@@ -3999,7 +3999,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "hsk2-03/img/w-lei.svg",
+          "image": "hsk2-03/img/w-lei.webp",
           "frame": "A：这几个月累坏了，每天除了工作，____。B：____马上就要到了，你想去哪儿玩？A：我____，都听你的吧。",
           "answer": {
             "zh": "这几个月累坏了，每天除了工作，还是工作。假期马上就要到了，你想去哪儿玩？我去哪儿都可以，都听你的吧。",

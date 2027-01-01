@@ -1,30 +1,226 @@
 [
-  {"file":"w-gongjiaoche.svg","ratio":"5:3","subject_vi":"Xe buýt (公交车)","draw_vi":"Một chiếc xe buýt thành phố màu vàng – xanh đang dừng bên đường, cửa mở, vài hành khách đang bước lên. Phía sau là hàng cây và nhà phố Bắc Kinh.","must_vi":"Nhìn rõ là xe buýt công cộng (dài, nhiều cửa sổ), không phải taxi hay ô tô con. Không ghi chữ trên xe.","used_vi":"HĐ 3 Khởi động: nối từ với tranh; HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-dan.svg","ratio":"5:3","subject_vi":"Nhưng (但)","draw_vi":"Tranh chia đôi: bên trái một bạn trẻ vui vẻ chỉ vào biển xe buýt (dấu ✓ màu xanh); bên phải cùng bạn đó nhìn con đường rất dài dẫn tới trạm xe ở xa, mặt hơi nhăn (dấu ! màu cam). Ở giữa là mũi tên rẽ hướng, thể hiện ý “có…, nhưng…”.","must_vi":"Hai nửa tranh tương phản rõ: tích cực ↔ trở ngại. Không ghi chữ “但”.","used_vi":"thẻ từ vựng / danh sách từ"},
-  {"file":"w-chezhan.svg","ratio":"5:3","subject_vi":"Trạm xe, bến xe (车站)","draw_vi":"Một trạm xe buýt có mái che, ghế chờ, cột biển trạm (hình xe buýt, không chữ) và vài người đang đứng chờ. Không có xe buýt trong tranh, chỉ có trạm.","must_vi":"Trạm chờ là trọng tâm, không có xe buýt (để khác với tranh 公交车). Không ghi chữ.","used_vi":"HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-yuan.svg","ratio":"5:3","subject_vi":"Xa (远)","draw_vi":"Một cô gái đứng ở cửa khách sạn (bên trái, gần), giơ tay che mắt nhìn ra xa; một con đường rất dài, nhỏ dần, dẫn tới một trạm xe buýt tí hon ở tận cuối tranh bên phải. Một mũi tên dài chấm chấm nối hai đầu.","must_vi":"Khoảng cách rất xa phải nhìn thấy rõ (trạm xe nhỏ xíu ở cuối đường). Không ghi chữ.","used_vi":"HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-dache.svg","ratio":"5:3","subject_vi":"Đi taxi, gọi taxi (打车)","draw_vi":"Một cô gái tóc dài đứng ở lề đường giơ tay vẫy một chiếc taxi màu vàng đang chạy tới (giống tranh khởi động của sách).","must_vi":"Động tác vẫy tay gọi xe và chiếc taxi phải rõ (đèn taxi trên nóc, không chữ).","used_vi":"HĐ 3 Khởi động: nối từ với tranh; HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh; HĐ 41 Ôn tập: Bài 1 (HSK 2) và HSK 1; thẻ từ vựng / danh sách từ"},
-  {"file":"w-haishi.svg","ratio":"5:3","subject_vi":"Hay là… thì hơn (还是)","draw_vi":"Hai cô gái (白家月 tóc vàng xoăn áo tím, 安妮 tóc nâu dài) đứng ở ngã ba: một nhánh đường dẫn tới trạm xe buýt ở xa (bị gạch nhẹ), nhánh kia có chiếc taxi đang đợi được đánh dấu ✓ xanh. 白家月 chỉ tay về phía taxi, vẻ đã quyết định.","must_vi":"Thể hiện việc chọn phương án tốt hơn (taxi ✓ thay cho buýt). Không ghi chữ.","used_vi":"HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-beijingdaxue.svg","ratio":"5:3","subject_vi":"Đại học Bắc Kinh (北京大学) – cổng Tây","draw_vi":"Cổng Tây của Đại học Bắc Kinh: cổng kiểu cung điện cổ màu đỏ son, mái ngói xanh, xà hoa văn xanh – vàng, hai con sư tử đá hai bên, trời xanh, cây xanh phía sau.","must_vi":"Tấm biển trên cổng để trống, không viết chữ. Nhận ra được là cổng trường cổ kính.","used_vi":"HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh; HĐ 40 Phiếu kết thúc bài; thẻ từ vựng / danh sách từ"},
-  {"file":"w-a.svg","ratio":"5:3","subject_vi":"Trợ từ cảm thán 啊 (à, nhỉ, quá!)","draw_vi":"白家月 (tóc vàng xoăn, áo tím) đứng giữa sân trường đông người, hai tay mở rộng, miệng mở to vẻ ngạc nhiên – thán phục; quanh đầu có vài nét “lấp lánh” và một bong bóng lời nói trống có dấu chấm than.","must_vi":"Cảm xúc cảm thán phải rõ. Bong bóng lời nói không có chữ Hán.","used_vi":"thẻ từ vựng / danh sách từ"},
-  {"file":"w-wan.svg","ratio":"5:3","subject_vi":"Vạn, mười nghìn (万)","draw_vi":"Mười chồng tiền giấy/khối lập phương xếp thành hàng, mỗi chồng có nhãn “1000”; một dấu ngoặc lớn ôm cả mười chồng và chỉ tới số “10 000”.","must_vi":"Phải có đúng 10 chồng ×1000 = 10 000 (chữ số Ả Rập được phép, không ghi chữ 万).","used_vi":"HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-ming.svg","ratio":"5:3","subject_vi":"Lượng từ chỉ người (名)","draw_vi":"Ba sinh viên (hai nữ, một nam) đứng thành hàng trước lớp học, mỗi người đeo thẻ sinh viên; trên đầu mỗi người có một con số nhỏ 1, 2, 3 để đếm người.","must_vi":"Đúng 3 người, có số đếm 1–2–3 trên đầu. Không ghi chữ Hán.","used_vi":"HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-wangshang.svg","ratio":"5:3","subject_vi":"Trên mạng (网上)","draw_vi":"安妮 (tóc nâu dài) cầm điện thoại xem một trang web về trường đại học: trên màn hình có ảnh tòa nhà trường, biểu tượng quả địa cầu/wifi và vài dòng kẻ thay cho chữ.","must_vi":"Màn hình điện thoại/máy tính có biểu tượng internet (wifi, quả địa cầu) rõ ràng; chữ trên màn hình chỉ là các vạch kẻ.","used_vi":"HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-waiguo.svg","ratio":"5:3","subject_vi":"Nước ngoài (外国)","draw_vi":"Một quả địa cầu ở giữa, xung quanh là bốn sinh viên quốc tế mang va li, mỗi người cầm một lá cờ nhỏ (Pháp, Canada, Thái Lan, Việt Nam) đang đi về phía một cổng trường Trung Quốc.","must_vi":"Cờ các nước khác nhau phải nhận ra; không ghi chữ.","used_vi":"HĐ 29 Nghe: đúng hay sai?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-jian.svg","ratio":"5:3","subject_vi":"Lượng từ cho phòng (间)","draw_vi":"Mặt cắt một dãy nhà có ba căn phòng cạnh nhau (một phòng học, một phòng ngủ, một phòng làm việc); một ngón tay chỉ vào đúng một phòng ở giữa đang sáng đèn, có số “1” trên cửa.","must_vi":"Nhấn vào một căn phòng riêng lẻ (đơn vị phòng). Không ghi chữ Hán.","used_vi":"HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-jiaoshi.svg","ratio":"5:3","subject_vi":"Phòng học (教室)","draw_vi":"Một phòng học trống trong đại học: bảng đen phía trước, nhiều hàng bàn ghế, cửa sổ lớn có nắng chiếu vào (giống tranh khởi động của sách).","must_vi":"Không có người trong phòng; bảng đen trống, không chữ.","used_vi":"HĐ 3 Khởi động: nối từ với tranh; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-piao.svg","ratio":"5:3","subject_vi":"Vé (票)","draw_vi":"Một bàn tay đưa tấm vé xem phim qua quầy cho một bàn tay khác (giống tranh khởi động của sách); tấm vé có hình cuộn phim và mép răng cưa.","must_vi":"Tấm vé là trọng tâm, nhìn rõ. Không ghi giá tiền hay chữ.","used_vi":"HĐ 3 Khởi động: nối từ với tranh; HĐ 19 Kiểm tra từ; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"},
-  {"file":"w-bie.svg","ratio":"5:3","subject_vi":"Đừng, chớ (别)","draw_vi":"安妮 (tóc nâu dài) đứng trước cửa rạp chiếu phim chìa tay ra hiệu “thôi, đừng” với 白家月 (tóc vàng xoăn, áo tím) đang định bước vào; phía trên có biển tròn đỏ gạch chéo đè lên biểu tượng cuộn phim.","must_vi":"Ý “đừng làm việc này” rõ qua cử chỉ và biển cấm. Không ghi chữ.","used_vi":"HĐ 19 Kiểm tra từ; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"w-guolai.svg","ratio":"5:3","subject_vi":"Qua đây, tới đây (过来)","draw_vi":"Một người đứng bên trái vẫy tay gọi; một người bạn ở bên phải đang đi về phía người gọi, có mũi tên lớn chỉ về phía người vẫy tay.","must_vi":"Hướng chuyển động về phía người nói phải rõ (mũi tên hướng vào người vẫy). Không ghi chữ.","used_vi":"HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"},
-  {"file":"avatar-fuwuyuan.svg","ratio":"1:1","subject_vi":"Chân dung: nhân viên lễ tân khách sạn (服务员)","draw_vi":"Chân dung bán thân một nữ lễ tân khách sạn người Trung Quốc ~25 tuổi, tóc đen búi gọn, mặc đồng phục vest đỏ đô, áo sơ mi trắng, đeo bảng tên (không chữ), mỉm cười thân thiện. Nền trơn sáng.","must_vi":"Cùng phong cách với các chân dung nhân vật HSK 1 (khung tròn, nền trơn). Không chữ.","used_vi":"HĐ 2 Làm quen nhân vật; Nhân vật trong hội thoại Bài khóa 1"},
-  {"file":"scene-hero.svg","ratio":"5:3","subject_vi":"Tranh bìa: Đại học Bắc Kinh – hồ Vị Danh và tháp Bác Nhã","draw_vi":"Phong cảnh Đại học Bắc Kinh: hồ Vị Danh (未名湖) xanh, tháp Bác Nhã (博雅塔) 13 tầng bên bờ, liễu rủ, mái đình cổ. Tiền cảnh: 白家月 (tóc vàng xoăn, áo tím) và 安妮 (tóc nâu dài) đeo ba lô du lịch, đang chỉ tay ngắm cảnh, vui vẻ.","must_vi":"Để trống khoảng dưới ảnh (bong bóng lời chào nằm dưới ảnh). Không chữ.","used_vi":"HĐ 1 Hay là đi taxi đến Đại học Bắc Kinh đi"},
-  {"file":"scene-t1-reception.svg","ratio":"5:3","subject_vi":"Bài khóa 1: hỏi đường ở quầy lễ tân khách sạn","draw_vi":"Quầy lễ tân khách sạn: bên trái sau quầy là nữ lễ tân (tóc đen búi, vest đỏ đô); bên phải trước quầy là 白家月 (tóc vàng xoăn, áo tím) đang hỏi, 安妮 (tóc nâu dài) đứng cạnh. Trên quầy có bản đồ nhỏ, chuông, máy tính.","must_vi":"Lễ tân ở bên trái, hai cô gái ở bên phải. Không chữ.","used_vi":"HĐ 8 Bài khóa 1; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; HĐ 34 Câu và tranh"},
-  {"file":"scene-t2-campus.svg","ratio":"5:3","subject_vi":"Bài khóa 2: sân trường Đại học Bắc Kinh rất đông sinh viên","draw_vi":"Con đường lớn trong khuôn viên trường lúc chiều tà, rất nhiều sinh viên (có cả sinh viên nước ngoài) đi bộ, đạp xe; tòa nhà mái cong kiểu Trung Hoa phía sau. 白家月 (tóc vàng xoăn, áo tím) và 安妮 (tóc nâu dài) đứng ở tiền cảnh, 白家月 ngạc nhiên vì đông người, 安妮 cầm điện thoại.","must_vi":"Phải thấy rõ rất đông người. Không chữ.","used_vi":"HĐ 14 Bài khóa 2; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh"},
-  {"file":"scene-t3-cinema.svg","ratio":"5:3","subject_vi":"Bài khóa 3: rạp chiếu phim trong trường (Giảng đường Kỷ niệm 100 năm)","draw_vi":"Tòa nhà Giảng đường Kỷ niệm 100 năm Đại học Bắc Kinh (dãy cột vuông lớn, tường màu kem, mái ngói xám) dưới trời xanh; trước tòa nhà có quầy bán vé nhỏ và áp phích phim (chỉ có hình). 安妮 (tóc nâu dài) chỉ tay vào rạp, 白家月 (tóc vàng xoăn, áo tím) nhìn theo.","must_vi":"Không ghi giá vé, không chữ trên áp phích (câu hỏi nghe hỏi giá vé).","used_vi":"HĐ 21 Bài khóa 3; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh"},
-  {"file":"scene-t4-message.svg","ratio":"5:3","subject_vi":"Bài khóa 4: 白家月 nhắn tin cho 陈天中 ở cổng trường","draw_vi":"白家月 (tóc vàng xoăn, áo tím) đứng trước cổng Tây đỏ son của Đại học Bắc Kinh, đang gõ tin nhắn trên điện thoại, mỉm cười; một bong bóng nhỏ cạnh điện thoại có hình ảnh thu nhỏ: tòa nhà trường, cuộn phim và vé. Góc tranh có hình tròn nhỏ chân dung 陈天中 (nam Thái, tóc đen ngắn, áo xanh) là người nhận tin.","must_vi":"Tin nhắn không có chữ, chỉ có biểu tượng. Biển trên cổng để trống.","used_vi":"HĐ 27 Bài khóa 4; HĐ 33 Đọc: đúng hay sai?"},
-  {"file":"sp-breakfast.svg","ratio":"5:3","subject_vi":"Nhìn tranh nói: bữa sáng ở nhà","draw_vi":"Bàn ăn sáng kiểu Trung Quốc ở nhà: một đĩa quẩy (油条), một bát sữa đậu nành, hai quả trứng luộc trên khăn ăn, bàn gỗ ấm áp.","must_vi":"Rõ là bữa sáng ăn ở nhà, đồ ăn gọn gàng. Không chữ.","used_vi":"HĐ 37 Nhìn tranh nói câu"},
-  {"file":"sp-clothes.svg","ratio":"5:3","subject_vi":"Nhìn tranh nói: giá một chiếc áo trong cửa hàng","draw_vi":"Trong cửa hàng quần áo: một chồng áo phông nhiều màu trên bàn, phía trên có biển giá màu đen ghi số “219”.","must_vi":"Biển giá phải ghi đúng số 219 (chữ số Ả Rập, không có chữ “块/元”) — học sinh nói “两百多块”.","used_vi":"HĐ 37 Nhìn tranh nói câu"},
-  {"file":"sp-study.svg","ratio":"5:3","subject_vi":"Nhìn tranh nói: cậu bé đang học bài","draw_vi":"Một cậu bé ~10 tuổi ngồi bên bàn học cạnh cửa sổ, chăm chú viết bài; trên bàn có bàn tính màu sắc, ống bút, sách vở.","must_vi":"Cậu bé đang học rất tập trung (để nói 别去找他玩). Không chữ.","used_vi":"HĐ 37 Nhìn tranh nói câu"},
-  {"file":"sp-teacher.svg","ratio":"5:3","subject_vi":"Nhìn tranh nói: cô giáo mới hơn 30 tuổi","draw_vi":"Một cô giáo trẻ trung, khoảng 31–33 tuổi, tóc đen dài, áo xám, đứng trước lớp cầm giấy, cười tươi; vài em học sinh tiểu học ngồi quay lưng về phía người xem.","must_vi":"Cô giáo trông khoảng hơn 30 tuổi (không quá trẻ như sinh viên, không quá 40). Không chữ.","used_vi":"HĐ 37 Nhìn tranh nói câu"},
-  {"file":"scene-roleplay.svg","ratio":"5:3","subject_vi":"Hoạt động lớp: hỏi đường đến rạp phim Tân Tân","draw_vi":"Một góc phố: bên trái một bạn trẻ cầm điện thoại bản đồ đang hỏi đường một người dân đứng bên phải; người dân chỉ tay về phía một trạm xe buýt ở xa. Xa hơn nữa là một rạp chiếu phim có biểu tượng cuộn phim (không chữ).","must_vi":"Có trạm xe buýt ở xa và rạp phim ở cuối đường. Không ghi tên rạp.","used_vi":"HĐ 37 Nhìn tranh nói câu"}
+  {
+    "file": "w-gongjiaoche.webp",
+    "ratio": "5:3",
+    "subject_vi": "Xe buýt (公交车)",
+    "draw_vi": "Một chiếc xe buýt thành phố màu vàng – xanh đang dừng bên đường, cửa mở, vài hành khách đang bước lên. Phía sau là hàng cây và nhà phố Bắc Kinh.",
+    "must_vi": "Nhìn rõ là xe buýt công cộng (dài, nhiều cửa sổ), không phải taxi hay ô tô con. Không ghi chữ trên xe.",
+    "used_vi": "HĐ 3 Khởi động: nối từ với tranh; HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-dan.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhưng (但)",
+    "draw_vi": "Tranh chia đôi: bên trái một bạn trẻ vui vẻ chỉ vào biển xe buýt (dấu ✓ màu xanh); bên phải cùng bạn đó nhìn con đường rất dài dẫn tới trạm xe ở xa, mặt hơi nhăn (dấu ! màu cam). Ở giữa là mũi tên rẽ hướng, thể hiện ý “có…, nhưng…”.",
+    "must_vi": "Hai nửa tranh tương phản rõ: tích cực ↔ trở ngại. Không ghi chữ “但”.",
+    "used_vi": "thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-chezhan.webp",
+    "ratio": "5:3",
+    "subject_vi": "Trạm xe, bến xe (车站)",
+    "draw_vi": "Một trạm xe buýt có mái che, ghế chờ, cột biển trạm (hình xe buýt, không chữ) và vài người đang đứng chờ. Không có xe buýt trong tranh, chỉ có trạm.",
+    "must_vi": "Trạm chờ là trọng tâm, không có xe buýt (để khác với tranh 公交车). Không ghi chữ.",
+    "used_vi": "HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-yuan.webp",
+    "ratio": "5:3",
+    "subject_vi": "Xa (远)",
+    "draw_vi": "Một cô gái đứng ở cửa khách sạn (bên trái, gần), giơ tay che mắt nhìn ra xa; một con đường rất dài, nhỏ dần, dẫn tới một trạm xe buýt tí hon ở tận cuối tranh bên phải. Một mũi tên dài chấm chấm nối hai đầu.",
+    "must_vi": "Khoảng cách rất xa phải nhìn thấy rõ (trạm xe nhỏ xíu ở cuối đường). Không ghi chữ.",
+    "used_vi": "HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-dache.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đi taxi, gọi taxi (打车)",
+    "draw_vi": "Một cô gái tóc dài đứng ở lề đường giơ tay vẫy một chiếc taxi màu vàng đang chạy tới (giống tranh khởi động của sách).",
+    "must_vi": "Động tác vẫy tay gọi xe và chiếc taxi phải rõ (đèn taxi trên nóc, không chữ).",
+    "used_vi": "HĐ 3 Khởi động: nối từ với tranh; HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh; HĐ 41 Ôn tập: Bài 1 (HSK 2) và HSK 1; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-haishi.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hay là… thì hơn (还是)",
+    "draw_vi": "Hai cô gái (白家月 tóc vàng xoăn áo tím, 安妮 tóc nâu dài) đứng ở ngã ba: một nhánh đường dẫn tới trạm xe buýt ở xa (bị gạch nhẹ), nhánh kia có chiếc taxi đang đợi được đánh dấu ✓ xanh. 白家月 chỉ tay về phía taxi, vẻ đã quyết định.",
+    "must_vi": "Thể hiện việc chọn phương án tốt hơn (taxi ✓ thay cho buýt). Không ghi chữ.",
+    "used_vi": "HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-beijingdaxue.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đại học Bắc Kinh (北京大学) – cổng Tây",
+    "draw_vi": "Cổng Tây của Đại học Bắc Kinh: cổng kiểu cung điện cổ màu đỏ son, mái ngói xanh, xà hoa văn xanh – vàng, hai con sư tử đá hai bên, trời xanh, cây xanh phía sau.",
+    "must_vi": "Tấm biển trên cổng để trống, không viết chữ. Nhận ra được là cổng trường cổ kính.",
+    "used_vi": "HĐ 6 Trò chơi lật thẻ: đi lại; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh; HĐ 40 Phiếu kết thúc bài; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-a.webp",
+    "ratio": "5:3",
+    "subject_vi": "Trợ từ cảm thán 啊 (à, nhỉ, quá!)",
+    "draw_vi": "白家月 (tóc vàng xoăn, áo tím) đứng giữa sân trường đông người, hai tay mở rộng, miệng mở to vẻ ngạc nhiên – thán phục; quanh đầu có vài nét “lấp lánh” và một bong bóng lời nói trống có dấu chấm than.",
+    "must_vi": "Cảm xúc cảm thán phải rõ. Bong bóng lời nói không có chữ Hán.",
+    "used_vi": "thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-wan.webp",
+    "ratio": "5:3",
+    "subject_vi": "Vạn, mười nghìn (万)",
+    "draw_vi": "Mười chồng tiền giấy/khối lập phương xếp thành hàng, mỗi chồng có nhãn “1000”; một dấu ngoặc lớn ôm cả mười chồng và chỉ tới số “10 000”.",
+    "must_vi": "Phải có đúng 10 chồng ×1000 = 10 000 (chữ số Ả Rập được phép, không ghi chữ 万).",
+    "used_vi": "HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-ming.webp",
+    "ratio": "5:3",
+    "subject_vi": "Lượng từ chỉ người (名)",
+    "draw_vi": "Ba sinh viên (hai nữ, một nam) đứng thành hàng trước lớp học, mỗi người đeo thẻ sinh viên; trên đầu mỗi người có một con số nhỏ 1, 2, 3 để đếm người.",
+    "must_vi": "Đúng 3 người, có số đếm 1–2–3 trên đầu. Không ghi chữ Hán.",
+    "used_vi": "HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-wangshang.webp",
+    "ratio": "5:3",
+    "subject_vi": "Trên mạng (网上)",
+    "draw_vi": "安妮 (tóc nâu dài) cầm điện thoại xem một trang web về trường đại học: trên màn hình có ảnh tòa nhà trường, biểu tượng quả địa cầu/wifi và vài dòng kẻ thay cho chữ.",
+    "must_vi": "Màn hình điện thoại/máy tính có biểu tượng internet (wifi, quả địa cầu) rõ ràng; chữ trên màn hình chỉ là các vạch kẻ.",
+    "used_vi": "HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-waiguo.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nước ngoài (外国)",
+    "draw_vi": "Một quả địa cầu ở giữa, xung quanh là bốn sinh viên quốc tế mang va li, mỗi người cầm một lá cờ nhỏ (Pháp, Canada, Thái Lan, Việt Nam) đang đi về phía một cổng trường Trung Quốc.",
+    "must_vi": "Cờ các nước khác nhau phải nhận ra; không ghi chữ.",
+    "used_vi": "HĐ 29 Nghe: đúng hay sai?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-jian.webp",
+    "ratio": "5:3",
+    "subject_vi": "Lượng từ cho phòng (间)",
+    "draw_vi": "Mặt cắt một dãy nhà có ba căn phòng cạnh nhau (một phòng học, một phòng ngủ, một phòng làm việc); một ngón tay chỉ vào đúng một phòng ở giữa đang sáng đèn, có số “1” trên cửa.",
+    "must_vi": "Nhấn vào một căn phòng riêng lẻ (đơn vị phòng). Không ghi chữ Hán.",
+    "used_vi": "HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-jiaoshi.webp",
+    "ratio": "5:3",
+    "subject_vi": "Phòng học (教室)",
+    "draw_vi": "Một phòng học trống trong đại học: bảng đen phía trước, nhiều hàng bàn ghế, cửa sổ lớn có nắng chiếu vào (giống tranh khởi động của sách).",
+    "must_vi": "Không có người trong phòng; bảng đen trống, không chữ.",
+    "used_vi": "HĐ 3 Khởi động: nối từ với tranh; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-piao.webp",
+    "ratio": "5:3",
+    "subject_vi": "Vé (票)",
+    "draw_vi": "Một bàn tay đưa tấm vé xem phim qua quầy cho một bàn tay khác (giống tranh khởi động của sách); tấm vé có hình cuộn phim và mép răng cưa.",
+    "must_vi": "Tấm vé là trọng tâm, nhìn rõ. Không ghi giá tiền hay chữ.",
+    "used_vi": "HĐ 3 Khởi động: nối từ với tranh; HĐ 19 Kiểm tra từ; HĐ 29 Nghe: đúng hay sai?; HĐ 30 Nghe và chọn tranh; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-bie.webp",
+    "ratio": "5:3",
+    "subject_vi": "Đừng, chớ (别)",
+    "draw_vi": "安妮 (tóc nâu dài) đứng trước cửa rạp chiếu phim chìa tay ra hiệu “thôi, đừng” với 白家月 (tóc vàng xoăn, áo tím) đang định bước vào; phía trên có biển tròn đỏ gạch chéo đè lên biểu tượng cuộn phim.",
+    "must_vi": "Ý “đừng làm việc này” rõ qua cử chỉ và biển cấm. Không ghi chữ.",
+    "used_vi": "HĐ 19 Kiểm tra từ; HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "w-guolai.webp",
+    "ratio": "5:3",
+    "subject_vi": "Qua đây, tới đây (过来)",
+    "draw_vi": "Một người đứng bên trái vẫy tay gọi; một người bạn ở bên phải đang đi về phía người gọi, có mũi tên lớn chỉ về phía người vẫy tay.",
+    "must_vi": "Hướng chuyển động về phía người nói phải rõ (mũi tên hướng vào người vẫy). Không ghi chữ.",
+    "used_vi": "HĐ 30 Nghe và chọn tranh; thẻ từ vựng / danh sách từ"
+  },
+  {
+    "file": "avatar-fuwuyuan.webp",
+    "ratio": "1:1",
+    "subject_vi": "Chân dung: nhân viên lễ tân khách sạn (服务员)",
+    "draw_vi": "Chân dung bán thân một nữ lễ tân khách sạn người Trung Quốc ~25 tuổi, tóc đen búi gọn, mặc đồng phục vest đỏ đô, áo sơ mi trắng, đeo bảng tên (không chữ), mỉm cười thân thiện. Nền trơn sáng.",
+    "must_vi": "Cùng phong cách với các chân dung nhân vật HSK 1 (khung tròn, nền trơn). Không chữ.",
+    "used_vi": "HĐ 2 Làm quen nhân vật; Nhân vật trong hội thoại Bài khóa 1"
+  },
+  {
+    "file": "scene-hero.webp",
+    "ratio": "5:3",
+    "subject_vi": "Tranh bìa: Đại học Bắc Kinh – hồ Vị Danh và tháp Bác Nhã",
+    "draw_vi": "Phong cảnh Đại học Bắc Kinh: hồ Vị Danh (未名湖) xanh, tháp Bác Nhã (博雅塔) 13 tầng bên bờ, liễu rủ, mái đình cổ. Tiền cảnh: 白家月 (tóc vàng xoăn, áo tím) và 安妮 (tóc nâu dài) đeo ba lô du lịch, đang chỉ tay ngắm cảnh, vui vẻ.",
+    "must_vi": "Để trống khoảng dưới ảnh (bong bóng lời chào nằm dưới ảnh). Không chữ.",
+    "used_vi": "HĐ 1 Hay là đi taxi đến Đại học Bắc Kinh đi"
+  },
+  {
+    "file": "scene-t1-reception.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: hỏi đường ở quầy lễ tân khách sạn",
+    "draw_vi": "Quầy lễ tân khách sạn: bên trái sau quầy là nữ lễ tân (tóc đen búi, vest đỏ đô); bên phải trước quầy là 白家月 (tóc vàng xoăn, áo tím) đang hỏi, 安妮 (tóc nâu dài) đứng cạnh. Trên quầy có bản đồ nhỏ, chuông, máy tính.",
+    "must_vi": "Lễ tân ở bên trái, hai cô gái ở bên phải. Không chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1; HĐ 31 Nghe câu: tranh nào?; HĐ 33 Đọc: đúng hay sai?; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "scene-t2-campus.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: sân trường Đại học Bắc Kinh rất đông sinh viên",
+    "draw_vi": "Con đường lớn trong khuôn viên trường lúc chiều tà, rất nhiều sinh viên (có cả sinh viên nước ngoài) đi bộ, đạp xe; tòa nhà mái cong kiểu Trung Hoa phía sau. 白家月 (tóc vàng xoăn, áo tím) và 安妮 (tóc nâu dài) đứng ở tiền cảnh, 白家月 ngạc nhiên vì đông người, 安妮 cầm điện thoại.",
+    "must_vi": "Phải thấy rõ rất đông người. Không chữ.",
+    "used_vi": "HĐ 14 Bài khóa 2; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "scene-t3-cinema.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: rạp chiếu phim trong trường (Giảng đường Kỷ niệm 100 năm)",
+    "draw_vi": "Tòa nhà Giảng đường Kỷ niệm 100 năm Đại học Bắc Kinh (dãy cột vuông lớn, tường màu kem, mái ngói xám) dưới trời xanh; trước tòa nhà có quầy bán vé nhỏ và áp phích phim (chỉ có hình). 安妮 (tóc nâu dài) chỉ tay vào rạp, 白家月 (tóc vàng xoăn, áo tím) nhìn theo.",
+    "must_vi": "Không ghi giá vé, không chữ trên áp phích (câu hỏi nghe hỏi giá vé).",
+    "used_vi": "HĐ 21 Bài khóa 3; HĐ 31 Nghe câu: tranh nào?; HĐ 34 Câu và tranh"
+  },
+  {
+    "file": "scene-t4-message.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: 白家月 nhắn tin cho 陈天中 ở cổng trường",
+    "draw_vi": "白家月 (tóc vàng xoăn, áo tím) đứng trước cổng Tây đỏ son của Đại học Bắc Kinh, đang gõ tin nhắn trên điện thoại, mỉm cười; một bong bóng nhỏ cạnh điện thoại có hình ảnh thu nhỏ: tòa nhà trường, cuộn phim và vé. Góc tranh có hình tròn nhỏ chân dung 陈天中 (nam Thái, tóc đen ngắn, áo xanh) là người nhận tin.",
+    "must_vi": "Tin nhắn không có chữ, chỉ có biểu tượng. Biển trên cổng để trống.",
+    "used_vi": "HĐ 27 Bài khóa 4; HĐ 33 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "sp-breakfast.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: bữa sáng ở nhà",
+    "draw_vi": "Bàn ăn sáng kiểu Trung Quốc ở nhà: một đĩa quẩy (油条), một bát sữa đậu nành, hai quả trứng luộc trên khăn ăn, bàn gỗ ấm áp.",
+    "must_vi": "Rõ là bữa sáng ăn ở nhà, đồ ăn gọn gàng. Không chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu"
+  },
+  {
+    "file": "sp-clothes.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: giá một chiếc áo trong cửa hàng",
+    "draw_vi": "Trong cửa hàng quần áo: một chồng áo phông nhiều màu trên bàn, phía trên có biển giá màu đen ghi số “219”.",
+    "must_vi": "Biển giá phải ghi đúng số 219 (chữ số Ả Rập, không có chữ “块/元”) — học sinh nói “两百多块”.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu"
+  },
+  {
+    "file": "sp-study.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cậu bé đang học bài",
+    "draw_vi": "Một cậu bé ~10 tuổi ngồi bên bàn học cạnh cửa sổ, chăm chú viết bài; trên bàn có bàn tính màu sắc, ống bút, sách vở.",
+    "must_vi": "Cậu bé đang học rất tập trung (để nói 别去找他玩). Không chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu"
+  },
+  {
+    "file": "sp-teacher.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: cô giáo mới hơn 30 tuổi",
+    "draw_vi": "Một cô giáo trẻ trung, khoảng 31–33 tuổi, tóc đen dài, áo xám, đứng trước lớp cầm giấy, cười tươi; vài em học sinh tiểu học ngồi quay lưng về phía người xem.",
+    "must_vi": "Cô giáo trông khoảng hơn 30 tuổi (không quá trẻ như sinh viên, không quá 40). Không chữ.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu"
+  },
+  {
+    "file": "scene-roleplay.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hoạt động lớp: hỏi đường đến rạp phim Tân Tân",
+    "draw_vi": "Một góc phố: bên trái một bạn trẻ cầm điện thoại bản đồ đang hỏi đường một người dân đứng bên phải; người dân chỉ tay về phía một trạm xe buýt ở xa. Xa hơn nữa là một rạp chiếu phim có biểu tượng cuộn phim (không chữ).",
+    "must_vi": "Có trạm xe buýt ở xa và rạp phim ở cuối đường. Không ghi tên rạp.",
+    "used_vi": "HĐ 37 Nhìn tranh nói câu"
+  }
 ]

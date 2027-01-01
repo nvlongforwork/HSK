@@ -69,7 +69,7 @@ window.LESSON = {
         "en": "name (full name)",
         "vi": "họ tên"
       },
-      "img": "img/w-xingming.svg",
+      "img": "img/w-xingming.webp",
       "audio": "w-xingming"
     },
     {
@@ -81,7 +81,7 @@ window.LESSON = {
         "en": "to go abroad",
         "vi": "ra nước ngoài, xuất ngoại"
       },
-      "img": "img/w-chuguo.svg",
+      "img": "img/w-chuguo.webp",
       "audio": "w-chuguo"
     },
     {
@@ -93,7 +93,7 @@ window.LESSON = {
         "en": "entrance ticket",
         "vi": "vé vào cửa"
       },
-      "img": "img/w-menpiao.svg",
+      "img": "img/w-menpiao.webp",
       "audio": "w-menpiao"
     },
     {
@@ -105,7 +105,7 @@ window.LESSON = {
         "en": "high school",
         "vi": "trường cấp ba, THPT"
       },
-      "img": "img/w-gaozhong.svg",
+      "img": "img/w-gaozhong.webp",
       "audio": "w-gaozhong"
     },
     {
@@ -117,7 +117,7 @@ window.LESSON = {
         "en": "to leave home; to go out",
         "vi": "ra khỏi nhà, đi ra ngoài"
       },
-      "img": "img/w-chumen.svg",
+      "img": "img/w-chumen.webp",
       "audio": "w-chumen"
     },
     {
@@ -129,7 +129,7 @@ window.LESSON = {
         "en": "road; way",
         "vi": "đường, con đường"
       },
-      "img": "img/w-lu.svg",
+      "img": "img/w-lu.webp",
       "audio": "w-lu"
     },
     {
@@ -141,7 +141,7 @@ window.LESSON = {
         "en": "Summer Palace (in Beijing)",
         "vi": "Di Hòa Viên (ở Bắc Kinh)"
       },
-      "img": "img/w-yiheyuan.svg",
+      "img": "img/w-yiheyuan.webp",
       "audio": "w-yiheyuan"
     },
     {
@@ -165,7 +165,7 @@ window.LESSON = {
         "en": "air ticket",
         "vi": "vé máy bay"
       },
-      "img": "img/w-jipiao.svg",
+      "img": "img/w-jipiao.webp",
       "audio": "w-jipiao"
     },
     {
@@ -177,7 +177,7 @@ window.LESSON = {
         "en": "to fly",
         "vi": "bay"
       },
-      "img": "img/w-fei.svg",
+      "img": "img/w-fei.webp",
       "audio": "w-fei"
     },
     {
@@ -189,7 +189,7 @@ window.LESSON = {
         "en": "to be like; to seem",
         "vi": "giống như, hình như"
       },
-      "img": "img/w-haoxiang.svg",
+      "img": "img/w-haoxiang.webp",
       "audio": "w-haoxiang"
     },
     {
@@ -201,7 +201,7 @@ window.LESSON = {
         "en": "bird",
         "vi": "chim"
       },
-      "img": "img/w-niao.svg",
+      "img": "img/w-niao.webp",
       "audio": "w-niao"
     }
   ],
@@ -223,7 +223,7 @@ window.LESSON = {
         "en": "Tap the bubble and listen. Where does Bai Jiayue want to go again?",
         "vi": "Chạm vào bong bóng và nghe. Bạch Gia Nguyệt muốn đi đâu thêm lần nữa?"
       },
-      "image": "img/hero-trip.svg",
+      "image": "img/hero-trip.webp",
       "hello": {
         "zh": "我想再去一次中国",
         "pinyin": "Wǒ xiǎng zài qù yí cì Zhōngguó",
@@ -358,7 +358,7 @@ window.LESSON = {
       },
       "questions": [
         {
-          "image": "img/w-niao.svg",
+          "image": "img/w-niao.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -387,7 +387,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-lu.svg",
+          "image": "img/w-lu.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -416,7 +416,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/w-chumen.svg",
+          "image": "img/w-chumen.webp",
           "prompt": {
             "en": "Which word matches the picture?",
             "vi": "Từ nào hợp với tranh?"
@@ -738,7 +738,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in groups of three.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo nhóm ba người."
       },
-      "image": "img/scene-t1-exam.svg",
+      "image": "img/scene-t1-exam.webp",
       "scene": {
         "zh": "在教室，同学们在考试。",
         "en": "In the classroom, the students are taking an exam.",
@@ -891,7 +891,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/scene-t1-exam.svg",
+          "image": "img/scene-t1-exam.webp",
           "prompt": {
             "en": "Who finished the exam?",
             "vi": "Ai đã làm xong bài thi?"
@@ -1405,7 +1405,7 @@ window.LESSON = {
             "audio": "w-chuguo"
           },
           "b": {
-            "img": "img/w-chuguo.svg"
+            "img": "img/w-chuguo.webp"
           }
         },
         {
@@ -1414,7 +1414,7 @@ window.LESSON = {
             "audio": "w-menpiao"
           },
           "b": {
-            "img": "img/w-menpiao.svg"
+            "img": "img/w-menpiao.webp"
           }
         },
         {
@@ -1423,7 +1423,7 @@ window.LESSON = {
             "audio": "w-gaozhong"
           },
           "b": {
-            "img": "img/w-gaozhong.svg"
+            "img": "img/w-gaozhong.webp"
           }
         },
         {
@@ -1432,7 +1432,7 @@ window.LESSON = {
             "audio": "w-chumen"
           },
           "b": {
-            "img": "img/w-chumen.svg"
+            "img": "img/w-chumen.webp"
           }
         },
         {
@@ -1441,7 +1441,7 @@ window.LESSON = {
             "audio": "w-lu"
           },
           "b": {
-            "img": "img/w-lu.svg"
+            "img": "img/w-lu.webp"
           }
         },
         {
@@ -1450,7 +1450,7 @@ window.LESSON = {
             "audio": "w-yiheyuan"
           },
           "b": {
-            "img": "img/w-yiheyuan.svg"
+            "img": "img/w-yiheyuan.webp"
           }
         }
       ],
@@ -1570,7 +1570,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t2-cafe.svg",
+      "image": "img/scene-t2-cafe.webp",
       "scene": {
         "zh": "在咖啡店，李文和白家月在聊天儿。",
         "en": "In the café, Li Wen and Bai Jiayue are chatting.",
@@ -1652,7 +1652,7 @@ window.LESSON = {
         "en": "Listen and read the rest of Text 2. Then role-play in pairs.",
         "vi": "Nghe và đọc phần còn lại của Bài khóa 2. Sau đó đóng vai theo cặp."
       },
-      "image": "img/w-yiheyuan.svg",
+      "image": "img/w-yiheyuan.webp",
       "scene": {
         "zh": "在咖啡店，李文和白家月在聊天儿。",
         "en": "In the café, Li Wen and Bai Jiayue are chatting.",
@@ -2318,7 +2318,7 @@ window.LESSON = {
         "en": "Check your answers: listen and read. Then role-play in pairs.",
         "vi": "Kiểm tra đáp án: nghe và đọc. Sau đó đóng vai theo cặp."
       },
-      "image": "img/scene-t3-airport.svg",
+      "image": "img/scene-t3-airport.webp",
       "scene": {
         "zh": "在咖啡店，李文和白家月在聊天儿。",
         "en": "In the café, Li Wen and Bai Jiayue are chatting. (The picture shows their memory of June.)",
@@ -2941,7 +2941,7 @@ window.LESSON = {
         "en": "Listen and read Li Wen's diary, sentence by sentence. Then read it aloud.",
         "vi": "Nghe và đọc nhật ký của Lý Văn từng câu. Sau đó đọc to."
       },
-      "image": "img/scene-t4-diary.svg",
+      "image": "img/scene-t4-diary.webp",
       "scene": {
         "zh": "在房间，李文在写日记。",
         "en": "In his room, Li Wen is writing in his diary.",
@@ -3111,7 +3111,7 @@ window.LESSON = {
         {
           "audio": "t1-1",
           "autoplay": true,
-          "image": "img/w-xingming.svg",
+          "image": "img/w-xingming.webp",
           "answer": true,
           "explain": {
             "en": "……请大家写上姓名 — writing a name on the exam paper. ✓",
@@ -3121,7 +3121,7 @@ window.LESSON = {
         {
           "audio": "t2-7",
           "autoplay": true,
-          "image": "img/w-jipiao.svg",
+          "image": "img/w-jipiao.webp",
           "answer": false,
           "explain": {
             "en": "You heard 颐和园的门票 (an entrance ticket); the picture shows an air ticket.",
@@ -3131,7 +3131,7 @@ window.LESSON = {
         {
           "audio": "t3-3",
           "autoplay": true,
-          "image": "img/scene-t3-airport.svg",
+          "image": "img/scene-t3-airport.webp",
           "answer": true,
           "explain": {
             "en": "还是我送你去的机场呢 — seeing him off at the airport. ✓",
@@ -3141,7 +3141,7 @@ window.LESSON = {
         {
           "audio": "t4-4",
           "autoplay": true,
-          "image": "img/w-niao.svg",
+          "image": "img/w-niao.webp",
           "answer": true,
           "explain": {
             "en": "……我们好像小鸟 — little birds. ✓",
@@ -3151,7 +3151,7 @@ window.LESSON = {
         {
           "audio": "t2-8",
           "autoplay": true,
-          "image": "img/w-lu.svg",
+          "image": "img/w-lu.webp",
           "answer": false,
           "explain": {
             "en": "You heard 我的高中同学……在颐和园上班 (high school classmate, Summer Palace); the picture shows a road.",
@@ -3161,7 +3161,7 @@ window.LESSON = {
         {
           "audio": "t1-2",
           "autoplay": true,
-          "image": "img/scene-t1-exam.svg",
+          "image": "img/scene-t1-exam.webp",
           "answer": true,
           "explain": {
             "en": "老师，我做完了 — finishing the exam in class. ✓",
@@ -3213,13 +3213,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-jipiao.svg"
+              "img": "img/w-jipiao.webp"
             },
             {
-              "img": "img/w-menpiao.svg"
+              "img": "img/w-menpiao.webp"
             },
             {
-              "img": "img/w-chuguo.svg"
+              "img": "img/w-chuguo.webp"
             }
           ],
           "answer": 1,
@@ -3237,13 +3237,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-fei.svg"
+              "img": "img/w-fei.webp"
             },
             {
-              "img": "img/w-niao.svg"
+              "img": "img/w-niao.webp"
             },
             {
-              "img": "img/w-lu.svg"
+              "img": "img/w-lu.webp"
             }
           ],
           "answer": 0,
@@ -3261,13 +3261,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-yiheyuan.svg"
+              "img": "img/w-yiheyuan.webp"
             },
             {
-              "img": "img/scene-t1-exam.svg"
+              "img": "img/scene-t1-exam.webp"
             },
             {
-              "img": "img/w-gaozhong.svg"
+              "img": "img/w-gaozhong.webp"
             }
           ],
           "answer": 2,
@@ -3285,10 +3285,10 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-chuguo.svg"
+              "img": "img/w-chuguo.webp"
             },
             {
-              "img": "img/w-chumen.svg"
+              "img": "img/w-chumen.webp"
             },
             {
               "img": "hsk1-15/img/jichang.webp"
@@ -3309,13 +3309,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-gaozhong.svg"
+              "img": "img/w-gaozhong.webp"
             },
             {
-              "img": "img/w-yiheyuan.svg"
+              "img": "img/w-yiheyuan.webp"
             },
             {
-              "img": "img/w-lu.svg"
+              "img": "img/w-lu.webp"
             }
           ],
           "answer": 1,
@@ -3368,13 +3368,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-chuguo.svg"
+              "img": "img/w-chuguo.webp"
             },
             {
-              "img": "img/w-gaozhong.svg"
+              "img": "img/w-gaozhong.webp"
             },
             {
-              "img": "img/w-niao.svg"
+              "img": "img/w-niao.webp"
             }
           ],
           "answer": 0,
@@ -3392,13 +3392,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-menpiao.svg"
+              "img": "img/w-menpiao.webp"
             },
             {
-              "img": "img/w-jipiao.svg"
+              "img": "img/w-jipiao.webp"
             },
             {
-              "img": "img/w-xingming.svg"
+              "img": "img/w-xingming.webp"
             }
           ],
           "answer": 1,
@@ -3416,13 +3416,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/w-lu.svg"
+              "img": "img/w-lu.webp"
             },
             {
-              "img": "img/scene-t4-diary.svg"
+              "img": "img/scene-t4-diary.webp"
             },
             {
-              "img": "img/w-fei.svg"
+              "img": "img/w-fei.webp"
             }
           ],
           "answer": 0,
@@ -3440,13 +3440,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t1-exam.svg"
+              "img": "img/scene-t1-exam.webp"
             },
             {
-              "img": "img/scene-t2-cafe.svg"
+              "img": "img/scene-t2-cafe.webp"
             },
             {
-              "img": "img/scene-t4-diary.svg"
+              "img": "img/scene-t4-diary.webp"
             }
           ],
           "answer": 2,
@@ -3464,13 +3464,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "img/scene-t1-exam.svg"
+              "img": "img/scene-t1-exam.webp"
             },
             {
-              "img": "img/scene-t3-airport.svg"
+              "img": "img/scene-t3-airport.webp"
             },
             {
-              "img": "img/w-yiheyuan.svg"
+              "img": "img/w-yiheyuan.webp"
             }
           ],
           "answer": 0,
@@ -3681,7 +3681,7 @@ window.LESSON = {
         {
           "zh": "这是颐和园的门票。",
           "pinyin": "Zhè shì Yíhé Yuán de ménpiào.",
-          "image": "img/w-menpiao.svg",
+          "image": "img/w-menpiao.webp",
           "answer": true,
           "explain": {
             "en": "An entrance ticket with a palace on it. ✓",
@@ -3691,7 +3691,7 @@ window.LESSON = {
         {
           "zh": "妈妈和孩子要出门了。",
           "pinyin": "Māma hé háizi yào chūmén le.",
-          "image": "img/w-chumen.svg",
+          "image": "img/w-chumen.webp",
           "answer": true,
           "explain": {
             "en": "They are leaving home. ✓",
@@ -3701,7 +3701,7 @@ window.LESSON = {
         {
           "zh": "飞机就要飞了。",
           "pinyin": "Fēijī jiù yào fēi le.",
-          "image": "img/w-gaozhong.svg",
+          "image": "img/w-gaozhong.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows high school students, not a plane.",
@@ -3711,7 +3711,7 @@ window.LESSON = {
         {
           "zh": "那只小鸟真漂亮！",
           "pinyin": "Nà zhī xiǎoniǎo zhēn piàoliang!",
-          "image": "img/w-niao.svg",
+          "image": "img/w-niao.webp",
           "answer": true,
           "explain": {
             "en": "Pretty little birds. ✓",
@@ -3721,7 +3721,7 @@ window.LESSON = {
         {
           "zh": "我的机票是星期五的。",
           "pinyin": "Wǒ de jīpiào shì Xīngqīwǔ de.",
-          "image": "img/w-lu.svg",
+          "image": "img/w-lu.webp",
           "answer": false,
           "explain": {
             "en": "The picture shows a road, not an air ticket.",
@@ -3731,7 +3731,7 @@ window.LESSON = {
         {
           "zh": "考试的时候，请写上姓名。",
           "pinyin": "Kǎoshì de shíhou, qǐng xiěshang xìngmíng.",
-          "image": "img/w-xingming.svg",
+          "image": "img/w-xingming.webp",
           "answer": true,
           "explain": {
             "en": "Writing a name on the exam paper. ✓",
@@ -3781,7 +3781,7 @@ window.LESSON = {
             "audio": "t1-3"
           },
           "right": {
-            "img": "img/scene-t1-exam.svg"
+            "img": "img/scene-t1-exam.webp"
           }
         },
         {
@@ -3791,7 +3791,7 @@ window.LESSON = {
             "tts": "你看，我在网上买好门票了。"
           },
           "right": {
-            "img": "img/scene-t2-cafe.svg"
+            "img": "img/scene-t2-cafe.webp"
           }
         },
         {
@@ -3801,7 +3801,7 @@ window.LESSON = {
             "tts": "我送朋友去机场，他要回国了。"
           },
           "right": {
-            "img": "img/scene-t3-airport.svg"
+            "img": "img/scene-t3-airport.webp"
           }
         },
         {
@@ -3811,7 +3811,7 @@ window.LESSON = {
             "tts": "我有半年多没回家了，有点儿想家。"
           },
           "right": {
-            "img": "img/scene-t4-diary.svg"
+            "img": "img/scene-t4-diary.webp"
           }
         },
         {
@@ -3821,7 +3821,7 @@ window.LESSON = {
             "tts": "他们每个星期踢两次球。"
           },
           "right": {
-            "img": "img/sp-football.svg"
+            "img": "img/sp-football.webp"
           }
         }
       ],
@@ -4058,7 +4058,7 @@ window.LESSON = {
       },
       "items": [
         {
-          "image": "img/sp-fly-france.svg",
+          "image": "img/sp-fly-france.webp",
           "frame": "她一个星期____三次法国。",
           "answer": {
             "zh": "她一个星期飞三次法国。",
@@ -4069,7 +4069,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/sp-classmates.svg",
+          "image": "img/sp-classmates.webp",
           "frame": "你的____同学有50个人吗？",
           "answer": {
             "zh": "你的高中同学有50个人吗？",
@@ -4080,7 +4080,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/sp-airport-road.svg",
+          "image": "img/sp-airport-road.webp",
           "frame": "我走过这条到____的____。",
           "answer": {
             "zh": "我走过这条到机场的路。",
@@ -4091,7 +4091,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/sp-football.svg",
+          "image": "img/sp-football.webp",
           "frame": "他们喜欢踢球，每个星期踢____次。",
           "answer": {
             "zh": "他们喜欢踢球，每个星期踢两次。",
@@ -4102,7 +4102,7 @@ window.LESSON = {
           }
         },
         {
-          "image": "img/hero-trip.svg",
+          "image": "img/hero-trip.webp",
           "prompt": {
             "en": "Pair work: talk about a trip — where you have been, how many times, how the food and fun were, how you felt.",
             "vi": "Hoạt động cặp: kể về chuyến du lịch — đã đi đâu, mấy lần, ăn uống, vui chơi thế nào, cảm nhận ra sao."
@@ -4783,13 +4783,13 @@ window.LESSON = {
           },
           "options": [
             {
-              "img": "hsk2-01/img/w-beijingkaoya.svg"
+              "img": "hsk2-01/img/w-beijingkaoya.webp"
             },
             {
-              "img": "hsk2-05/img/w-naicha.svg"
+              "img": "hsk2-05/img/w-naicha.webp"
             },
             {
-              "img": "hsk2-02/img/w-piao.svg"
+              "img": "hsk2-02/img/w-piao.webp"
             }
           ],
           "answer": 1,

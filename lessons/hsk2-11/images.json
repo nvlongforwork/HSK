@@ -1,6 +1,6 @@
 [
   {
-    "file": "scene-headache.svg",
+    "file": "scene-headache.webp",
     "ratio": "5:3",
     "subject_vi": "Bài khóa 1 – Gia Nguyệt đau đầu trong lớp",
     "draw_vi": "Trong lớp học sau giờ tan học (bàn ghế trống, bảng đen phía sau). 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi ở bàn, hai tay ôm đầu, nhăn mặt vì đau. 王一飞 (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) cầm túi xách đứng cạnh, cúi người hỏi han lo lắng.",
@@ -8,7 +8,7 @@
     "used_vi": "HĐ 1 Tôi thích ăn món Trung Quốc nhất; HĐ 8 Bài khóa 1; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 42 Phiếu kết thúc bài"
   },
   {
-    "file": "w-teng.svg",
+    "file": "w-teng.webp",
     "ratio": "5:3",
     "subject_vi": "疼 – đau",
     "draw_vi": "Một cô gái nhăn mặt, một tay ôm má/đầu, có vài vạch nhỏ màu đỏ quanh chỗ đau thể hiện cơn đau.",
@@ -16,7 +16,7 @@
     "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-lushang.svg",
+    "file": "w-lushang.webp",
     "ratio": "5:3",
     "subject_vi": "路上 – trên đường",
     "draw_vi": "Một con đường thành phố có rất nhiều ô tô nối đuôi nhau, hai bên là cây và nhà.",
@@ -24,7 +24,7 @@
     "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "w-yao.svg",
+    "file": "w-yao.webp",
     "ratio": "5:3",
     "subject_vi": "药 – thuốc",
     "draw_vi": "Vài vỉ thuốc viên và một lọ thuốc nhỏ màu trắng, cạnh một cốc nước.",
@@ -32,7 +32,7 @@
     "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới: 药店; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-yaodian.svg",
+    "file": "w-yaodian.webp",
     "ratio": "5:3",
     "subject_vi": "药店 – hiệu thuốc",
     "draw_vi": "Bên ngoài một hiệu thuốc nhỏ: cửa kính, bên trong có các kệ thuốc, trên cửa có biểu tượng chữ thập xanh lá.",
@@ -40,7 +40,7 @@
     "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới: 药店; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "wu-lights.svg",
+    "file": "wu-lights.webp",
     "ratio": "5:3",
     "subject_vi": "Khởi động 2 – tranh ①: đèn đường đang bật",
     "draw_vi": "Một con phố nhỏ buổi tối, trời tối đen, các cột đèn đường và đèn cửa sổ đang sáng vàng ấm.",
@@ -48,7 +48,7 @@
     "used_vi": "HĐ 4 Khởi động: miêu tả bằng động từ"
   },
   {
-    "file": "wu-music.svg",
+    "file": "wu-music.webp",
     "ratio": "5:3",
     "subject_vi": "Khởi động 2 – tranh ②: bé đang nghe nhạc",
     "draw_vi": "Một bé trai khoảng 8 tuổi nhắm mắt, mỉm cười, hai tay giữ tai nghe trùm đầu, đang nghe nhạc. Có vài nốt nhạc bay quanh.",
@@ -56,7 +56,7 @@
     "used_vi": "HĐ 4 Khởi động: miêu tả bằng động từ"
   },
   {
-    "file": "wu-door.svg",
+    "file": "wu-door.webp",
     "ratio": "5:3",
     "subject_vi": "Khởi động 2 – tranh ③: tay mở cửa",
     "draw_vi": "Cận cảnh một bàn tay mặc áo len đang cầm tay nắm và mở một cánh cửa trắng.",
@@ -64,7 +64,7 @@
     "used_vi": "HĐ 4 Khởi động: miêu tả bằng động từ"
   },
   {
-    "file": "wu-water.svg",
+    "file": "wu-water.webp",
     "ratio": "5:3",
     "subject_vi": "Khởi động 2 – tranh ④: tay cầm chai nước",
     "draw_vi": "Cận cảnh một bàn tay đang cầm một chai nước suối trong suốt, nền cây xanh ngoài trời.",
@@ -72,7 +72,7 @@
     "used_vi": "HĐ 4 Khởi động: miêu tả bằng động từ"
   },
   {
-    "file": "w-tou.svg",
+    "file": "w-tou.webp",
     "ratio": "5:3",
     "subject_vi": "头 – cái đầu",
     "draw_vi": "Một người (nam, tóc đen ngắn) nhìn nghiêng nửa người, một mũi tên lớn chỉ vào cái đầu; phần đầu được tô sáng hơn.",
@@ -80,7 +80,7 @@
     "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-jingchang.svg",
+    "file": "w-jingchang.webp",
     "ratio": "5:3",
     "subject_vi": "经常 – thường xuyên",
     "draw_vi": "Một tờ lịch tuần 7 ô; gần như ô nào cũng có hình một người chạy bộ nhỏ (6/7 ô), một ô trống. Một bạn trẻ mặc đồ thể thao đứng cạnh lịch, cười.",
@@ -88,7 +88,7 @@
     "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-dong.svg",
+    "file": "w-dong.webp",
     "ratio": "5:3",
     "subject_vi": "动 – cử động",
     "draw_vi": "Một bạn trẻ đang vươn vai, xoay tay; các đường cong chuyển động quanh tay chân cho thấy cơ thể đang cử động.",
@@ -96,7 +96,7 @@
     "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-zhe.svg",
+    "file": "w-zhe.webp",
     "ratio": "5:3",
     "subject_vi": "着 – đang (trạng thái kéo dài)",
     "draw_vi": "Cửa lớp học đang MỞ, đèn trong lớp đang sáng, một bạn nam ngồi trên ghế đọc sách (đang ngồi). Bên cạnh có một chiếc đồng hồ nhỏ thể hiện thời gian vẫn trôi.",
@@ -104,7 +104,7 @@
     "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Kiểm tra từ: từ và tranh; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2"
   },
   {
-    "file": "w-man.svg",
+    "file": "w-man.webp",
     "ratio": "5:3",
     "subject_vi": "慢 – chậm",
     "draw_vi": "Một con ốc sên bò chậm trên con đường nhỏ bên cạnh một chiếc ô tô đang đi chậm; hoặc một người già chống gậy đi chậm rãi.",
@@ -112,7 +112,7 @@
     "used_vi": "HĐ 12 Bài khóa 2 · Từ mới; HĐ 13 Nghe và chạm: từ của Bài khóa 1 và 2; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "scene-snowcar.svg",
+    "file": "scene-snowcar.webp",
     "ratio": "5:3",
     "subject_vi": "Bài khóa 2 – trong xe lúc tuyết rơi",
     "draw_vi": "Bên trong ô tô, nhìn từ ghế sau. 王一飞 (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) cầm vô lăng lái xe, mắt nhìn đường. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi ghế phụ, đang áp điện thoại lên tai nghe máy. Ngoài kính chắn gió tuyết đang rơi dày, trên đường có nhiều xe phía trước.",
@@ -120,7 +120,7 @@
     "used_vi": "HĐ 15 Bài khóa 2; HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
   },
   {
-    "file": "scene-door.svg",
+    "file": "scene-door.webp",
     "ratio": "5:3",
     "subject_vi": "Cửa lớp học đang mở",
     "draw_vi": "Hành lang trường học; cánh cửa một phòng học đang MỞ toang, nhìn thấy bàn ghế trong lớp nhưng không có ai.",
@@ -128,7 +128,7 @@
     "used_vi": "HĐ 18 Luyện tập: 着 có tân ngữ; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "w-jin.svg",
+    "file": "w-jin.webp",
     "ratio": "5:3",
     "subject_vi": "进 – vào",
     "draw_vi": "Một bạn nam đang bước qua cửa vào trong phòng, mũi tên chỉ hướng từ ngoài vào trong.",
@@ -136,7 +136,7 @@
     "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-shenti.svg",
+    "file": "w-shenti.webp",
     "ratio": "5:3",
     "subject_vi": "身体 – cơ thể, sức khỏe",
     "draw_vi": "Một người khỏe mạnh đứng thẳng, giơ hai tay khoe cơ bắp, cười tươi; xung quanh có trái tim nhỏ màu xanh lá thể hiện sức khỏe tốt.",
@@ -144,7 +144,7 @@
     "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới: 药店; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-shi.svg",
+    "file": "w-shi.webp",
     "ratio": "5:3",
     "subject_vi": "时 – lúc, khi",
     "draw_vi": "Tranh chia đôi: bên trái một bạn trẻ nằm trên giường, đắp chăn, cạnh có đồng hồ treo tường; bên phải cùng bạn đó ngồi ăn bát cháo nóng. Thể hiện “lúc bị ốm thì ăn cháo”.",
@@ -152,7 +152,7 @@
     "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "w-zui.svg",
+    "file": "w-zui.webp",
     "ratio": "5:3",
     "subject_vi": "最 – nhất",
     "draw_vi": "Ba bạn nhỏ đứng thành hàng theo chiều cao tăng dần; bạn cao nhất đứng ngoài cùng bên phải được đánh dấu bằng một ngôi sao vàng trên đầu.",
@@ -160,7 +160,7 @@
     "used_vi": "HĐ 19 Bài khóa 3 · Từ mới; HĐ 20 Trò chơi lật thẻ: từ và tranh; HĐ 32 Nghe và chọn tranh"
   },
   {
-    "file": "scene-visit.svg",
+    "file": "scene-visit.webp",
     "ratio": "5:3",
     "subject_vi": "Bài khóa 3 – Lý Văn đến thăm Gia Nguyệt",
     "draw_vi": "Phòng khách nhỏ ấm cúng. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) ngồi trên ghế sofa (mặt đã tươi hơn), 李文 (nam, tóc đen, áo cam) ngồi cạnh, trên bàn trà có giỏ trái cây và một hộp thuốc nhỏ. Phía sau là cửa bếp, 王一飞 (nữ ~30 tuổi, tóc đen dài, áo sơ mi hồng) đeo tạp dề đứng ở cửa bếp hỏi chuyện.",
@@ -168,7 +168,7 @@
     "used_vi": "HĐ 22 Bài khóa 3 (phần 1); HĐ 23 Bài khóa 3 (phần 2); HĐ 31 Nghe: đúng hay sai?; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
   },
   {
-    "file": "scene-diary.svg",
+    "file": "scene-diary.webp",
     "ratio": "5:3",
     "subject_vi": "Bài khóa 4 – Gia Nguyệt viết nhật ký",
     "draw_vi": "Buổi tối trong phòng ngủ, đèn bàn sáng. 白家月 (nữ người Pháp, tóc vàng xoăn, áo tím) mặc đồ ngủ ngồi viết vào cuốn sổ nhật ký; trên bàn có hộp thuốc và cốc nước; giường phía sau đã trải chăn sẵn, cửa sổ thấy trời tối.",
@@ -176,7 +176,7 @@
     "used_vi": "HĐ 29 Bài khóa 4: Nhật ký của Bạch Gia Nguyệt; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?"
   },
   {
-    "file": "sp-friend.svg",
+    "file": "sp-friend.webp",
     "ratio": "5:3",
     "subject_vi": "Nói theo tranh 1 – thầy giáo và học trò đập tay",
     "draw_vi": "Trong hội trường/khán đài có ghế xanh, một thầy giáo (nam ~40, đeo kính, áo vest nâu) và một nam sinh (áo sơ mi xanh) cười tươi đập tay nhau rất thân thiết.",
@@ -184,7 +184,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "sp-pharmacy.svg",
+    "file": "sp-pharmacy.webp",
     "ratio": "5:3",
     "subject_vi": "Nói theo tranh 2 – dược sĩ và bà cụ trong hiệu thuốc",
     "draw_vi": "Bên trong hiệu thuốc, kệ thuốc phía sau. Một nữ dược sĩ mặc áo blouse trắng đứng sau quầy mỉm cười đưa túi thuốc cho một bà cụ tóc bạc.",
@@ -192,7 +192,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "sp-sick.svg",
+    "file": "sp-sick.webp",
     "ratio": "5:3",
     "subject_vi": "Nói theo tranh 3 – người đàn ông bị ốm đi khám",
     "draw_vi": "Trong phòng khám, một người đàn ông (sơ mi trắng, cà vạt) ngồi một tay ôm trán, vẻ mệt mỏi; nữ bác sĩ áo blouse trắng ngồi đối diện đang ghi chép.",
@@ -200,7 +200,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "sp-cinema.svg",
+    "file": "sp-cinema.webp",
     "ratio": "5:3",
     "subject_vi": "Nói theo tranh 4 – cô bé vẫn ngồi trong rạp",
     "draw_vi": "Rạp chiếu phim đã vãn người, các hàng ghế đỏ đều trống, chỉ còn một cô bé ~10 tuổi vẫn ngồi một mình trên ghế, ánh đèn máy chiếu chiếu từ phía sau.",
@@ -208,7 +208,7 @@
     "used_vi": "HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh; HĐ 39 Nhìn tranh nói câu và đóng vai"
   },
   {
-    "file": "scene-doctor.svg",
+    "file": "scene-doctor.webp",
     "ratio": "5:3",
     "subject_vi": "Hoạt động lớp – đóng vai bác sĩ và bệnh nhân",
     "draw_vi": "Phòng khám sạch sẽ: một bác sĩ (nam, áo blouse, ống nghe) ngồi bàn hỏi bệnh; một bệnh nhân trẻ ngồi đối diện, tay chỉ vào đầu. Bong bóng lời thoại để trống.",

@@ -1,202 +1,202 @@
 [
- {
-  "file": "scene-cover.svg",
-  "ratio": "5:3",
-  "subject_vi": "Ảnh bìa: nhà Tiểu Tuyết mùa thi và khai giảng",
-  "draw_vi": "Phòng của hai chị em vào buổi tối. Bên trái: 刘小雪 (nữ 13 tuổi, tóc buộc) ngồi ở bàn học, trước mặt là chồng sách và quyển vở mở, tay cầm bút, vẻ tập trung. Trên tường có tờ lịch, một ngày được khoanh tròn đỏ thật đậm (ngày thi). Bên phải: 刘小明 (nam 6 tuổi) đang hăm hở nhét sách vào chiếc cặp sách mới màu xanh. Không khí bận rộn nhưng vui.",
-  "must_vi": "Phải thấy rõ: lịch có ngày khoanh đỏ, chị đang ôn bài, em đang xếp cặp. Không viết chữ trên lịch hay trong tranh.",
-  "used_vi": "HĐ 1 Sắp thi rồi"
- },
- {
-  "file": "w-men.svg",
-  "ratio": "5:3",
-  "subject_vi": "门 – cửa",
-  "draw_vi": "Một cánh cửa phòng bằng gỗ màu trắng, đóng, có tay nắm tròn, đặt giữa bức tường màu xanh nhạt. Tranh đơn giản, chỉ có cánh cửa là trọng tâm.",
-  "must_vi": "Chỉ có cánh cửa, không có người, không có đồ vật khác nổi bật. Không có chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-ti.svg",
-  "ratio": "5:3",
-  "subject_vi": "题 – đề, câu bài tập",
-  "draw_vi": "Cận cảnh một tờ bài tập toán trên bàn: nhiều dòng phép tính đánh số 1, 2, 3, 4… với ô trống để điền đáp án; một cây bút chì đặt chéo trên tờ giấy.",
-  "must_vi": "Phải nhìn ra đây là các câu bài tập được đánh số (dạng 3+5= □). Không có dấu ✗ đỏ (để không nhầm với 错).",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-xiao.svg",
-  "ratio": "5:3",
-  "subject_vi": "笑 – cười",
-  "draw_vi": "Một cô gái và một chàng trai ngồi trên ghế sofa, cùng nhìn vào điện thoại và cười rất tươi, cười to vui vẻ.",
-  "must_vi": "Cả hai phải đang cười rõ ràng (miệng cười to, mắt híp). Không có chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-cuo.svg",
-  "ratio": "5:3",
-  "subject_vi": "错 – sai",
-  "draw_vi": "Một dấu ✗ màu đỏ to, đậm nằm trong vòng tròn đỏ, trên nền trắng. Có thể vẽ thêm bên dưới một chữ Hán viết nhầm bị gạch ✗ trên tờ giấy kẻ ô.",
-  "must_vi": "Dấu ✗ đỏ phải là trọng tâm. Không viết chữ “错” hay “sai” trong tranh.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-kaoshi.svg",
-  "ratio": "5:3",
-  "subject_vi": "考试 – thi; kỳ thi",
-  "draw_vi": "Phòng thi: hai học sinh (một nam, một nữ, mặc đồng phục) ngồi ở hai bàn riêng, cúi đầu làm bài thi trên giấy, vẻ nghiêm túc tập trung; phía trước có đồng hồ treo tường.",
-  "must_vi": "Phải nhìn ra là đang làm bài thi (ngồi tách bàn, cúi đầu viết, không nói chuyện). Không có chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-benzi.svg",
-  "ratio": "5:3",
-  "subject_vi": "本子 – quyển vở",
-  "draw_vi": "Hai quyển vở bìa hồng: một quyển đóng, một quyển mở ra thấy trang giấy kẻ dòng màu kem. Nền màu hồng phấn đơn giản.",
-  "must_vi": "Chỉ có vở, KHÔNG có bút trong tranh (để không nhầm với 笔). Không có chữ.",
-  "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-kaixue.svg",
-  "ratio": "5:3",
-  "subject_vi": "开学 – khai giảng, vào học",
-  "draw_vi": "Buổi sáng ngày khai giảng trước cổng trường tiểu học: nhiều học sinh nhỏ đeo cặp sách mới vui vẻ đi vào cổng, có bóng bay và cờ trang trí; một cô giáo đứng ở cổng vẫy tay chào đón.",
-  "must_vi": "Phải thấy không khí ngày đầu đi học (cổng trường, trẻ em đeo cặp mới, trang trí). Không viết chữ trên cổng trường.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-houmian.svg",
-  "ratio": "5:3",
-  "subject_vi": "后面 – phía sau (cặp sách sau cánh cửa)",
-  "draw_vi": "Một cánh cửa phòng đang mở hé, phía sau cánh cửa (giữa cánh cửa và tường) có chiếc cặp sách màu xanh treo trên móc, chỉ lộ ra một phần. Một mũi tên nhỏ màu cam chỉ vào chỗ sau cánh cửa.",
-  "must_vi": "Cặp sách phải ở SAU cánh cửa (bị cánh cửa che một phần). Dùng cho câu 书包在门后面. Không có chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
- },
- {
-  "file": "w-bi.svg",
-  "ratio": "5:3",
-  "subject_vi": "笔 – bút",
-  "draw_vi": "Ba cây bút đặt cạnh nhau trên bàn gỗ: một bút bi xanh, một bút chì vàng, một bút mực đen.",
-  "must_vi": "Chỉ có bút, KHÔNG có vở hay giấy (để không nhầm với 本子). Không có chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-bang.svg",
-  "ratio": "5:3",
-  "subject_vi": "帮 – giúp",
-  "draw_vi": "Một chàng trai trẻ giúp bà cụ xách hai túi đồ nặng lên bậc thang; bà cụ mỉm cười cảm ơn.",
-  "must_vi": "Phải thấy rõ hành động giúp đỡ (người này làm hộ việc cho người kia). Không có chữ.",
-  "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t1.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 1: bố giúp Tiểu Minh chuẩn bị đồ đi học",
-  "draw_vi": "Phòng ngủ của trẻ, tường vàng có tranh vẽ của trẻ con. 刘明 (bố ~40 tuổi, đeo kính, áo sơ mi trắng) cúi người giúp 刘小明 (6 tuổi, áo phông trắng cổ xanh) xếp đồ vào chiếc cặp sách. Trên giường có mấy quyển sách, trên bàn học có hộp bút và bút. Tiểu Minh cười tươi.",
-  "must_vi": "Phải thấy: sách đặt trên giường, bút trên bàn, bố đang giúp con xếp cặp. Không có chữ.",
-  "used_vi": "HĐ 8 Bài khóa 1 (phần 1); HĐ 9 Bài khóa 1 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "w-ci.svg",
-  "ratio": "5:3",
-  "subject_vi": "词 – từ",
-  "draw_vi": "Một xấp thẻ từ vựng xếp xòe ra trên bàn, mỗi thẻ có một chữ Hán ngắn (ví dụ 你好, 学生, 老师) và pinyin nhỏ bên dưới; một bàn tay học sinh đang cầm một thẻ lên xem.",
-  "must_vi": "Phải nhìn ra là thẻ từ (mỗi thẻ một từ). Chữ trên thẻ là từ HSK 1 bất kỳ, KHÔNG phải chữ 词.",
-  "used_vi": "HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-haishi.svg",
-  "ratio": "5:3",
-  "subject_vi": "还是 – hay là (chọn A hay B)",
-  "draw_vi": "Một cô gái đứng trước quầy đồ uống, nhíu mày suy nghĩ, ngón tay chỉ qua lại giữa hai cốc: bên trái một cốc trà, bên phải một cốc cà phê. Trên đầu cô có dấu chấm hỏi lớn.",
-  "must_vi": "Phải thấy rõ là đang phân vân chọn một trong hai thứ. Không có chữ.",
-  "used_vi": "HĐ 13 Bài khóa 2 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t2.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 2: mẹ nhắc Tiểu Tuyết ôn thi",
-  "draw_vi": "Phòng học có giá sách, đèn bàn sáng. 刘小雪 (13 tuổi, tóc buộc, áo trắng) ngồi ở bàn, đang viết trong quyển vở mở. 王一雪 (mẹ ~35 tuổi, tóc đen ngang vai, áo đỏ/hồng) đứng bên cạnh, cúi xuống chỉ tay vào quyển vở. Trên bàn có sách và thẻ từ.",
-  "must_vi": "Mẹ phải đang chỉ vào vở của con (xem lại bài làm sai). Không có chữ.",
-  "used_vi": "HĐ 16 Bài khóa 2; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "w-kao.svg",
-  "ratio": "5:3",
-  "subject_vi": "考 – thi (động từ)",
-  "draw_vi": "Một học sinh nữ vừa thi xong, đứng trước cửa phòng thi, tay cầm bút và tờ giấy, giơ ngón cái tự tin; phía sau qua cửa thấy các bàn thi.",
-  "must_vi": "Phải gợi ý việc đi thi (phòng thi phía sau). Không có chữ.",
-  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "w-kuaiyao.svg",
-  "ratio": "5:3",
-  "subject_vi": "快要 – sắp",
-  "draw_vi": "Một chiếc đồng hồ treo tường to, kim phút chỉ 11:58 (gần 12 giờ); bên cạnh là một nồi canh đang bốc hơi sắp chín trên bếp, người mẹ đang mở nắp nồi.",
-  "must_vi": "Kim đồng hồ phải GẦN tới giờ (chưa tới) để thể hiện “sắp”. Không có chữ.",
-  "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 32 Nghe và chọn tranh"
- },
- {
-  "file": "scene-t3.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 3: Tiểu Tuyết đi thi về, mẹ mua trà sữa",
-  "draw_vi": "Phòng khách có chậu cây xanh. 刘小雪 (13 tuổi, tóc buộc, áo hồng, đeo cặp màu tím) vừa về nhà, đang tháo cặp; 王一雪 (mẹ, áo hồng nhạt) đứng đón, giúp con cầm cặp. Trên bàn trà có một cốc trà sữa có ống hút.",
-  "must_vi": "Phải thấy cốc trà sữa trên bàn và cảnh con vừa về nhà. Không có chữ.",
-  "used_vi": "HĐ 22 Bài khóa 3 (phần 1); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "scene-t3-wash.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 3: hai chị em đi rửa tay",
-  "draw_vi": "Phòng tắm: 刘小明 (6 tuổi) đã rửa tay xong, giơ hai bàn tay sạch lên, cười đắc thắng giơ một ngón tay ý “thứ nhất”; 刘小雪 (13 tuổi, tóc buộc) vẫn đang đứng ở bồn rửa, tay còn đầy bọt xà phòng. Mẹ đứng ở cửa nhìn, mỉm cười.",
-  "must_vi": "Em trai đã xong (tay khô, giơ lên), chị CHƯA xong (tay còn bọt). Không có chữ.",
-  "used_vi": "HĐ 23 Bài khóa 3 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "scene-t4.svg",
-  "ratio": "5:3",
-  "subject_vi": "Bài khóa 4: Tiểu Tuyết viết nhật ký",
-  "draw_vi": "Buổi tối, 刘小雪 (13 tuổi, tóc buộc) ngồi ở bàn học viết vào quyển nhật ký bìa cứng, mỉm cười. Trong một bong bóng suy nghĩ phía trên: bố đang xếp cặp cho em trai, mẹ đang chỉ sách cho cô, và cả bố mẹ đang cười.",
-  "must_vi": "Phải thấy là đang viết nhật ký và bong bóng suy nghĩ có hình bố mẹ bận rộn rồi cùng cười. Không có chữ trong nhật ký (chỉ vẽ các dòng nguệch ngoạc).",
-  "used_vi": "HĐ 29 Bài khóa 4; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
- },
- {
-  "file": "speak-cinema.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: rạp phim sắp chiếu, cô gái gọi điện cho bạn",
-  "draw_vi": "Trong rạp chiếu phim, đèn còn sáng, khán giả đang tìm chỗ ngồi. Một cô gái ngồi ghế đỏ, quay đầu nhìn về phía cửa, áp điện thoại lên tai như đang gọi bạn; ghế bên cạnh cô còn trống. Màn hình phía trước chưa chiếu phim.",
-  "must_vi": "Phim CHƯA bắt đầu (đèn sáng, màn hình trống) và ghế bên cạnh trống. Không có chữ.",
-  "used_vi": "HĐ 31 Nghe: đúng hay sai?; HĐ 39 Nhìn tranh nói câu"
- },
- {
-  "file": "speak-road.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: người đứng ở ngã ba đường",
-  "draw_vi": "Một người đàn ông mặc áo khoác xám đứng quay lưng, ở chỗ con đường đất trong rừng chia thành hai nhánh: một nhánh sang trái, một nhánh sang phải. Anh ấy đứng giữa, như đang phân vân.",
-  "must_vi": "Phải thấy rõ hai lối đi trái và phải. Không có biển chỉ đường có chữ.",
-  "used_vi": "HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu"
- },
- {
-  "file": "speak-fruit.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: rửa hoa quả",
-  "draw_vi": "Cận cảnh bồn rửa bát: hai bàn tay đang rửa một quả đào/táo dưới vòi nước chảy; bên cạnh là một rổ hoa quả đã rửa sạch, còn đọng nước.",
-  "must_vi": "Phải thấy rổ hoa quả ĐÃ rửa xong (để nói 水果我都洗好了). Không có chữ.",
-  "used_vi": "HĐ 39 Nhìn tranh nói câu"
- },
- {
-  "file": "speak-rain.svg",
-  "ratio": "5:3",
-  "subject_vi": "Nhìn tranh nói: trời sắp mưa, hai em bé chơi ở bãi cát",
-  "draw_vi": "Bãi cát ven biển, trời nhiều mây đen xám nặng trĩu như sắp mưa (chưa mưa). Hai em bé tóc vàng đang chơi cát: một bé đứng, một bé ngồi xổm đào cát.",
-  "must_vi": "Trời SẮP mưa: mây đen nhưng chưa có giọt mưa. Không có chữ.",
-  "used_vi": "HĐ 39 Nhìn tranh nói câu"
- },
- {
-  "file": "scene-pair.svg",
-  "ratio": "5:3",
-  "subject_vi": "Hoạt động đôi: hai bạn hỏi nhau về việc học",
-  "draw_vi": "Lớp học: hai sinh viên (một nam tóc đen ngắn áo xanh – 陈天中, một nữ tóc nâu dài – 安妮) ngồi cạnh nhau, quay sang nói chuyện; trên bàn có vở mở với nhiều chữ Hán đã viết và một bài kiểm tra có vài dấu ✓ đỏ.",
-  "must_vi": "Hai người đang trò chuyện về bài học (vở, bài kiểm tra trên bàn). Không viết câu chữ có nghĩa trong tranh.",
-  "used_vi": "HĐ 39 Nhìn tranh nói câu"
- }
+  {
+    "file": "scene-cover.webp",
+    "ratio": "5:3",
+    "subject_vi": "Ảnh bìa: nhà Tiểu Tuyết mùa thi và khai giảng",
+    "draw_vi": "Phòng của hai chị em vào buổi tối. Bên trái: 刘小雪 (nữ 13 tuổi, tóc buộc) ngồi ở bàn học, trước mặt là chồng sách và quyển vở mở, tay cầm bút, vẻ tập trung. Trên tường có tờ lịch, một ngày được khoanh tròn đỏ thật đậm (ngày thi). Bên phải: 刘小明 (nam 6 tuổi) đang hăm hở nhét sách vào chiếc cặp sách mới màu xanh. Không khí bận rộn nhưng vui.",
+    "must_vi": "Phải thấy rõ: lịch có ngày khoanh đỏ, chị đang ôn bài, em đang xếp cặp. Không viết chữ trên lịch hay trong tranh.",
+    "used_vi": "HĐ 1 Sắp thi rồi"
+  },
+  {
+    "file": "w-men.webp",
+    "ratio": "5:3",
+    "subject_vi": "门 – cửa",
+    "draw_vi": "Một cánh cửa phòng bằng gỗ màu trắng, đóng, có tay nắm tròn, đặt giữa bức tường màu xanh nhạt. Tranh đơn giản, chỉ có cánh cửa là trọng tâm.",
+    "must_vi": "Chỉ có cánh cửa, không có người, không có đồ vật khác nổi bật. Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-ti.webp",
+    "ratio": "5:3",
+    "subject_vi": "题 – đề, câu bài tập",
+    "draw_vi": "Cận cảnh một tờ bài tập toán trên bàn: nhiều dòng phép tính đánh số 1, 2, 3, 4… với ô trống để điền đáp án; một cây bút chì đặt chéo trên tờ giấy.",
+    "must_vi": "Phải nhìn ra đây là các câu bài tập được đánh số (dạng 3+5= □). Không có dấu ✗ đỏ (để không nhầm với 错).",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-xiao.webp",
+    "ratio": "5:3",
+    "subject_vi": "笑 – cười",
+    "draw_vi": "Một cô gái và một chàng trai ngồi trên ghế sofa, cùng nhìn vào điện thoại và cười rất tươi, cười to vui vẻ.",
+    "must_vi": "Cả hai phải đang cười rõ ràng (miệng cười to, mắt híp). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-cuo.webp",
+    "ratio": "5:3",
+    "subject_vi": "错 – sai",
+    "draw_vi": "Một dấu ✗ màu đỏ to, đậm nằm trong vòng tròn đỏ, trên nền trắng. Có thể vẽ thêm bên dưới một chữ Hán viết nhầm bị gạch ✗ trên tờ giấy kẻ ô.",
+    "must_vi": "Dấu ✗ đỏ phải là trọng tâm. Không viết chữ “错” hay “sai” trong tranh.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-kaoshi.webp",
+    "ratio": "5:3",
+    "subject_vi": "考试 – thi; kỳ thi",
+    "draw_vi": "Phòng thi: hai học sinh (một nam, một nữ, mặc đồng phục) ngồi ở hai bàn riêng, cúi đầu làm bài thi trên giấy, vẻ nghiêm túc tập trung; phía trước có đồng hồ treo tường.",
+    "must_vi": "Phải nhìn ra là đang làm bài thi (ngồi tách bàn, cúi đầu viết, không nói chuyện). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-benzi.webp",
+    "ratio": "5:3",
+    "subject_vi": "本子 – quyển vở",
+    "draw_vi": "Hai quyển vở bìa hồng: một quyển đóng, một quyển mở ra thấy trang giấy kẻ dòng màu kem. Nền màu hồng phấn đơn giản.",
+    "must_vi": "Chỉ có vở, KHÔNG có bút trong tranh (để không nhầm với 笔). Không có chữ.",
+    "used_vi": "HĐ 3 Khởi động: từ và tranh; HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 27 Bài khóa 4 · Từ mới; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-kaixue.webp",
+    "ratio": "5:3",
+    "subject_vi": "开学 – khai giảng, vào học",
+    "draw_vi": "Buổi sáng ngày khai giảng trước cổng trường tiểu học: nhiều học sinh nhỏ đeo cặp sách mới vui vẻ đi vào cổng, có bóng bay và cờ trang trí; một cô giáo đứng ở cổng vẫy tay chào đón.",
+    "must_vi": "Phải thấy không khí ngày đầu đi học (cổng trường, trẻ em đeo cặp mới, trang trí). Không viết chữ trên cổng trường.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-houmian.webp",
+    "ratio": "5:3",
+    "subject_vi": "后面 – phía sau (cặp sách sau cánh cửa)",
+    "draw_vi": "Một cánh cửa phòng đang mở hé, phía sau cánh cửa (giữa cánh cửa và tường) có chiếc cặp sách màu xanh treo trên móc, chỉ lộ ra một phần. Một mũi tên nhỏ màu cam chỉ vào chỗ sau cánh cửa.",
+    "must_vi": "Cặp sách phải ở SAU cánh cửa (bị cánh cửa che một phần). Dùng cho câu 书包在门后面. Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 31 Nghe: đúng hay sai?; HĐ 32 Nghe và chọn tranh; HĐ 35 Đọc: đúng hay sai?"
+  },
+  {
+    "file": "w-bi.webp",
+    "ratio": "5:3",
+    "subject_vi": "笔 – bút",
+    "draw_vi": "Ba cây bút đặt cạnh nhau trên bàn gỗ: một bút bi xanh, một bút chì vàng, một bút mực đen.",
+    "must_vi": "Chỉ có bút, KHÔNG có vở hay giấy (để không nhầm với 本子). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 27 Bài khóa 4 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-bang.webp",
+    "ratio": "5:3",
+    "subject_vi": "帮 – giúp",
+    "draw_vi": "Một chàng trai trẻ giúp bà cụ xách hai túi đồ nặng lên bậc thang; bà cụ mỉm cười cảm ơn.",
+    "must_vi": "Phải thấy rõ hành động giúp đỡ (người này làm hộ việc cho người kia). Không có chữ.",
+    "used_vi": "HĐ 5 Bài khóa 1 · Từ mới; HĐ 6 Nghe và chạm: từ của Bài khóa 1; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t1.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 1: bố giúp Tiểu Minh chuẩn bị đồ đi học",
+    "draw_vi": "Phòng ngủ của trẻ, tường vàng có tranh vẽ của trẻ con. 刘明 (bố ~40 tuổi, đeo kính, áo sơ mi trắng) cúi người giúp 刘小明 (6 tuổi, áo phông trắng cổ xanh) xếp đồ vào chiếc cặp sách. Trên giường có mấy quyển sách, trên bàn học có hộp bút và bút. Tiểu Minh cười tươi.",
+    "must_vi": "Phải thấy: sách đặt trên giường, bút trên bàn, bố đang giúp con xếp cặp. Không có chữ.",
+    "used_vi": "HĐ 8 Bài khóa 1 (phần 1); HĐ 9 Bài khóa 1 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-ci.webp",
+    "ratio": "5:3",
+    "subject_vi": "词 – từ",
+    "draw_vi": "Một xấp thẻ từ vựng xếp xòe ra trên bàn, mỗi thẻ có một chữ Hán ngắn (ví dụ 你好, 学生, 老师) và pinyin nhỏ bên dưới; một bàn tay học sinh đang cầm một thẻ lên xem.",
+    "must_vi": "Phải nhìn ra là thẻ từ (mỗi thẻ một từ). Chữ trên thẻ là từ HSK 1 bất kỳ, KHÔNG phải chữ 词.",
+    "used_vi": "HĐ 13 Bài khóa 2 · Từ mới; HĐ 14 Trò chơi lật thẻ: từ về học tập; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-haishi.webp",
+    "ratio": "5:3",
+    "subject_vi": "还是 – hay là (chọn A hay B)",
+    "draw_vi": "Một cô gái đứng trước quầy đồ uống, nhíu mày suy nghĩ, ngón tay chỉ qua lại giữa hai cốc: bên trái một cốc trà, bên phải một cốc cà phê. Trên đầu cô có dấu chấm hỏi lớn.",
+    "must_vi": "Phải thấy rõ là đang phân vân chọn một trong hai thứ. Không có chữ.",
+    "used_vi": "HĐ 13 Bài khóa 2 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t2.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 2: mẹ nhắc Tiểu Tuyết ôn thi",
+    "draw_vi": "Phòng học có giá sách, đèn bàn sáng. 刘小雪 (13 tuổi, tóc buộc, áo trắng) ngồi ở bàn, đang viết trong quyển vở mở. 王一雪 (mẹ ~35 tuổi, tóc đen ngang vai, áo đỏ/hồng) đứng bên cạnh, cúi xuống chỉ tay vào quyển vở. Trên bàn có sách và thẻ từ.",
+    "must_vi": "Mẹ phải đang chỉ vào vở của con (xem lại bài làm sai). Không có chữ.",
+    "used_vi": "HĐ 16 Bài khóa 2; HĐ 33 Nghe câu: tranh nào?; HĐ 35 Đọc: đúng hay sai?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "w-kao.webp",
+    "ratio": "5:3",
+    "subject_vi": "考 – thi (động từ)",
+    "draw_vi": "Một học sinh nữ vừa thi xong, đứng trước cửa phòng thi, tay cầm bút và tờ giấy, giơ ngón cái tự tin; phía sau qua cửa thấy các bàn thi.",
+    "must_vi": "Phải gợi ý việc đi thi (phòng thi phía sau). Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "w-kuaiyao.webp",
+    "ratio": "5:3",
+    "subject_vi": "快要 – sắp",
+    "draw_vi": "Một chiếc đồng hồ treo tường to, kim phút chỉ 11:58 (gần 12 giờ); bên cạnh là một nồi canh đang bốc hơi sắp chín trên bếp, người mẹ đang mở nắp nồi.",
+    "must_vi": "Kim đồng hồ phải GẦN tới giờ (chưa tới) để thể hiện “sắp”. Không có chữ.",
+    "used_vi": "HĐ 20 Bài khóa 3 · Từ mới; HĐ 32 Nghe và chọn tranh"
+  },
+  {
+    "file": "scene-t3.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: Tiểu Tuyết đi thi về, mẹ mua trà sữa",
+    "draw_vi": "Phòng khách có chậu cây xanh. 刘小雪 (13 tuổi, tóc buộc, áo hồng, đeo cặp màu tím) vừa về nhà, đang tháo cặp; 王一雪 (mẹ, áo hồng nhạt) đứng đón, giúp con cầm cặp. Trên bàn trà có một cốc trà sữa có ống hút.",
+    "must_vi": "Phải thấy cốc trà sữa trên bàn và cảnh con vừa về nhà. Không có chữ.",
+    "used_vi": "HĐ 22 Bài khóa 3 (phần 1); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "scene-t3-wash.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 3: hai chị em đi rửa tay",
+    "draw_vi": "Phòng tắm: 刘小明 (6 tuổi) đã rửa tay xong, giơ hai bàn tay sạch lên, cười đắc thắng giơ một ngón tay ý “thứ nhất”; 刘小雪 (13 tuổi, tóc buộc) vẫn đang đứng ở bồn rửa, tay còn đầy bọt xà phòng. Mẹ đứng ở cửa nhìn, mỉm cười.",
+    "must_vi": "Em trai đã xong (tay khô, giơ lên), chị CHƯA xong (tay còn bọt). Không có chữ.",
+    "used_vi": "HĐ 23 Bài khóa 3 (phần 2); HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "scene-t4.webp",
+    "ratio": "5:3",
+    "subject_vi": "Bài khóa 4: Tiểu Tuyết viết nhật ký",
+    "draw_vi": "Buổi tối, 刘小雪 (13 tuổi, tóc buộc) ngồi ở bàn học viết vào quyển nhật ký bìa cứng, mỉm cười. Trong một bong bóng suy nghĩ phía trên: bố đang xếp cặp cho em trai, mẹ đang chỉ sách cho cô, và cả bố mẹ đang cười.",
+    "must_vi": "Phải thấy là đang viết nhật ký và bong bóng suy nghĩ có hình bố mẹ bận rộn rồi cùng cười. Không có chữ trong nhật ký (chỉ vẽ các dòng nguệch ngoạc).",
+    "used_vi": "HĐ 29 Bài khóa 4; HĐ 33 Nghe câu: tranh nào?; HĐ 36 Câu và tranh"
+  },
+  {
+    "file": "speak-cinema.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: rạp phim sắp chiếu, cô gái gọi điện cho bạn",
+    "draw_vi": "Trong rạp chiếu phim, đèn còn sáng, khán giả đang tìm chỗ ngồi. Một cô gái ngồi ghế đỏ, quay đầu nhìn về phía cửa, áp điện thoại lên tai như đang gọi bạn; ghế bên cạnh cô còn trống. Màn hình phía trước chưa chiếu phim.",
+    "must_vi": "Phim CHƯA bắt đầu (đèn sáng, màn hình trống) và ghế bên cạnh trống. Không có chữ.",
+    "used_vi": "HĐ 31 Nghe: đúng hay sai?; HĐ 39 Nhìn tranh nói câu"
+  },
+  {
+    "file": "speak-road.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: người đứng ở ngã ba đường",
+    "draw_vi": "Một người đàn ông mặc áo khoác xám đứng quay lưng, ở chỗ con đường đất trong rừng chia thành hai nhánh: một nhánh sang trái, một nhánh sang phải. Anh ấy đứng giữa, như đang phân vân.",
+    "must_vi": "Phải thấy rõ hai lối đi trái và phải. Không có biển chỉ đường có chữ.",
+    "used_vi": "HĐ 35 Đọc: đúng hay sai?; HĐ 39 Nhìn tranh nói câu"
+  },
+  {
+    "file": "speak-fruit.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: rửa hoa quả",
+    "draw_vi": "Cận cảnh bồn rửa bát: hai bàn tay đang rửa một quả đào/táo dưới vòi nước chảy; bên cạnh là một rổ hoa quả đã rửa sạch, còn đọng nước.",
+    "must_vi": "Phải thấy rổ hoa quả ĐÃ rửa xong (để nói 水果我都洗好了). Không có chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu"
+  },
+  {
+    "file": "speak-rain.webp",
+    "ratio": "5:3",
+    "subject_vi": "Nhìn tranh nói: trời sắp mưa, hai em bé chơi ở bãi cát",
+    "draw_vi": "Bãi cát ven biển, trời nhiều mây đen xám nặng trĩu như sắp mưa (chưa mưa). Hai em bé tóc vàng đang chơi cát: một bé đứng, một bé ngồi xổm đào cát.",
+    "must_vi": "Trời SẮP mưa: mây đen nhưng chưa có giọt mưa. Không có chữ.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu"
+  },
+  {
+    "file": "scene-pair.webp",
+    "ratio": "5:3",
+    "subject_vi": "Hoạt động đôi: hai bạn hỏi nhau về việc học",
+    "draw_vi": "Lớp học: hai sinh viên (một nam tóc đen ngắn áo xanh – 陈天中, một nữ tóc nâu dài – 安妮) ngồi cạnh nhau, quay sang nói chuyện; trên bàn có vở mở với nhiều chữ Hán đã viết và một bài kiểm tra có vài dấu ✓ đỏ.",
+    "must_vi": "Hai người đang trò chuyện về bài học (vở, bài kiểm tra trên bàn). Không viết câu chữ có nghĩa trong tranh.",
+    "used_vi": "HĐ 39 Nhìn tranh nói câu"
+  }
 ]
